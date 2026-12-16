@@ -1,0 +1,28 @@
+verbose = "info"
+no_progress = true
+max_retries = 3
+retry_wait_time = 5
+timeout = 20
+max_concurrency = 8
+accept = ["200..=299", "429"]
+exclude_all_private = true
+include_mail = false
+include_verbatim = false
+accept_timeouts = true
+user_agent = "Mozilla/5.0 (compatible; awesome-kling-4.5-linkcheck/1.0; +https://github.com/cnych/awesome-kling-4.5)"
+
+# These files are copied into the root README. Relative links such as
+# CONTRIBUTING.md and LICENSE resolve from the repository root, not from templates/.
+exclude_path = ["templates/"]
+
+exclude = [
+  '^https://x\.com/',
+  '^https://twitter\.com/',
+  '^https://mobile\.twitter\.com/',
+  '^https://t\.co/',
+  '^https://.*\.twimg\.com/',
+  '^https://api\.apipod\.ai/',
+  '^https://example\.com/',
+  '^https://github\.com/cnych/awesome-kling-4\.5',
+  '^https://img\.shields\.io/github/last-commit/cnych/awesome-kling-4\.5',
+]

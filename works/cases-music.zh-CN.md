@@ -1,0 +1,60 @@
+# 热门案例：音乐与口型
+
+[返回清单](../README.zh-CN.md)
+
+MV、唱歌和口型同步。
+
+共 5 条。本页 5 条。
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a id="x-s-o-d-a-a-native-45-second-music-video-49307525"></a>
+<a href="https://x.com/Kling_ai/status/2132520998549307525"><img src="https://pbs.twimg.com/media/HZgSQDSb0AAdVgs.jpg" width="240" alt="S-O-D-A：原生 45 秒 MV"></a><br>
+<b><a href="https://x.com/Kling_ai/status/2132520998549307525">S-O-D-A：原生 45 秒 MV</a></b><br>
+官方一次生成的 MV，音乐、多语种演唱、表演和口型同步都在这一条里。<br>
+<sub>Kling's MV made in one generation, including the music, multilingual vocals, performance and lip sync.</sub><br>
+<a href="https://x.com/Kling_ai">@Kling_ai</a>
+<br><a href="https://x.com/Kling_ai/status/2132520998549307525">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-lip-sync-with-the-lyrics-written-into-the-prompt-83996543"></a>
+<a href="https://x.com/miilesus/status/2131785424183996543"><img src="https://pbs.twimg.com/amplify_video_thumb/2131785195787358208/img/qyAre_sS_02I7E4-.jpg" width="240" alt="把歌词写进提示词的对口型"></a><br>
+<b><a href="https://x.com/miilesus/status/2131785424183996543">把歌词写进提示词的对口型</a></b><br>
+图用 Midjourney V9，提示词用 GPT-6.3 Astra，视频用可灵 4.5 Preview；歌词直接写在提示词里。<br>
+<sub>Image from Midjourney V9, prompt from GPT-6.3 Astra, video from Kling 4.5 Preview; the lyrics are in the prompt.</sub><br>
+<a href="https://x.com/miilesus">@miilesus</a>
+<br><a href="https://x.com/miilesus/status/2131785424183996543">原帖</a> · 2026-12-13
+</td>
+<td width="33%" valign="top">
+<a id="x-street-dance-music-video-68645842"></a>
+<a href="https://x.com/thetripathi58/status/2131753198268645842"><img src="https://pbs.twimg.com/amplify_video_thumb/2131753146464841728/img/t9inXBeJWIAnl-YW.jpg" width="240" alt="街舞 MV"></a><br>
+<b><a href="https://x.com/thetripathi58/status/2131753198268645842">街舞 MV</a></b><br>
+街舞动作配合有节奏的运镜和顺滑转场。<br>
+<sub>Street-dance moves with rhythmic camera movement and smooth transitions.</sub><br>
+<a href="https://x.com/thetripathi58">@thetripathi58</a>
+<br><a href="https://x.com/thetripathi58/status/2131753198268645842">原帖</a> · 2026-12-12
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-lyrics-it-wrote-on-its-own-42965885"></a>
+<a href="https://x.com/azed_ai/status/2131881714242965885"><img src="https://pbs.twimg.com/amplify_video_thumb/2131881638544240640/img/AB9-TqioUgVSxB5x.jpg" width="240" alt="没写歌词它也唱了"></a><br>
+<b><a href="https://x.com/azed_ai/status/2131881714242965885">没写歌词它也唱了</a></b><br>
+azed_ai 说片中的歌词并没有写在提示词里。<br>
+<sub>azed_ai says the clip's song lyrics were not in the prompt.</sub><br>
+<a href="https://x.com/azed_ai">@azed_ai</a>
+<br><a href="https://x.com/azed_ai/status/2131881714242965885">原帖</a> · 2026-12-13
+</td>
+<td width="33%" valign="top">
+<a id="x-30-second-clip-music-added-with-astra-and-yue-30103531"></a>
+<a href="https://x.com/opener_ai/status/2132013361030103531"><img src="https://pbs.twimg.com/amplify_video_thumb/2132012251892858880/img/TkNzjWEkxQpwCQQu.jpg" width="240" alt="30 秒片段，配乐用 Astra 和 YuE 补"></a><br>
+<b><a href="https://x.com/opener_ai/status/2132013361030103531">30 秒片段，配乐用 Astra 和 YuE 补</a></b><br>
+作者先用提示词生成 30 秒视频，再让 GPT-6.3 Astra 写配套音乐，用 ComfyUI 里的 YuE 生成音轨。<br>
+<sub>The author generates a 30-second clip from a prompt, then asks GPT-6.3 Astra for matching music and renders it with YuE in ComfyUI.</sub><br>
+<a href="https://x.com/opener_ai">@opener_ai</a>
+<br><a href="https://x.com/opener_ai/status/2132013361030103531">原帖</a> · 2026-12-13
+</td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>

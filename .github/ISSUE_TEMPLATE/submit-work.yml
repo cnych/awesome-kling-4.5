@@ -1,0 +1,67 @@
+name: Submit an entry / 提交条目
+description: Propose a Kling 4.5 work, tutorial, prompt, review or tool / 推荐 Kling 4.5 作品、教程、提示词、评测或工具
+title: "[submit] "
+labels: ["submission"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Original URL / 原始链接
+      description: The original X post or article. Must be public. / 原帖或原文，必须能公开访问。
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Title / 标题
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category / 分类
+      options:
+        - official
+        - tutorials
+        - prompts
+        - cases-action
+        - cases-animation
+        - cases-cinematic
+        - cases-music
+        - cases-creative
+        - limits
+        - reviews-comparisons
+        - tools-platforms
+        - community
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: Original author / 原作者
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it belongs here / 收录理由
+      description: Confirm it was made with or is about Kling 4.5 / 4.5 Preview, not an older version. / 请确认是 Kling 4.5 / 4.5 Preview，不是旧版本。
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Prompt (optional) / 提示词（可选）
+      description: Only if the author published it. Paste it verbatim. / 仅限作者公开的提示词，原文粘贴。
+  - type: input
+    id: preview
+    attributes:
+      label: Still preview image URL (optional) / 静态缩略图地址（可选）
+      description: An https still image from the original link (pbs.twimg.com is fine). No video.twimg.com. / 原链接的 https 静态图，不要 video.twimg.com。
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Checks / 确认
+      options:
+        - label: Not NSFW or policy-violating / 不是 NSFW 或违规内容
+          required: true

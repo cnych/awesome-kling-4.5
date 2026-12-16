@@ -1,0 +1,39 @@
+# 局限与观察
+
+[返回清单](../README.zh-CN.md)
+
+目前能看到的局限、瑕疵和使用限制。
+
+共 3 条。本页 3 条。
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a id="x-2-5d-and-3d-styles-now-move-too-much-22298022"></a>
+<a href="https://x.com/nbykos/status/2131298472322298022"><img src="https://pbs.twimg.com/amplify_video_thumb/2131298061301506048/img/Fk0ogEXb7LRXtNFN.jpg" width="240" alt="2.5D 和 3D 风格动得过头"></a><br>
+<b><a href="https://x.com/nbykos/status/2131298472322298022">2.5D 和 3D 风格动得过头</a></b><br>
+nbykos 发现简单线条角色更好控制，以前好用的 2.5D 和 3D 风格现在动得过头，可能和还是 Preview 有关。<br>
+<sub>nbykos finds simple line characters easier, while 2.5D and 3D styles that used to be easy now move excessively, possibly because it's a preview.</sub><br>
+<a href="https://x.com/nbykos">@nbykos</a>
+<br><a href="https://x.com/nbykos/status/2131298472322298022">原帖</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="x-motion-glitches-that-look-like-broken-3d-77294407"></a>
+<a href="https://x.com/nbykos/status/2131296003777294407"><img src="https://pbs.twimg.com/amplify_video_thumb/2131295546380083202/img/y_zmxUif9vDn-cR_.jpg" width="240" alt="像 3D 出错一样的动作瑕疵"></a><br>
+<b><a href="https://x.com/nbykos/status/2131296003777294407">像 3D 出错一样的动作瑕疵</a></b><br>
+作者指出某些瞬间（比如结尾手的抖动）很像 3D 管线出错时的样子。<br>
+<sub>The author points to moments, like a trembling hand at the end, where the motion looks like a 3D pipeline glitch.</sub><br>
+<a href="https://x.com/nbykos">@nbykos</a>
+<br><a href="https://x.com/nbykos/status/2131296003777294407">原帖</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="x-45-seconds-and-draft-but-no-omni-yet-75759151"></a>
+<a href="https://x.com/h64g_/status/2131305945875759151"><img src="https://pbs.twimg.com/amplify_video_thumb/2131305690409132032/img/UeAv47TJot688Hrt.jpg" width="240" alt="有 45 秒和草稿模式，但暂时没有 Omni"></a><br>
+<b><a href="https://x.com/h64g_/status/2131305945875759151">有 45 秒和草稿模式，但暂时没有 Omni</a></b><br>
+h64g_ 记录了先 480p 预览再出 1080p 的流程，同时指出暂时用不了 Omni 参考，只能用首尾帧。<br>
+<sub>h64g_ notes the 480p preview then 1080p flow, and that Omni references weren't available yet; only first and last frames could be used.</sub><br>
+<a href="https://x.com/h64g_">@h64g_</a>
+<br><a href="https://x.com/h64g_/status/2131305945875759151">原帖</a> · 2026-12-11
+</td>
+</tr>
+</table>

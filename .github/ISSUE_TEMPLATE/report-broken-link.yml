@@ -1,0 +1,17 @@
+name: Report a broken link / 报告失效链接
+description: An entry URL or thumbnail no longer works / 条目链接或缩略图失效
+title: "[broken] "
+labels: ["bug"]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Entry URL or id / 条目链接或 id
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What happened / 具体情况
+    validations:
+      required: true

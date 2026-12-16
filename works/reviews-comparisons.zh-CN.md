@@ -1,0 +1,118 @@
+# 评测、榜单与对比
+
+[返回清单](../README.zh-CN.md)
+
+评测、竞技场榜单，以及和其他视频模型的对比。
+
+共 11 条。本页 11 条。
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a id="x-1-in-animation-on-higgsfield-arena-34198809"></a>
+<a href="https://x.com/higgsfield_ai/status/2132523225234198809"><img src="https://pbs.twimg.com/amplify_video_thumb/2132522403213586432/img/VIYb6cCQsonJbs3K.jpg" width="240" alt="Higgsfield 竞技场动画榜第一"></a><br>
+<b><a href="https://x.com/higgsfield_ai/status/2132523225234198809">Higgsfield 竞技场动画榜第一</a></b><br>
+Higgsfield 公布：4.5 Preview 首次上榜即为动画类第一，得分 1174，胜率 72.7%，比 HappyWan 高 81 分，依据是盲测投票。<br>
+<sub>Higgsfield reports Kling 4.5 Preview debuting at #1 in Animation: score 1174, 72.7% win rate, 81 points over HappyWan, from blind votes.</sub><br>
+<a href="https://x.com/higgsfield_ai">@higgsfield_ai</a>
+<br><a href="https://x.com/higgsfield_ai/status/2132523225234198809">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-kling-4-5-preview-vs-happywan-78742485"></a>
+<a href="https://x.com/imvn_noir/status/2131397105478742485"><img src="https://pbs.twimg.com/amplify_video_thumb/2131396895226662912/img/x5dyCOHe58M3qaBF.jpg" width="240" alt="可灵 4.5 Preview 对比 HappyWan"></a><br>
+<b><a href="https://x.com/imvn_noir/status/2131397105478742485">可灵 4.5 Preview 对比 HappyWan</a></b><br>
+两个模型同场对比的片段。<br>
+<sub>A side-by-side clip of the two models.</sub><br>
+<a href="https://x.com/imvn_noir">@imvn_noir</a>
+<br><a href="https://x.com/imvn_noir/status/2131397105478742485">原帖</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="x-kling-4-5-vs-happywan-45-seconds-each-71043613"></a>
+<a href="https://x.com/JSFILMZ0412/status/2132591384771043613"><img src="https://pbs.twimg.com/amplify_video_thumb/2132590985309827072/img/b4CRy5Ag6h7473Uy.jpg" width="240" alt="可灵 4.5 对比 HappyWan：各 45 秒"></a><br>
+<b><a href="https://x.com/JSFILMZ0412/status/2132591384771043613">可灵 4.5 对比 HappyWan：各 45 秒</a></b><br>
+JSFILMZ0412 在 Higgsfield 上对比两者：2.5D 动漫打斗、纯文生视频和写实表演，还对比了 1080p 价格。<br>
+<sub>JSFILMZ0412 compares them on Higgsfield across 2.5D anime fights, text-to-video and realistic acting, including 1080p pricing.</sub><br>
+<a href="https://x.com/JSFILMZ0412">@JSFILMZ0412</a>
+<br><a href="https://x.com/JSFILMZ0412/status/2132591384771043613">原帖</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-5-in-a-text-to-video-arena-78866253"></a>
+<a href="https://x.com/Intelligence_ai/status/2132936231478866253"><img src="https://pbs.twimg.com/media/HZj7c-dWQAAhbbX.jpg" width="240" alt="文生视频竞技场第五"></a><br>
+<b><a href="https://x.com/Intelligence_ai/status/2132936231478866253">文生视频竞技场第五</a></b><br>
+Intelligence_ai 的文生视频竞技场里，4.5 Preview 排第五，比 4.0 高 10 名；该帐号称它便宜 1.2 倍、快 2 倍。<br>
+<sub>Intelligence_ai places Kling 4.5 Preview at #5 in its text-to-video arena, 10 places above Kling 4.0, and says it is 1.2× cheaper and 2× faster.</sub><br>
+<a href="https://x.com/Intelligence_ai">@Intelligence_ai</a>
+<br><a href="https://x.com/Intelligence_ai/status/2132936231478866253">原帖</a> · 2026-12-16
+</td>
+<td width="33%" valign="top">
+<a id="x-anime-fight-cost-seedance-2-0-vs-kling-4-5-67217845"></a>
+<a href="https://x.com/GTOmindset/status/2132743272867217845"><img src="https://pbs.twimg.com/amplify_video_thumb/2132741541097861120/img/DITkqH5sWtJBDtzB.jpg" width="240" alt="动漫打斗成本：Seedance 2.0 对比可灵 4.5"></a><br>
+<b><a href="https://x.com/GTOmindset/status/2132743272867217845">动漫打斗成本：Seedance 2.0 对比可灵 4.5</a></b><br>
+作者称同一段打斗戏 Seedance 2.0 花了 28.69 美元，可灵 4.5 花了 8.27 美元，并认为可灵效果更好。<br>
+<sub>The author reports $28.69 on Seedance 2.0 vs $8.27 on Kling 4.5 for the same fight scene, and prefers Kling's result.</sub><br>
+<a href="https://x.com/GTOmindset">@GTOmindset</a>
+<br><a href="https://x.com/GTOmindset/status/2132743272867217845">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-sports-anime-kling-4-5-vs-seedance-2-5-42507842"></a>
+<a href="https://x.com/sunra_ai/status/2132795302742507842"><img src="https://pbs.twimg.com/amplify_video_thumb/2132734934410465280/img/lqSkX8qIoNtHoQiG.jpg" width="240" alt="运动番对比：可灵 4.5 和 Seedance 2.5"></a><br>
+<b><a href="https://x.com/sunra_ai/status/2132795302742507842">运动番对比：可灵 4.5 和 Seedance 2.5</a></b><br>
+Sunra 用同一个运动番挥棒场景，分别跑可灵 4.5 和 Seedance 2.5 做对比。<br>
+<sub>Sunra runs the same sports-anime swing scene on Kling 4.5 and Seedance 2.5.</sub><br>
+<a href="https://x.com/sunra_ai">@sunra_ai</a>
+<br><a href="https://x.com/sunra_ai/status/2132795302742507842">原帖</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="web-kling-4-5-preview-vs-4-0-with-identical-prompts-4-tasks-1080"></a>
+<a href="https://note.com/akiyoshisanbass/n/nc1e3b8ca2f47"><img src="https://assets.st-note.com/production/uploads/images/348136036/rectangle_large_type_2_bd96b683f0ae1931891173daaa66c361.jpeg?fit=bounds&amp;quality=85&amp;width=1280" width="240" alt="同一提示词对比可灵 4.5 Preview 和 4.0（4 个任务，1080p）"></a><br>
+<b><a href="https://note.com/akiyoshisanbass/n/nc1e3b8ca2f47">同一提示词对比可灵 4.5 Preview 和 4.0（4 个任务，1080p）</a></b><br>
+同一张图、同一条提示词、1080p、一次出片。两个模型都按分镜落地；4.5 Preview 细节和光线变化更好，4.0 大动作、环绕运镜和速度更强。<br>
+<sub>Same image, same prompt, 1080p, no retries. Both models hit the shot breakdown; 4.5 Preview wins on detail and lighting changes, 4.0 on big motion, camera orbits and speed.</sub><br>
+<a href="https://note.com/akiyoshisanbass">@秋吉雅史</a>
+<br><a href="https://note.com/akiyoshisanbass/n/nc1e3b8ca2f47">原帖</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="web-kling-4-5-preview-a-45-second-test-with-sound-flixly"></a>
+<a href="https://www.flixly.ai/blog/kling-4-5-45-second-ai-video"><img src="https://quaint-okapi-881.convex.cloud/api/storage/64ff4969-217c-4379-ad61-4ccd850b71fc" width="240" alt="可灵 4.5 Preview：45 秒带声音实测（Flixly）"></a><br>
+<b><a href="https://www.flixly.ai/blog/kling-4-5-45-second-ai-video">可灵 4.5 Preview：45 秒带声音实测（Flixly）</a></b><br>
+用 7 个镜头的 45 秒故事做测试，对比 480p 草稿和 1080p 成片，附完整提示词和成败分析。<br>
+<sub>A seven-shot, 45-second story test comparing a 480p draft with its 1080p render, with the full prompt and what worked and what didn't.</sub><br>
+<a href="https://www.flixly.ai">@Flixly</a>
+<br><a href="https://www.flixly.ai/blog/kling-4-5-45-second-ai-video">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="web-kling-4-5-what-the-first-30-clips-show"></a>
+<a href="https://genativity.com/studies/kling-4-5-preview-first-30-clips"><img src="https://genativity.com/assets/articles/kling-4-5-45-second-takes.png" width="240" alt="可灵 4.5：前 30 个片段说明了什么"></a><br>
+<b><a href="https://genativity.com/studies/kling-4-5-preview-first-30-clips">可灵 4.5：前 30 个片段说明了什么</a></b><br>
+分析 12 月 11 日到 13 日 X 上的 30 个片段：人脸和场景能稳住 45 秒，时钟和小字仍会出错；文章也标出了哪些帖子是付费或创作者计划的。<br>
+<sub>A study of 30 clips posted on X from 11 to 13 December: faces and places hold for 45 seconds, while clocks and small text still slip. Notes which posts were paid or part of a crea…</sub><br>
+<a href="https://genativity.com">@Genativity</a>
+<br><a href="https://genativity.com/studies/kling-4-5-preview-first-30-clips">原帖</a> · 2026-12-14
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="web-we-tested-kling-4-5-preview-a-20-second-chase-film"></a>
+<a href="https://www.clicky.co.uk/blog/kling-4-5-test-ai-chase-film"><img src="https://www.clicky.co.uk/assets/blog/runner/hero-v1.webp" width="240" alt="实测可灵 4.5 Preview：20 秒追逐短片"></a><br>
+<b><a href="https://www.clicky.co.uk/blog/kling-4-5-test-ai-chase-film">实测可灵 4.5 Preview：20 秒追逐短片</a></b><br>
+Clicky 在发布第二天早上做了一支 4 个镜头、20 秒的追逐短片，讲了做法和仍会出错的地方。<br>
+<sub>Clicky made a four-shot, 20-second chase film the morning after launch and explains how, and where it still goes wrong.</sub><br>
+<a href="https://www.clicky.co.uk">@Clicky</a>
+<br><a href="https://www.clicky.co.uk/blog/kling-4-5-test-ai-chase-film">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-same-prompt-one-take-test-vs-seedance-2-5-pro-and-happywan-84707755"></a>
+<a href="https://x.com/sands321_/status/2133093133684707755"><img src="https://pbs.twimg.com/amplify_video_thumb/2133092909264293888/img/rgiQ07Xwvdcyxg2x.jpg" width="240" alt="同提示词一镜到底：对比 Seedance 2.5 Pro 和 HappyWan"></a><br>
+<b><a href="https://x.com/sands321_/status/2133093133684707755">同提示词一镜到底：对比 Seedance 2.5 Pro 和 HappyWan</a></b><br>
+16 秒一镜到底：从庭院走进咖啡馆用中文点单，分别跑可灵 4.5 Preview（1080p）、Seedance 2.5 Pro 和 HappyWan（720p）。<br>
+<sub>A 16-second courtyard-to-café one-take with Mandarin ordering, run on Kling 4.5 Preview (1080p), Seedance 2.5 Pro and HappyWan (720p).</sub><br>
+<a href="https://x.com/sands321_">@sands321_</a>
+<br><a href="https://x.com/sands321_/status/2133093133684707755">原帖</a> · 2026-12-16
+</td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
