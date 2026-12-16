@@ -67,7 +67,7 @@ Kling 4.5 Preview 是可灵 AI 下一代视频模型（即将推出的 Kling 4.5
 <tr>
 <td width="33%" valign="top">
 <a id="x-monster-attack-in-one-continuous-45-second-shot-59742484"></a>
-<a href="https://x.com/Kling_ai/status/2132628290359742484"><img src="https://pbs.twimg.com/media/HZgzEFFaUAAbJYN.jpg" width="240" alt="怪兽袭城：一镜到底 45 秒"></a><br>
+<a href="https://x.com/Kling_ai/status/2132628290359742484"><img src="assets/previews/x-monster-attack-in-one-continuous-45-second-shot-59742484.gif" width="240" alt="怪兽袭城：一镜到底 45 秒"></a><br>
 <b><a href="https://x.com/Kling_ai/status/2132628290359742484">怪兽袭城：一镜到底 45 秒</a></b><br>
 官方演示的怪兽袭城打斗：所有动作、反击和反应都在一次生成的 45 秒连续镜头里完成，没有切场。<br>
 <sub>Kling's city-monster fight: every move, counterattack and reaction in a single 45-second generation with no scene change.</sub><br>
@@ -76,7 +76,7 @@ Kling 4.5 Preview 是可灵 AI 下一代视频模型（即将推出的 Kling 4.5
 </td>
 <td width="33%" valign="top">
 <a id="x-football-close-up-into-a-wide-tracking-shot-41259105"></a>
-<a href="https://x.com/Professor_134/status/2131652339241259105"><img src="https://pbs.twimg.com/amplify_video_thumb/2131652261302714368/img/beDU1ZxRI9--M9KQ.jpg" width="240" alt="足球：从特写切到大范围跟拍"></a><br>
+<a href="https://x.com/Professor_134/status/2131652339241259105"><img src="assets/previews/x-football-close-up-into-a-wide-tracking-shot-41259105.gif" width="240" alt="足球：从特写切到大范围跟拍"></a><br>
 <b><a href="https://x.com/Professor_134/status/2131652339241259105">足球：从特写切到大范围跟拍</a></b><br>
 画面从紧凑特写直接转入沿球场的高速全景跟拍，作者拿镜头控制和 Seedance 2.5 作比。<br>
 <sub>The clip goes from a tight close-up into a fast wide tracking shot down the pitch; the author compares the camera control to Seedance 2.5.</sub><br>
@@ -85,7 +85,7 @@ Kling 4.5 Preview 是可灵 AI 下一代视频模型（即将推出的 Kling 4.5
 </td>
 <td width="33%" valign="top">
 <a id="x-vertical-action-cam-one-take-48523365"></a>
-<a href="https://x.com/seiiiiiiiiiiru/status/2131273255348523365"><img src="https://pbs.twimg.com/amplify_video_thumb/2131270604729044992/img/e4VjJZmuh_Fu89oK.jpg" width="240" alt="竖屏运动相机视角一镜到底"></a><br>
+<a href="https://x.com/seiiiiiiiiiiru/status/2131273255348523365"><img src="assets/previews/x-vertical-action-cam-one-take-48523365.gif" width="240" alt="竖屏运动相机视角一镜到底"></a><br>
 <b><a href="https://x.com/seiiiiiiiiiiru/status/2131273255348523365">竖屏运动相机视角一镜到底</a></b><br>
 竖屏 9:16、按真实速度拍的 45 秒连续镜头，作者在回复里贴出完整提示词。<br>
 <sub>A 45-second 9:16 continuous take at real-time speed. The author posts the full prompt in the replies.</sub><br>
@@ -97,7 +97,7 @@ Kling 4.5 Preview 是可灵 AI 下一代视频模型（即将推出的 Kling 4.5
 <tr>
 <td width="33%" valign="top">
 <a id="x-cyberpunk-test-at-45-seconds-1080p-60191238"></a>
-<a href="https://x.com/OrctonAI/status/2131813447860191238"><img src="https://pbs.twimg.com/amplify_video_thumb/2131812650052943872/img/anMyPqsfvulPmzbd.jpg" width="240" alt="赛博朋克测试：45 秒 1080p"></a><br>
+<a href="https://x.com/OrctonAI/status/2131813447860191238"><img src="assets/previews/x-cyberpunk-test-at-45-seconds-1080p-60191238.gif" width="240" alt="赛博朋克测试：45 秒 1080p"></a><br>
 <b><a href="https://x.com/OrctonAI/status/2131813447860191238">赛博朋克测试：45 秒 1080p</a></b><br>
 OrctonAI 的赛博朋克测试，1080p 共 45 秒，作者认为动作、一致性和声音都比旧版本强。<br>
 <sub>OrctonAI's cyberpunk test, 45 seconds at 1080p, noting better action, consistency and sound than earlier versions.</sub><br>
@@ -106,7 +106,7 @@ OrctonAI 的赛博朋克测试，1080p 共 45 秒，作者认为动作、一致�
 </td>
 <td width="33%" valign="top">
 <a id="x-boxing-ring-fight-scene-40727722"></a>
-<a href="https://x.com/ojiji2025/status/2131707378940727722"><img src="https://pbs.twimg.com/amplify_video_thumb/2131707279070339072/img/cxUTbe-7c0eCQ2Ro.jpg" width="240" alt="拳台对打场景"></a><br>
+<a href="https://x.com/ojiji2025/status/2131707378940727722"><img src="assets/previews/x-boxing-ring-fight-scene-40727722.gif" width="240" alt="拳台对打场景"></a><br>
 <b><a href="https://x.com/ojiji2025/status/2131707378940727722">拳台对打场景</a></b><br>
 作者的第二支 4.5 Preview 作品，把两名拳手放进拳台，看模型怎么处理对打。<br>
 <sub>The author's second Kling 4.5 Preview video puts two fighters in a boxing ring to see how it handles a fight.</sub><br>
@@ -115,7 +115,7 @@ OrctonAI 的赛博朋克测试，1080p 共 45 秒，作者认为动作、一致�
 </td>
 <td width="33%" valign="top">
 <a id="x-two-dragons-battle-in-light-and-darkness-49063837"></a>
-<a href="https://x.com/renataro9/status/2131296117749063837"><img src="https://pbs.twimg.com/amplify_video_thumb/2131294804344717312/img/GOtKegdW_rXrWpRc.jpg" width="240" alt="光与暗的双龙大战"></a><br>
+<a href="https://x.com/renataro9/status/2131296117749063837"><img src="assets/previews/x-two-dragons-battle-in-light-and-darkness-49063837.gif" width="240" alt="光与暗的双龙大战"></a><br>
 <b><a href="https://x.com/renataro9/status/2131296117749063837">光与暗的双龙大战</a></b><br>
 抢先体验作品：两条巨龙交战。作者称赞鳞片质感和流畅动作，并在评论区放了 4.0 版本对比。<br>
 <sub>An early-access test of two giant dragons fighting; the author praises the scale texture and smooth motion and posts a Kling 4.0 version in the replies for comparison.</sub><br>
@@ -126,7 +126,7 @@ OrctonAI 的赛博朋克测试，1080p 共 45 秒，作者认为动作、一致�
 <tr>
 <td width="33%" valign="top">
 <a id="x-korean-style-action-film-in-one-text-to-video-pass-86328885"></a>
-<a href="https://x.com/agi_aibusi/status/2131699087586328885"><img src="https://pbs.twimg.com/media/HZVSKEZaQAAMC7M.jpg" width="240" alt="一次文生视频出的韩式动作片"></a><br>
+<a href="https://x.com/agi_aibusi/status/2131699087586328885"><img src="assets/previews/x-korean-style-action-film-in-one-text-to-video-pass-86328885.gif" width="240" alt="一次文生视频出的韩式动作片"></a><br>
 <b><a href="https://x.com/agi_aibusi/status/2131699087586328885">一次文生视频出的韩式动作片</a></b><br>
 纯文字一次生成 45 秒。作者说慢动作打斗和被水打湿的效果比以前好，并在串里贴出完整提示词。<br>
 <sub>45 seconds of text-to-video in one shot. The author notes better slow-motion action and wet surfaces, and posts the full prompt in the thread.</sub><br>
@@ -136,7 +136,7 @@ OrctonAI 的赛博朋克测试，1080p 共 45 秒，作者认为动作、一致�
 </td>
 <td width="33%" valign="top">
 <a id="x-wuxia-sword-fight-test-74166987"></a>
-<a href="https://x.com/WuxiaRocks/status/2131636748774166987"><img src="https://pbs.twimg.com/amplify_video_thumb/2131636492430925824/img/PqdiGcNMknIEkcHo.jpg" width="240" alt="武侠打斗测试"></a><br>
+<a href="https://x.com/WuxiaRocks/status/2131636748774166987"><img src="assets/previews/x-wuxia-sword-fight-test-74166987.gif" width="240" alt="武侠打斗测试"></a><br>
 <b><a href="https://x.com/WuxiaRocks/status/2131636748774166987">武侠打斗测试</a></b><br>
 WuxiaRocks 在抢先体验期再做了一段武侠打斗，作者说模型对打斗提示词跟得很紧。<br>
 <sub>WuxiaRocks runs another wuxia fight through Kling 4.5 Preview during early access and says it follows the fight prompt closely.</sub><br>
@@ -145,7 +145,7 @@ WuxiaRocks 在抢先体验期再做了一段武侠打斗，作者说模型对打
 </td>
 <td width="33%" valign="top">
 <a id="x-two-level-market-chase-compared-with-kling-4-and-seedance-73935706"></a>
-<a href="https://x.com/shikoba_86/status/2131401051873935706"><img src="https://pbs.twimg.com/amplify_video_thumb/2131400881190866945/img/Ry1xyW-iFMNykVv-.jpg" width="240" alt="双层市场追逐戏，对比可灵 4 和 Seedance"></a><br>
+<a href="https://x.com/shikoba_86/status/2131401051873935706"><img src="assets/previews/x-two-level-market-chase-compared-with-kling-4-and-seedance-73935706.gif" width="240" alt="双层市场追逐戏，对比可灵 4 和 Seedance"></a><br>
 <b><a href="https://x.com/shikoba_86/status/2131401051873935706">双层市场追逐戏，对比可灵 4 和 Seedance</a></b><br>
 逃跑者走坡道、追击者走楼梯抄近路。作者把四个版本放在一起比较，认为 4.5 Preview 能在同一画面里交代清楚两条路线；这条是 480p 草稿。<br>
 <sub>A runner takes the ramp while the pursuer takes the stairs. The author compares four takes and says 4.5 Preview keeps both routes readable in one frame; this take was made in 480p…</sub><br>
@@ -167,7 +167,7 @@ WuxiaRocks 在抢先体验期再做了一段武侠打斗，作者说模型对打
 <tr>
 <td width="33%" valign="top">
 <a id="x-line-art-character-keeps-its-style-while-acting-59393914"></a>
-<a href="https://x.com/nbykos/status/2131285748259393914"><img src="https://pbs.twimg.com/amplify_video_thumb/2131285615346163712/img/j2J1YFLfzb5i0OLi.jpg" width="240" alt="线稿角色保持画风、表情细腻"></a><br>
+<a href="https://x.com/nbykos/status/2131285748259393914"><img src="assets/previews/x-line-art-character-keeps-its-style-while-acting-59393914.gif" width="240" alt="线稿角色保持画风、表情细腻"></a><br>
 <b><a href="https://x.com/nbykos/status/2131285748259393914">线稿角色保持画风、表情细腻</a></b><br>
 nbykos 的片段里，简洁线稿风格始终没走样，角色表情一点点细腻变化。<br>
 <sub>nbykos's clip keeps a simple line-art style intact while the character's expressions shift in small steps.</sub><br>
@@ -176,7 +176,7 @@ nbykos 的片段里，简洁线稿风格始终没走样，角色表情一点点�
 </td>
 <td width="33%" valign="top">
 <a id="x-fingolfin-vs-morgoth-39-cuts-in-one-generation-00383027"></a>
-<a href="https://x.com/pt5films/status/2132859394400383027"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132859274669789184/pu/img/Cny1307uKQgkyh69.jpg" width="240" alt="芬国昐对决魔苟斯：一次生成 39 个镜头"></a><br>
+<a href="https://x.com/pt5films/status/2132859394400383027"><img src="assets/previews/x-fingolfin-vs-morgoth-39-cuts-in-one-generation-00383027.gif" width="240" alt="芬国昐对决魔苟斯：一次生成 39 个镜头"></a><br>
 <b><a href="https://x.com/pt5films/status/2132859394400383027">芬国昐对决魔苟斯：一次生成 39 个镜头</a></b><br>
 用水墨动漫风格演绎托尔金笔下的决斗：一次生成 45 秒、39 个镜头。作者在串里讲了首尾帧的思路并给出完整提示词。<br>
 <sub>An ink-style anime take on Tolkien's duel: 45 seconds and 39 cuts from one generation, with a thread on start/end frames and the full prompt.</sub><br>
@@ -186,7 +186,7 @@ nbykos 的片段里，简洁线稿风格始终没走样，角色表情一点点�
 </td>
 <td width="33%" valign="top">
 <a id="x-cat-agent-mission-complete-07332050"></a>
-<a href="https://x.com/h64g_/status/2131573656107332050"><img src="https://pbs.twimg.com/amplify_video_thumb/2131571888363368448/img/uEbl_soYEcyt_-LT.jpg" width="240" alt="猫咪特工：「任务完成」"></a><br>
+<a href="https://x.com/h64g_/status/2131573656107332050"><img src="assets/previews/x-cat-agent-mission-complete-07332050.gif" width="240" alt="猫咪特工：「任务完成」"></a><br>
 <b><a href="https://x.com/h64g_/status/2131573656107332050">猫咪特工：「任务完成」</a></b><br>
 一段动漫小品，台词有「任务完成」「喵」「那我们逃吧？」，作者对效果很意外。<br>
 <sub>A short anime skit with lines like &quot;Mission complete&quot;, &quot;Nya&quot; and &quot;Shall we run?&quot;; the author is surprised by how good it is.</sub><br>
@@ -197,7 +197,7 @@ nbykos 的片段里，简洁线稿风格始终没走样，角色表情一点点�
 <tr>
 <td width="33%" valign="top">
 <a id="x-expressive-eyes-in-an-anime-close-up-18117801"></a>
-<a href="https://x.com/nbykos/status/2131291897218117801"><img src="https://pbs.twimg.com/amplify_video_thumb/2131291620859625472/img/hg16I8lLKgmQIi1q.jpg" width="240" alt="动漫特写里的眼神戏"></a><br>
+<a href="https://x.com/nbykos/status/2131291897218117801"><img src="assets/previews/x-expressive-eyes-in-an-anime-close-up-18117801.gif" width="240" alt="动漫特写里的眼神戏"></a><br>
 <b><a href="https://x.com/nbykos/status/2131291897218117801">动漫特写里的眼神戏</a></b><br>
 一段专门看眼睛动画和眼神表现的短测试。<br>
 <sub>A short study of eye animation and expression in Kling 4.5 Preview.</sub><br>
@@ -206,7 +206,7 @@ nbykos 的片段里，简洁线稿风格始终没走样，角色表情一点点�
 </td>
 <td width="33%" valign="top">
 <a id="x-animation-that-looks-like-a-3d-render-88330094"></a>
-<a href="https://x.com/nbykos/status/2131304368188330094"><img src="https://pbs.twimg.com/amplify_video_thumb/2131304027271131137/img/GhSO8Nmbe39vHIBp.jpg" width="240" alt="像 3D 渲染出来的动画"></a><br>
+<a href="https://x.com/nbykos/status/2131304368188330094"><img src="assets/previews/x-animation-that-looks-like-a-3d-render-88330094.gif" width="240" alt="像 3D 渲染出来的动画"></a><br>
 <b><a href="https://x.com/nbykos/status/2131304368188330094">像 3D 渲染出来的动画</a></b><br>
 nbykos 发问「到底哪里像视频生成」，因为动作看起来很像 3D 动画管线做的。<br>
 <sub>nbykos asks which part is video generation at all, because the motion reads like a 3D animation pipeline.</sub><br>
@@ -215,7 +215,7 @@ nbykos 发问「到底哪里像视频生成」，因为动作看起来很像 3D 
 </td>
 <td width="33%" valign="top">
 <a id="x-twilight-exorcist-kunoichi-45-seconds-of-anime-action-81310390"></a>
-<a href="https://x.com/towya_aillust/status/2131720079981310390"><img src="https://pbs.twimg.com/amplify_video_thumb/2131719539339730944/img/HVzn0UjOm_64WRqt.jpg" width="240" alt="宵闇祓忍：45 秒动漫动作戏"></a><br>
+<a href="https://x.com/towya_aillust/status/2131720079981310390"><img src="assets/previews/x-twilight-exorcist-kunoichi-45-seconds-of-anime-action-81310390.gif" width="240" alt="宵闇祓忍：45 秒动漫动作戏"></a><br>
 <b><a href="https://x.com/towya_aillust/status/2131720079981310390">宵闇祓忍：45 秒动漫动作戏</a></b><br>
 把一场 2.5D 动漫打斗塞进 45 秒，作者在回复里给出按时间分段的完整提示词。<br>
 <sub>A 2.5D anime fight packed into 45 seconds. The author shares the full timed prompt in the replies.</sub><br>
@@ -227,7 +227,7 @@ nbykos 发问「到底哪里像视频生成」，因为动作看起来很像 3D 
 <tr>
 <td width="33%" valign="top">
 <a id="x-atmospheric-art-from-text-alone-44479285"></a>
-<a href="https://x.com/studio_oneroom/status/2131910919844479285"><img src="https://pbs.twimg.com/amplify_video_thumb/2131910843386437632/img/hCcF9C1IZktE6KSZ.jpg" width="240" alt="只用文字生成的氛围画面"></a><br>
+<a href="https://x.com/studio_oneroom/status/2131910919844479285"><img src="assets/previews/x-atmospheric-art-from-text-alone-44479285.gif" width="240" alt="只用文字生成的氛围画面"></a><br>
 <b><a href="https://x.com/studio_oneroom/status/2131910919844479285">只用文字生成的氛围画面</a></b><br>
 不用任何参考图的文生视频，作者对画面本身的美感很惊喜。<br>
 <sub>Text-to-video with no reference image; the author is impressed by how good the picture itself looks.</sub><br>
@@ -236,7 +236,7 @@ nbykos 发问「到底哪里像视频生成」，因为动作看起来很像 3D 
 </td>
 <td width="33%" valign="top">
 <a id="x-busy-scene-where-objects-stay-intact-36572496"></a>
-<a href="https://x.com/nbykos/status/2131302528436572496"><img src="https://pbs.twimg.com/amplify_video_thumb/2131301948288831488/img/4D6AuS_r_HLeLmza.jpg" width="240" alt="物体交错也不糊成一团"></a><br>
+<a href="https://x.com/nbykos/status/2131302528436572496"><img src="assets/previews/x-busy-scene-where-objects-stay-intact-36572496.gif" width="240" alt="物体交错也不糊成一团"></a><br>
 <b><a href="https://x.com/nbykos/status/2131302528436572496">物体交错也不糊成一团</a></b><br>
 作者指出，就算动作很多、物体互相交错，角色和物体也没有糊在一起。<br>
 <sub>The author notes that even with lots of overlapping motion, characters and objects don't melt into each other.</sub><br>
@@ -245,7 +245,7 @@ nbykos 发问「到底哪里像视频生成」，因为动作看起来很像 3D 
 </td>
 <td width="33%" valign="top">
 <a id="x-a-paper-character-who-wants-a-third-dimension-97796275"></a>
-<a href="https://x.com/ozansihay/status/2132192164897796275"><img src="https://pbs.twimg.com/amplify_video_thumb/2132191654819880960/img/6M0EilzWHQnRQpEA.jpg" width="240" alt="想变成立体的纸片人"></a><br>
+<a href="https://x.com/ozansihay/status/2132192164897796275"><img src="assets/previews/x-a-paper-character-who-wants-a-third-dimension-97796275.gif" width="240" alt="想变成立体的纸片人"></a><br>
 <b><a href="https://x.com/ozansihay/status/2132192164897796275">想变成立体的纸片人</a></b><br>
 土耳其创作者 ozansihay 的 1080p 测试：一个 2D 纸片人想获得第三维度的小故事。<br>
 <sub>Turkish creator ozansihay tells the story of a 2D paper character reaching for 3D, part of his 1080p tests.</sub><br>
@@ -267,7 +267,7 @@ nbykos 发问「到底哪里像视频生成」，因为动作看起来很像 3D 
 <tr>
 <td width="33%" valign="top">
 <a id="x-chinese-creator-following-intent-then-going-further-16296730"></a>
-<a href="https://x.com/niulaibaola/status/2132334738216296730"><img src="https://pbs.twimg.com/amplify_video_thumb/2132334420099305472/img/RwGUqfPMBuVIYepN.jpg" width="240" alt="中文创作者：听懂意图，还能多给一点"></a><br>
+<a href="https://x.com/niulaibaola/status/2132334738216296730"><img src="assets/previews/x-chinese-creator-following-intent-then-going-further-16296730.gif" width="240" alt="中文创作者：听懂意图，还能多给一点"></a><br>
 <b><a href="https://x.com/niulaibaola/status/2132334738216296730">中文创作者：听懂意图，还能多给一点</a></b><br>
 作者认为 4.5 Preview 不只听话，还会在镜头调度、动作设计和视觉上给出超出预期的发挥。<br>
 <sub>The author says 4.5 Preview not only follows the prompt but adds its own ideas in blocking, action design and visuals.</sub><br>
@@ -276,7 +276,7 @@ nbykos 发问「到底哪里像视频生成」，因为动作看起来很像 3D 
 </td>
 <td width="33%" valign="top">
 <a id="x-astronaut-before-a-vast-alien-organism-54768841"></a>
-<a href="https://x.com/Alin_Reaper05/status/2131407100454768841"><img src="https://pbs.twimg.com/amplify_video_thumb/2131406498903310337/img/0RQB_aux0mHxQa3T.jpg" width="240" alt="宇航员面对巨大的外星生物"></a><br>
+<a href="https://x.com/Alin_Reaper05/status/2131407100454768841"><img src="assets/previews/x-astronaut-before-a-vast-alien-organism-54768841.gif" width="240" alt="宇航员面对巨大的外星生物"></a><br>
 <b><a href="https://x.com/Alin_Reaper05/status/2131407100454768841">宇航员面对巨大的外星生物</a></b><br>
 科幻场景：地下洞穴里，一名宇航员独自面对巨大的外星生物。作者在回复里贴出了提示词。<br>
 <sub>A sci-fi scene of a lone astronaut in a subterranean chamber; the author posts the prompt in the replies.</sub><br>
@@ -286,7 +286,7 @@ nbykos 发问「到底哪里像视频生成」，因为动作看起来很像 3D 
 </td>
 <td width="33%" valign="top">
 <a id="x-the-little-cat-who-saved-a-baby-42449289"></a>
-<a href="https://x.com/HeyZoyaKhan/status/2131389333542449289"><img src="https://pbs.twimg.com/amplify_video_thumb/2131389277636620288/img/3Erd1todOqBPb7tv.jpg" width="240" alt="小猫救婴儿"></a><br>
+<a href="https://x.com/HeyZoyaKhan/status/2131389333542449289"><img src="assets/previews/x-the-little-cat-who-saved-a-baby-42449289.gif" width="240" alt="小猫救婴儿"></a><br>
 <b><a href="https://x.com/HeyZoyaKhan/status/2131389333542449289">小猫救婴儿</a></b><br>
 抢先体验期做的小故事：一只小猫救了婴儿，展示角色表演和连续长镜头。<br>
 <sub>A short story about a cat rescuing a baby, made during early access, showing character acting and continuous one-take scenes.</sub><br>
@@ -297,7 +297,7 @@ nbykos 发问「到底哪里像视频生成」，因为动作看起来很像 3D 
 <tr>
 <td width="33%" valign="top">
 <a id="x-welcome-to-steampunk-city-28092674"></a>
-<a href="https://x.com/dvorahfr/status/2132812120828092674"><img src="https://pbs.twimg.com/amplify_video_thumb/2132811649761386496/img/pyfeYyfZbF4CaEYI.jpg" width="240" alt="欢迎来到蒸汽朋克之城"></a><br>
+<a href="https://x.com/dvorahfr/status/2132812120828092674"><img src="assets/previews/x-welcome-to-steampunk-city-28092674.gif" width="240" alt="欢迎来到蒸汽朋克之城"></a><br>
 <b><a href="https://x.com/dvorahfr/status/2132812120828092674">欢迎来到蒸汽朋克之城</a></b><br>
 一条提示词生成的 45 秒文生视频，没有剪辑。<br>
 <sub>45 seconds of text-to-video from one prompt, unedited.</sub><br>
@@ -306,7 +306,7 @@ nbykos 发问「到底哪里像视频生成」，因为动作看起来很像 3D 
 </td>
 <td width="33%" valign="top">
 <a id="x-first-video-image-quality-and-emotion-32658042"></a>
-<a href="https://x.com/MayorKingAI/status/2132224524632658042"><img src="https://pbs.twimg.com/amplify_video_thumb/2132224253122453504/img/iZS1D6smzfww3Qtq.jpg" width="240" alt="第一支作品：画质和情绪表达"></a><br>
+<a href="https://x.com/MayorKingAI/status/2132224524632658042"><img src="assets/previews/x-first-video-image-quality-and-emotion-32658042.gif" width="240" alt="第一支作品：画质和情绪表达"></a><br>
 <b><a href="https://x.com/MayorKingAI/status/2132224524632658042">第一支作品：画质和情绪表达</a></b><br>
 MayorKingAI 的第一支 4.5 Preview 作品，他看重画质、对提示词的遵循和角色情绪的自然程度。<br>
 <sub>MayorKingAI's first 4.5 Preview video; he points to image quality, prompt adherence and how naturally characters show emotion.</sub><br>
@@ -315,7 +315,7 @@ MayorKingAI 的第一支 4.5 Preview 作品，他看重画质、对提示词的�
 </td>
 <td width="33%" valign="top">
 <a id="x-a-child-pruning-scissors-and-a-giant-shadow-tree-62549182"></a>
-<a href="https://x.com/umesh_ai/status/2131292990962549182"><img src="https://pbs.twimg.com/amplify_video_thumb/2131292781561966592/img/n02GfH8MEuXmhGvs.jpg" width="240" alt="孩子、修枝剪和巨大的树影"></a><br>
+<a href="https://x.com/umesh_ai/status/2131292990962549182"><img src="assets/previews/x-a-child-pruning-scissors-and-a-giant-shadow-tree-62549182.gif" width="240" alt="孩子、修枝剪和巨大的树影"></a><br>
 <b><a href="https://x.com/umesh_ai/status/2131292990962549182">孩子、修枝剪和巨大的树影</a></b><br>
 15 秒的诗意实验：孩子刚要剪小树苗的枝，巨大树影里对应的枝先掉了下来。提示词就在帖子里。<br>
 <sub>A 15-second poetic experiment: cutting a sapling's branch makes its huge shadow lose a branch first. The prompt is in the post.</sub><br>
@@ -327,7 +327,7 @@ MayorKingAI 的第一支 4.5 Preview 作品，他看重画质、对提示词的�
 <tr>
 <td width="33%" valign="top">
 <a id="x-multi-shot-sequence-from-one-prompt-no-edits-77855826"></a>
-<a href="https://x.com/ozansihay/status/2131336400477855826"><img src="https://pbs.twimg.com/amplify_video_thumb/2131335848859783168/img/NIWzqF9x5S90glnh.jpg" width="240" alt="一条提示词生成多镜头，不剪辑"></a><br>
+<a href="https://x.com/ozansihay/status/2131336400477855826"><img src="assets/previews/x-multi-shot-sequence-from-one-prompt-no-edits-77855826.gif" width="240" alt="一条提示词生成多镜头，不剪辑"></a><br>
 <b><a href="https://x.com/ozansihay/status/2131336400477855826">一条提示词生成多镜头，不剪辑</a></b><br>
 ozansihay 展示的是一次生成、未剪辑的成片，里面有多个镜头和机位。<br>
 <sub>ozansihay shows a single run with several shots and camera angles, unedited.</sub><br>
@@ -336,7 +336,7 @@ ozansihay 展示的是一次生成、未剪辑的成片，里面有多个镜头�
 </td>
 <td width="33%" valign="top">
 <a id="x-early-test-a-step-up-from-4-0-with-draft-mode-56852950"></a>
-<a href="https://x.com/AI__TSUBAKI/status/2131282292756852950"><img src="https://pbs.twimg.com/amplify_video_thumb/2131281123074596865/img/PV_uZwrfHoBNH2du.jpg" width="240" alt="早期测试：比 4.0 明显进步，附草稿模式"></a><br>
+<a href="https://x.com/AI__TSUBAKI/status/2131282292756852950"><img src="assets/previews/x-early-test-a-step-up-from-4-0-with-draft-mode-56852950.gif" width="240" alt="早期测试：比 4.0 明显进步，附草稿模式"></a><br>
 <b><a href="https://x.com/AI__TSUBAKI/status/2131282292756852950">早期测试：比 4.0 明显进步，附草稿模式</a></b><br>
 AI__TSUBAKI 认为画质比 4.0 明显提升，并介绍了先出 480p 草稿再出 1080p 的流程。<br>
 <sub>AI__TSUBAKI calls it a clear quality jump from 4.0 and explains the 480p draft then 1080p render flow.</sub><br>
@@ -345,7 +345,7 @@ AI__TSUBAKI 认为画质比 4.0 明显提升，并介绍了先出 480p 草稿再
 </td>
 <td width="33%" valign="top">
 <a id="x-santa-black-returns-for-the-holidays-50770532"></a>
-<a href="https://x.com/Diesol/status/2131569913550770532"><img src="https://pbs.twimg.com/amplify_video_thumb/2131569809397800960/img/whxWDRHfmTrMfARV.jpg" width="240" alt="黑人圣诞老人回来了"></a><br>
+<a href="https://x.com/Diesol/status/2131569913550770532"><img src="assets/previews/x-santa-black-returns-for-the-holidays-50770532.gif" width="240" alt="黑人圣诞老人回来了"></a><br>
 <b><a href="https://x.com/Diesol/status/2131569913550770532">黑人圣诞老人回来了</a></b><br>
 Diesol 用一次 45 秒生成，延续他每年节日都做的黑人圣诞老人故事。<br>
 <sub>Diesol brings back his holiday Santa Black story in one 45-second generation.</sub><br>
@@ -367,7 +367,7 @@ MV、唱歌和口型同步。 这里先列 5 条，共 5 条。
 <tr>
 <td width="33%" valign="top">
 <a id="x-s-o-d-a-a-native-45-second-music-video-49307525"></a>
-<a href="https://x.com/Kling_ai/status/2132520998549307525"><img src="https://pbs.twimg.com/media/HZgSQDSb0AAdVgs.jpg" width="240" alt="S-O-D-A：原生 45 秒 MV"></a><br>
+<a href="https://x.com/Kling_ai/status/2132520998549307525"><img src="assets/previews/x-s-o-d-a-a-native-45-second-music-video-49307525.gif" width="240" alt="S-O-D-A：原生 45 秒 MV"></a><br>
 <b><a href="https://x.com/Kling_ai/status/2132520998549307525">S-O-D-A：原生 45 秒 MV</a></b><br>
 官方一次生成的 MV，音乐、多语种演唱、表演和口型同步都在这一条里。<br>
 <sub>Kling's MV made in one generation, including the music, multilingual vocals, performance and lip sync.</sub><br>
@@ -376,7 +376,7 @@ MV、唱歌和口型同步。 这里先列 5 条，共 5 条。
 </td>
 <td width="33%" valign="top">
 <a id="x-lip-sync-with-the-lyrics-written-into-the-prompt-83996543"></a>
-<a href="https://x.com/miilesus/status/2131785424183996543"><img src="https://pbs.twimg.com/amplify_video_thumb/2131785195787358208/img/qyAre_sS_02I7E4-.jpg" width="240" alt="把歌词写进提示词的对口型"></a><br>
+<a href="https://x.com/miilesus/status/2131785424183996543"><img src="assets/previews/x-lip-sync-with-the-lyrics-written-into-the-prompt-83996543.gif" width="240" alt="把歌词写进提示词的对口型"></a><br>
 <b><a href="https://x.com/miilesus/status/2131785424183996543">把歌词写进提示词的对口型</a></b><br>
 图用 Midjourney V9，提示词用 GPT-6.3 Astra，视频用可灵 4.5 Preview；歌词直接写在提示词里。<br>
 <sub>Image from Midjourney V9, prompt from GPT-6.3 Astra, video from Kling 4.5 Preview; the lyrics are in the prompt.</sub><br>
@@ -385,7 +385,7 @@ MV、唱歌和口型同步。 这里先列 5 条，共 5 条。
 </td>
 <td width="33%" valign="top">
 <a id="x-street-dance-music-video-68645842"></a>
-<a href="https://x.com/thetripathi58/status/2131753198268645842"><img src="https://pbs.twimg.com/amplify_video_thumb/2131753146464841728/img/t9inXBeJWIAnl-YW.jpg" width="240" alt="街舞 MV"></a><br>
+<a href="https://x.com/thetripathi58/status/2131753198268645842"><img src="assets/previews/x-street-dance-music-video-68645842.gif" width="240" alt="街舞 MV"></a><br>
 <b><a href="https://x.com/thetripathi58/status/2131753198268645842">街舞 MV</a></b><br>
 街舞动作配合有节奏的运镜和顺滑转场。<br>
 <sub>Street-dance moves with rhythmic camera movement and smooth transitions.</sub><br>
@@ -396,7 +396,7 @@ MV、唱歌和口型同步。 这里先列 5 条，共 5 条。
 <tr>
 <td width="33%" valign="top">
 <a id="x-lyrics-it-wrote-on-its-own-42965885"></a>
-<a href="https://x.com/azed_ai/status/2131881714242965885"><img src="https://pbs.twimg.com/amplify_video_thumb/2131881638544240640/img/AB9-TqioUgVSxB5x.jpg" width="240" alt="没写歌词它也唱了"></a><br>
+<a href="https://x.com/azed_ai/status/2131881714242965885"><img src="assets/previews/x-lyrics-it-wrote-on-its-own-42965885.gif" width="240" alt="没写歌词它也唱了"></a><br>
 <b><a href="https://x.com/azed_ai/status/2131881714242965885">没写歌词它也唱了</a></b><br>
 azed_ai 说片中的歌词并没有写在提示词里。<br>
 <sub>azed_ai says the clip's song lyrics were not in the prompt.</sub><br>
@@ -405,7 +405,7 @@ azed_ai 说片中的歌词并没有写在提示词里。<br>
 </td>
 <td width="33%" valign="top">
 <a id="x-30-second-clip-music-added-with-astra-and-yue-30103531"></a>
-<a href="https://x.com/opener_ai/status/2132013361030103531"><img src="https://pbs.twimg.com/amplify_video_thumb/2132012251892858880/img/TkNzjWEkxQpwCQQu.jpg" width="240" alt="30 秒片段，配乐用 Astra 和 YuE 补"></a><br>
+<a href="https://x.com/opener_ai/status/2132013361030103531"><img src="assets/previews/x-30-second-clip-music-added-with-astra-and-yue-30103531.gif" width="240" alt="30 秒片段，配乐用 Astra 和 YuE 补"></a><br>
 <b><a href="https://x.com/opener_ai/status/2132013361030103531">30 秒片段，配乐用 Astra 和 YuE 补</a></b><br>
 作者先用提示词生成 30 秒视频，再让 GPT-6.3 Astra 写配套音乐，用 ComfyUI 里的 YuE 生成音轨。<br>
 <sub>The author generates a 30-second clip from a prompt, then asks GPT-6.3 Astra for matching music and renders it with YuE in ComfyUI.</sub><br>
@@ -428,7 +428,7 @@ azed_ai 说片中的歌词并没有写在提示词里。<br>
 <tr>
 <td width="33%" valign="top">
 <a id="x-realistic-paws-and-fur-in-motion-93212287"></a>
-<a href="https://x.com/jessicaonweb/status/2132563790793212287"><img src="https://pbs.twimg.com/amplify_video_thumb/2132563713748086785/img/K3oa-g_hFu2LfDpM.jpg" width="240" alt="爪子落地和毛发运动很真实"></a><br>
+<a href="https://x.com/jessicaonweb/status/2132563790793212287"><img src="assets/previews/x-realistic-paws-and-fur-in-motion-93212287.gif" width="240" alt="爪子落地和毛发运动很真实"></a><br>
 <b><a href="https://x.com/jessicaonweb/status/2132563790793212287">爪子落地和毛发运动很真实</a></b><br>
 在 Higgsfield 上的测试：看爪子着地、毛发运动和整体动物动作。<br>
 <sub>A test on Higgsfield: paw contact with the ground, fur movement and overall animal motion.</sub><br>
@@ -437,7 +437,7 @@ azed_ai 说片中的歌词并没有写在提示词里。<br>
 </td>
 <td width="33%" valign="top">
 <a id="x-we-love-cats-09529057"></a>
-<a href="https://x.com/keshiAIart/status/2133171658609529057"><img src="https://pbs.twimg.com/amplify_video_thumb/2132873782541115398/img/sF2Xvx7w4EdFLvUo.jpg" width="240" alt="我们爱猫"></a><br>
+<a href="https://x.com/keshiAIart/status/2133171658609529057"><img src="assets/previews/x-we-love-cats-09529057.gif" width="240" alt="我们爱猫"></a><br>
 <b><a href="https://x.com/keshiAIart/status/2133171658609529057">我们爱猫</a></b><br>
 keshiAIart 用可灵 4.5 Preview 做的猫咪短片，配文「我们爱猫！」。<br>
 <sub>keshiAIart's cat clip made with Kling 4.5 Preview, captioned &quot;We love cats!&quot;</sub><br>
@@ -446,7 +446,7 @@ keshiAIart 用可灵 4.5 Preview 做的猫咪短片，配文「我们爱猫！�
 </td>
 <td width="33%" valign="top">
 <a id="x-title-logo-animation-05653812"></a>
-<a href="https://x.com/naoyuki_okada/status/2131310933905653812"><img src="https://pbs.twimg.com/amplify_video_thumb/2131310257708433408/img/8RaYK2HPu3zHEOzh.jpg" width="240" alt="标题 Logo 动画"></a><br>
+<a href="https://x.com/naoyuki_okada/status/2131310933905653812"><img src="assets/previews/x-title-logo-animation-05653812.gif" width="240" alt="标题 Logo 动画"></a><br>
 <b><a href="https://x.com/naoyuki_okada/status/2131310933905653812">标题 Logo 动画</a></b><br>
 naoyuki_okada 做了一段标题 Logo 动画，说简单的分步指示都被准确执行。<br>
 <sub>naoyuki_okada makes a title logo animation and says simple staging instructions were followed exactly.</sub><br>
@@ -457,7 +457,7 @@ naoyuki_okada 做了一段标题 Logo 动画，说简单的分步指示都被准
 <tr>
 <td width="33%" valign="top">
 <a id="x-graphic-magnific-one-images-style-kept-53233129"></a>
-<a href="https://x.com/jerrod_lew/status/2132205597953233129"><img src="https://pbs.twimg.com/amplify_video_thumb/2132205178363559937/img/UvJqlOMtPt9zOZu0.jpg" width="240" alt="Magnific One 平面图，画风不走样"></a><br>
+<a href="https://x.com/jerrod_lew/status/2132205597953233129"><img src="assets/previews/x-graphic-magnific-one-images-style-kept-53233129.gif" width="240" alt="Magnific One 平面图，画风不走样"></a><br>
 <b><a href="https://x.com/jerrod_lew/status/2132205597953233129">Magnific One 平面图，画风不走样</a></b><br>
 jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文字也能保持原画风。<br>
 <sub>jerrod_lew feeds graphic images from Magnific One and says the style holds with very little text guidance.</sub><br>
@@ -466,7 +466,7 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 </td>
 <td width="33%" valign="top">
 <a id="x-japanese-text-rendered-right-on-a-book-cover-14310771"></a>
-<a href="https://x.com/os_shim/status/2131281035514310771"><img src="https://pbs.twimg.com/amplify_video_thumb/2131278381740335105/img/yR5yU0ehp7RfJ4zE.jpg" width="240" alt="书名日文也能写对"></a><br>
+<a href="https://x.com/os_shim/status/2131281035514310771"><img src="assets/previews/x-japanese-text-rendered-right-on-a-book-cover-14310771.gif" width="240" alt="书名日文也能写对"></a><br>
 <b><a href="https://x.com/os_shim/status/2131281035514310771">书名日文也能写对</a></b><br>
 未剪辑的 45 秒文生视频，作者说日语理解明显变好，没有参考图也把书名文字写对了。<br>
 <sub>Unedited 45-second text-to-video; the author notes better Japanese understanding and an accurate book title without a reference image.</sub><br>
@@ -489,7 +489,7 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 <tr>
 <td width="33%" valign="top">
 <a id="x-kling-4-5-preview-launch-video-action-without-speed-ramps-81613928"></a>
-<a href="https://x.com/Kling_ai/status/2132489260481613928"><img src="https://pbs.twimg.com/media/HZgxnqUaIAAe56k.jpg" width="240" alt="可灵 4.5 Preview 发布视频：不靠变速也有打击感"></a><br>
+<a href="https://x.com/Kling_ai/status/2132489260481613928"><img src="assets/previews/x-kling-4-5-preview-launch-video-action-without-speed-ramps-81613928.gif" width="240" alt="可灵 4.5 Preview 发布视频：不靠变速也有打击感"></a><br>
 <b><a href="https://x.com/Kling_ai/status/2132489260481613928">可灵 4.5 Preview 发布视频：不靠变速也有打击感</a></b><br>
 可灵官方发布帖：4.5 Preview 向订阅用户开放，API 只给部分企业和开发者，同时支持 MCP 和 CLI。配套短片主打闪避、击打和打斗编排。<br>
 <sub>Kling's launch post: Kling 4.5 Preview opens to subscribers, with API access for select enterprise customers and developers plus MCP and CLI support. The reel focuses on dodges, h…</sub><br>
@@ -498,7 +498,7 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 </td>
 <td width="33%" valign="top">
 <a id="x-kling-4-5-preview-opens-to-all-creators-worldwide-73120079"></a>
-<a href="https://x.com/Kling_ai/status/2133128956073120079"><img src="https://pbs.twimg.com/media/HZpjGo-WIAA14MS.jpg" width="240" alt="可灵 4.5 Preview 向全球创作者开放"></a><br>
+<a href="https://x.com/Kling_ai/status/2133128956073120079"><img src="assets/previews/x-kling-4-5-preview-opens-to-all-creators-worldwide-73120079.gif" width="240" alt="可灵 4.5 Preview 向全球创作者开放"></a><br>
 <b><a href="https://x.com/Kling_ai/status/2133128956073120079">可灵 4.5 Preview 向全球创作者开放</a></b><br>
 官方宣布 4.5 Preview 在网页端和桌面端对全球创作者开放，也能通过 MCP、CLI 和插件接入，手机 App 稍后上线。<br>
 <sub>Kling says the preview is now available to all creators on web and desktop, reachable through MCP, CLI and plugins, with the mobile app to follow.</sub><br>
@@ -507,7 +507,7 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 </td>
 <td width="33%" valign="top">
 <a id="x-from-native-30s-to-native-45s-a-desktop-filmmaking-test-13412102"></a>
-<a href="https://x.com/Kling_ai/status/2132853199413412102"><img src="https://pbs.twimg.com/media/HZkvWEOasAAlc4y.jpg" width="240" alt="从原生 30 秒到 45 秒：一段桌面短片实验"></a><br>
+<a href="https://x.com/Kling_ai/status/2132853199413412102"><img src="assets/previews/x-from-native-30s-to-native-45s-a-desktop-filmmaking-test-13412102.gif" width="240" alt="从原生 30 秒到 45 秒：一段桌面短片实验"></a><br>
 <b><a href="https://x.com/Kling_ai/status/2132853199413412102">从原生 30 秒到 45 秒：一段桌面短片实验</a></b><br>
 官方用一条连续 45 秒的长镜头演示：时长变长后，表情和反应有更多时间铺开。<br>
 <sub>Kling's demo of one continuous 45-second take, showing how the longer length gives expressions and reactions room to play out.</sub><br>
@@ -518,7 +518,7 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 <tr>
 <td width="33%" valign="top">
 <a id="x-draft-mode-iterate-in-480p-before-the-final-render-00557369"></a>
-<a href="https://x.com/Kling_ai/status/2133040713600557369"><img src="https://pbs.twimg.com/media/HZoVDBCawAA0O98.jpg" width="240" alt="Draft Mode：先用 480p 试方向再出成片"></a><br>
+<a href="https://x.com/Kling_ai/status/2133040713600557369"><img src="assets/previews/x-draft-mode-iterate-in-480p-before-the-final-render-00557369.gif" width="240" alt="Draft Mode：先用 480p 试方向再出成片"></a><br>
 <b><a href="https://x.com/Kling_ai/status/2133040713600557369">Draft Mode：先用 480p 试方向再出成片</a></b><br>
 官方介绍 4.5 Preview 的草稿模式：先用低成本 480p 多试几个方向，满意的那条再出成片。<br>
 <sub>Kling introduces Draft Mode in Kling 4.5 Preview: try several directions cheaply at 480p, then commit only the take you want.</sub><br>
@@ -558,7 +558,7 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 <tr>
 <td width="33%" valign="top">
 <a id="x-manga-page-to-anime-with-gpt-6-3-astra-and-kling-4-5-20409120"></a>
-<a href="https://x.com/sulfursz/status/2132538983020409120"><img src="https://pbs.twimg.com/amplify_video_thumb/2132538836630814720/img/f1xoylILlVH6lMvM.jpg" width="240" alt="用 GPT-6.3 Astra 和可灵 4.5 把漫画页做成动画"></a><br>
+<a href="https://x.com/sulfursz/status/2132538983020409120"><img src="assets/previews/x-manga-page-to-anime-with-gpt-6-3-astra-and-kling-4-5-20409120.gif" width="240" alt="用 GPT-6.3 Astra 和可灵 4.5 把漫画页做成动画"></a><br>
 <b><a href="https://x.com/sulfursz/status/2132538983020409120">用 GPT-6.3 Astra 和可灵 4.5 把漫画页做成动画</a></b><br>
 五步工作流：先画原创漫画页，裁出首尾帧，写动作和声音，480p 打草稿，最后出 1080p。<br>
 <sub>A five-step workflow: draw an original page, crop start and end frames, direct motion and sound, draft at 480p, then render 1080p.</sub><br>
@@ -567,7 +567,7 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 </td>
 <td width="33%" valign="top">
 <a id="x-kling-4-5-preview-on-magnific-with-a-full-prompt-58923588"></a>
-<a href="https://x.com/techhalla/status/2132623978258923588"><img src="https://pbs.twimg.com/amplify_video_thumb/2132621442839691264/img/2UonZmOqJ0Me1eB_.jpg" width="240" alt="在 Magnific 用可灵 4.5 Preview，附完整提示词"></a><br>
+<a href="https://x.com/techhalla/status/2132623978258923588"><img src="assets/previews/x-kling-4-5-preview-on-magnific-with-a-full-prompt-58923588.gif" width="240" alt="在 Magnific 用可灵 4.5 Preview，附完整提示词"></a><br>
 <b><a href="https://x.com/techhalla/status/2132623978258923588">在 Magnific 用可灵 4.5 Preview，附完整提示词</a></b><br>
 techhalla 的串：在 Magnific 里使用，一条提示词，先 480p 草稿再 1080p，并附上 80 年代复古风的分时段提示词。<br>
 <sub>techhalla's thread on using the model in Magnific: one prompt, 480p draft then 1080p, plus his timed prompt for a retro-1980s sequence.</sub><br>
@@ -577,7 +577,7 @@ techhalla 的串：在 Magnific 里使用，一条提示词，先 480p 草稿再
 </td>
 <td width="33%" valign="top">
 <a id="x-driving-kling-4-5-preview-over-mcp-from-codex-21780362"></a>
-<a href="https://x.com/OrctonAI/status/2133156620221780362"><img src="https://pbs.twimg.com/amplify_video_thumb/2133154680544907264/img/nxvVntFUm59nHVVj.jpg" width="240" alt="在 Codex 里通过 MCP 调可灵 4.5 Preview"></a><br>
+<a href="https://x.com/OrctonAI/status/2133156620221780362"><img src="assets/previews/x-driving-kling-4-5-preview-over-mcp-from-codex-21780362.gif" width="240" alt="在 Codex 里通过 MCP 调可灵 4.5 Preview"></a><br>
 <b><a href="https://x.com/OrctonAI/status/2133156620221780362">在 Codex 里通过 MCP 调可灵 4.5 Preview</a></b><br>
 OrctonAI 把可灵 MCP 接到 OpenAI Codex，在同一个对话里查余额、写提示词、出视频，并用 3×3 分镜当首帧。<br>
 <sub>OrctonAI connects Kling's MCP to OpenAI Codex, checks balance, writes the prompt and generates in one chat, and uses a 3×3 storyboard as the first frame.</sub><br>
@@ -628,7 +628,7 @@ OrctonAI 把可灵 MCP 接到 OpenAI Codex，在同一个对话里查余额、�
 <tr>
 <td width="33%" valign="top">
 <a id="x-fingolfin-vs-morgoth-39-cuts-in-one-generation-00383027"></a>
-<a href="https://x.com/pt5films/status/2132859394400383027"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132859274669789184/pu/img/Cny1307uKQgkyh69.jpg" width="240" alt="芬国昐对决魔苟斯：一次生成 39 个镜头"></a><br>
+<a href="https://x.com/pt5films/status/2132859394400383027"><img src="assets/previews/x-fingolfin-vs-morgoth-39-cuts-in-one-generation-00383027.gif" width="240" alt="芬国昐对决魔苟斯：一次生成 39 个镜头"></a><br>
 <b><a href="https://x.com/pt5films/status/2132859394400383027">芬国昐对决魔苟斯：一次生成 39 个镜头</a></b><br>
 用水墨动漫风格演绎托尔金笔下的决斗：一次生成 45 秒、39 个镜头。作者在串里讲了首尾帧的思路并给出完整提示词。<br>
 <sub>An ink-style anime take on Tolkien's duel: 45 seconds and 39 cuts from one generation, with a thread on start/end frames and the full prompt.</sub><br>
@@ -638,7 +638,7 @@ OrctonAI 把可灵 MCP 接到 OpenAI Codex，在同一个对话里查余额、�
 </td>
 <td width="33%" valign="top">
 <a id="x-astronaut-before-a-vast-alien-organism-54768841"></a>
-<a href="https://x.com/Alin_Reaper05/status/2131407100454768841"><img src="https://pbs.twimg.com/amplify_video_thumb/2131406498903310337/img/0RQB_aux0mHxQa3T.jpg" width="240" alt="宇航员面对巨大的外星生物"></a><br>
+<a href="https://x.com/Alin_Reaper05/status/2131407100454768841"><img src="assets/previews/x-astronaut-before-a-vast-alien-organism-54768841.gif" width="240" alt="宇航员面对巨大的外星生物"></a><br>
 <b><a href="https://x.com/Alin_Reaper05/status/2131407100454768841">宇航员面对巨大的外星生物</a></b><br>
 科幻场景：地下洞穴里，一名宇航员独自面对巨大的外星生物。作者在回复里贴出了提示词。<br>
 <sub>A sci-fi scene of a lone astronaut in a subterranean chamber; the author posts the prompt in the replies.</sub><br>
@@ -648,7 +648,7 @@ OrctonAI 把可灵 MCP 接到 OpenAI Codex，在同一个对话里查余额、�
 </td>
 <td width="33%" valign="top">
 <a id="x-twilight-exorcist-kunoichi-45-seconds-of-anime-action-81310390"></a>
-<a href="https://x.com/towya_aillust/status/2131720079981310390"><img src="https://pbs.twimg.com/amplify_video_thumb/2131719539339730944/img/HVzn0UjOm_64WRqt.jpg" width="240" alt="宵闇祓忍：45 秒动漫动作戏"></a><br>
+<a href="https://x.com/towya_aillust/status/2131720079981310390"><img src="assets/previews/x-twilight-exorcist-kunoichi-45-seconds-of-anime-action-81310390.gif" width="240" alt="宵闇祓忍：45 秒动漫动作戏"></a><br>
 <b><a href="https://x.com/towya_aillust/status/2131720079981310390">宵闇祓忍：45 秒动漫动作戏</a></b><br>
 把一场 2.5D 动漫打斗塞进 45 秒，作者在回复里给出按时间分段的完整提示词。<br>
 <sub>A 2.5D anime fight packed into 45 seconds. The author shares the full timed prompt in the replies.</sub><br>
@@ -660,7 +660,7 @@ OrctonAI 把可灵 MCP 接到 OpenAI Codex，在同一个对话里查余额、�
 <tr>
 <td width="33%" valign="top">
 <a id="x-a-child-pruning-scissors-and-a-giant-shadow-tree-62549182"></a>
-<a href="https://x.com/umesh_ai/status/2131292990962549182"><img src="https://pbs.twimg.com/amplify_video_thumb/2131292781561966592/img/n02GfH8MEuXmhGvs.jpg" width="240" alt="孩子、修枝剪和巨大的树影"></a><br>
+<a href="https://x.com/umesh_ai/status/2131292990962549182"><img src="assets/previews/x-a-child-pruning-scissors-and-a-giant-shadow-tree-62549182.gif" width="240" alt="孩子、修枝剪和巨大的树影"></a><br>
 <b><a href="https://x.com/umesh_ai/status/2131292990962549182">孩子、修枝剪和巨大的树影</a></b><br>
 15 秒的诗意实验：孩子刚要剪小树苗的枝，巨大树影里对应的枝先掉了下来。提示词就在帖子里。<br>
 <sub>A 15-second poetic experiment: cutting a sapling's branch makes its huge shadow lose a branch first. The prompt is in the post.</sub><br>
@@ -670,7 +670,7 @@ OrctonAI 把可灵 MCP 接到 OpenAI Codex，在同一个对话里查余额、�
 </td>
 <td width="33%" valign="top">
 <a id="x-vertical-action-cam-one-take-48523365"></a>
-<a href="https://x.com/seiiiiiiiiiiru/status/2131273255348523365"><img src="https://pbs.twimg.com/amplify_video_thumb/2131270604729044992/img/e4VjJZmuh_Fu89oK.jpg" width="240" alt="竖屏运动相机视角一镜到底"></a><br>
+<a href="https://x.com/seiiiiiiiiiiru/status/2131273255348523365"><img src="assets/previews/x-vertical-action-cam-one-take-48523365.gif" width="240" alt="竖屏运动相机视角一镜到底"></a><br>
 <b><a href="https://x.com/seiiiiiiiiiiru/status/2131273255348523365">竖屏运动相机视角一镜到底</a></b><br>
 竖屏 9:16、按真实速度拍的 45 秒连续镜头，作者在回复里贴出完整提示词。<br>
 <sub>A 45-second 9:16 continuous take at real-time speed. The author posts the full prompt in the replies.</sub><br>
@@ -680,7 +680,7 @@ OrctonAI 把可灵 MCP 接到 OpenAI Codex，在同一个对话里查余额、�
 </td>
 <td width="33%" valign="top">
 <a id="x-kling-4-5-preview-on-magnific-with-a-full-prompt-58923588"></a>
-<a href="https://x.com/techhalla/status/2132623978258923588"><img src="https://pbs.twimg.com/amplify_video_thumb/2132621442839691264/img/2UonZmOqJ0Me1eB_.jpg" width="240" alt="在 Magnific 用可灵 4.5 Preview，附完整提示词"></a><br>
+<a href="https://x.com/techhalla/status/2132623978258923588"><img src="assets/previews/x-kling-4-5-preview-on-magnific-with-a-full-prompt-58923588.gif" width="240" alt="在 Magnific 用可灵 4.5 Preview，附完整提示词"></a><br>
 <b><a href="https://x.com/techhalla/status/2132623978258923588">在 Magnific 用可灵 4.5 Preview，附完整提示词</a></b><br>
 techhalla 的串：在 Magnific 里使用，一条提示词，先 480p 草稿再 1080p，并附上 80 年代复古风的分时段提示词。<br>
 <sub>techhalla's thread on using the model in Magnific: one prompt, 480p draft then 1080p, plus his timed prompt for a retro-1980s sequence.</sub><br>
@@ -692,7 +692,7 @@ techhalla 的串：在 Magnific 里使用，一条提示词，先 480p 草稿再
 <tr>
 <td width="33%" valign="top">
 <a id="x-the-last-summoning-cosmic-horror-ritual-34829537"></a>
-<a href="https://x.com/techhalla/status/2132687098834829537"><img src="https://pbs.twimg.com/amplify_video_thumb/2132646096602038272/img/t4yBBIXTvlD7ikfP.jpg" width="240" alt="最后的召唤：宇宙恐怖仪式"></a><br>
+<a href="https://x.com/techhalla/status/2132687098834829537"><img src="assets/previews/x-the-last-summoning-cosmic-horror-ritual-34829537.gif" width="240" alt="最后的召唤：宇宙恐怖仪式"></a><br>
 <b><a href="https://x.com/techhalla/status/2132687098834829537">最后的召唤：宇宙恐怖仪式</a></b><br>
 死灵法师的仪式唤醒了远比他强大的存在。完整提示词就在帖子里。<br>
 <sub>A necromancer's ritual wakes something far bigger than him. The full prompt is in the post.</sub><br>
@@ -702,7 +702,7 @@ techhalla 的串：在 Magnific 里使用，一条提示词，先 480p 草稿再
 </td>
 <td width="33%" valign="top">
 <a id="x-korean-style-action-film-in-one-text-to-video-pass-86328885"></a>
-<a href="https://x.com/agi_aibusi/status/2131699087586328885"><img src="https://pbs.twimg.com/media/HZVSKEZaQAAMC7M.jpg" width="240" alt="一次文生视频出的韩式动作片"></a><br>
+<a href="https://x.com/agi_aibusi/status/2131699087586328885"><img src="assets/previews/x-korean-style-action-film-in-one-text-to-video-pass-86328885.gif" width="240" alt="一次文生视频出的韩式动作片"></a><br>
 <b><a href="https://x.com/agi_aibusi/status/2131699087586328885">一次文生视频出的韩式动作片</a></b><br>
 纯文字一次生成 45 秒。作者说慢动作打斗和被水打湿的效果比以前好，并在串里贴出完整提示词。<br>
 <sub>45 seconds of text-to-video in one shot. The author notes better slow-motion action and wet surfaces, and posts the full prompt in the thread.</sub><br>
@@ -712,7 +712,7 @@ techhalla 的串：在 Magnific 里使用，一条提示词，先 480p 草稿再
 </td>
 <td width="33%" valign="top">
 <a id="x-every-door-opens-onto-a-different-place-91142508"></a>
-<a href="https://x.com/eattheethos/status/2133014676091142508"><img src="https://pbs.twimg.com/amplify_video_thumb/2133013491309260800/img/H8ArhQZ5DzcYU1sE.jpg" width="240" alt="每扇门后都是另一个地方"></a><br>
+<a href="https://x.com/eattheethos/status/2133014676091142508"><img src="assets/previews/x-every-door-opens-onto-a-different-place-91142508.gif" width="240" alt="每扇门后都是另一个地方"></a><br>
 <b><a href="https://x.com/eattheethos/status/2133014676091142508">每扇门后都是另一个地方</a></b><br>
 不用首帧的文生视频：年轻女子追赶即将开走的火车，每穿过一扇门就到了另一个地方。很长的提示词在回复里。<br>
 <sub>Text-to-video with no start frame: a young woman chases a departing train through doors that open onto different places. The long prompt is in the reply.</sub><br>
@@ -735,7 +735,7 @@ techhalla 的串：在 Magnific 里使用，一条提示词，先 480p 草稿再
 <tr>
 <td width="33%" valign="top">
 <a id="x-2-5d-and-3d-styles-now-move-too-much-22298022"></a>
-<a href="https://x.com/nbykos/status/2131298472322298022"><img src="https://pbs.twimg.com/amplify_video_thumb/2131298061301506048/img/Fk0ogEXb7LRXtNFN.jpg" width="240" alt="2.5D 和 3D 风格动得过头"></a><br>
+<a href="https://x.com/nbykos/status/2131298472322298022"><img src="assets/previews/x-2-5d-and-3d-styles-now-move-too-much-22298022.gif" width="240" alt="2.5D 和 3D 风格动得过头"></a><br>
 <b><a href="https://x.com/nbykos/status/2131298472322298022">2.5D 和 3D 风格动得过头</a></b><br>
 nbykos 发现简单线条角色更好控制，以前好用的 2.5D 和 3D 风格现在动得过头，可能和还是 Preview 有关。<br>
 <sub>nbykos finds simple line characters easier, while 2.5D and 3D styles that used to be easy now move excessively, possibly because it's a preview.</sub><br>
@@ -744,7 +744,7 @@ nbykos 发现简单线条角色更好控制，以前好用的 2.5D 和 3D 风格
 </td>
 <td width="33%" valign="top">
 <a id="x-motion-glitches-that-look-like-broken-3d-77294407"></a>
-<a href="https://x.com/nbykos/status/2131296003777294407"><img src="https://pbs.twimg.com/amplify_video_thumb/2131295546380083202/img/y_zmxUif9vDn-cR_.jpg" width="240" alt="像 3D 出错一样的动作瑕疵"></a><br>
+<a href="https://x.com/nbykos/status/2131296003777294407"><img src="assets/previews/x-motion-glitches-that-look-like-broken-3d-77294407.gif" width="240" alt="像 3D 出错一样的动作瑕疵"></a><br>
 <b><a href="https://x.com/nbykos/status/2131296003777294407">像 3D 出错一样的动作瑕疵</a></b><br>
 作者指出某些瞬间（比如结尾手的抖动）很像 3D 管线出错时的样子。<br>
 <sub>The author points to moments, like a trembling hand at the end, where the motion looks like a 3D pipeline glitch.</sub><br>
@@ -753,7 +753,7 @@ nbykos 发现简单线条角色更好控制，以前好用的 2.5D 和 3D 风格
 </td>
 <td width="33%" valign="top">
 <a id="x-45-seconds-and-draft-but-no-omni-yet-75759151"></a>
-<a href="https://x.com/h64g_/status/2131305945875759151"><img src="https://pbs.twimg.com/amplify_video_thumb/2131305690409132032/img/UeAv47TJot688Hrt.jpg" width="240" alt="有 45 秒和草稿模式，但暂时没有 Omni"></a><br>
+<a href="https://x.com/h64g_/status/2131305945875759151"><img src="assets/previews/x-45-seconds-and-draft-but-no-omni-yet-75759151.gif" width="240" alt="有 45 秒和草稿模式，但暂时没有 Omni"></a><br>
 <b><a href="https://x.com/h64g_/status/2131305945875759151">有 45 秒和草稿模式，但暂时没有 Omni</a></b><br>
 h64g_ 记录了先 480p 预览再出 1080p 的流程，同时指出暂时用不了 Omni 参考，只能用首尾帧。<br>
 <sub>h64g_ notes the 480p preview then 1080p flow, and that Omni references weren't available yet; only first and last frames could be used.</sub><br>
@@ -775,7 +775,7 @@ h64g_ 记录了先 480p 预览再出 1080p 的流程，同时指出暂时用不�
 <tr>
 <td width="33%" valign="top">
 <a id="x-1-in-animation-on-higgsfield-arena-34198809"></a>
-<a href="https://x.com/higgsfield_ai/status/2132523225234198809"><img src="https://pbs.twimg.com/amplify_video_thumb/2132522403213586432/img/VIYb6cCQsonJbs3K.jpg" width="240" alt="Higgsfield 竞技场动画榜第一"></a><br>
+<a href="https://x.com/higgsfield_ai/status/2132523225234198809"><img src="assets/previews/x-1-in-animation-on-higgsfield-arena-34198809.gif" width="240" alt="Higgsfield 竞技场动画榜第一"></a><br>
 <b><a href="https://x.com/higgsfield_ai/status/2132523225234198809">Higgsfield 竞技场动画榜第一</a></b><br>
 Higgsfield 公布：4.5 Preview 首次上榜即为动画类第一，得分 1174，胜率 72.7%，比 HappyWan 高 81 分，依据是盲测投票。<br>
 <sub>Higgsfield reports Kling 4.5 Preview debuting at #1 in Animation: score 1174, 72.7% win rate, 81 points over HappyWan, from blind votes.</sub><br>
@@ -784,7 +784,7 @@ Higgsfield 公布：4.5 Preview 首次上榜即为动画类第一，得分 1174�
 </td>
 <td width="33%" valign="top">
 <a id="x-kling-4-5-preview-vs-happywan-78742485"></a>
-<a href="https://x.com/imvn_noir/status/2131397105478742485"><img src="https://pbs.twimg.com/amplify_video_thumb/2131396895226662912/img/x5dyCOHe58M3qaBF.jpg" width="240" alt="可灵 4.5 Preview 对比 HappyWan"></a><br>
+<a href="https://x.com/imvn_noir/status/2131397105478742485"><img src="assets/previews/x-kling-4-5-preview-vs-happywan-78742485.gif" width="240" alt="可灵 4.5 Preview 对比 HappyWan"></a><br>
 <b><a href="https://x.com/imvn_noir/status/2131397105478742485">可灵 4.5 Preview 对比 HappyWan</a></b><br>
 两个模型同场对比的片段。<br>
 <sub>A side-by-side clip of the two models.</sub><br>
@@ -793,7 +793,7 @@ Higgsfield 公布：4.5 Preview 首次上榜即为动画类第一，得分 1174�
 </td>
 <td width="33%" valign="top">
 <a id="x-kling-4-5-vs-happywan-45-seconds-each-71043613"></a>
-<a href="https://x.com/JSFILMZ0412/status/2132591384771043613"><img src="https://pbs.twimg.com/amplify_video_thumb/2132590985309827072/img/b4CRy5Ag6h7473Uy.jpg" width="240" alt="可灵 4.5 对比 HappyWan：各 45 秒"></a><br>
+<a href="https://x.com/JSFILMZ0412/status/2132591384771043613"><img src="assets/previews/x-kling-4-5-vs-happywan-45-seconds-each-71043613.gif" width="240" alt="可灵 4.5 对比 HappyWan：各 45 秒"></a><br>
 <b><a href="https://x.com/JSFILMZ0412/status/2132591384771043613">可灵 4.5 对比 HappyWan：各 45 秒</a></b><br>
 JSFILMZ0412 在 Higgsfield 上对比两者：2.5D 动漫打斗、纯文生视频和写实表演，还对比了 1080p 价格。<br>
 <sub>JSFILMZ0412 compares them on Higgsfield across 2.5D anime fights, text-to-video and realistic acting, including 1080p pricing.</sub><br>
@@ -813,7 +813,7 @@ Intelligence_ai 的文生视频竞技场里，4.5 Preview 排第五，比 4.0 �
 </td>
 <td width="33%" valign="top">
 <a id="x-anime-fight-cost-seedance-2-0-vs-kling-4-5-67217845"></a>
-<a href="https://x.com/GTOmindset/status/2132743272867217845"><img src="https://pbs.twimg.com/amplify_video_thumb/2132741541097861120/img/DITkqH5sWtJBDtzB.jpg" width="240" alt="动漫打斗成本：Seedance 2.0 对比可灵 4.5"></a><br>
+<a href="https://x.com/GTOmindset/status/2132743272867217845"><img src="assets/previews/x-anime-fight-cost-seedance-2-0-vs-kling-4-5-67217845.gif" width="240" alt="动漫打斗成本：Seedance 2.0 对比可灵 4.5"></a><br>
 <b><a href="https://x.com/GTOmindset/status/2132743272867217845">动漫打斗成本：Seedance 2.0 对比可灵 4.5</a></b><br>
 作者称同一段打斗戏 Seedance 2.0 花了 28.69 美元，可灵 4.5 花了 8.27 美元，并认为可灵效果更好。<br>
 <sub>The author reports $28.69 on Seedance 2.0 vs $8.27 on Kling 4.5 for the same fight scene, and prefers Kling's result.</sub><br>
@@ -822,7 +822,7 @@ Intelligence_ai 的文生视频竞技场里，4.5 Preview 排第五，比 4.0 �
 </td>
 <td width="33%" valign="top">
 <a id="x-sports-anime-kling-4-5-vs-seedance-2-5-42507842"></a>
-<a href="https://x.com/sunra_ai/status/2132795302742507842"><img src="https://pbs.twimg.com/amplify_video_thumb/2132734934410465280/img/lqSkX8qIoNtHoQiG.jpg" width="240" alt="运动番对比：可灵 4.5 和 Seedance 2.5"></a><br>
+<a href="https://x.com/sunra_ai/status/2132795302742507842"><img src="assets/previews/x-sports-anime-kling-4-5-vs-seedance-2-5-42507842.gif" width="240" alt="运动番对比：可灵 4.5 和 Seedance 2.5"></a><br>
 <b><a href="https://x.com/sunra_ai/status/2132795302742507842">运动番对比：可灵 4.5 和 Seedance 2.5</a></b><br>
 Sunra 用同一个运动番挥棒场景，分别跑可灵 4.5 和 Seedance 2.5 做对比。<br>
 <sub>Sunra runs the same sports-anime swing scene on Kling 4.5 and Seedance 2.5.</sub><br>
