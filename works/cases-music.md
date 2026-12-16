@@ -1,0 +1,60 @@
+# Cases: Music & Lip-sync
+
+[Back to the list](../README.md)
+
+Music videos, singing and lip sync.
+
+5 works. This page shows 5.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a id="x-s-o-d-a-a-native-45-second-music-video-49307525"></a>
+<a href="https://x.com/Kling_ai/status/2132520998549307525"><img src="https://pbs.twimg.com/media/HZgSQDSb0AAdVgs.jpg" width="240" alt="S-O-D-A: a native 45-second music video"></a><br>
+<b><a href="https://x.com/Kling_ai/status/2132520998549307525">S-O-D-A: a native 45-second music video</a></b><br>
+Kling's MV made in one generation, including the music, multilingual vocals, performance and lip sync.<br>
+<sub>官方一次生成的 MV，音乐、多语种演唱、表演和口型同步都在这一条里。</sub><br>
+<a href="https://x.com/Kling_ai">@Kling_ai</a>
+<br><a href="https://x.com/Kling_ai/status/2132520998549307525">Post</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-lip-sync-with-the-lyrics-written-into-the-prompt-83996543"></a>
+<a href="https://x.com/miilesus/status/2131785424183996543"><img src="https://pbs.twimg.com/amplify_video_thumb/2131785195787358208/img/qyAre_sS_02I7E4-.jpg" width="240" alt="Lip-sync with the lyrics written into the prompt"></a><br>
+<b><a href="https://x.com/miilesus/status/2131785424183996543">Lip-sync with the lyrics written into the prompt</a></b><br>
+Image from Midjourney V9, prompt from GPT-6.3 Astra, video from Kling 4.5 Preview; the lyrics are in the prompt.<br>
+<sub>图用 Midjourney V9，提示词用 GPT-6.3 Astra，视频用可灵 4.5 Preview；歌词直接写在提示词里。</sub><br>
+<a href="https://x.com/miilesus">@miilesus</a>
+<br><a href="https://x.com/miilesus/status/2131785424183996543">Post</a> · 2026-12-13
+</td>
+<td width="33%" valign="top">
+<a id="x-street-dance-music-video-68645842"></a>
+<a href="https://x.com/thetripathi58/status/2131753198268645842"><img src="https://pbs.twimg.com/amplify_video_thumb/2131753146464841728/img/t9inXBeJWIAnl-YW.jpg" width="240" alt="Street-dance music video"></a><br>
+<b><a href="https://x.com/thetripathi58/status/2131753198268645842">Street-dance music video</a></b><br>
+Street-dance moves with rhythmic camera movement and smooth transitions.<br>
+<sub>街舞动作配合有节奏的运镜和顺滑转场。</sub><br>
+<a href="https://x.com/thetripathi58">@thetripathi58</a>
+<br><a href="https://x.com/thetripathi58/status/2131753198268645842">Post</a> · 2026-12-12
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-lyrics-it-wrote-on-its-own-42965885"></a>
+<a href="https://x.com/azed_ai/status/2131881714242965885"><img src="https://pbs.twimg.com/amplify_video_thumb/2131881638544240640/img/AB9-TqioUgVSxB5x.jpg" width="240" alt="Lyrics it wrote on its own"></a><br>
+<b><a href="https://x.com/azed_ai/status/2131881714242965885">Lyrics it wrote on its own</a></b><br>
+azed_ai says the clip's song lyrics were not in the prompt.<br>
+<sub>azed_ai 说片中的歌词并没有写在提示词里。</sub><br>
+<a href="https://x.com/azed_ai">@azed_ai</a>
+<br><a href="https://x.com/azed_ai/status/2131881714242965885">Post</a> · 2026-12-13
+</td>
+<td width="33%" valign="top">
+<a id="x-30-second-clip-music-added-with-astra-and-yue-30103531"></a>
+<a href="https://x.com/opener_ai/status/2132013361030103531"><img src="https://pbs.twimg.com/amplify_video_thumb/2132012251892858880/img/TkNzjWEkxQpwCQQu.jpg" width="240" alt="30-second clip, music added with Astra and YuE"></a><br>
+<b><a href="https://x.com/opener_ai/status/2132013361030103531">30-second clip, music added with Astra and YuE</a></b><br>
+The author generates a 30-second clip from a prompt, then asks GPT-6.3 Astra for matching music and renders it with YuE in ComfyUI.<br>
+<sub>作者先用提示词生成 30 秒视频，再让 GPT-6.3 Astra 写配套音乐，用 ComfyUI 里的 YuE 生成音轨。</sub><br>
+<a href="https://x.com/opener_ai">@opener_ai</a>
+<br><a href="https://x.com/opener_ai/status/2132013361030103531">Post</a> · 2026-12-13
+</td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>

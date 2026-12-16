@@ -1,0 +1,60 @@
+# 热门案例：文字、风格与创意
+
+[返回清单](../README.zh-CN.md)
+
+文字渲染、Logo 动画、画风保持等创意用法。
+
+共 5 条。本页 5 条。
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a id="x-realistic-paws-and-fur-in-motion-93212287"></a>
+<a href="https://x.com/jessicaonweb/status/2132563790793212287"><img src="https://pbs.twimg.com/amplify_video_thumb/2132563713748086785/img/K3oa-g_hFu2LfDpM.jpg" width="240" alt="爪子落地和毛发运动很真实"></a><br>
+<b><a href="https://x.com/jessicaonweb/status/2132563790793212287">爪子落地和毛发运动很真实</a></b><br>
+在 Higgsfield 上的测试：看爪子着地、毛发运动和整体动物动作。<br>
+<sub>A test on Higgsfield: paw contact with the ground, fur movement and overall animal motion.</sub><br>
+<a href="https://x.com/jessicaonweb">@jessicaonweb</a>
+<br><a href="https://x.com/jessicaonweb/status/2132563790793212287">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-we-love-cats-09529057"></a>
+<a href="https://x.com/keshiAIart/status/2133171658609529057"><img src="https://pbs.twimg.com/amplify_video_thumb/2132873782541115398/img/sF2Xvx7w4EdFLvUo.jpg" width="240" alt="我们爱猫"></a><br>
+<b><a href="https://x.com/keshiAIart/status/2133171658609529057">我们爱猫</a></b><br>
+keshiAIart 用可灵 4.5 Preview 做的猫咪短片，配文「我们爱猫！」。<br>
+<sub>keshiAIart's cat clip made with Kling 4.5 Preview, captioned &quot;We love cats!&quot;</sub><br>
+<a href="https://x.com/keshiAIart">@keshiAIart</a>
+<br><a href="https://x.com/keshiAIart/status/2133171658609529057">原帖</a> · 2026-12-16
+</td>
+<td width="33%" valign="top">
+<a id="x-title-logo-animation-05653812"></a>
+<a href="https://x.com/naoyuki_okada/status/2131310933905653812"><img src="https://pbs.twimg.com/amplify_video_thumb/2131310257708433408/img/8RaYK2HPu3zHEOzh.jpg" width="240" alt="标题 Logo 动画"></a><br>
+<b><a href="https://x.com/naoyuki_okada/status/2131310933905653812">标题 Logo 动画</a></b><br>
+naoyuki_okada 做了一段标题 Logo 动画，说简单的分步指示都被准确执行。<br>
+<sub>naoyuki_okada makes a title logo animation and says simple staging instructions were followed exactly.</sub><br>
+<a href="https://x.com/naoyuki_okada">@naoyuki_okada</a>
+<br><a href="https://x.com/naoyuki_okada/status/2131310933905653812">原帖</a> · 2026-12-11
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-graphic-magnific-one-images-style-kept-53233129"></a>
+<a href="https://x.com/jerrod_lew/status/2132205597953233129"><img src="https://pbs.twimg.com/amplify_video_thumb/2132205178363559937/img/UvJqlOMtPt9zOZu0.jpg" width="240" alt="Magnific One 平面图，画风不走样"></a><br>
+<b><a href="https://x.com/jerrod_lew/status/2132205597953233129">Magnific One 平面图，画风不走样</a></b><br>
+jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文字也能保持原画风。<br>
+<sub>jerrod_lew feeds graphic images from Magnific One and says the style holds with very little text guidance.</sub><br>
+<a href="https://x.com/jerrod_lew">@jerrod_lew</a>
+<br><a href="https://x.com/jerrod_lew/status/2132205597953233129">原帖</a> · 2026-12-14
+</td>
+<td width="33%" valign="top">
+<a id="x-japanese-text-rendered-right-on-a-book-cover-14310771"></a>
+<a href="https://x.com/os_shim/status/2131281035514310771"><img src="https://pbs.twimg.com/amplify_video_thumb/2131278381740335105/img/yR5yU0ehp7RfJ4zE.jpg" width="240" alt="书名日文也能写对"></a><br>
+<b><a href="https://x.com/os_shim/status/2131281035514310771">书名日文也能写对</a></b><br>
+未剪辑的 45 秒文生视频，作者说日语理解明显变好，没有参考图也把书名文字写对了。<br>
+<sub>Unedited 45-second text-to-video; the author notes better Japanese understanding and an accurate book title without a reference image.</sub><br>
+<a href="https://x.com/os_shim">@os_shim</a>
+<br><a href="https://x.com/os_shim/status/2131281035514310771">原帖</a> · 2026-12-11
+</td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>

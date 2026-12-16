@@ -1,0 +1,112 @@
+# 热门案例：动作与大场面
+
+[返回清单](../README.zh-CN.md)
+
+打斗、追逐、怪兽和战争等大动作场面。
+
+共 10 条。本页 10 条。
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a id="x-monster-attack-in-one-continuous-45-second-shot-59742484"></a>
+<a href="https://x.com/Kling_ai/status/2132628290359742484"><img src="https://pbs.twimg.com/media/HZgzEFFaUAAbJYN.jpg" width="240" alt="怪兽袭城：一镜到底 45 秒"></a><br>
+<b><a href="https://x.com/Kling_ai/status/2132628290359742484">怪兽袭城：一镜到底 45 秒</a></b><br>
+官方演示的怪兽袭城打斗：所有动作、反击和反应都在一次生成的 45 秒连续镜头里完成，没有切场。<br>
+<sub>Kling's city-monster fight: every move, counterattack and reaction in a single 45-second generation with no scene change.</sub><br>
+<a href="https://x.com/Kling_ai">@Kling_ai</a>
+<br><a href="https://x.com/Kling_ai/status/2132628290359742484">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-football-close-up-into-a-wide-tracking-shot-41259105"></a>
+<a href="https://x.com/Professor_134/status/2131652339241259105"><img src="https://pbs.twimg.com/amplify_video_thumb/2131652261302714368/img/beDU1ZxRI9--M9KQ.jpg" width="240" alt="足球：从特写切到大范围跟拍"></a><br>
+<b><a href="https://x.com/Professor_134/status/2131652339241259105">足球：从特写切到大范围跟拍</a></b><br>
+画面从紧凑特写直接转入沿球场的高速全景跟拍，作者拿镜头控制和 Seedance 2.5 作比。<br>
+<sub>The clip goes from a tight close-up into a fast wide tracking shot down the pitch; the author compares the camera control to Seedance 2.5.</sub><br>
+<a href="https://x.com/Professor_134">@Professor_134</a>
+<br><a href="https://x.com/Professor_134/status/2131652339241259105">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="x-vertical-action-cam-one-take-48523365"></a>
+<a href="https://x.com/seiiiiiiiiiiru/status/2131273255348523365"><img src="https://pbs.twimg.com/amplify_video_thumb/2131270604729044992/img/e4VjJZmuh_Fu89oK.jpg" width="240" alt="竖屏运动相机视角一镜到底"></a><br>
+<b><a href="https://x.com/seiiiiiiiiiiru/status/2131273255348523365">竖屏运动相机视角一镜到底</a></b><br>
+竖屏 9:16、按真实速度拍的 45 秒连续镜头，作者在回复里贴出完整提示词。<br>
+<sub>A 45-second 9:16 continuous take at real-time speed. The author posts the full prompt in the replies.</sub><br>
+<a href="https://x.com/seiiiiiiiiiiru">@seiiiiiiiiiiru</a>
+<br><a href="https://x.com/seiiiiiiiiiiru/status/2131273255348523365">原帖</a> · 2026-12-11
+<details><summary>提示词</summary><p>One single continuous take, 45 seconds, absolutely no cuts, vertical 9:16. Everything happens at natural real-time 1x speed, brisk and energetic like action-camera footage. Absolutely no slow motion anywhere.<br>The same pool throughout: a rectangular rooftop pool about 25 meters long and 1.5 meters deep, white tiled floor with one dark blue lane line along the bottom, a near wall at the lounger end and a far wall at the other end, glass infinity edge along the side with the city skyline. The pool never changes shape or depth.<br>0-4s: Mika relaxes on the sun lounger under the parasol, takes a quick sip of her pink cocktail and smiles at the camera; the camera sweeps low around the foot of the lounger.<br>4-8s: She puts the glass on the side table, stands up quickly, lets the white satin robe slide off her shoulders behind her and drops it onto the lounger; the robe stays behind her body. The camera swings around her in a fast half orbit.<br>8-11s: She walks briskly to the near wall of the pool and immediately springs into a long, shallow racing dive along the length of the pool, body almost horizontal; the camera races after her at hip height.<br>11-13s: She enters the water hands first; without any cut the camera follows her straight down through the surface in one unbroken move, through a burst of bubbles; the sound turns muffled.<br>13-20s: Underwater she swims fast along the lane line toward the far wall, face down, body straight; the camera glides low beneath her from her feet, along her legs and torso, to her face, keeping pace with her.<br>20-23s: Deep in the middle of the water, well below the surface, she reaches the far wall and does a simple touch turn without flipping over: she touches the wall with both hands, pulls her knees to her chest, swings her body sideways to face the other way, plants both feet on the wall and pushes off with a strong kick, gliding back face down. She never turns upside down. The camera watches the turn from the side at a medium distance so her whole body stays clearly visible.<br>23-33s: She swims back along the lane line toward the near wall with quick strokes and dolphin kicks; the camera follows right behind her, slightly above, keeping her in the center. The near wall of the pool grows closer ahead of her.<br>33-36s: She reaches the near wall and comes up, her head breaking the surface right in front of the wall with her back to the camera; the camera rises through the surface just behind her in one continuous move. She sweeps her wet hair back with both hands.<br>36-40s: She places both palms on the stone edge, pushes herself up out of the water, twists around and sits on the edge, now facing the camera, her legs hanging down into the water. The lounger and the parasol are behind her on the deck. The camera stays low in the water in front of her at her eye level.<br>40-45s: She looks straight into the lens and, at the same moment, winks and makes a heart shape with both hands in front of her chest, smiling; the camera eases in slightly and holds, ending exactly on the last frame.<br>Same woman, same face, same black bikini with pink piping throughout. Realistic water physics, natural human motion, cinematic lighting.<br>Sound: soft lounge ambience, ice clinking in the glass, the robe swishing, footsteps on stone, splash, muffled underwater ambience, the thump of her feet pushing off the wall, surfacing splash, water dripping, her soft giggle.</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-cyberpunk-test-at-45-seconds-1080p-60191238"></a>
+<a href="https://x.com/OrctonAI/status/2131813447860191238"><img src="https://pbs.twimg.com/amplify_video_thumb/2131812650052943872/img/anMyPqsfvulPmzbd.jpg" width="240" alt="赛博朋克测试：45 秒 1080p"></a><br>
+<b><a href="https://x.com/OrctonAI/status/2131813447860191238">赛博朋克测试：45 秒 1080p</a></b><br>
+OrctonAI 的赛博朋克测试，1080p 共 45 秒，作者认为动作、一致性和声音都比旧版本强。<br>
+<sub>OrctonAI's cyberpunk test, 45 seconds at 1080p, noting better action, consistency and sound than earlier versions.</sub><br>
+<a href="https://x.com/OrctonAI">@OrctonAI</a>
+<br><a href="https://x.com/OrctonAI/status/2131813447860191238">原帖</a> · 2026-12-13
+</td>
+<td width="33%" valign="top">
+<a id="x-boxing-ring-fight-scene-40727722"></a>
+<a href="https://x.com/ojiji2025/status/2131707378940727722"><img src="https://pbs.twimg.com/amplify_video_thumb/2131707279070339072/img/cxUTbe-7c0eCQ2Ro.jpg" width="240" alt="拳台对打场景"></a><br>
+<b><a href="https://x.com/ojiji2025/status/2131707378940727722">拳台对打场景</a></b><br>
+作者的第二支 4.5 Preview 作品，把两名拳手放进拳台，看模型怎么处理对打。<br>
+<sub>The author's second Kling 4.5 Preview video puts two fighters in a boxing ring to see how it handles a fight.</sub><br>
+<a href="https://x.com/ojiji2025">@ojiji2025</a>
+<br><a href="https://x.com/ojiji2025/status/2131707378940727722">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="x-two-dragons-battle-in-light-and-darkness-49063837"></a>
+<a href="https://x.com/renataro9/status/2131296117749063837"><img src="https://pbs.twimg.com/amplify_video_thumb/2131294804344717312/img/GOtKegdW_rXrWpRc.jpg" width="240" alt="光与暗的双龙大战"></a><br>
+<b><a href="https://x.com/renataro9/status/2131296117749063837">光与暗的双龙大战</a></b><br>
+抢先体验作品：两条巨龙交战。作者称赞鳞片质感和流畅动作，并在评论区放了 4.0 版本对比。<br>
+<sub>An early-access test of two giant dragons fighting; the author praises the scale texture and smooth motion and posts a Kling 4.0 version in the replies for comparison.</sub><br>
+<a href="https://x.com/renataro9">@renataro9</a>
+<br><a href="https://x.com/renataro9/status/2131296117749063837">原帖</a> · 2026-12-11
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-korean-style-action-film-in-one-text-to-video-pass-86328885"></a>
+<a href="https://x.com/agi_aibusi/status/2131699087586328885"><img src="https://pbs.twimg.com/media/HZVSKEZaQAAMC7M.jpg" width="240" alt="一次文生视频出的韩式动作片"></a><br>
+<b><a href="https://x.com/agi_aibusi/status/2131699087586328885">一次文生视频出的韩式动作片</a></b><br>
+纯文字一次生成 45 秒。作者说慢动作打斗和被水打湿的效果比以前好，并在串里贴出完整提示词。<br>
+<sub>45 seconds of text-to-video in one shot. The author notes better slow-motion action and wet surfaces, and posts the full prompt in the thread.</sub><br>
+<a href="https://x.com/agi_aibusi">@agi_aibusi</a>
+<br><a href="https://x.com/agi_aibusi/status/2131699087586328885">原帖</a> · 2026-12-12
+<details><summary>提示词</summary><p>Create a 45-second cinematic action video in 1920×1080 in the style of a modern Korean action film: a slow, tense build-up followed by a sudden explosion of fast, readable action, with strong contrast between slow motion and real speed. Soft overcast daylight, muted cool color grade, fine film grain. Realistic sound, no music.<br>The small story:<br> is sitting alone at an outdoor café terrace. A rude man sits down next to her uninvited and keeps harassing her step by step: he talks at her, snatches her phone, laughs at her, pours her iced coffee over her, and finally swings his hand to slap her face. Through all of this she does nothing: she does not touch him, does not move her hands toward him, and only looks at him coldly. Only when his slap comes does she defend herself. His two friends then rush her, and she takes down all three.<br>The woman:<br>, a Japanese woman in her mid-20s. Keep her face exactly as defined by the reference subject: straight shoulder-length black hair with see-through bangs, dark brown eyes, soft pink lips. Outfit: a tight white cropped T-shirt that shows her midriff, black high-waisted slim straight-leg trousers, and white low-top sneakers. Keep her face, hair, outfit and proportions identical in every shot. She is a trained fighter: calm, precise, never screaming.<br>The men:<br>The leader: tall, early 30s, styled short brown hair, loud floral open-collar shirt, gold chain, sunglasses on his head.<br>Friend A: stocky, black hoodie and black cap.<br>Friend B: lean, white T-shirt and light blue denim jacket.<br>Each man keeps his own clothes in every shot.<br>The place:<br>An outdoor café terrace on a paved plaza in a modern Japanese city: small round white metal tables, white folding chairs, large cream parasols, terracotta pots with olive trees, and the café's tall glass storefront behind. A few other customers at distant tables. Soft overcast afternoon light.<br>Rules (very important):<br>- Until 0:10 she never touches the man and never reaches toward him. Her hands stay on her phone or resting in her lap. Only the man acts.<br>- In every fight shot, the attacker and  are both fully visible in the same frame at the moment of contact, filmed from the side.<br>- Every flying body is preceded on screen by the strike that causes it and flies in the direction of the force.<br>- Only simple, clear moves: wrist catch, palm strike, front kick, roundhouse kick. No throws, no grappling, no weapons.<br>- No shot of her turning around or looking back over her shoulder. No shots of her walking.<br>- Camera at chest height or above; her head is always in frame.<br>- Objects are solid and break only once.<br>Pacing:<br>0:00–0:10 is slow and tense (long takes, slow push-ins, quiet). 0:10–0:20 is fast and explosive (short shots, real speed), with slow motion ONLY at the exact moments of impact, then a hard snap back to real speed as bodies fly. 0:20–0:25 is completely still.<br>Shot list (follow the timing closely):<br>0:00–0:03 — Wide, static, eye level.<br>She sits alone at a table on the right, looking at her phone, an iced coffee in front of her. At a table on the left, three men laugh and point at her. The leader drags a chair over and sits down right next to her, uninvited, putting his arm on the back of her chair.<br>0:03–0:06 — Medium two-shot from the front, both faces visible.<br>He leans in close and talks into her ear with a sleazy grin. She keeps looking at her phone and shifts slightly away from him. He snatches the phone out of her hands and holds it up high, laughing. She does not reach for it; she just turns her head and looks at him with a calm, cold face, her hands resting in her lap.<br>0:06–0:08 — Medium two-shot, same angle.<br>Still laughing, he picks up her iced coffee and slowly pours it over her shoulder and T-shirt. Coffee runs down her white T-shirt and drips onto the table. His friends howl with laughter in the background. She stays perfectly still.<br>0:08–0:10 — Close-up of her face, very slow push-in, total silence except a drip of coffee.<br>Her eyes slowly lift to him, cold and steady. Off-screen he shouts and we see his open hand swinging toward her face from the edge of the frame.<br>0:10–0:12 — SLOW MOTION (about 20% speed), medium two-shot in strict side profile, both fully visible.<br>His slap is a few centimeters from her face when her hand snaps up and catches his wrist. Without letting go, she stands and drives her other palm flat into the center of his chest. Hold on the moment of contact: his shirt ripples outward, his hair blows back, his eyes go wide.<br>0:12–0:13 — Real speed, wider side angle.<br>Snap to full speed: the leader is launched backward through the air, over a table, and crashes into a large parasol, which collapses on top of him.<br>0:13–0:15 — Real speed, medium-wide handheld from the side, both fully visible.<br>Friend A in the black hoodie charges from the left with a punch. She slips it and drives a straight front kick into his stomach; her foot clearly touches his hoodie. He is blasted backward through a white table, which collapses flat.<br>0:15–0:17 — Medium-wide from the side, both fully visible.<br>Friend B in the denim jacket runs at her from the right. She spins into a high roundhouse kick. SLOW MOTION at the instant her shin meets his shoulder, then snap to real speed: he flies sideways into a row of terracotta pots, which shatter in a burst of soil and dust.<br>0:17–0:20 — Wide two-shot in strict side profile, eye level; she is on the left facing right, the café glass storefront on the far right; both fully visible.<br>The leader bursts out from under the parasol and charges at her with a shout. She plants her feet and lifts a powerful front kick; her sole lands on his chest. SLOW MOTION at the contact as he lifts off the ground, then snap to real speed: he slams into the glass storefront, which cracks into one large spiderweb and stays in its frame, and he slides down to the ground.<br>0:20–0:23 — Wide, static, eye level. Stillness.<br>Dust drifts in the air. The three men lie groaning among broken tables, the fallen parasol and shattered pots. She stands in the center, coffee stain still on her T-shirt, and calmly picks her phone up from the ground. Distant customers stare, frozen.<br>0:23–0:25 — Close-up of her face, slow push-in.<br>Loose strands of hair across her eyes, a trace of coffee on her cheek. She looks straight into the camera with a cold, calm stare. Hold until the end.<br>Sound:<br>Café ambience, the men's mocking laughter, the leader's sleazy muttering, coffee splashing and dripping. Near silence during the close-up. His shout and the whoosh of the slap. In slow motion, a deep muffled rumble; at each snap to real speed, a sharp, heavy impact: chairs and tables crashing, the parasol collapsing, pots shattering, glass cracking, the men groaning. Then a quiet breeze and her calm breathing. No music, no voiceover. She may say quietly in Japanese, &quot;返して。&quot;, when he takes her phone.<br>Continuity:<br>Table layout, parasols, storefront, customers and light direction stay consistent. Fallen objects stay where they fell. The coffee stain stays on her T-shirt after it is poured. No blood and no visible injuries; the violence is stylized and clean.<br>Emotional direction:<br>The viewer must feel growing anger at the man's harassment and admiration for her restraint, so that her response feels completely justified. Then a sudden, deeply satisfying, easy-to-follow takedown, and finally quiet stillness. She is calm, untouchable and in command.</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="x-wuxia-sword-fight-test-74166987"></a>
+<a href="https://x.com/WuxiaRocks/status/2131636748774166987"><img src="https://pbs.twimg.com/amplify_video_thumb/2131636492430925824/img/PqdiGcNMknIEkcHo.jpg" width="240" alt="武侠打斗测试"></a><br>
+<b><a href="https://x.com/WuxiaRocks/status/2131636748774166987">武侠打斗测试</a></b><br>
+WuxiaRocks 在抢先体验期再做了一段武侠打斗，作者说模型对打斗提示词跟得很紧。<br>
+<sub>WuxiaRocks runs another wuxia fight through Kling 4.5 Preview during early access and says it follows the fight prompt closely.</sub><br>
+<a href="https://x.com/WuxiaRocks">@WuxiaRocks</a>
+<br><a href="https://x.com/WuxiaRocks/status/2131636748774166987">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="x-two-level-market-chase-compared-with-kling-4-and-seedance-73935706"></a>
+<a href="https://x.com/shikoba_86/status/2131401051873935706"><img src="https://pbs.twimg.com/amplify_video_thumb/2131400881190866945/img/Ry1xyW-iFMNykVv-.jpg" width="240" alt="双层市场追逐戏，对比可灵 4 和 Seedance"></a><br>
+<b><a href="https://x.com/shikoba_86/status/2131401051873935706">双层市场追逐戏，对比可灵 4 和 Seedance</a></b><br>
+逃跑者走坡道、追击者走楼梯抄近路。作者把四个版本放在一起比较，认为 4.5 Preview 能在同一画面里交代清楚两条路线；这条是 480p 草稿。<br>
+<sub>A runner takes the ramp while the pursuer takes the stairs. The author compares four takes and says 4.5 Preview keeps both routes readable in one frame; this take was made in 480p…</sub><br>
+<a href="https://x.com/shikoba_86">@shikoba_86</a>
+<br><a href="https://x.com/shikoba_86/status/2131401051873935706">原帖</a> · 2026-12-11
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-skateboard-scene-from-a-one-shot-prompt-21140261"></a>
+<a href="https://x.com/mxvdxn/status/2131320303821140261"><img src="https://pbs.twimg.com/amplify_video_thumb/2131317746373947392/img/klNMvhP6NN2eSh6L.jpg" width="240" alt="一条提示词生成的滑板场景"></a><br>
+<b><a href="https://x.com/mxvdxn/status/2131320303821140261">一条提示词生成的滑板场景</a></b><br>
+mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景。<br>
+<sub>mxvdxn tests a skateboard scene up to 45 seconds generated from a single prompt during early access.</sub><br>
+<a href="https://x.com/mxvdxn">@mxvdxn</a>
+<br><a href="https://x.com/mxvdxn/status/2131320303821140261">原帖</a> · 2026-12-11
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
+</table>
