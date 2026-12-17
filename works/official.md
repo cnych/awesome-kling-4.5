@@ -4,7 +4,7 @@
 
 Posts, pages and docs from Kling AI.
 
-8 works. This page shows 8.
+9 works. This page shows 9.
 
 <table>
 <tr>
@@ -84,6 +84,14 @@ Official API pricing doc: Kling 4.5 Preview is billed per second; drafts at the 
 <a href="https://kling.ai">@Kling AI</a>
 <br><a href="https://kling.ai/document-api/pricing/base/video.md">Post</a> · 2026-12-14
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="web-kling-4-5-preview-api-text-image-draft-to-video"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://kling.ai/document-api/api/video/4-5-preview/draft-to-video">Kling 4.5 Preview API: text-to-video, image-to-video and draft-to-video</a></b><br>
+Official API reference for Kling 4.5 Preview, in closed beta from 2026-12-15: 3-45 s clips at 480p or 1080p, six fixed aspect ratios, and a Draft Mode that turns a validated 480p…<br>
+<sub>可灵 4.5 Preview 官方 API 文档（2026-12-15 起内测）：支持 3–45 秒、480p/1080p、六种固定画幅，以及先出 480p 样片、确认后生成 1080p 正片的样片模式。</sub><br>
+<a href="https://kling.ai/dev">@Kling AI</a>
+<br><a href="https://kling.ai/document-api/api/video/4-5-preview/draft-to-video">Post</a> · 2026-12-15
+</td>
 </tr>
 </table>

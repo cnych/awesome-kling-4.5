@@ -4,7 +4,7 @@
 
 Fights, chases, monsters and battle-scale action.
 
-10 works. This page shows 10.
+11 works. This page shows 11.
 
 <table>
 <tr>
@@ -18,6 +18,15 @@ Kling's city-monster fight: every move, counterattack and reaction in a single 4
 <br><a href="https://x.com/Kling_ai/status/2132628290359742484">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-anakin-vs-obi-wan-duel-04779446"></a>
+<a href="https://x.com/YapayZekaSerisi/status/2132858958704779446"><img src="https://pbs.twimg.com/amplify_video_thumb/2132858187745263616/img/wyQYBVGKCM8tfpE-.jpg" width="240" alt="Anakin vs Obi-Wan duel"></a><br>
+<b><a href="https://x.com/YapayZekaSerisi/status/2132858958704779446">Anakin vs Obi-Wan duel</a></b><br>
+A Star Wars-style Anakin vs Obi-Wan duel made with Kling 4.5 Preview; the author highlights character consistency, natural movement and cinematic camera work.<br>
+<sub>用可灵 4.5 Preview 做的安纳金与欧比旺对决，作者重点称赞角色一致性、动作自然和电影感运镜。</sub><br>
+<a href="https://x.com/YapayZekaSerisi">@YapayZekaSerisi</a>
+<br><a href="https://x.com/YapayZekaSerisi/status/2132858958704779446">Post</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
 <a id="x-football-close-up-into-a-wide-tracking-shot-41259105"></a>
 <a href="https://x.com/Professor_134/status/2131652339241259105"><img src="https://pbs.twimg.com/amplify_video_thumb/2131652261302714368/img/beDU1ZxRI9--M9KQ.jpg" width="240" alt="Football close-up into a wide tracking shot"></a><br>
 <b><a href="https://x.com/Professor_134/status/2131652339241259105">Football close-up into a wide tracking shot</a></b><br>
@@ -26,6 +35,8 @@ The clip goes from a tight close-up into a fast wide tracking shot down the pitc
 <a href="https://x.com/Professor_134">@Professor_134</a>
 <br><a href="https://x.com/Professor_134/status/2131652339241259105">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-vertical-action-cam-one-take-48523365"></a>
 <a href="https://x.com/seiiiiiiiiiiru/status/2131273255348523365"><img src="https://pbs.twimg.com/amplify_video_thumb/2131270604729044992/img/e4VjJZmuh_Fu89oK.jpg" width="240" alt="Vertical action-cam one-take"></a><br>
@@ -36,8 +47,6 @@ A 45-second 9:16 continuous take at real-time speed. The author posts the full p
 <br><a href="https://x.com/seiiiiiiiiiiru/status/2131273255348523365">Post</a> · 2026-12-11
 <details><summary>Prompt</summary><p>One single continuous take, 45 seconds, absolutely no cuts, vertical 9:16. Everything happens at natural real-time 1x speed, brisk and energetic like action-camera footage. Absolutely no slow motion anywhere.<br>The same pool throughout: a rectangular rooftop pool about 25 meters long and 1.5 meters deep, white tiled floor with one dark blue lane line along the bottom, a near wall at the lounger end and a far wall at the other end, glass infinity edge along the side with the city skyline. The pool never changes shape or depth.<br>0-4s: Mika relaxes on the sun lounger under the parasol, takes a quick sip of her pink cocktail and smiles at the camera; the camera sweeps low around the foot of the lounger.<br>4-8s: She puts the glass on the side table, stands up quickly, lets the white satin robe slide off her shoulders behind her and drops it onto the lounger; the robe stays behind her body. The camera swings around her in a fast half orbit.<br>8-11s: She walks briskly to the near wall of the pool and immediately springs into a long, shallow racing dive along the length of the pool, body almost horizontal; the camera races after her at hip height.<br>11-13s: She enters the water hands first; without any cut the camera follows her straight down through the surface in one unbroken move, through a burst of bubbles; the sound turns muffled.<br>13-20s: Underwater she swims fast along the lane line toward the far wall, face down, body straight; the camera glides low beneath her from her feet, along her legs and torso, to her face, keeping pace with her.<br>20-23s: Deep in the middle of the water, well below the surface, she reaches the far wall and does a simple touch turn without flipping over: she touches the wall with both hands, pulls her knees to her chest, swings her body sideways to face the other way, plants both feet on the wall and pushes off with a strong kick, gliding back face down. She never turns upside down. The camera watches the turn from the side at a medium distance so her whole body stays clearly visible.<br>23-33s: She swims back along the lane line toward the near wall with quick strokes and dolphin kicks; the camera follows right behind her, slightly above, keeping her in the center. The near wall of the pool grows closer ahead of her.<br>33-36s: She reaches the near wall and comes up, her head breaking the surface right in front of the wall with her back to the camera; the camera rises through the surface just behind her in one continuous move. She sweeps her wet hair back with both hands.<br>36-40s: She places both palms on the stone edge, pushes herself up out of the water, twists around and sits on the edge, now facing the camera, her legs hanging down into the water. The lounger and the parasol are behind her on the deck. The camera stays low in the water in front of her at her eye level.<br>40-45s: She looks straight into the lens and, at the same moment, winks and makes a heart shape with both hands in front of her chest, smiling; the camera eases in slightly and holds, ending exactly on the last frame.<br>Same woman, same face, same black bikini with pink piping throughout. Realistic water physics, natural human motion, cinematic lighting.<br>Sound: soft lounge ambience, ice clinking in the glass, the robe swishing, footsteps on stone, splash, muffled underwater ambience, the thump of her feet pushing off the wall, surfacing splash, water dripping, her soft giggle.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-cyberpunk-test-at-45-seconds-1080p-60191238"></a>
 <a href="https://x.com/OrctonAI/status/2131813447860191238"><img src="https://pbs.twimg.com/amplify_video_thumb/2131812650052943872/img/anMyPqsfvulPmzbd.jpg" width="240" alt="Cyberpunk test at 45 seconds, 1080p"></a><br>
@@ -56,6 +65,8 @@ The author's second Kling 4.5 Preview video puts two fighters in a boxing ring t
 <a href="https://x.com/ojiji2025">@ojiji2025</a>
 <br><a href="https://x.com/ojiji2025/status/2131707378940727722">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-two-dragons-battle-in-light-and-darkness-49063837"></a>
 <a href="https://x.com/renataro9/status/2131296117749063837"><img src="https://pbs.twimg.com/amplify_video_thumb/2131294804344717312/img/GOtKegdW_rXrWpRc.jpg" width="240" alt="Two dragons battle in light and darkness"></a><br>
@@ -65,8 +76,6 @@ An early-access test of two giant dragons fighting; the author praises the scale
 <a href="https://x.com/renataro9">@renataro9</a>
 <br><a href="https://x.com/renataro9/status/2131296117749063837">Post</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-korean-style-action-film-in-one-text-to-video-pass-86328885"></a>
 <a href="https://x.com/agi_aibusi/status/2131699087586328885"><img src="https://pbs.twimg.com/media/HZVSKEZaQAAMC7M.jpg" width="240" alt="Korean-style action film in one text-to-video pass"></a><br>
@@ -86,6 +95,8 @@ WuxiaRocks runs another wuxia fight through Kling 4.5 Preview during early acces
 <a href="https://x.com/WuxiaRocks">@WuxiaRocks</a>
 <br><a href="https://x.com/WuxiaRocks/status/2131636748774166987">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-two-level-market-chase-compared-with-kling-4-and-seedance-73935706"></a>
 <a href="https://x.com/shikoba_86/status/2131401051873935706"><img src="https://pbs.twimg.com/amplify_video_thumb/2131400881190866945/img/Ry1xyW-iFMNykVv-.jpg" width="240" alt="Two-level market chase, compared with Kling 4 and Seedance"></a><br>
@@ -95,8 +106,6 @@ A runner takes the ramp while the pursuer takes the stairs. The author compares 
 <a href="https://x.com/shikoba_86">@shikoba_86</a>
 <br><a href="https://x.com/shikoba_86/status/2131401051873935706">Post</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-skateboard-scene-from-a-one-shot-prompt-21140261"></a>
 <a href="https://x.com/mxvdxn/status/2131320303821140261"><img src="https://pbs.twimg.com/amplify_video_thumb/2131317746373947392/img/klNMvhP6NN2eSh6L.jpg" width="240" alt="Skateboard scene from a one-shot prompt"></a><br>
@@ -106,7 +115,6 @@ mxvdxn tests a skateboard scene up to 45 seconds generated from a single prompt 
 <a href="https://x.com/mxvdxn">@mxvdxn</a>
 <br><a href="https://x.com/mxvdxn/status/2131320303821140261">Post</a> · 2026-12-11
 </td>
-<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
