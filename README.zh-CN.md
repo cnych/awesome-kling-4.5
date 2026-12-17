@@ -61,7 +61,7 @@ Kling 4.5 Preview 是可灵 AI 下一代视频模型（即将推出的 Kling 4.5
 
 ### 热门案例：动作与大场面
 
-打斗、追逐、怪兽和战争等大动作场面。 这里先列 9 条，共 10 条。
+打斗、追逐、怪兽和战争等大动作场面。 这里先列 9 条，共 11 条。
 
 <table>
 <tr>
@@ -75,6 +75,15 @@ Kling 4.5 Preview 是可灵 AI 下一代视频模型（即将推出的 Kling 4.5
 <br><a href="https://x.com/Kling_ai/status/2132628290359742484">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-anakin-vs-obi-wan-duel-04779446"></a>
+<a href="https://x.com/YapayZekaSerisi/status/2132858958704779446"><img src="https://pbs.twimg.com/amplify_video_thumb/2132858187745263616/img/wyQYBVGKCM8tfpE-.jpg" width="240" alt="安纳金对欧比旺：光剑对决"></a><br>
+<b><a href="https://x.com/YapayZekaSerisi/status/2132858958704779446">安纳金对欧比旺：光剑对决</a></b><br>
+用可灵 4.5 Preview 做的安纳金与欧比旺对决，作者重点称赞角色一致性、动作自然和电影感运镜。<br>
+<sub>A Star Wars-style Anakin vs Obi-Wan duel made with Kling 4.5 Preview; the author highlights character consistency, natural movement and cinematic camera work.</sub><br>
+<a href="https://x.com/YapayZekaSerisi">@YapayZekaSerisi</a>
+<br><a href="https://x.com/YapayZekaSerisi/status/2132858958704779446">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
 <a id="x-football-close-up-into-a-wide-tracking-shot-41259105"></a>
 <a href="https://x.com/Professor_134/status/2131652339241259105"><img src="assets/previews/x-football-close-up-into-a-wide-tracking-shot-41259105.gif" width="240" alt="足球：从特写切到大范围跟拍"></a><br>
 <b><a href="https://x.com/Professor_134/status/2131652339241259105">足球：从特写切到大范围跟拍</a></b><br>
@@ -83,6 +92,8 @@ Kling 4.5 Preview 是可灵 AI 下一代视频模型（即将推出的 Kling 4.5
 <a href="https://x.com/Professor_134">@Professor_134</a>
 <br><a href="https://x.com/Professor_134/status/2131652339241259105">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-vertical-action-cam-one-take-48523365"></a>
 <a href="https://x.com/seiiiiiiiiiiru/status/2131273255348523365"><img src="assets/previews/x-vertical-action-cam-one-take-48523365.gif" width="240" alt="竖屏运动相机视角一镜到底"></a><br>
@@ -93,8 +104,6 @@ Kling 4.5 Preview 是可灵 AI 下一代视频模型（即将推出的 Kling 4.5
 <br><a href="https://x.com/seiiiiiiiiiiru/status/2131273255348523365">原帖</a> · 2026-12-11
 <br><a href="works/prompts.zh-CN.md#x-vertical-action-cam-one-take-48523365">提示词全文</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-cyberpunk-test-at-45-seconds-1080p-60191238"></a>
 <a href="https://x.com/OrctonAI/status/2131813447860191238"><img src="assets/previews/x-cyberpunk-test-at-45-seconds-1080p-60191238.gif" width="240" alt="赛博朋克测试：45 秒 1080p"></a><br>
@@ -113,6 +122,8 @@ OrctonAI 的赛博朋克测试，1080p 共 45 秒，作者认为动作、一致�
 <a href="https://x.com/ojiji2025">@ojiji2025</a>
 <br><a href="https://x.com/ojiji2025/status/2131707378940727722">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-two-dragons-battle-in-light-and-darkness-49063837"></a>
 <a href="https://x.com/renataro9/status/2131296117749063837"><img src="assets/previews/x-two-dragons-battle-in-light-and-darkness-49063837.gif" width="240" alt="光与暗的双龙大战"></a><br>
@@ -122,8 +133,6 @@ OrctonAI 的赛博朋克测试，1080p 共 45 秒，作者认为动作、一致�
 <a href="https://x.com/renataro9">@renataro9</a>
 <br><a href="https://x.com/renataro9/status/2131296117749063837">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-korean-style-action-film-in-one-text-to-video-pass-86328885"></a>
 <a href="https://x.com/agi_aibusi/status/2131699087586328885"><img src="assets/previews/x-korean-style-action-film-in-one-text-to-video-pass-86328885.gif" width="240" alt="一次文生视频出的韩式动作片"></a><br>
@@ -143,25 +152,16 @@ WuxiaRocks 在抢先体验期再做了一段武侠打斗，作者说模型对打
 <a href="https://x.com/WuxiaRocks">@WuxiaRocks</a>
 <br><a href="https://x.com/WuxiaRocks/status/2131636748774166987">原帖</a> · 2026-12-12
 </td>
-<td width="33%" valign="top">
-<a id="x-two-level-market-chase-compared-with-kling-4-and-seedance-73935706"></a>
-<a href="https://x.com/shikoba_86/status/2131401051873935706"><img src="assets/previews/x-two-level-market-chase-compared-with-kling-4-and-seedance-73935706.gif" width="240" alt="双层市场追逐戏，对比可灵 4 和 Seedance"></a><br>
-<b><a href="https://x.com/shikoba_86/status/2131401051873935706">双层市场追逐戏，对比可灵 4 和 Seedance</a></b><br>
-逃跑者走坡道、追击者走楼梯抄近路。作者把四个版本放在一起比较，认为 4.5 Preview 能在同一画面里交代清楚两条路线；这条是 480p 草稿。<br>
-<sub>A runner takes the ramp while the pursuer takes the stairs. The author compares four takes and says 4.5 Preview keeps both routes readable in one frame; this take was made in 480p…</sub><br>
-<a href="https://x.com/shikoba_86">@shikoba_86</a>
-<br><a href="https://x.com/shikoba_86/status/2131401051873935706">原帖</a> · 2026-12-11
-</td>
 </tr>
 </table>
 
-[全部 10 条](works/cases-action.zh-CN.md)
+[全部 11 条](works/cases-action.zh-CN.md)
 
 <a id="cases-animation"></a>
 
 ### 热门案例：动漫与动画
 
-动漫、2D、定格和风格化动画。 这里先列 9 条，共 19 条。
+动漫、2D、定格和风格化动画。 这里先列 9 条，共 25 条。
 
 <table>
 <tr>
@@ -175,6 +175,15 @@ nbykos 的片段里，简洁线稿风格始终没走样，角色表情一点点�
 <br><a href="https://x.com/nbykos/status/2131285748259393914">原帖</a> · 2026-12-11
 </td>
 <td width="33%" valign="top">
+<a id="x-one-punch-man-s3-garou-slide-redone-from-a-text-prompt-26292538"></a>
+<a href="https://x.com/Ezjie2/status/2132835691126292538"><img src="https://pbs.twimg.com/amplify_video_thumb/2132835458669285376/img/8D6HT6EXIp1EHVEq.jpg" width="240" alt="一拳超人第三季饿狼名场面：纯文字提示词重做"></a><br>
+<b><a href="https://x.com/Ezjie2/status/2132835691126292538">一拳超人第三季饿狼名场面：纯文字提示词重做</a></b><br>
+把一拳超人第三季饿狼那段动画和可灵 4.5 重做版左右对比；只用文字提示词，不传参考图，一次生成 45 秒。<br>
+<sub>Side-by-side of the anime's Garou slide scene and a Kling 4.5 remake made from a text prompt only, with no reference images, in one 45-second generation.</sub><br>
+<a href="https://x.com/Ezjie2">@Ezjie2</a>
+<br><a href="https://x.com/Ezjie2/status/2132835691126292538">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
 <a id="x-fingolfin-vs-morgoth-39-cuts-in-one-generation-00383027"></a>
 <a href="https://x.com/pt5films/status/2132859394400383027"><img src="assets/previews/x-fingolfin-vs-morgoth-39-cuts-in-one-generation-00383027.gif" width="240" alt="芬国昐对决魔苟斯：一次生成 39 个镜头"></a><br>
 <b><a href="https://x.com/pt5films/status/2132859394400383027">芬国昐对决魔苟斯：一次生成 39 个镜头</a></b><br>
@@ -183,6 +192,26 @@ nbykos 的片段里，简洁线稿风格始终没走样，角色表情一点点�
 <a href="https://x.com/pt5films">@pt5films</a>
 <br><a href="https://x.com/pt5films/status/2132859394400383027">原帖</a> · 2026-12-15
 <br><a href="works/prompts.zh-CN.md#x-fingolfin-vs-morgoth-39-cuts-in-one-generation-00383027">提示词全文</a>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-saitama-vs-orochi-remade-in-one-45s-generation-51755053"></a>
+<a href="https://x.com/Ezjie2/status/2132918914451755053"><img src="https://pbs.twimg.com/amplify_video_thumb/2132918766673494016/img/8u4Ld_kUk4USJvjG.jpg" width="240" alt="琦玉大战大蛇：一次 45 秒生成的重制版"></a><br>
+<b><a href="https://x.com/Ezjie2/status/2132918914451755053">琦玉大战大蛇：一次 45 秒生成的重制版</a></b><br>
+一拳超人第三季结局琦玉对大蛇的粉丝重制版，与原片并排对比。只用文字提示词，没有上传帧或片段，一次生成 45 秒。<br>
+<sub>Fan remake of the One Punch Man S3 finale fight, Saitama vs Orochi, shown next to the original. Text prompt only, no frames or clips uploaded, one 45-second generation.</sub><br>
+<a href="https://x.com/Ezjie2">@Ezjie2</a>
+<br><a href="https://x.com/Ezjie2/status/2132918914451755053">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-maki-vs-naoya-jujutsu-kaisen-fight-remake-74610926"></a>
+<a href="https://x.com/Ezjie2/status/2132957036174610926"><img src="https://pbs.twimg.com/amplify_video_thumb/2132955437435666432/img/QpCkNG2tD6R1LU4P.jpg" width="240" alt="咒术回战真希对直哉：打斗重制"></a><br>
+<b><a href="https://x.com/Ezjie2/status/2132957036174610926">咒术回战真希对直哉：打斗重制</a></b><br>
+咒术回战真希对直哉的高潮段落，上方是可灵 4.5 重制、下方是原片。只用文字提示词，一次生成 45 秒。<br>
+<sub>Jujutsu Kaisen's Maki vs Naoya payoff scene remade with Kling 4.5 (top) against the original (bottom). Text prompt only, one 45-second generation.</sub><br>
+<a href="https://x.com/Ezjie2">@Ezjie2</a>
+<br><a href="https://x.com/Ezjie2/status/2132957036174610926">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
 <a id="x-cat-agent-mission-complete-07332050"></a>
@@ -195,6 +224,15 @@ nbykos 的片段里，简洁线稿风格始终没走样，角色表情一点点�
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a id="x-yuta-vs-ishigori-in-a-single-480p-draft-44553736"></a>
+<a href="https://x.com/Ezjie2/status/2132888013944553736"><img src="https://pbs.twimg.com/amplify_video_thumb/2132887944922869760/img/-cEjZ_9CyhwAMM6e.jpg" width="240" alt="乙骨对石流：一次 480p 样片直出"></a><br>
+<b><a href="https://x.com/Ezjie2/status/2132888013944553736">乙骨对石流：一次 480p 样片直出</a></b><br>
+咒术回战第三季结局乙骨对石流的“甜点”之战，用文字提示词以 480p 样片一次生成 45 秒，并与原片对比。<br>
+<sub>The dessert fight from the Jujutsu Kaisen S3 finale, Yuta vs Ishigori, remade with Kling 4.5 from a text prompt in one 45-second 480p draft generation, compared with the original.</sub><br>
+<a href="https://x.com/Ezjie2">@Ezjie2</a>
+<br><a href="https://x.com/Ezjie2/status/2132888013944553736">原帖</a> · 2026-12-15
+</td>
 <td width="33%" valign="top">
 <a id="x-expressive-eyes-in-an-anime-close-up-18117801"></a>
 <a href="https://x.com/nbykos/status/2131291897218117801"><img src="assets/previews/x-expressive-eyes-in-an-anime-close-up-18117801.gif" width="240" alt="动漫特写里的眼神戏"></a><br>
@@ -213,55 +251,16 @@ nbykos 发问「到底哪里像视频生成」，因为动作看起来很像 3D 
 <a href="https://x.com/nbykos">@nbykos</a>
 <br><a href="https://x.com/nbykos/status/2131304368188330094">原帖</a> · 2026-12-11
 </td>
-<td width="33%" valign="top">
-<a id="x-twilight-exorcist-kunoichi-45-seconds-of-anime-action-81310390"></a>
-<a href="https://x.com/towya_aillust/status/2131720079981310390"><img src="assets/previews/x-twilight-exorcist-kunoichi-45-seconds-of-anime-action-81310390.gif" width="240" alt="宵闇祓忍：45 秒动漫动作戏"></a><br>
-<b><a href="https://x.com/towya_aillust/status/2131720079981310390">宵闇祓忍：45 秒动漫动作戏</a></b><br>
-把一场 2.5D 动漫打斗塞进 45 秒，作者在回复里给出按时间分段的完整提示词。<br>
-<sub>A 2.5D anime fight packed into 45 seconds. The author shares the full timed prompt in the replies.</sub><br>
-<a href="https://x.com/towya_aillust">@towya_aillust</a>
-<br><a href="https://x.com/towya_aillust/status/2131720079981310390">原帖</a> · 2026-12-12
-<br><a href="works/prompts.zh-CN.md#x-twilight-exorcist-kunoichi-45-seconds-of-anime-action-81310390">提示词全文</a>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="x-atmospheric-art-from-text-alone-44479285"></a>
-<a href="https://x.com/studio_oneroom/status/2131910919844479285"><img src="assets/previews/x-atmospheric-art-from-text-alone-44479285.gif" width="240" alt="只用文字生成的氛围画面"></a><br>
-<b><a href="https://x.com/studio_oneroom/status/2131910919844479285">只用文字生成的氛围画面</a></b><br>
-不用任何参考图的文生视频，作者对画面本身的美感很惊喜。<br>
-<sub>Text-to-video with no reference image; the author is impressed by how good the picture itself looks.</sub><br>
-<a href="https://x.com/studio_oneroom">@studio_oneroom</a>
-<br><a href="https://x.com/studio_oneroom/status/2131910919844479285">原帖</a> · 2026-12-13
-</td>
-<td width="33%" valign="top">
-<a id="x-busy-scene-where-objects-stay-intact-36572496"></a>
-<a href="https://x.com/nbykos/status/2131302528436572496"><img src="assets/previews/x-busy-scene-where-objects-stay-intact-36572496.gif" width="240" alt="物体交错也不糊成一团"></a><br>
-<b><a href="https://x.com/nbykos/status/2131302528436572496">物体交错也不糊成一团</a></b><br>
-作者指出，就算动作很多、物体互相交错，角色和物体也没有糊在一起。<br>
-<sub>The author notes that even with lots of overlapping motion, characters and objects don't melt into each other.</sub><br>
-<a href="https://x.com/nbykos">@nbykos</a>
-<br><a href="https://x.com/nbykos/status/2131302528436572496">原帖</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="x-a-paper-character-who-wants-a-third-dimension-97796275"></a>
-<a href="https://x.com/ozansihay/status/2132192164897796275"><img src="assets/previews/x-a-paper-character-who-wants-a-third-dimension-97796275.gif" width="240" alt="想变成立体的纸片人"></a><br>
-<b><a href="https://x.com/ozansihay/status/2132192164897796275">想变成立体的纸片人</a></b><br>
-土耳其创作者 ozansihay 的 1080p 测试：一个 2D 纸片人想获得第三维度的小故事。<br>
-<sub>Turkish creator ozansihay tells the story of a 2D paper character reaching for 3D, part of his 1080p tests.</sub><br>
-<a href="https://x.com/ozansihay">@ozansihay</a>
-<br><a href="https://x.com/ozansihay/status/2132192164897796275">原帖</a> · 2026-12-14
-</td>
 </tr>
 </table>
 
-[全部 19 条](works/cases-animation.zh-CN.md)
+[全部 25 条](works/cases-animation.zh-CN.md)
 
 <a id="cases-cinematic"></a>
 
 ### 热门案例：电影感叙事
 
-短片、对白戏、预告片和一镜到底的叙事。 这里先列 9 条，共 25 条。
+短片、对白戏、预告片和一镜到底的叙事。 这里先列 9 条，共 26 条。
 
 <table>
 <tr>
@@ -355,7 +354,7 @@ Diesol 用一次 45 秒生成，延续他每年节日都做的黑人圣诞老人
 </tr>
 </table>
 
-[全部 25 条](works/cases-cinematic.zh-CN.md)
+[全部 26 条](works/cases-cinematic.zh-CN.md)
 
 <a id="cases-music"></a>
 
@@ -422,10 +421,19 @@ azed_ai 说片中的歌词并没有写在提示词里。<br>
 
 ### 热门案例：文字、风格与创意
 
-文字渲染、Logo 动画、画风保持等创意用法。 这里先列 5 条，共 5 条。
+文字渲染、Logo 动画、画风保持等创意用法。 这里先列 6 条，共 6 条。
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="x-two-giant-cats-with-superpowers-64971240"></a>
+<a href="https://x.com/visualsbyAyra/status/2132981841564971240"><img src="https://pbs.twimg.com/amplify_video_thumb/2132981185492168704/img/J0-DLmUS1qaYgNeY.jpg" width="240" alt="两只巨型猫的超能力对决"></a><br>
+<b><a href="https://x.com/visualsbyAyra/status/2132981841564971240">两只巨型猫的超能力对决</a></b><br>
+两只拥有不同超能力的巨型猫咪对决短片，在 Renoise 上用可灵 4.5 Preview 制作。<br>
+<sub>A short battle between two gigantic cats with different powers, made with Kling 4.5 Preview on Renoise.</sub><br>
+<a href="https://x.com/visualsbyAyra">@visualsbyAyra</a>
+<br><a href="https://x.com/visualsbyAyra/status/2132981841564971240">原帖</a> · 2026-12-15
+</td>
 <td width="33%" valign="top">
 <a id="x-realistic-paws-and-fur-in-motion-93212287"></a>
 <a href="https://x.com/jessicaonweb/status/2132563790793212287"><img src="assets/previews/x-realistic-paws-and-fur-in-motion-93212287.gif" width="240" alt="爪子落地和毛发运动很真实"></a><br>
@@ -444,6 +452,8 @@ keshiAIart 用可灵 4.5 Preview 做的猫咪短片，配文「我们爱猫！�
 <a href="https://x.com/keshiAIart">@keshiAIart</a>
 <br><a href="https://x.com/keshiAIart/status/2133171658609529057">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-title-logo-animation-05653812"></a>
 <a href="https://x.com/naoyuki_okada/status/2131310933905653812"><img src="assets/previews/x-title-logo-animation-05653812.gif" width="240" alt="标题 Logo 动画"></a><br>
@@ -453,8 +463,6 @@ naoyuki_okada 做了一段标题 Logo 动画，说简单的分步指示都被准
 <a href="https://x.com/naoyuki_okada">@naoyuki_okada</a>
 <br><a href="https://x.com/naoyuki_okada/status/2131310933905653812">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-graphic-magnific-one-images-style-kept-53233129"></a>
 <a href="https://x.com/jerrod_lew/status/2132205597953233129"><img src="assets/previews/x-graphic-magnific-one-images-style-kept-53233129.gif" width="240" alt="Magnific One 平面图，画风不走样"></a><br>
@@ -473,17 +481,16 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 <a href="https://x.com/os_shim">@os_shim</a>
 <br><a href="https://x.com/os_shim/status/2131281035514310771">原帖</a> · 2026-12-11
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>
 
-[全部 5 条](works/cases-creative.zh-CN.md)
+[全部 6 条](works/cases-creative.zh-CN.md)
 
 <a id="official"></a>
 
 ## 官方资源
 
-可灵官方的帖子、页面和文档。 这里先列 6 条，共 8 条。
+可灵官方的帖子、页面和文档。 这里先列 6 条，共 9 条。
 
 <table>
 <tr>
@@ -546,13 +553,13 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 </tr>
 </table>
 
-[全部 8 条](works/official.zh-CN.md)
+[全部 9 条](works/official.zh-CN.md)
 
 <a id="tutorials"></a>
 
 ## 教程与工作流
 
-教程、工作流和上手指南。 这里先列 6 条，共 7 条。
+教程、工作流和上手指南。 这里先列 9 条，共 13 条。
 
 <table>
 <tr>
@@ -576,6 +583,26 @@ techhalla 的串：在 Magnific 里使用，一条提示词，先 480p 草稿再
 <br><a href="works/prompts.zh-CN.md#x-kling-4-5-preview-on-magnific-with-a-full-prompt-58923588">提示词全文</a>
 </td>
 <td width="33%" valign="top">
+<a id="x-comfyui-workflow-lora-frames-astra-prompt-draft-then-upscale-40524821"></a>
+<a href="https://x.com/hellorob/status/2132975032540524821"><img src="https://pbs.twimg.com/amplify_video_thumb/2132974159432994816/img/RHZEwKgTVrUioIb8.jpg" width="240" alt="ComfyUI 工作流：LoRA 首尾帧 + Astra 写提示词 + 样片再放大"></a><br>
+<b><a href="https://x.com/hellorob/status/2132975032540524821">ComfyUI 工作流：LoRA 首尾帧 + Astra 写提示词 + 样片再放大</a></b><br>
+ComfyUI 流程：用 MiniMax H3 图像 LoRA 生成首尾帧，GPT-6.3 Astra 写提示词，再用可灵 4.5 Preview 跑 480p 样片并放大到 1080p。<br>
+<sub>A ComfyUI pipeline: MiniMax H3 image LoRA for the first and last frames, GPT-6.3 Astra for the prompt, then a Kling 4.5 Preview 480p draft upscaled to 1080p.</sub><br>
+<a href="https://x.com/hellorob">@hellorob</a>
+<br><a href="https://x.com/hellorob/status/2132975032540524821">原帖</a> · 2026-12-15
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-anime-short-directed-by-voice-notes-claude-higgsfield-mcp-kling-4-5-66377623"></a>
+<a href="https://x.com/PJaccetturo/status/2133359786666377623"><img src="https://pbs.twimg.com/amplify_video_thumb/2133355706527215616/img/LcoVfOk8jAHN3gQY.jpg" width="240" alt="用语音批注导演的动画短片：Claude + Higgsfield MCP + Kling 4.5"></a><br>
+<b><a href="https://x.com/PJaccetturo/status/2133359786666377623">用语音批注导演的动画短片：Claude + Higgsfield MCP + Kling 4.5</a></b><br>
+拆解导演 Shakhnazar Borboev 的一部动画短片：Claude 通过 Higgsfield MCP 跑完制作，首帧用带编号的角色/场景参考表，多个场景塞进一条 45 秒镜头；帖子公开了全部提示词和一份 DIRECTOR.md。<br>
+<sub>Thread breaking down an anime short by director Shakhnazar Borboev: Claude drove Higgsfield over MCP, a numbered reference sheet served as the first frame, scenes were packed into…</sub><br>
+<a href="https://x.com/PJaccetturo">@PJaccetturo</a>
+<br><a href="https://x.com/PJaccetturo/status/2133359786666377623">原帖</a> · 2026-12-17
+</td>
+<td width="33%" valign="top">
 <a id="x-driving-kling-4-5-preview-over-mcp-from-codex-21780362"></a>
 <a href="https://x.com/OrctonAI/status/2133156620221780362"><img src="assets/previews/x-driving-kling-4-5-preview-over-mcp-from-codex-21780362.gif" width="240" alt="在 Codex 里通过 MCP 调可灵 4.5 Preview"></a><br>
 <b><a href="https://x.com/OrctonAI/status/2133156620221780362">在 Codex 里通过 MCP 调可灵 4.5 Preview</a></b><br>
@@ -584,8 +611,27 @@ OrctonAI 把可灵 MCP 接到 OpenAI Codex，在同一个对话里查余额、�
 <a href="https://x.com/OrctonAI">@OrctonAI</a>
 <br><a href="https://x.com/OrctonAI/status/2133156620221780362">原帖</a> · 2026-12-16
 </td>
+<td width="33%" valign="top">
+<a id="x-anime-style-product-ads-reference-analysis-prompt-draft-first-workflow-24041061"></a>
+<a href="https://x.com/simonecanciello/status/2133303890624041061"><img src="https://pbs.twimg.com/amplify_video_thumb/2133303849867730944/img/xoHmveeMa30LITv6.jpg" width="240" alt="动漫风产品广告：参考片分析提示词 + 先样片后正片"></a><br>
+<b><a href="https://x.com/simonecanciello/status/2133303890624041061">动漫风产品广告：参考片分析提示词 + 先样片后正片</a></b><br>
+三步做动漫风产品广告：让 GPT-6.3 Astra 分析一段 25 秒动漫参考并写出新提示词（作者公开了这段指令），先用可灵 4.5 样片测试，满意再出 1080p。<br>
+<sub>Three-step workflow for anime-style product ads: have GPT-6.3 Astra analyze a 25-second anime reference and write a new prompt (the instruction is shared), test it in Kling 4.5 dr…</sub><br>
+<a href="https://x.com/simonecanciello">@simonecanciello</a>
+<br><a href="https://x.com/simonecanciello/status/2133303890624041061">原帖</a> · 2026-12-16
+<br><a href="works/prompts.zh-CN.md#x-anime-style-product-ads-reference-analysis-prompt-draft-first-workflow-24041061">提示词全文</a>
+</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a id="x-cinderline-a-15-shot-storyboard-as-the-first-frame-45799969"></a>
+<a href="https://x.com/Arkatech/status/2133075319145799969"><img src="https://pbs.twimg.com/amplify_video_thumb/2133075292239351808/img/cVzlZoWtRA0eNsFJ.jpg" width="240" alt="CINDERLINE：把 15 格分镜塞进首帧"></a><br>
+<b><a href="https://x.com/Arkatech/status/2133075319145799969">CINDERLINE：把 15 格分镜塞进首帧</a></b><br>
+45 秒片段的做法：先定角色设定图，把内容拆成 3 个 15 秒场景、每场 5 个 3 秒节拍，再把 15 个镜头拼成一张 16:9 分镜图作为可灵 4.5 Preview 的首帧，动作和节奏写在提示词里。<br>
+<sub>Workflow for a 45-second sequence: character sheets, three 15-second scenes of five 3-second beats, and all 15 shots combined into one 16:9 storyboard used as Kling 4.5 Preview's…</sub><br>
+<a href="https://x.com/Arkatech">@Arkatech</a>
+<br><a href="https://x.com/Arkatech/status/2133075319145799969">原帖</a> · 2026-12-16
+</td>
 <td width="33%" valign="top">
 <a id="web-kling-4-5-preview-long-takes-frames-and-drafts-pika-learn"></a>
 <a href="https://pika.art/learn/kling-4-5-preview-prompt-guide"><img src="https://pika.art/en/learn/kling-4-5-preview-prompt-guide/opengraph-image-1dz7z1?0579430eec9fe3ee" width="240" alt="可灵 4.5 Preview：长镜头、首尾帧和草稿（Pika 教程）"></a><br>
@@ -604,25 +650,16 @@ OrctonAI 把可灵 MCP 接到 OpenAI Codex，在同一个对话里查余额、�
 <a href="https://runware.ai">@Runware</a>
 <br><a href="https://runware.ai/docs/models/klingai-video-4-5-preview/guides/prompting">原帖</a> · 2026-12-15
 </td>
-<td width="33%" valign="top">
-<a id="web-how-to-use-kling-4-5-preview-in-keyframes"></a>
-<a href="https://oakgen.ai/blog/kling-4-5-how-to-use"><img src="https://cdn.oakgen.ai/model-pages/kling-4-5-preview/cover-how-to-use.webp" width="240" alt="在关键帧模式里使用可灵 4.5 Preview"></a><br>
-<b><a href="https://oakgen.ai/blog/kling-4-5-how-to-use">在关键帧模式里使用可灵 4.5 Preview</a></b><br>
-第一支视频的上手步骤：在可灵网页端选关键帧模式和 4.5 Preview，先用 480p 试一段 15 秒，再决定哪条出 1080p。<br>
-<sub>First-video walkthrough: pick Keyframes in Kling's web app, select Kling 4.5 Preview, try a 15-second scene in 480p, then decide which take to finish in 1080p.</sub><br>
-<a href="https://oakgen.ai">@Oakgen.ai</a>
-<br><a href="https://oakgen.ai/blog/kling-4-5-how-to-use">原帖</a> · 2026-12-16
-</td>
 </tr>
 </table>
 
-[全部 7 条](works/tutorials.zh-CN.md)
+[全部 13 条](works/tutorials.zh-CN.md)
 
 <a id="prompts"></a>
 
 ## 提示词
 
-作者公开了提示词原文的作品。点开「提示词」可看全文。 这里先列 9 条，共 13 条。
+作者公开了提示词原文的作品。点开「提示词」可看全文。 这里先列 9 条，共 16 条。
 
 <table>
 <tr>
@@ -723,7 +760,7 @@ techhalla 的串：在 Magnific 里使用，一条提示词，先 480p 草稿再
 </tr>
 </table>
 
-[全部 13 条](works/prompts.zh-CN.md)
+[全部 16 条](works/prompts.zh-CN.md)
 
 <a id="limits"></a>
 
@@ -769,7 +806,7 @@ h64g_ 记录了先 480p 预览再出 1080p 的流程，同时指出暂时用不�
 
 ## 评测、榜单与对比
 
-评测、竞技场榜单，以及和其他视频模型的对比。 这里先列 9 条，共 11 条。
+评测、竞技场榜单，以及和其他视频模型的对比。 这里先列 9 条，共 20 条。
 
 <table>
 <tr>
@@ -783,6 +820,15 @@ Higgsfield 公布：4.5 Preview 首次上榜即为动画类第一，得分 1174�
 <br><a href="https://x.com/higgsfield_ai/status/2132523225234198809">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-reproducing-a-shared-workflow-plus-a-four-model-bake-off-24210240"></a>
+<a href="https://x.com/lifeofc/status/2132939205324210240"><img src="https://pbs.twimg.com/amplify_video_thumb/2132926440715022336/img/oQ8WNZPCkuuI48vO.jpg" width="240" alt="复现公开工作流，再做四模型同题对比"></a><br>
+<b><a href="https://x.com/lifeofc/status/2132939205324210240">复现公开工作流，再做四模型同题对比</a></b><br>
+作者用新角色复现了 @mdmadeit 的工作流，再用同一提示词对比可灵 4.5、可灵 4、Seedance 2.5 和 HappyWan。结论：4.5 的优势是 45 秒、每秒更便宜和样片模式，暂时没有 4K 和参考图生视频。<br>
+<sub>Reproduces @mdmadeit's workflow with a new character, then runs the same prompt on Kling 4.5, Kling 4, Seedance 2.5 and HappyWan. Takeaways: 45 seconds, lower price per second and…</sub><br>
+<a href="https://x.com/lifeofc">@lifeofc</a>
+<br><a href="https://x.com/lifeofc/status/2132939205324210240">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
 <a id="x-kling-4-5-preview-vs-happywan-78742485"></a>
 <a href="https://x.com/imvn_noir/status/2131397105478742485"><img src="assets/previews/x-kling-4-5-preview-vs-happywan-78742485.gif" width="240" alt="可灵 4.5 Preview 对比 HappyWan"></a><br>
 <b><a href="https://x.com/imvn_noir/status/2131397105478742485">可灵 4.5 Preview 对比 HappyWan</a></b><br>
@@ -791,6 +837,8 @@ Higgsfield 公布：4.5 Preview 首次上榜即为动画类第一，得分 1174�
 <a href="https://x.com/imvn_noir">@imvn_noir</a>
 <br><a href="https://x.com/imvn_noir/status/2131397105478742485">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-kling-4-5-vs-happywan-45-seconds-each-71043613"></a>
 <a href="https://x.com/JSFILMZ0412/status/2132591384771043613"><img src="assets/previews/x-kling-4-5-vs-happywan-45-seconds-each-71043613.gif" width="240" alt="可灵 4.5 对比 HappyWan：各 45 秒"></a><br>
@@ -800,8 +848,15 @@ JSFILMZ0412 在 Higgsfield 上对比两者：2.5D 动漫打斗、纯文生视频
 <a href="https://x.com/JSFILMZ0412">@JSFILMZ0412</a>
 <br><a href="https://x.com/JSFILMZ0412/status/2132591384771043613">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="x-what-3-buys-kling-4-5-vs-seedance-2-5-shots-38599006"></a>
+<a href="https://x.com/ClubAiworld/status/2133201464738599006"><img src="https://pbs.twimg.com/media/HZqna99aEAA_KB5.jpg" width="240" alt="3 美元能做几个镜头：可灵 4.5 对比 Seedance 2.5"></a><br>
+<b><a href="https://x.com/ClubAiworld/status/2133201464738599006">3 美元能做几个镜头：可灵 4.5 对比 Seedance 2.5</a></b><br>
+动作戏的成本对比：按 1080p 促销起步价，3 美元在可灵 4.5 能做 8 个镜头，在即梦 Dreamina 的 Seedance 2.5 只能做 1 个。<br>
+<sub>Price comparison for action scenes: at promotional 1080p starting rates, $3 gets 8 shots with Kling 4.5 versus 1 with Seedance 2.5 on Dreamina.</sub><br>
+<a href="https://x.com/ClubAiworld">@ClubAiworld</a>
+<br><a href="https://x.com/ClubAiworld/status/2133201464738599006">原帖</a> · 2026-12-16
+</td>
 <td width="33%" valign="top">
 <a id="x-5-in-a-text-to-video-arena-78866253"></a>
 <a href="https://x.com/Intelligence_ai/status/2132936231478866253"><img src="https://pbs.twimg.com/media/HZj7c-dWQAAhbbX.jpg" width="240" alt="文生视频竞技场第五"></a><br>
@@ -811,6 +866,8 @@ Intelligence_ai 的文生视频竞技场里，4.5 Preview 排第五，比 4.0 �
 <a href="https://x.com/Intelligence_ai">@Intelligence_ai</a>
 <br><a href="https://x.com/Intelligence_ai/status/2132936231478866253">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-anime-fight-cost-seedance-2-0-vs-kling-4-5-67217845"></a>
 <a href="https://x.com/GTOmindset/status/2132743272867217845"><img src="assets/previews/x-anime-fight-cost-seedance-2-0-vs-kling-4-5-67217845.gif" width="240" alt="动漫打斗成本：Seedance 2.0 对比可灵 4.5"></a><br>
@@ -819,6 +876,15 @@ Intelligence_ai 的文生视频竞技场里，4.5 Preview 排第五，比 4.0 �
 <sub>The author reports $28.69 on Seedance 2.0 vs $8.27 on Kling 4.5 for the same fight scene, and prefers Kling's result.</sub><br>
 <a href="https://x.com/GTOmindset">@GTOmindset</a>
 <br><a href="https://x.com/GTOmindset/status/2132743272867217845">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-solo-leveling-statue-boss-fight-kling-4-5-vs-seedance-2-5-57192957"></a>
+<a href="https://x.com/_exsay/status/2132893208057192957"><img src="https://pbs.twimg.com/amplify_video_thumb/2132890282844700672/img/PKkvPR0oqC9vXECT.jpg" width="240" alt="我独自升级石像 Boss 战：可灵 4.5 对比 Seedance 2.5"></a><br>
+<b><a href="https://x.com/_exsay/status/2132893208057192957">我独自升级石像 Boss 战：可灵 4.5 对比 Seedance 2.5</a></b><br>
+同一提示词、同一场景对比两个模型。作者认为可灵 4.5 在运镜、光影、打击分量和破坏细节上胜出，同时肯定 Seedance 2.5 的特写和手绘感。<br>
+<sub>Same prompt and scene on both models. The author gives Kling 4.5 the win for camera work, lighting, scale and destruction, while noting Seedance 2.5's strong close-ups and hand-dr…</sub><br>
+<a href="https://x.com/_exsay">@_exsay</a>
+<br><a href="https://x.com/_exsay/status/2132893208057192957">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
 <a id="x-sports-anime-kling-4-5-vs-seedance-2-5-42507842"></a>
@@ -830,38 +896,9 @@ Sunra 用同一个运动番挥棒场景，分别跑可灵 4.5 和 Seedance 2.5 �
 <br><a href="https://x.com/sunra_ai/status/2132795302742507842">原帖</a> · 2026-12-15
 </td>
 </tr>
-<tr>
-<td width="33%" valign="top">
-<a id="web-kling-4-5-preview-vs-4-0-with-identical-prompts-4-tasks-1080"></a>
-<a href="https://note.com/akiyoshisanbass/n/nc1e3b8ca2f47"><img src="https://assets.st-note.com/production/uploads/images/348136036/rectangle_large_type_2_bd96b683f0ae1931891173daaa66c361.jpeg?fit=bounds&amp;quality=85&amp;width=1280" width="240" alt="同一提示词对比可灵 4.5 Preview 和 4.0（4 个任务，1080p）"></a><br>
-<b><a href="https://note.com/akiyoshisanbass/n/nc1e3b8ca2f47">同一提示词对比可灵 4.5 Preview 和 4.0（4 个任务，1080p）</a></b><br>
-同一张图、同一条提示词、1080p、一次出片。两个模型都按分镜落地；4.5 Preview 细节和光线变化更好，4.0 大动作、环绕运镜和速度更强。<br>
-<sub>Same image, same prompt, 1080p, no retries. Both models hit the shot breakdown; 4.5 Preview wins on detail and lighting changes, 4.0 on big motion, camera orbits and speed.</sub><br>
-<a href="https://note.com/akiyoshisanbass">@秋吉雅史</a>
-<br><a href="https://note.com/akiyoshisanbass/n/nc1e3b8ca2f47">原帖</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="web-kling-4-5-preview-a-45-second-test-with-sound-flixly"></a>
-<a href="https://www.flixly.ai/blog/kling-4-5-45-second-ai-video"><img src="https://quaint-okapi-881.convex.cloud/api/storage/64ff4969-217c-4379-ad61-4ccd850b71fc" width="240" alt="可灵 4.5 Preview：45 秒带声音实测（Flixly）"></a><br>
-<b><a href="https://www.flixly.ai/blog/kling-4-5-45-second-ai-video">可灵 4.5 Preview：45 秒带声音实测（Flixly）</a></b><br>
-用 7 个镜头的 45 秒故事做测试，对比 480p 草稿和 1080p 成片，附完整提示词和成败分析。<br>
-<sub>A seven-shot, 45-second story test comparing a 480p draft with its 1080p render, with the full prompt and what worked and what didn't.</sub><br>
-<a href="https://www.flixly.ai">@Flixly</a>
-<br><a href="https://www.flixly.ai/blog/kling-4-5-45-second-ai-video">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="web-kling-4-5-what-the-first-30-clips-show"></a>
-<a href="https://genativity.com/studies/kling-4-5-preview-first-30-clips"><img src="https://genativity.com/assets/articles/kling-4-5-45-second-takes.png" width="240" alt="可灵 4.5：前 30 个片段说明了什么"></a><br>
-<b><a href="https://genativity.com/studies/kling-4-5-preview-first-30-clips">可灵 4.5：前 30 个片段说明了什么</a></b><br>
-分析 12 月 11 日到 13 日 X 上的 30 个片段：人脸和场景能稳住 45 秒，时钟和小字仍会出错；文章也标出了哪些帖子是付费或创作者计划的。<br>
-<sub>A study of 30 clips posted on X from 11 to 13 December: faces and places hold for 45 seconds, while clocks and small text still slip. Notes which posts were paid or part of a crea…</sub><br>
-<a href="https://genativity.com">@Genativity</a>
-<br><a href="https://genativity.com/studies/kling-4-5-preview-first-30-clips">原帖</a> · 2026-12-14
-</td>
-</tr>
 </table>
 
-[全部 11 条](works/reviews-comparisons.zh-CN.md)
+[全部 20 条](works/reviews-comparisons.zh-CN.md)
 
 <a id="tools-platforms"></a>
 

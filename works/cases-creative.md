@@ -4,10 +4,19 @@
 
 Text rendering, logo animation, style transfer and other creative uses.
 
-5 works. This page shows 5.
+6 works. This page shows 6.
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="x-two-giant-cats-with-superpowers-64971240"></a>
+<a href="https://x.com/visualsbyAyra/status/2132981841564971240"><img src="https://pbs.twimg.com/amplify_video_thumb/2132981185492168704/img/J0-DLmUS1qaYgNeY.jpg" width="240" alt="Two giant cats with superpowers"></a><br>
+<b><a href="https://x.com/visualsbyAyra/status/2132981841564971240">Two giant cats with superpowers</a></b><br>
+A short battle between two gigantic cats with different powers, made with Kling 4.5 Preview on Renoise.<br>
+<sub>两只拥有不同超能力的巨型猫咪对决短片，在 Renoise 上用可灵 4.5 Preview 制作。</sub><br>
+<a href="https://x.com/visualsbyAyra">@visualsbyAyra</a>
+<br><a href="https://x.com/visualsbyAyra/status/2132981841564971240">Post</a> · 2026-12-15
+</td>
 <td width="33%" valign="top">
 <a id="x-realistic-paws-and-fur-in-motion-93212287"></a>
 <a href="https://x.com/jessicaonweb/status/2132563790793212287"><img src="https://pbs.twimg.com/amplify_video_thumb/2132563713748086785/img/K3oa-g_hFu2LfDpM.jpg" width="240" alt="Realistic paws and fur in motion"></a><br>
@@ -26,6 +35,8 @@ keshiAIart's cat clip made with Kling 4.5 Preview, captioned &quot;We love cats!
 <a href="https://x.com/keshiAIart">@keshiAIart</a>
 <br><a href="https://x.com/keshiAIart/status/2133171658609529057">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-title-logo-animation-05653812"></a>
 <a href="https://x.com/naoyuki_okada/status/2131310933905653812"><img src="https://pbs.twimg.com/amplify_video_thumb/2131310257708433408/img/8RaYK2HPu3zHEOzh.jpg" width="240" alt="Title logo animation"></a><br>
@@ -35,8 +46,6 @@ naoyuki_okada makes a title logo animation and says simple staging instructions 
 <a href="https://x.com/naoyuki_okada">@naoyuki_okada</a>
 <br><a href="https://x.com/naoyuki_okada/status/2131310933905653812">Post</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-graphic-magnific-one-images-style-kept-53233129"></a>
 <a href="https://x.com/jerrod_lew/status/2132205597953233129"><img src="https://pbs.twimg.com/amplify_video_thumb/2132205178363559937/img/UvJqlOMtPt9zOZu0.jpg" width="240" alt="Graphic Magnific One images, style kept"></a><br>
@@ -55,6 +64,5 @@ Unedited 45-second text-to-video; the author notes better Japanese understanding
 <a href="https://x.com/os_shim">@os_shim</a>
 <br><a href="https://x.com/os_shim/status/2131281035514310771">Post</a> · 2026-12-11
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>
