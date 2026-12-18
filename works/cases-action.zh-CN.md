@@ -4,7 +4,7 @@
 
 打斗、追逐、怪兽和战争等大动作场面。
 
-共 11 条。本页 11 条。
+共 17 条。本页 17 条。
 
 <table>
 <tr>
@@ -48,6 +48,15 @@
 <details><summary>提示词</summary><p>One single continuous take, 45 seconds, absolutely no cuts, vertical 9:16. Everything happens at natural real-time 1x speed, brisk and energetic like action-camera footage. Absolutely no slow motion anywhere.<br>The same pool throughout: a rectangular rooftop pool about 25 meters long and 1.5 meters deep, white tiled floor with one dark blue lane line along the bottom, a near wall at the lounger end and a far wall at the other end, glass infinity edge along the side with the city skyline. The pool never changes shape or depth.<br>0-4s: Mika relaxes on the sun lounger under the parasol, takes a quick sip of her pink cocktail and smiles at the camera; the camera sweeps low around the foot of the lounger.<br>4-8s: She puts the glass on the side table, stands up quickly, lets the white satin robe slide off her shoulders behind her and drops it onto the lounger; the robe stays behind her body. The camera swings around her in a fast half orbit.<br>8-11s: She walks briskly to the near wall of the pool and immediately springs into a long, shallow racing dive along the length of the pool, body almost horizontal; the camera races after her at hip height.<br>11-13s: She enters the water hands first; without any cut the camera follows her straight down through the surface in one unbroken move, through a burst of bubbles; the sound turns muffled.<br>13-20s: Underwater she swims fast along the lane line toward the far wall, face down, body straight; the camera glides low beneath her from her feet, along her legs and torso, to her face, keeping pace with her.<br>20-23s: Deep in the middle of the water, well below the surface, she reaches the far wall and does a simple touch turn without flipping over: she touches the wall with both hands, pulls her knees to her chest, swings her body sideways to face the other way, plants both feet on the wall and pushes off with a strong kick, gliding back face down. She never turns upside down. The camera watches the turn from the side at a medium distance so her whole body stays clearly visible.<br>23-33s: She swims back along the lane line toward the near wall with quick strokes and dolphin kicks; the camera follows right behind her, slightly above, keeping her in the center. The near wall of the pool grows closer ahead of her.<br>33-36s: She reaches the near wall and comes up, her head breaking the surface right in front of the wall with her back to the camera; the camera rises through the surface just behind her in one continuous move. She sweeps her wet hair back with both hands.<br>36-40s: She places both palms on the stone edge, pushes herself up out of the water, twists around and sits on the edge, now facing the camera, her legs hanging down into the water. The lounger and the parasol are behind her on the deck. The camera stays low in the water in front of her at her eye level.<br>40-45s: She looks straight into the lens and, at the same moment, winks and makes a heart shape with both hands in front of her chest, smiling; the camera eases in slightly and holds, ending exactly on the last frame.<br>Same woman, same face, same black bikini with pink piping throughout. Realistic water physics, natural human motion, cinematic lighting.<br>Sound: soft lounge ambience, ice clinking in the glass, the robe swishing, footsteps on stone, splash, muffled underwater ambience, the thump of her feet pushing off the wall, surfacing splash, water dripping, her soft giggle.</p></details>
 </td>
 <td width="33%" valign="top">
+<a id="x-tifa-vs-chun-li-multi-location-fight-72384267"></a>
+<a href="https://x.com/dreamfightai/status/2133717345772384267"><img src="https://pbs.twimg.com/media/HZx8nXeXkAA0VFI.jpg" width="240" alt="蒂法对决春丽：多场景连续打斗"></a><br>
+<b><a href="https://x.com/dreamfightai/status/2133717345772384267">蒂法对决春丽：多场景连续打斗</a></b><br>
+蒂法与春丽的跨场景连续格斗短片，场景从豪华宴会厅、温泉一路打到夜景高空、水下碎玻璃与瀑布。<br>
+<sub>Action sequence pitting Tifa against Chun-Li across a luxury hotel ballroom, hot spring, night skyline, underwater glass, and a waterfall.</sub><br>
+<a href="https://x.com/dreamfightai">@dreamfightai</a>
+<br><a href="https://x.com/dreamfightai/status/2133717345772384267">原帖</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
 <a id="x-cyberpunk-test-at-45-seconds-1080p-60191238"></a>
 <a href="https://x.com/OrctonAI/status/2131813447860191238"><img src="https://pbs.twimg.com/amplify_video_thumb/2131812650052943872/img/anMyPqsfvulPmzbd.jpg" width="240" alt="赛博朋克测试：45 秒 1080p"></a><br>
 <b><a href="https://x.com/OrctonAI/status/2131813447860191238">赛博朋克测试：45 秒 1080p</a></b><br>
@@ -55,6 +64,17 @@ OrctonAI 的赛博朋克测试，1080p 共 45 秒，作者认为动作、一致�
 <sub>OrctonAI's cyberpunk test, 45 seconds at 1080p, noting better action, consistency and sound than earlier versions.</sub><br>
 <a href="https://x.com/OrctonAI">@OrctonAI</a>
 <br><a href="https://x.com/OrctonAI/status/2131813447860191238">原帖</a> · 2026-12-13
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-xqc-long-prompt-motorcycle-chase-vault-heist-42381016"></a>
+<a href="https://x.com/FellMentKE/status/2133612022642381016"><img src="https://pbs.twimg.com/amplify_video_thumb/2133611983006253056/img/tzQdS7jwmtbFY7pE.jpg" width="240" alt="长提示词实测：摩托追逐加金库劫案连续剧情"></a><br>
+<b><a href="https://x.com/FellMentKE/status/2133612022642381016">长提示词实测：摩托追逐加金库劫案连续剧情</a></b><br>
+用超长复杂提示词测试可灵 4.5 Preview，模型完整跟住了摩托追逐与金库劫案的每一段剧情转折。<br>
+<sub>Kling 4.5 Preview follows every twist of a long multi-beat prompt combining a motorcycle chase and a vault heist.</sub><br>
+<a href="https://x.com/FellMentKE">@FellMentKE</a>
+<br><a href="https://x.com/FellMentKE/status/2133612022642381016">原帖</a> · 2026-12-17
 </td>
 <td width="33%" valign="top">
 <a id="x-boxing-ring-fight-scene-40727722"></a>
@@ -65,8 +85,6 @@ OrctonAI 的赛博朋克测试，1080p 共 45 秒，作者认为动作、一致�
 <a href="https://x.com/ojiji2025">@ojiji2025</a>
 <br><a href="https://x.com/ojiji2025/status/2131707378940727722">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-two-dragons-battle-in-light-and-darkness-49063837"></a>
 <a href="https://x.com/renataro9/status/2131296117749063837"><img src="https://pbs.twimg.com/amplify_video_thumb/2131294804344717312/img/GOtKegdW_rXrWpRc.jpg" width="240" alt="光与暗的双龙大战"></a><br>
@@ -76,6 +94,8 @@ OrctonAI 的赛博朋克测试，1080p 共 45 秒，作者认为动作、一致�
 <a href="https://x.com/renataro9">@renataro9</a>
 <br><a href="https://x.com/renataro9/status/2131296117749063837">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-korean-style-action-film-in-one-text-to-video-pass-86328885"></a>
 <a href="https://x.com/agi_aibusi/status/2131699087586328885"><img src="https://pbs.twimg.com/media/HZVSKEZaQAAMC7M.jpg" width="240" alt="一次文生视频出的韩式动作片"></a><br>
@@ -95,8 +115,6 @@ WuxiaRocks 在抢先体验期再做了一段武侠打斗，作者说模型对打
 <a href="https://x.com/WuxiaRocks">@WuxiaRocks</a>
 <br><a href="https://x.com/WuxiaRocks/status/2131636748774166987">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-two-level-market-chase-compared-with-kling-4-and-seedance-73935706"></a>
 <a href="https://x.com/shikoba_86/status/2131401051873935706"><img src="https://pbs.twimg.com/amplify_video_thumb/2131400881190866945/img/Ry1xyW-iFMNykVv-.jpg" width="240" alt="双层市场追逐戏，对比可灵 4 和 Seedance"></a><br>
@@ -106,6 +124,8 @@ WuxiaRocks 在抢先体验期再做了一段武侠打斗，作者说模型对打
 <a href="https://x.com/shikoba_86">@shikoba_86</a>
 <br><a href="https://x.com/shikoba_86/status/2131401051873935706">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-skateboard-scene-from-a-one-shot-prompt-21140261"></a>
 <a href="https://x.com/mxvdxn/status/2131320303821140261"><img src="https://pbs.twimg.com/amplify_video_thumb/2131317746373947392/img/klNMvhP6NN2eSh6L.jpg" width="240" alt="一条提示词生成的滑板场景"></a><br>
@@ -114,6 +134,44 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <sub>mxvdxn tests a skateboard scene up to 45 seconds generated from a single prompt during early access.</sub><br>
 <a href="https://x.com/mxvdxn">@mxvdxn</a>
 <br><a href="https://x.com/mxvdxn/status/2131320303821140261">原帖</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="x-two-vs-one-45s-rooftop-to-moving-train-14775639"></a>
+<a href="https://x.com/Kuriyama890/status/2133221652414775639"><img src="https://pbs.twimg.com/amplify_video_thumb/2133220322522652672/img/9ET7DGNlpBiDPXyZ.jpg" width="240" alt="二打一 45 秒单镜：从黄昏天台战至疾驰列车"></a><br>
+<b><a href="https://x.com/Kuriyama890/status/2133221652414775639">二打一 45 秒单镜：从黄昏天台战至疾驰列车</a></b><br>
+仅用单张起始帧在 Renoise 上用可灵 4.5 Preview 生成的 45 秒二打一动作长镜，从黄昏天台一路追打到行驶中的列车。<br>
+<sub>A 45-second single-frame-start battle where two fighters take on a relentless warlord from a golden-hour rooftop down onto a moving train, made with Kling 4.5 Preview on Renoise.</sub><br>
+<a href="https://x.com/Kuriyama890">@Kuriyama890</a>
+<br><a href="https://x.com/Kuriyama890/status/2133221652414775639">原帖</a> · 2026-12-16
+</td>
+<td width="33%" valign="top">
+<a id="x-demon-samurai-red-moon-shrine-guard-75666701"></a>
+<a href="https://x.com/JulienAIArt/status/2133585122775666701"><img src="https://pbs.twimg.com/amplify_video_thumb/2133585066760777729/img/0nctKqZeWhZQ7n_x.jpg" width="240" alt="红月下的鬼面武士与神社守卫对决"></a><br>
+<b><a href="https://x.com/JulienAIArt/status/2133585122775666701">红月下的鬼面武士与神社守卫对决</a></b><br>
+可灵 AI 创作者计划（CPP）作品：红月之下，戴着多重面具的鬼武士登阶迎战最后的神社守卫。<br>
+<sub>Kling AI CPP showcase depicting a demon samurai with a mask of faces ascending toward the last shrine guard beneath a red moon.</sub><br>
+<a href="https://x.com/JulienAIArt">@JulienAIArt</a>
+<br><a href="https://x.com/JulienAIArt/status/2133585122775666701">原帖</a> · 2026-12-17
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-shatter-the-fate-feathers-vs-fire-kinovi-45289873"></a>
+<a href="https://x.com/bozzxyz/status/2133502443145289873"><img src="https://pbs.twimg.com/amplify_video_thumb/2133502142023671809/img/DXGRn5TAoLvU66kh.jpg" width="240" alt="《Shatter the Fate》：冰原羽焰对决与音乐踩点"></a><br>
+<b><a href="https://x.com/bozzxyz/status/2133502443145289873">《Shatter the Fate》：冰原羽焰对决与音乐踩点</a></b><br>
+用 Kinovi AI 与可灵 4.5 制作的冰原羽焰格斗短片，动作打击感与配乐的副歌、停顿及高潮精准同步。<br>
+<sub>Feathers-versus-fire combat choreography on frozen ground with hits synced to the soundtrack's drop and climax, made with Kinovi AI and Kling 4.5.</sub><br>
+<a href="https://x.com/bozzxyz">@bozzxyz</a>
+<br><a href="https://x.com/bozzxyz/status/2133502443145289873">原帖</a> · 2026-12-17
+</td>
+<td width="33%" valign="top">
+<a id="x-water-dragon-vs-purple-lightning-duel-599841083"></a>
+<a href="https://x.com/Rokuhiro01/status/2133466100599841083"><img src="https://pbs.twimg.com/amplify_video_thumb/2133466074754805761/img/9ZCNXpxZHFVPWN4Z.jpg" width="240" alt="水龙对决紫电：三秒定生死特效动作片"></a><br>
+<b><a href="https://x.com/Rokuhiro01/status/2133466100599841083">水龙对决紫电：三秒定生死特效动作片</a></b><br>
+在 Higgsfield 上用可灵 4.5 生成的奇幻元素对决短片，呈现水龙与紫色雷电的瞬间胜负交锋。<br>
+<sub>Fantasy elemental duel pitting a water dragon against purple lightning, generated with Kling 4.5 on Higgsfield.</sub><br>
+<a href="https://x.com/Rokuhiro01">@Rokuhiro01</a>
+<br><a href="https://x.com/Rokuhiro01/status/2133466100599841083">原帖</a> · 2026-12-17
 </td>
 <td width="33%" valign="top"></td>
 </tr>

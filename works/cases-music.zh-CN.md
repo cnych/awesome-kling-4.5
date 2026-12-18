@@ -4,7 +4,7 @@
 
 MV、唱歌和口型同步。
 
-共 5 条。本页 5 条。
+共 6 条。本页 6 条。
 
 <table>
 <tr>
@@ -47,6 +47,15 @@ azed_ai 说片中的歌词并没有写在提示词里。<br>
 <br><a href="https://x.com/azed_ai/status/2131881714242965885">原帖</a> · 2026-12-13
 </td>
 <td width="33%" valign="top">
+<a id="x-mv-drooop-teaser-kling-4-5-suno-v6-1-03263668"></a>
+<a href="https://x.com/minima_ai/status/2133215090103263668"><img src="https://pbs.twimg.com/amplify_video_thumb/2133214122942808064/img/lE-hnhU-0BRRJumT.jpg" width="240" alt="音乐短片《DROOOP》预告：可灵 4.5 搭配 Suno V6.1"></a><br>
+<b><a href="https://x.com/minima_ai/status/2133215090103263668">音乐短片《DROOOP》预告：可灵 4.5 搭配 Suno V6.1</a></b><br>
+结合 GPT-6.3 Astra、Higgsfield 版可灵 4.5 与 Suno V6.1 制作的动画 MV 预告，作者称赞其动作流畅且提示词响应准确。<br>
+<sub>Animated music video teaser pairing GPT-6.3 Astra, Kling 4.5 on Higgsfield, and Suno V6.1; the author highlights responsive animation and prompt adherence.</sub><br>
+<a href="https://x.com/minima_ai">@minima_ai</a>
+<br><a href="https://x.com/minima_ai/status/2133215090103263668">原帖</a> · 2026-12-16
+</td>
+<td width="33%" valign="top">
 <a id="x-30-second-clip-music-added-with-astra-and-yue-30103531"></a>
 <a href="https://x.com/opener_ai/status/2132013361030103531"><img src="https://pbs.twimg.com/amplify_video_thumb/2132012251892858880/img/TkNzjWEkxQpwCQQu.jpg" width="240" alt="30 秒片段，配乐用 Astra 和 YuE 补"></a><br>
 <b><a href="https://x.com/opener_ai/status/2132013361030103531">30 秒片段，配乐用 Astra 和 YuE 补</a></b><br>
@@ -55,6 +64,5 @@ azed_ai 说片中的歌词并没有写在提示词里。<br>
 <a href="https://x.com/opener_ai">@opener_ai</a>
 <br><a href="https://x.com/opener_ai/status/2132013361030103531">原帖</a> · 2026-12-13
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

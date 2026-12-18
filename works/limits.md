@@ -4,7 +4,7 @@
 
 Known limits, artifacts and access restrictions.
 
-3 works. This page shows 3.
+4 works. This page shows 4.
 
 <table>
 <tr>
@@ -27,6 +27,17 @@ The author points to moments, like a trembling hand at the end, where the motion
 <br><a href="https://x.com/nbykos/status/2131296003777294407">Post</a> · 2026-12-11
 </td>
 <td width="33%" valign="top">
+<a id="x-unsatisfactory-kling-4-5-higgsfield-test-17421894"></a>
+<a href="https://x.com/satyaXBT/status/2133187825017421894"><img src="https://pbs.twimg.com/amplify_video_thumb/2133187147452801024/img/IC1kdhTM_QyIzOpE.jpg" width="240" alt="Candid report on unsatisfactory Kling 4.5 Preview results on Higgsfield"></a><br>
+<b><a href="https://x.com/satyaXBT/status/2133187825017421894">Candid report on unsatisfactory Kling 4.5 Preview results on Higgsfield</a></b><br>
+Indonesian creator shares a candid test clip noting they still struggled to get a satisfactory video result from Kling 4.5 Preview on Higgsfield.<br>
+<sub>印尼创作者分享实测片段，坦言在 Higgsfield 上用可灵 4.5 Preview 生成 AI 视频依然很难达到满意效果。</sub><br>
+<a href="https://x.com/satyaXBT">@satyaXBT</a>
+<br><a href="https://x.com/satyaXBT/status/2133187825017421894">Post</a> · 2026-12-16
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-45-seconds-and-draft-but-no-omni-yet-75759151"></a>
 <a href="https://x.com/h64g_/status/2131305945875759151"><img src="https://pbs.twimg.com/amplify_video_thumb/2131305690409132032/img/UeAv47TJot688Hrt.jpg" width="240" alt="45 seconds and Draft, but no Omni yet"></a><br>
 <b><a href="https://x.com/h64g_/status/2131305945875759151">45 seconds and Draft, but no Omni yet</a></b><br>
@@ -35,5 +46,7 @@ h64g_ notes the 480p preview then 1080p flow, and that Omni references weren't a
 <a href="https://x.com/h64g_">@h64g_</a>
 <br><a href="https://x.com/h64g_/status/2131305945875759151">Post</a> · 2026-12-11
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

@@ -4,7 +4,7 @@
 
 Music videos, singing and lip sync.
 
-5 works. This page shows 5.
+6 works. This page shows 6.
 
 <table>
 <tr>
@@ -47,6 +47,15 @@ azed_ai says the clip's song lyrics were not in the prompt.<br>
 <br><a href="https://x.com/azed_ai/status/2131881714242965885">Post</a> · 2026-12-13
 </td>
 <td width="33%" valign="top">
+<a id="x-mv-drooop-teaser-kling-4-5-suno-v6-1-03263668"></a>
+<a href="https://x.com/minima_ai/status/2133215090103263668"><img src="https://pbs.twimg.com/amplify_video_thumb/2133214122942808064/img/lE-hnhU-0BRRJumT.jpg" width="240" alt="MV 'DROOOP' teaser with Kling 4.5 and Suno V6.1"></a><br>
+<b><a href="https://x.com/minima_ai/status/2133215090103263668">MV 'DROOOP' teaser with Kling 4.5 and Suno V6.1</a></b><br>
+Animated music video teaser pairing GPT-6.3 Astra, Kling 4.5 on Higgsfield, and Suno V6.1; the author highlights responsive animation and prompt adherence.<br>
+<sub>结合 GPT-6.3 Astra、Higgsfield 版可灵 4.5 与 Suno V6.1 制作的动画 MV 预告，作者称赞其动作流畅且提示词响应准确。</sub><br>
+<a href="https://x.com/minima_ai">@minima_ai</a>
+<br><a href="https://x.com/minima_ai/status/2133215090103263668">Post</a> · 2026-12-16
+</td>
+<td width="33%" valign="top">
 <a id="x-30-second-clip-music-added-with-astra-and-yue-30103531"></a>
 <a href="https://x.com/opener_ai/status/2132013361030103531"><img src="https://pbs.twimg.com/amplify_video_thumb/2132012251892858880/img/TkNzjWEkxQpwCQQu.jpg" width="240" alt="30-second clip, music added with Astra and YuE"></a><br>
 <b><a href="https://x.com/opener_ai/status/2132013361030103531">30-second clip, music added with Astra and YuE</a></b><br>
@@ -55,6 +64,5 @@ The author generates a 30-second clip from a prompt, then asks GPT-6.3 Astra for
 <a href="https://x.com/opener_ai">@opener_ai</a>
 <br><a href="https://x.com/opener_ai/status/2132013361030103531">Post</a> · 2026-12-13
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

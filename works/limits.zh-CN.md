@@ -4,7 +4,7 @@
 
 目前能看到的局限、瑕疵和使用限制。
 
-共 3 条。本页 3 条。
+共 4 条。本页 4 条。
 
 <table>
 <tr>
@@ -27,6 +27,17 @@ nbykos 发现简单线条角色更好控制，以前好用的 2.5D 和 3D 风格
 <br><a href="https://x.com/nbykos/status/2131296003777294407">原帖</a> · 2026-12-11
 </td>
 <td width="33%" valign="top">
+<a id="x-unsatisfactory-kling-4-5-higgsfield-test-17421894"></a>
+<a href="https://x.com/satyaXBT/status/2133187825017421894"><img src="https://pbs.twimg.com/amplify_video_thumb/2133187147452801024/img/IC1kdhTM_QyIzOpE.jpg" width="240" alt="实测反馈：在 Higgsfield 上试拍可灵 4.5 Preview 仍未达预期"></a><br>
+<b><a href="https://x.com/satyaXBT/status/2133187825017421894">实测反馈：在 Higgsfield 上试拍可灵 4.5 Preview 仍未达预期</a></b><br>
+印尼创作者分享实测片段，坦言在 Higgsfield 上用可灵 4.5 Preview 生成 AI 视频依然很难达到满意效果。<br>
+<sub>Indonesian creator shares a candid test clip noting they still struggled to get a satisfactory video result from Kling 4.5 Preview on Higgsfield.</sub><br>
+<a href="https://x.com/satyaXBT">@satyaXBT</a>
+<br><a href="https://x.com/satyaXBT/status/2133187825017421894">原帖</a> · 2026-12-16
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-45-seconds-and-draft-but-no-omni-yet-75759151"></a>
 <a href="https://x.com/h64g_/status/2131305945875759151"><img src="https://pbs.twimg.com/amplify_video_thumb/2131305690409132032/img/UeAv47TJot688Hrt.jpg" width="240" alt="有 45 秒和草稿模式，但暂时没有 Omni"></a><br>
 <b><a href="https://x.com/h64g_/status/2131305945875759151">有 45 秒和草稿模式，但暂时没有 Omni</a></b><br>
@@ -35,5 +46,7 @@ h64g_ 记录了先 480p 预览再出 1080p 的流程，同时指出暂时用不�
 <a href="https://x.com/h64g_">@h64g_</a>
 <br><a href="https://x.com/h64g_/status/2131305945875759151">原帖</a> · 2026-12-11
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

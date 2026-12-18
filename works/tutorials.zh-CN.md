@@ -4,7 +4,7 @@
 
 教程、工作流和上手指南。
 
-共 13 条。本页 13 条。
+共 14 条。本页 14 条。
 
 <table>
 <tr>
@@ -68,6 +68,15 @@ OrctonAI 把可灵 MCP 接到 OpenAI Codex，在同一个对话里查余额、�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-coin-chaining-kling-4-5-and-happy-wan-workflow-46929397"></a>
+<a href="https://x.com/aiehon_aya/status/2133404485946929397"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2133404437511049216/pu/img/bv29FxsgqbJj1JzW.jpg" width="240" alt="跨模型工作流《Coin》：用角色设定图衔接可灵 4.5 与 Happy Wan"></a><br>
+<b><a href="https://x.com/aiehon_aya/status/2133404485946929397">跨模型工作流《Coin》：用角色设定图衔接可灵 4.5 与 Happy Wan</a></b><br>
+2D 怪盗动画工作流分享：先从可灵 4.5 Preview 前半段画面提取角色设定图，再衔接 Happy Wan 生成后续片段，跨模型也能保持画风统一。<br>
+<sub>2D phantom-thief anime workflow showing how generating a character sheet from the first Kling 4.5 clip keeps art style consistent when chaining into Happy Wan.</sub><br>
+<a href="https://x.com/aiehon_aya">@aiehon_aya</a>
+<br><a href="https://x.com/aiehon_aya/status/2133404485946929397">原帖</a> · 2026-12-17
+</td>
+<td width="33%" valign="top">
 <a id="x-anime-style-product-ads-reference-analysis-prompt-draft-first-workflow-24041061"></a>
 <a href="https://x.com/simonecanciello/status/2133303890624041061"><img src="https://pbs.twimg.com/amplify_video_thumb/2133303849867730944/img/xoHmveeMa30LITv6.jpg" width="240" alt="动漫风产品广告：参考片分析提示词 + 先样片后正片"></a><br>
 <b><a href="https://x.com/simonecanciello/status/2133303890624041061">动漫风产品广告：参考片分析提示词 + 先样片后正片</a></b><br>
@@ -86,6 +95,8 @@ OrctonAI 把可灵 MCP 接到 OpenAI Codex，在同一个对话里查余额、�
 <a href="https://x.com/Arkatech">@Arkatech</a>
 <br><a href="https://x.com/Arkatech/status/2133075319145799969">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="web-kling-4-5-preview-long-takes-frames-and-drafts-pika-learn"></a>
 <a href="https://pika.art/learn/kling-4-5-preview-prompt-guide"><img src="https://pika.art/en/learn/kling-4-5-preview-prompt-guide/opengraph-image-1dz7z1?0579430eec9fe3ee" width="240" alt="可灵 4.5 Preview：长镜头、首尾帧和草稿（Pika 教程）"></a><br>
@@ -95,8 +106,6 @@ OrctonAI 把可灵 MCP 接到 OpenAI Codex，在同一个对话里查余额、�
 <a href="https://pika.art">@Pika</a>
 <br><a href="https://pika.art/learn/kling-4-5-preview-prompt-guide">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="web-kling-4-5-preview-prompt-guide-for-45-second-clips-pixel-doj"></a>
 <p><em>无静帧预览</em></p>
@@ -115,6 +124,8 @@ Pixel Dojo 讲怎么给 45 秒的可灵 4.5 Preview 片段组织提示词结构�
 <a href="https://runware.ai">@Runware</a>
 <br><a href="https://runware.ai/docs/models/klingai-video-4-5-preview/guides/prompting">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="web-how-to-use-kling-4-5-preview-in-keyframes"></a>
 <a href="https://oakgen.ai/blog/kling-4-5-how-to-use"><img src="https://cdn.oakgen.ai/model-pages/kling-4-5-preview/cover-how-to-use.webp" width="240" alt="在关键帧模式里使用可灵 4.5 Preview"></a><br>
@@ -124,8 +135,6 @@ Pixel Dojo 讲怎么给 45 秒的可灵 4.5 Preview 片段组织提示词结构�
 <a href="https://oakgen.ai">@Oakgen.ai</a>
 <br><a href="https://oakgen.ai/blog/kling-4-5-how-to-use">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="web-kling-4-5-five-step-guide-480p-draft-then-final-dong-ai"></a>
 <p><em>无静帧预览</em></p>
@@ -135,7 +144,6 @@ Pixel Dojo 讲怎么给 45 秒的可灵 4.5 Preview 片段组织提示词结构�
 <a href="https://dong.xs91.com">@懂AI (AI执行官)</a>
 <br><a href="https://dong.xs91.com/archives/15157.html">原帖</a> · 2026-12-16
 </td>
-<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
