@@ -61,7 +61,7 @@ Kling 4.5 works you can open and watch. Each shelf shows a short list and links 
 
 ### Cases: Action & Spectacle
 
-Fights, chases, monsters and battle-scale action. Showing 9 of 11.
+Fights, chases, monsters and battle-scale action. Showing 9 of 17.
 
 <table>
 <tr>
@@ -105,6 +105,15 @@ A 45-second 9:16 continuous take at real-time speed. The author posts the full p
 <br><a href="works/prompts.md#x-vertical-action-cam-one-take-48523365">Full prompt</a>
 </td>
 <td width="33%" valign="top">
+<a id="x-tifa-vs-chun-li-multi-location-fight-72384267"></a>
+<a href="https://x.com/dreamfightai/status/2133717345772384267"><img src="assets/previews/x-tifa-vs-chun-li-multi-location-fight-72384267.gif" width="240" alt="Tifa vs Chun-Li multi-location fight"></a><br>
+<b><a href="https://x.com/dreamfightai/status/2133717345772384267">Tifa vs Chun-Li multi-location fight</a></b><br>
+Action sequence pitting Tifa against Chun-Li across a luxury hotel ballroom, hot spring, night skyline, underwater glass, and a waterfall.<br>
+<sub>蒂法与春丽的跨场景连续格斗短片，场景从豪华宴会厅、温泉一路打到夜景高空、水下碎玻璃与瀑布。</sub><br>
+<a href="https://x.com/dreamfightai">@dreamfightai</a>
+<br><a href="https://x.com/dreamfightai/status/2133717345772384267">Post</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
 <a id="x-cyberpunk-test-at-45-seconds-1080p-60191238"></a>
 <a href="https://x.com/OrctonAI/status/2131813447860191238"><img src="assets/previews/x-cyberpunk-test-at-45-seconds-1080p-60191238.gif" width="240" alt="Cyberpunk test at 45 seconds, 1080p"></a><br>
 <b><a href="https://x.com/OrctonAI/status/2131813447860191238">Cyberpunk test at 45 seconds, 1080p</a></b><br>
@@ -112,6 +121,17 @@ OrctonAI's cyberpunk test, 45 seconds at 1080p, noting better action, consistenc
 <sub>OrctonAI 的赛博朋克测试，1080p 共 45 秒，作者认为动作、一致性和声音都比旧版本强。</sub><br>
 <a href="https://x.com/OrctonAI">@OrctonAI</a>
 <br><a href="https://x.com/OrctonAI/status/2131813447860191238">Post</a> · 2026-12-13
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-xqc-long-prompt-motorcycle-chase-vault-heist-42381016"></a>
+<a href="https://x.com/FellMentKE/status/2133612022642381016"><img src="assets/previews/x-xqc-long-prompt-motorcycle-chase-vault-heist-42381016.gif" width="240" alt="Testing a complex motorcycle chase and vault heist prompt"></a><br>
+<b><a href="https://x.com/FellMentKE/status/2133612022642381016">Testing a complex motorcycle chase and vault heist prompt</a></b><br>
+Kling 4.5 Preview follows every twist of a long multi-beat prompt combining a motorcycle chase and a vault heist.<br>
+<sub>用超长复杂提示词测试可灵 4.5 Preview，模型完整跟住了摩托追逐与金库劫案的每一段剧情转折。</sub><br>
+<a href="https://x.com/FellMentKE">@FellMentKE</a>
+<br><a href="https://x.com/FellMentKE/status/2133612022642381016">Post</a> · 2026-12-17
 </td>
 <td width="33%" valign="top">
 <a id="x-boxing-ring-fight-scene-40727722"></a>
@@ -122,8 +142,6 @@ The author's second Kling 4.5 Preview video puts two fighters in a boxing ring t
 <a href="https://x.com/ojiji2025">@ojiji2025</a>
 <br><a href="https://x.com/ojiji2025/status/2131707378940727722">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-two-dragons-battle-in-light-and-darkness-49063837"></a>
 <a href="https://x.com/renataro9/status/2131296117749063837"><img src="assets/previews/x-two-dragons-battle-in-light-and-darkness-49063837.gif" width="240" alt="Two dragons battle in light and darkness"></a><br>
@@ -133,35 +151,16 @@ An early-access test of two giant dragons fighting; the author praises the scale
 <a href="https://x.com/renataro9">@renataro9</a>
 <br><a href="https://x.com/renataro9/status/2131296117749063837">Post</a> · 2026-12-11
 </td>
-<td width="33%" valign="top">
-<a id="x-korean-style-action-film-in-one-text-to-video-pass-86328885"></a>
-<a href="https://x.com/agi_aibusi/status/2131699087586328885"><img src="assets/previews/x-korean-style-action-film-in-one-text-to-video-pass-86328885.gif" width="240" alt="Korean-style action film in one text-to-video pass"></a><br>
-<b><a href="https://x.com/agi_aibusi/status/2131699087586328885">Korean-style action film in one text-to-video pass</a></b><br>
-45 seconds of text-to-video in one shot. The author notes better slow-motion action and wet surfaces, and posts the full prompt in the thread.<br>
-<sub>纯文字一次生成 45 秒。作者说慢动作打斗和被水打湿的效果比以前好，并在串里贴出完整提示词。</sub><br>
-<a href="https://x.com/agi_aibusi">@agi_aibusi</a>
-<br><a href="https://x.com/agi_aibusi/status/2131699087586328885">Post</a> · 2026-12-12
-<br><a href="works/prompts.md#x-korean-style-action-film-in-one-text-to-video-pass-86328885">Full prompt</a>
-</td>
-<td width="33%" valign="top">
-<a id="x-wuxia-sword-fight-test-74166987"></a>
-<a href="https://x.com/WuxiaRocks/status/2131636748774166987"><img src="assets/previews/x-wuxia-sword-fight-test-74166987.gif" width="240" alt="Wuxia sword fight test"></a><br>
-<b><a href="https://x.com/WuxiaRocks/status/2131636748774166987">Wuxia sword fight test</a></b><br>
-WuxiaRocks runs another wuxia fight through Kling 4.5 Preview during early access and says it follows the fight prompt closely.<br>
-<sub>WuxiaRocks 在抢先体验期再做了一段武侠打斗，作者说模型对打斗提示词跟得很紧。</sub><br>
-<a href="https://x.com/WuxiaRocks">@WuxiaRocks</a>
-<br><a href="https://x.com/WuxiaRocks/status/2131636748774166987">Post</a> · 2026-12-12
-</td>
 </tr>
 </table>
 
-[All 11](works/cases-action.md)
+[All 17](works/cases-action.md)
 
 <a id="cases-animation"></a>
 
 ### Cases: Anime & Animation
 
-Anime, 2D, stop-motion and stylized animation. Showing 9 of 25.
+Anime, 2D, stop-motion and stylized animation. Showing 9 of 36.
 
 <table>
 <tr>
@@ -184,6 +183,26 @@ Side-by-side of the anime's Garou slide scene and a Kling 4.5 remake made from a
 <br><a href="https://x.com/Ezjie2/status/2132835691126292538">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-goku-dbaf-vs-beerus-dragon-ball-animation-20824929"></a>
+<a href="https://x.com/tortu_le/status/2133194238120824929"><img src="assets/previews/x-goku-dbaf-vs-beerus-dragon-ball-animation-20824929.gif" width="240" alt="Goku (DBAF) vs Beerus Dragon Ball AI animation"></a><br>
+<b><a href="https://x.com/tortu_le/status/2133194238120824929">Goku (DBAF) vs Beerus Dragon Ball AI animation</a></b><br>
+High-energy Dragon Ball fan animation pitting DBAF Goku against Beerus, made with Kling 4.5 Preview.<br>
+<sub>用可灵 4.5 Preview 制作的龙珠同人动画，呈现 DBAF 悟空与比鲁斯的高燃对决。</sub><br>
+<a href="https://x.com/tortu_le">@tortu_le</a>
+<br><a href="https://x.com/tortu_le/status/2133194238120824929">Post</a> · 2026-12-16
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-an-eye-for-a-hawk-45s-fight-sakuga-98362262"></a>
+<a href="https://x.com/Skyebrows/status/2133264283098362262"><img src="assets/previews/x-an-eye-for-a-hawk-45s-fight-sakuga-98362262.gif" width="240" alt="An Eye for a Hawk: 45s hand-drawn fight sakuga"></a><br>
+<b><a href="https://x.com/Skyebrows/status/2133264283098362262">An Eye for a Hawk: 45s hand-drawn fight sakuga</a></b><br>
+45-second theatrical Japanese fight sakuga made with Kling 4.5; the author published the full ~13.7k-character prompt in the reply thread.<br>
+<sub>用可灵 4.5 生成的 45 秒剧场版日式手绘打斗作画，作者在回复中公开了约 1.37 万字的完整长提示词。</sub><br>
+<a href="https://x.com/Skyebrows">@Skyebrows</a>
+<br><a href="https://x.com/Skyebrows/status/2133264283098362262">Post</a> · 2026-12-16
+</td>
+<td width="33%" valign="top">
 <a id="x-fingolfin-vs-morgoth-39-cuts-in-one-generation-00383027"></a>
 <a href="https://x.com/pt5films/status/2132859394400383027"><img src="assets/previews/x-fingolfin-vs-morgoth-39-cuts-in-one-generation-00383027.gif" width="240" alt="Fingolfin vs Morgoth: 39 cuts in one generation"></a><br>
 <b><a href="https://x.com/pt5films/status/2132859394400383027">Fingolfin vs Morgoth: 39 cuts in one generation</a></b><br>
@@ -193,8 +212,6 @@ An ink-style anime take on Tolkien's duel: 45 seconds and 39 cuts from one gener
 <br><a href="https://x.com/pt5films/status/2132859394400383027">Post</a> · 2026-12-15
 <br><a href="works/prompts.md#x-fingolfin-vs-morgoth-39-cuts-in-one-generation-00383027">Full prompt</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-saitama-vs-orochi-remade-in-one-45s-generation-51755053"></a>
 <a href="https://x.com/Ezjie2/status/2132918914451755053"><img src="https://pbs.twimg.com/amplify_video_thumb/2132918766673494016/img/8u4Ld_kUk4USJvjG.jpg" width="240" alt="Saitama vs Orochi remade in one 45s generation"></a><br>
@@ -204,6 +221,8 @@ Fan remake of the One Punch Man S3 finale fight, Saitama vs Orochi, shown next t
 <a href="https://x.com/Ezjie2">@Ezjie2</a>
 <br><a href="https://x.com/Ezjie2/status/2132918914451755053">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-maki-vs-naoya-jujutsu-kaisen-fight-remake-74610926"></a>
 <a href="https://x.com/Ezjie2/status/2132957036174610926"><img src="https://pbs.twimg.com/amplify_video_thumb/2132955437435666432/img/QpCkNG2tD6R1LU4P.jpg" width="240" alt="Maki vs Naoya, Jujutsu Kaisen fight remake"></a><br>
@@ -222,8 +241,6 @@ A short anime skit with lines like &quot;Mission complete&quot;, &quot;Nya&quot;
 <a href="https://x.com/h64g_">@h64g_</a>
 <br><a href="https://x.com/h64g_/status/2131573656107332050">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-yuta-vs-ishigori-in-a-single-480p-draft-44553736"></a>
 <a href="https://x.com/Ezjie2/status/2132888013944553736"><img src="https://pbs.twimg.com/amplify_video_thumb/2132887944922869760/img/-cEjZ_9CyhwAMM6e.jpg" width="240" alt="Yuta vs Ishigori in a single 480p draft"></a><br>
@@ -233,28 +250,10 @@ The dessert fight from the Jujutsu Kaisen S3 finale, Yuta vs Ishigori, remade wi
 <a href="https://x.com/Ezjie2">@Ezjie2</a>
 <br><a href="https://x.com/Ezjie2/status/2132888013944553736">Post</a> · 2026-12-15
 </td>
-<td width="33%" valign="top">
-<a id="x-expressive-eyes-in-an-anime-close-up-18117801"></a>
-<a href="https://x.com/nbykos/status/2131291897218117801"><img src="assets/previews/x-expressive-eyes-in-an-anime-close-up-18117801.gif" width="240" alt="Expressive eyes in an anime close-up"></a><br>
-<b><a href="https://x.com/nbykos/status/2131291897218117801">Expressive eyes in an anime close-up</a></b><br>
-A short study of eye animation and expression in Kling 4.5 Preview.<br>
-<sub>一段专门看眼睛动画和眼神表现的短测试。</sub><br>
-<a href="https://x.com/nbykos">@nbykos</a>
-<br><a href="https://x.com/nbykos/status/2131291897218117801">Post</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="x-animation-that-looks-like-a-3d-render-88330094"></a>
-<a href="https://x.com/nbykos/status/2131304368188330094"><img src="assets/previews/x-animation-that-looks-like-a-3d-render-88330094.gif" width="240" alt="Animation that looks like a 3D render"></a><br>
-<b><a href="https://x.com/nbykos/status/2131304368188330094">Animation that looks like a 3D render</a></b><br>
-nbykos asks which part is video generation at all, because the motion reads like a 3D animation pipeline.<br>
-<sub>nbykos 发问「到底哪里像视频生成」，因为动作看起来很像 3D 动画管线做的。</sub><br>
-<a href="https://x.com/nbykos">@nbykos</a>
-<br><a href="https://x.com/nbykos/status/2131304368188330094">Post</a> · 2026-12-11
-</td>
 </tr>
 </table>
 
-[All 25](works/cases-animation.md)
+[All 36](works/cases-animation.md)
 
 <a id="cases-cinematic"></a>
 
@@ -360,7 +359,7 @@ Diesol brings back his holiday Santa Black story in one 45-second generation.<br
 
 ### Cases: Music & Lip-sync
 
-Music videos, singing and lip sync. Showing 5 of 5.
+Music videos, singing and lip sync. Showing 6 of 6.
 
 <table>
 <tr>
@@ -403,6 +402,15 @@ azed_ai says the clip's song lyrics were not in the prompt.<br>
 <br><a href="https://x.com/azed_ai/status/2131881714242965885">Post</a> · 2026-12-13
 </td>
 <td width="33%" valign="top">
+<a id="x-mv-drooop-teaser-kling-4-5-suno-v6-1-03263668"></a>
+<a href="https://x.com/minima_ai/status/2133215090103263668"><img src="assets/previews/x-mv-drooop-teaser-kling-4-5-suno-v6-1-03263668.gif" width="240" alt="MV 'DROOOP' teaser with Kling 4.5 and Suno V6.1"></a><br>
+<b><a href="https://x.com/minima_ai/status/2133215090103263668">MV 'DROOOP' teaser with Kling 4.5 and Suno V6.1</a></b><br>
+Animated music video teaser pairing GPT-6.3 Astra, Kling 4.5 on Higgsfield, and Suno V6.1; the author highlights responsive animation and prompt adherence.<br>
+<sub>结合 GPT-6.3 Astra、Higgsfield 版可灵 4.5 与 Suno V6.1 制作的动画 MV 预告，作者称赞其动作流畅且提示词响应准确。</sub><br>
+<a href="https://x.com/minima_ai">@minima_ai</a>
+<br><a href="https://x.com/minima_ai/status/2133215090103263668">Post</a> · 2026-12-16
+</td>
+<td width="33%" valign="top">
 <a id="x-30-second-clip-music-added-with-astra-and-yue-30103531"></a>
 <a href="https://x.com/opener_ai/status/2132013361030103531"><img src="assets/previews/x-30-second-clip-music-added-with-astra-and-yue-30103531.gif" width="240" alt="30-second clip, music added with Astra and YuE"></a><br>
 <b><a href="https://x.com/opener_ai/status/2132013361030103531">30-second clip, music added with Astra and YuE</a></b><br>
@@ -411,17 +419,16 @@ The author generates a 30-second clip from a prompt, then asks GPT-6.3 Astra for
 <a href="https://x.com/opener_ai">@opener_ai</a>
 <br><a href="https://x.com/opener_ai/status/2132013361030103531">Post</a> · 2026-12-13
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>
 
-[All 5](works/cases-music.md)
+[All 6](works/cases-music.md)
 
 <a id="cases-creative"></a>
 
 ### Cases: Text, Style & Creative
 
-Text rendering, logo animation, style transfer and other creative uses. Showing 6 of 6.
+Text rendering, logo animation, style transfer and other creative uses. Showing 7 of 7.
 
 <table>
 <tr>
@@ -435,6 +442,15 @@ A short battle between two gigantic cats with different powers, made with Kling 
 <br><a href="https://x.com/visualsbyAyra/status/2132981841564971240">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-live-news-report-takes-a-wild-turn-08839422"></a>
+<a href="https://x.com/AvaSmith771/status/2133228019208839422"><img src="assets/previews/x-live-news-report-takes-a-wild-turn-08839422.gif" width="240" alt="Live news report takes a wild turn"></a><br>
+<b><a href="https://x.com/AvaSmith771/status/2133228019208839422">Live news report takes a wild turn</a></b><br>
+A routine live news broadcast escalates into an unexpected twist, created with Kling 4.5 Preview on Renoise.<br>
+<sub>在 Renoise 上使用可灵 4.5 Preview 制作的创意短片，一场普通的现场新闻播报突然走向失控反转。</sub><br>
+<a href="https://x.com/AvaSmith771">@AvaSmith771</a>
+<br><a href="https://x.com/AvaSmith771/status/2133228019208839422">Post</a> · 2026-12-16
+</td>
+<td width="33%" valign="top">
 <a id="x-realistic-paws-and-fur-in-motion-93212287"></a>
 <a href="https://x.com/jessicaonweb/status/2132563790793212287"><img src="assets/previews/x-realistic-paws-and-fur-in-motion-93212287.gif" width="240" alt="Realistic paws and fur in motion"></a><br>
 <b><a href="https://x.com/jessicaonweb/status/2132563790793212287">Realistic paws and fur in motion</a></b><br>
@@ -443,6 +459,8 @@ A test on Higgsfield: paw contact with the ground, fur movement and overall anim
 <a href="https://x.com/jessicaonweb">@jessicaonweb</a>
 <br><a href="https://x.com/jessicaonweb/status/2132563790793212287">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-we-love-cats-09529057"></a>
 <a href="https://x.com/keshiAIart/status/2133171658609529057"><img src="assets/previews/x-we-love-cats-09529057.gif" width="240" alt="We love cats"></a><br>
@@ -452,8 +470,6 @@ keshiAIart's cat clip made with Kling 4.5 Preview, captioned &quot;We love cats!
 <a href="https://x.com/keshiAIart">@keshiAIart</a>
 <br><a href="https://x.com/keshiAIart/status/2133171658609529057">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-title-logo-animation-05653812"></a>
 <a href="https://x.com/naoyuki_okada/status/2131310933905653812"><img src="assets/previews/x-title-logo-animation-05653812.gif" width="240" alt="Title logo animation"></a><br>
@@ -472,6 +488,8 @@ jerrod_lew feeds graphic images from Magnific One and says the style holds with 
 <a href="https://x.com/jerrod_lew">@jerrod_lew</a>
 <br><a href="https://x.com/jerrod_lew/status/2132205597953233129">Post</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-japanese-text-rendered-right-on-a-book-cover-14310771"></a>
 <a href="https://x.com/os_shim/status/2131281035514310771"><img src="assets/previews/x-japanese-text-rendered-right-on-a-book-cover-14310771.gif" width="240" alt="Japanese text rendered right on a book cover"></a><br>
@@ -481,10 +499,12 @@ Unedited 45-second text-to-video; the author notes better Japanese understanding
 <a href="https://x.com/os_shim">@os_shim</a>
 <br><a href="https://x.com/os_shim/status/2131281035514310771">Post</a> · 2026-12-11
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 
-[All 6](works/cases-creative.md)
+[All 7](works/cases-creative.md)
 
 <a id="official"></a>
 
@@ -559,7 +579,7 @@ Launch post: up to 45 seconds per generation, prompts up to 16,000 tokens, stron
 
 ## Tutorials & Workflows
 
-Tutorials, workflows and how-to guides. Showing 9 of 13.
+Tutorials, workflows and how-to guides. Showing 9 of 14.
 
 <table>
 <tr>
@@ -612,6 +632,17 @@ OrctonAI connects Kling's MCP to OpenAI Codex, checks balance, writes the prompt
 <br><a href="https://x.com/OrctonAI/status/2133156620221780362">Post</a> · 2026-12-16
 </td>
 <td width="33%" valign="top">
+<a id="x-coin-chaining-kling-4-5-and-happy-wan-workflow-46929397"></a>
+<a href="https://x.com/aiehon_aya/status/2133404485946929397"><img src="assets/previews/x-coin-chaining-kling-4-5-and-happy-wan-workflow-46929397.gif" width="240" alt="'Coin': chaining Kling 4.5 Preview and Happy Wan via character sheets"></a><br>
+<b><a href="https://x.com/aiehon_aya/status/2133404485946929397">'Coin': chaining Kling 4.5 Preview and Happy Wan via character sheets</a></b><br>
+2D phantom-thief anime workflow showing how generating a character sheet from the first Kling 4.5 clip keeps art style consistent when chaining into Happy Wan.<br>
+<sub>2D 怪盗动画工作流分享：先从可灵 4.5 Preview 前半段画面提取角色设定图，再衔接 Happy Wan 生成后续片段，跨模型也能保持画风统一。</sub><br>
+<a href="https://x.com/aiehon_aya">@aiehon_aya</a>
+<br><a href="https://x.com/aiehon_aya/status/2133404485946929397">Post</a> · 2026-12-17
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-anime-style-product-ads-reference-analysis-prompt-draft-first-workflow-24041061"></a>
 <a href="https://x.com/simonecanciello/status/2133303890624041061"><img src="https://pbs.twimg.com/amplify_video_thumb/2133303849867730944/img/xoHmveeMa30LITv6.jpg" width="240" alt="Anime-style product ads: reference analysis prompt + draft-first workflow"></a><br>
 <b><a href="https://x.com/simonecanciello/status/2133303890624041061">Anime-style product ads: reference analysis prompt + draft-first workflow</a></b><br>
@@ -621,8 +652,6 @@ Three-step workflow for anime-style product ads: have GPT-6.3 Astra analyze a 25
 <br><a href="https://x.com/simonecanciello/status/2133303890624041061">Post</a> · 2026-12-16
 <br><a href="works/prompts.md#x-anime-style-product-ads-reference-analysis-prompt-draft-first-workflow-24041061">Full prompt</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-cinderline-a-15-shot-storyboard-as-the-first-frame-45799969"></a>
 <a href="https://x.com/Arkatech/status/2133075319145799969"><img src="https://pbs.twimg.com/amplify_video_thumb/2133075292239351808/img/cVzlZoWtRA0eNsFJ.jpg" width="240" alt="CINDERLINE: a 15-shot storyboard as the first frame"></a><br>
@@ -641,19 +670,10 @@ A guide to directing long takes, first and last frames, and drafts in Kling 4.5 
 <a href="https://pika.art">@Pika</a>
 <br><a href="https://pika.art/learn/kling-4-5-preview-prompt-guide">Post</a> · 2026-12-15
 </td>
-<td width="33%" valign="top">
-<a id="web-prompting-kling-4-5-preview-runware-docs"></a>
-<a href="https://runware.ai/docs/models/klingai-video-4-5-preview/guides/prompting"><img src="https://runware.ai/docs/assets/img/og/models/klingai-video-4-5-preview/guides/prompting.png" width="240" alt="Prompting Kling 4.5 Preview (Runware docs)"></a><br>
-<b><a href="https://runware.ai/docs/models/klingai-video-4-5-preview/guides/prompting">Prompting Kling 4.5 Preview (Runware docs)</a></b><br>
-How to write prompts, from a short story outline the model expands into shots to a timed brief with camera direction, sound and exclusions.<br>
-<sub>讲怎么写提示词：可以只给故事梗概让模型自己拆镜头，也可以写带时间码、运镜、声音和排除项的详细脚本。</sub><br>
-<a href="https://runware.ai">@Runware</a>
-<br><a href="https://runware.ai/docs/models/klingai-video-4-5-preview/guides/prompting">Post</a> · 2026-12-15
-</td>
 </tr>
 </table>
 
-[All 13](works/tutorials.md)
+[All 14](works/tutorials.md)
 
 <a id="prompts"></a>
 
@@ -766,7 +786,7 @@ Text-to-video with no start frame: a young woman chases a departing train throug
 
 ## Limits & Observations
 
-Known limits, artifacts and access restrictions. Showing 3 of 3.
+Known limits, artifacts and access restrictions. Showing 4 of 4.
 
 <table>
 <tr>
@@ -789,6 +809,17 @@ The author points to moments, like a trembling hand at the end, where the motion
 <br><a href="https://x.com/nbykos/status/2131296003777294407">Post</a> · 2026-12-11
 </td>
 <td width="33%" valign="top">
+<a id="x-unsatisfactory-kling-4-5-higgsfield-test-17421894"></a>
+<a href="https://x.com/satyaXBT/status/2133187825017421894"><img src="assets/previews/x-unsatisfactory-kling-4-5-higgsfield-test-17421894.gif" width="240" alt="Candid report on unsatisfactory Kling 4.5 Preview results on Higgsfield"></a><br>
+<b><a href="https://x.com/satyaXBT/status/2133187825017421894">Candid report on unsatisfactory Kling 4.5 Preview results on Higgsfield</a></b><br>
+Indonesian creator shares a candid test clip noting they still struggled to get a satisfactory video result from Kling 4.5 Preview on Higgsfield.<br>
+<sub>印尼创作者分享实测片段，坦言在 Higgsfield 上用可灵 4.5 Preview 生成 AI 视频依然很难达到满意效果。</sub><br>
+<a href="https://x.com/satyaXBT">@satyaXBT</a>
+<br><a href="https://x.com/satyaXBT/status/2133187825017421894">Post</a> · 2026-12-16
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-45-seconds-and-draft-but-no-omni-yet-75759151"></a>
 <a href="https://x.com/h64g_/status/2131305945875759151"><img src="assets/previews/x-45-seconds-and-draft-but-no-omni-yet-75759151.gif" width="240" alt="45 seconds and Draft, but no Omni yet"></a><br>
 <b><a href="https://x.com/h64g_/status/2131305945875759151">45 seconds and Draft, but no Omni yet</a></b><br>
@@ -797,16 +828,18 @@ h64g_ notes the 480p preview then 1080p flow, and that Omni references weren't a
 <a href="https://x.com/h64g_">@h64g_</a>
 <br><a href="https://x.com/h64g_/status/2131305945875759151">Post</a> · 2026-12-11
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 
-[All 3](works/limits.md)
+[All 4](works/limits.md)
 
 <a id="reviews-comparisons"></a>
 
 ## Reviews, Leaderboards & Comparisons
 
-Reviews, arena leaderboards and comparisons with other video models. Showing 9 of 20.
+Reviews, arena leaderboards and comparisons with other video models. Showing 9 of 22.
 
 <table>
 <tr>
@@ -849,6 +882,15 @@ JSFILMZ0412 compares them on Higgsfield across 2.5D anime fights, text-to-video 
 <br><a href="https://x.com/JSFILMZ0412/status/2132591384771043613">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-same-prompt-comparison-kling-4-5-vs-seedance-36210427"></a>
+<a href="https://x.com/p_l_a_n_l_o_s/status/2133566417136210427"><img src="assets/previews/x-same-prompt-comparison-kling-4-5-vs-seedance-36210427.gif" width="240" alt="Same-prompt comparison: Kling 4.5 vs Seedance"></a><br>
+<b><a href="https://x.com/p_l_a_n_l_o_s/status/2133566417136210427">Same-prompt comparison: Kling 4.5 vs Seedance</a></b><br>
+Side-by-side prompt test against Seedance: the author prefers Seedance's result overall, but notes Kling 4.5's 45-second length gives the scene room to breathe.<br>
+<sub>同一提示词下对比 Seedance 与可灵 4.5：作者更喜欢 Seedance 的画面表现，但认为可灵 4.5 最长 45 秒的时长让叙事更有呼吸感。</sub><br>
+<a href="https://x.com/p_l_a_n_l_o_s">@p_l_a_n_l_o_s</a>
+<br><a href="https://x.com/p_l_a_n_l_o_s/status/2133566417136210427">Post</a> · 2026-12-17
+</td>
+<td width="33%" valign="top">
 <a id="x-what-3-buys-kling-4-5-vs-seedance-2-5-shots-38599006"></a>
 <a href="https://x.com/ClubAiworld/status/2133201464738599006"><img src="https://pbs.twimg.com/media/HZqna99aEAA_KB5.jpg" width="240" alt="What $3 buys: Kling 4.5 vs Seedance 2.5 shots"></a><br>
 <b><a href="https://x.com/ClubAiworld/status/2133201464738599006">What $3 buys: Kling 4.5 vs Seedance 2.5 shots</a></b><br>
@@ -857,6 +899,8 @@ Price comparison for action scenes: at promotional 1080p starting rates, $3 gets
 <a href="https://x.com/ClubAiworld">@ClubAiworld</a>
 <br><a href="https://x.com/ClubAiworld/status/2133201464738599006">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-5-in-a-text-to-video-arena-78866253"></a>
 <a href="https://x.com/Intelligence_ai/status/2132936231478866253"><img src="https://pbs.twimg.com/media/HZj7c-dWQAAhbbX.jpg" width="240" alt="#5 in a text-to-video arena"></a><br>
@@ -866,8 +910,6 @@ Intelligence_ai places Kling 4.5 Preview at #5 in its text-to-video arena, 10 pl
 <a href="https://x.com/Intelligence_ai">@Intelligence_ai</a>
 <br><a href="https://x.com/Intelligence_ai/status/2132936231478866253">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-anime-fight-cost-seedance-2-0-vs-kling-4-5-67217845"></a>
 <a href="https://x.com/GTOmindset/status/2132743272867217845"><img src="assets/previews/x-anime-fight-cost-seedance-2-0-vs-kling-4-5-67217845.gif" width="240" alt="Anime fight cost: Seedance 2.0 vs Kling 4.5"></a><br>
@@ -886,27 +928,47 @@ Same prompt and scene on both models. The author gives Kling 4.5 the win for cam
 <a href="https://x.com/_exsay">@_exsay</a>
 <br><a href="https://x.com/_exsay/status/2132893208057192957">Post</a> · 2026-12-15
 </td>
-<td width="33%" valign="top">
-<a id="x-sports-anime-kling-4-5-vs-seedance-2-5-42507842"></a>
-<a href="https://x.com/sunra_ai/status/2132795302742507842"><img src="assets/previews/x-sports-anime-kling-4-5-vs-seedance-2-5-42507842.gif" width="240" alt="Sports anime: Kling 4.5 vs Seedance 2.5"></a><br>
-<b><a href="https://x.com/sunra_ai/status/2132795302742507842">Sports anime: Kling 4.5 vs Seedance 2.5</a></b><br>
-Sunra runs the same sports-anime swing scene on Kling 4.5 and Seedance 2.5.<br>
-<sub>Sunra 用同一个运动番挥棒场景，分别跑可灵 4.5 和 Seedance 2.5 做对比。</sub><br>
-<a href="https://x.com/sunra_ai">@sunra_ai</a>
-<br><a href="https://x.com/sunra_ai/status/2132795302742507842">Post</a> · 2026-12-15
-</td>
 </tr>
 </table>
 
-[All 20](works/reviews-comparisons.md)
+[All 22](works/reviews-comparisons.md)
 
 <a id="tools-platforms"></a>
 
 ## API, Platforms & Tools
 
-APIs, platforms, plugins and tools that run Kling 4.5. Showing 7 of 7.
+APIs, platforms, plugins and tools that run Kling 4.5. Showing 6 of 10.
 
 <table>
+<tr>
+<td width="33%" valign="top">
+<a id="x-youart-7-day-unlimited-kling-4-5-preview-84168606"></a>
+<a href="https://x.com/YouArtStudio/status/2133595726584168606"><img src="assets/previews/x-youart-7-day-unlimited-kling-4-5-preview-84168606.gif" width="240" alt="YouArt launches 7-day unlimited Kling 4.5 Preview on Max plan"></a><br>
+<b><a href="https://x.com/YouArtStudio/status/2133595726584168606">YouArt launches 7-day unlimited Kling 4.5 Preview on Max plan</a></b><br>
+YouArt Studio announces 7-day unlimited Kling 4.5 Preview access on its Max plan, accompanied by a multi-scene match-cut showcase.<br>
+<sub>YouArt 平台宣布 Max 计划上线 7 天不限量可灵 4.5 Preview，并附带雨夜斑马线、黑白漫画列车战到月球陨石坑的连续匹配剪辑样片。</sub><br>
+<a href="https://x.com/YouArtStudio">@YouArtStudio</a>
+<br><a href="https://x.com/YouArtStudio/status/2133595726584168606">Post</a> · 2026-12-17
+</td>
+<td width="33%" valign="top">
+<a id="x-topview-gpt-6-3-astra-kling-4-5-street-fight-35570444"></a>
+<a href="https://x.com/TopviewAIhq/status/2133191916535570444"><img src="assets/previews/x-topview-gpt-6-3-astra-kling-4-5-street-fight-35570444.gif" width="240" alt="Topview integrates Kling 4.5 Preview alongside GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/TopviewAIhq/status/2133191916535570444">Topview integrates Kling 4.5 Preview alongside GPT-6.3 Astra</a></b><br>
+Topview announces both GPT-6.3 Astra and Kling 4.5 Preview live on its platform, demonstrated with a manga-style street fight clip.<br>
+<sub>Topview 宣布同时上线 GPT-6.3 Astra 与可灵 4.5 Preview，并展示由前者分镜绘制、后者动态化的漫画风街头格斗案例。</sub><br>
+<a href="https://x.com/TopviewAIhq">@TopviewAIhq</a>
+<br><a href="https://x.com/TopviewAIhq/status/2133191916535570444">Post</a> · 2026-12-16
+</td>
+<td width="33%" valign="top">
+<a id="x-krea-adds-kling-4-5-preview-glass-demo-69138186"></a>
+<a href="https://x.com/pcneko_lab/status/2133491138569138186"><img src="assets/previews/x-krea-adds-kling-4-5-preview-glass-demo-69138186.gif" width="240" alt="Kling 4.5 Preview live on Krea (glass physics demo)"></a><br>
+<b><a href="https://x.com/pcneko_lab/status/2133491138569138186">Kling 4.5 Preview live on Krea (glass physics demo)</a></b><br>
+Hands-on demo noting that Kling 4.5 Preview is now available on Krea, testing glass visuals and motion.<br>
+<sub>创作者实测可灵 4.5 Preview 已正式登陆 Krea，并放出一段以玻璃质感与动态为主题的测试视频。</sub><br>
+<a href="https://x.com/pcneko_lab">@pcneko_lab</a>
+<br><a href="https://x.com/pcneko_lab/status/2133491138569138186">Post</a> · 2026-12-17
+</td>
+</tr>
 <tr>
 <td width="33%" valign="top">
 <a id="web-kling-4-5-preview-in-comfyui-partner-nodes"></a>
@@ -936,51 +998,9 @@ Kling's skills repo for coding agents, covering image, video and audio generatio
 <br><a href="https://github.com/klingai-tech/skills">Post</a> · 2026-12-14
 </td>
 </tr>
-<tr>
-<td width="33%" valign="top">
-<a id="x-kling-4-5-preview-goes-live-on-higgsfield-90953470"></a>
-<p><em>No still preview</em></p>
-<b><a href="https://x.com/Kling_ai/status/2132707881090953470">Kling 4.5 Preview goes live on Higgsfield</a></b><br>
-Kling announces availability on Higgsfield, pitching anime, 2D and stylized 3D.<br>
-<sub>可灵官方宣布 4.5 Preview 已上线 Higgsfield，主推动漫、2D 和风格化 3D。</sub><br>
-<a href="https://x.com/Kling_ai">@Kling_ai</a>
-<br><a href="https://x.com/Kling_ai/status/2132707881090953470">Post</a> · 2026-12-15
-</td>
-<td width="33%" valign="top">
-<a id="x-kling-4-5-preview-goes-live-on-dzine-81810564"></a>
-<p><em>No still preview</em></p>
-<b><a href="https://x.com/Kling_ai/status/2132836380581810564">Kling 4.5 Preview goes live on Dzine</a></b><br>
-Kling's announcement that the preview model is live on Dzine.<br>
-<sub>可灵官方宣布 4.5 Preview 已在 Dzine 上线。</sub><br>
-<a href="https://x.com/Kling_ai">@Kling_ai</a>
-<br><a href="https://x.com/Kling_ai/status/2132836380581810564">Post</a> · 2026-12-15
-</td>
-<td width="33%" valign="top">
-<a id="x-kling-4-5-preview-arrives-on-magnific-35817251"></a>
-<p><em>No still preview</em></p>
-<b><a href="https://x.com/Kling_ai/status/2132705820135817251">Kling 4.5 Preview arrives on Magnific</a></b><br>
-Kling's announcement that the preview model is available inside Magnific.<br>
-<sub>可灵官方宣布可以在 Magnific 里使用 4.5 Preview。</sub><br>
-<a href="https://x.com/Kling_ai">@Kling_ai</a>
-<br><a href="https://x.com/Kling_ai/status/2132705820135817251">Post</a> · 2026-12-15
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="web-kling-4-5-api-and-mcp-on-fal"></a>
-<p><em>No still preview</em></p>
-<b><a href="https://fal.ai/kling-4.5">Kling 4.5 API and MCP on fal</a></b><br>
-fal's Kling 4.5 page: text-to-video and image-to-video up to 45 seconds at 1080p with audio, and a 480p Draft you can finish at 1080p.<br>
-<sub>fal 的可灵 4.5 页面：文生视频和图生视频最长 45 秒、1080p 带音频，也能先出 480p 草稿再转 1080p。</sub><br>
-<a href="https://fal.ai">@fal</a>
-<br><a href="https://fal.ai/kling-4.5">Post</a> · 2026-12-14
-</td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
-</tr>
 </table>
 
-[All 7](works/tools-platforms.md)
+[All 10](works/tools-platforms.md)
 
 <a id="community"></a>
 

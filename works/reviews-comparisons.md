@@ -4,7 +4,7 @@
 
 Reviews, arena leaderboards and comparisons with other video models.
 
-20 works. This page shows 20.
+22 works. This page shows 22.
 
 <table>
 <tr>
@@ -47,6 +47,15 @@ JSFILMZ0412 compares them on Higgsfield across 2.5D anime fights, text-to-video 
 <br><a href="https://x.com/JSFILMZ0412/status/2132591384771043613">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-same-prompt-comparison-kling-4-5-vs-seedance-36210427"></a>
+<a href="https://x.com/p_l_a_n_l_o_s/status/2133566417136210427"><img src="https://pbs.twimg.com/media/HZvzWL8bEAEmhUG.jpg" width="240" alt="Same-prompt comparison: Kling 4.5 vs Seedance"></a><br>
+<b><a href="https://x.com/p_l_a_n_l_o_s/status/2133566417136210427">Same-prompt comparison: Kling 4.5 vs Seedance</a></b><br>
+Side-by-side prompt test against Seedance: the author prefers Seedance's result overall, but notes Kling 4.5's 45-second length gives the scene room to breathe.<br>
+<sub>同一提示词下对比 Seedance 与可灵 4.5：作者更喜欢 Seedance 的画面表现，但认为可灵 4.5 最长 45 秒的时长让叙事更有呼吸感。</sub><br>
+<a href="https://x.com/p_l_a_n_l_o_s">@p_l_a_n_l_o_s</a>
+<br><a href="https://x.com/p_l_a_n_l_o_s/status/2133566417136210427">Post</a> · 2026-12-17
+</td>
+<td width="33%" valign="top">
 <a id="x-what-3-buys-kling-4-5-vs-seedance-2-5-shots-38599006"></a>
 <a href="https://x.com/ClubAiworld/status/2133201464738599006"><img src="https://pbs.twimg.com/media/HZqna99aEAA_KB5.jpg" width="240" alt="What $3 buys: Kling 4.5 vs Seedance 2.5 shots"></a><br>
 <b><a href="https://x.com/ClubAiworld/status/2133201464738599006">What $3 buys: Kling 4.5 vs Seedance 2.5 shots</a></b><br>
@@ -55,6 +64,8 @@ Price comparison for action scenes: at promotional 1080p starting rates, $3 gets
 <a href="https://x.com/ClubAiworld">@ClubAiworld</a>
 <br><a href="https://x.com/ClubAiworld/status/2133201464738599006">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-5-in-a-text-to-video-arena-78866253"></a>
 <a href="https://x.com/Intelligence_ai/status/2132936231478866253"><img src="https://pbs.twimg.com/media/HZj7c-dWQAAhbbX.jpg" width="240" alt="#5 in a text-to-video arena"></a><br>
@@ -64,8 +75,6 @@ Intelligence_ai places Kling 4.5 Preview at #5 in its text-to-video arena, 10 pl
 <a href="https://x.com/Intelligence_ai">@Intelligence_ai</a>
 <br><a href="https://x.com/Intelligence_ai/status/2132936231478866253">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-anime-fight-cost-seedance-2-0-vs-kling-4-5-67217845"></a>
 <a href="https://x.com/GTOmindset/status/2132743272867217845"><img src="https://pbs.twimg.com/amplify_video_thumb/2132741541097861120/img/DITkqH5sWtJBDtzB.jpg" width="240" alt="Anime fight cost: Seedance 2.0 vs Kling 4.5"></a><br>
@@ -84,6 +93,8 @@ Same prompt and scene on both models. The author gives Kling 4.5 the win for cam
 <a href="https://x.com/_exsay">@_exsay</a>
 <br><a href="https://x.com/_exsay/status/2132893208057192957">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-sports-anime-kling-4-5-vs-seedance-2-5-42507842"></a>
 <a href="https://x.com/sunra_ai/status/2132795302742507842"><img src="https://pbs.twimg.com/amplify_video_thumb/2132734934410465280/img/lqSkX8qIoNtHoQiG.jpg" width="240" alt="Sports anime: Kling 4.5 vs Seedance 2.5"></a><br>
@@ -93,8 +104,6 @@ Sunra runs the same sports-anime swing scene on Kling 4.5 and Seedance 2.5.<br>
 <a href="https://x.com/sunra_ai">@sunra_ai</a>
 <br><a href="https://x.com/sunra_ai/status/2132795302742507842">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-seedance-2-5-vs-kling-4-5-side-by-side-18636388"></a>
 <a href="https://x.com/double_burger_2/status/2133093265918636388"><img src="https://pbs.twimg.com/amplify_video_thumb/2133078321152065536/img/8g2aGzKUO--g05oE.jpg" width="240" alt="Seedance 2.5 vs Kling 4.5 side by side"></a><br>
@@ -104,6 +113,17 @@ Side-by-side comparison: the author finds Kling 4.5 stronger on camera moves and
 <a href="https://x.com/double_burger_2">@double_burger_2</a>
 <br><a href="https://x.com/double_burger_2/status/2133093265918636388">Post</a> · 2026-12-16
 </td>
+<td width="33%" valign="top">
+<a id="x-previs-test-3d-happywan-vs-kling-4-5-ref-image-78143822"></a>
+<a href="https://x.com/ponzponz15/status/2133380135978143822"><img src="https://pbs.twimg.com/amplify_video_thumb/2133379525950197760/img/pKU3qVtRvlU1l39l.jpg" width="240" alt="Previs comparison: 3D previs + HappyWan vs Kling 4.5 single reference"></a><br>
+<b><a href="https://x.com/ponzponz15/status/2133380135978143822">Previs comparison: 3D previs + HappyWan vs Kling 4.5 single reference</a></b><br>
+Previs workflow comparison pitting 3D previs + HappyWan on OpenArt against a single reference image + prompt in Kling 4.5 Preview.<br>
+<sub>动画预演工作流横测：对比 OpenArt 上的「3D 预演 + HappyWan」与「单张参考图 + 提示词」直出的可灵 4.5 Preview 效果。</sub><br>
+<a href="https://x.com/ponzponz15">@ponzponz15</a>
+<br><a href="https://x.com/ponzponz15/status/2133380135978143822">Post</a> · 2026-12-17
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-mecha-iron-man-vs-mecha-doom-kling-4-5-vs-happywan-70340986"></a>
 <a href="https://x.com/hippieh0p/status/2133274488070340986"><img src="https://pbs.twimg.com/amplify_video_thumb/2133272862353997824/img/pCK9vAvsYGqHmgvb.jpg" width="240" alt="Mecha Iron Man vs Mecha Doom: Kling 4.5 vs HappyWan"></a><br>
@@ -122,8 +142,6 @@ Three-model animation comparison; the author points to Kling's output from the 3
 <a href="https://x.com/hungryturbo">@hungryturbo</a>
 <br><a href="https://x.com/hungryturbo/status/2132862951514325361">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="web-kling-4-5-preview-vs-4-0-with-identical-prompts-4-tasks-1080"></a>
 <a href="https://note.com/akiyoshisanbass/n/nc1e3b8ca2f47"><img src="https://assets.st-note.com/production/uploads/images/348136036/rectangle_large_type_2_bd96b683f0ae1931891173daaa66c361.jpeg?fit=bounds&amp;quality=85&amp;width=1280" width="240" alt="Kling 4.5 Preview vs 4.0 with identical prompts (4 tasks, 1080p)"></a><br>
@@ -133,6 +151,8 @@ Same image, same prompt, 1080p, no retries. Both models hit the shot breakdown; 
 <a href="https://note.com/akiyoshisanbass">@秋吉雅史</a>
 <br><a href="https://note.com/akiyoshisanbass/n/nc1e3b8ca2f47">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="web-kling-4-5-preview-a-45-second-test-with-sound-flixly"></a>
 <a href="https://www.flixly.ai/blog/kling-4-5-45-second-ai-video"><img src="https://quaint-okapi-881.convex.cloud/api/storage/64ff4969-217c-4379-ad61-4ccd850b71fc" width="240" alt="Kling 4.5 Preview: a 45-second test with sound (Flixly)"></a><br>
@@ -151,8 +171,6 @@ Compares one 45-second Kling 4.5 Preview generation at $0.072/s with Veo 3.1's 8
 <a href="https://www.orcarouter.ai">@OrcaRouter (Rowan Sterling)</a>
 <br><a href="https://www.orcarouter.ai/blog/kling-4-5-preview-vs-google-veo-3-1">Post</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="web-kling-4-5-what-the-first-30-clips-show"></a>
 <a href="https://genativity.com/studies/kling-4-5-preview-first-30-clips"><img src="https://genativity.com/assets/articles/kling-4-5-45-second-takes.png" width="240" alt="Kling 4.5: what the first 30 clips show"></a><br>
@@ -162,6 +180,8 @@ A study of 30 clips posted on X from 11 to 13 December: faces and places hold fo
 <a href="https://genativity.com">@Genativity</a>
 <br><a href="https://genativity.com/studies/kling-4-5-preview-first-30-clips">Post</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="web-kling-4-5-preview-review-45-second-video-3-24-final-draft-catch"></a>
 <p><em>No still preview</em></p>
@@ -180,8 +200,6 @@ Clicky made a four-shot, 20-second chase film the morning after launch and expla
 <a href="https://www.clicky.co.uk">@Clicky</a>
 <br><a href="https://www.clicky.co.uk/blog/kling-4-5-test-ai-chase-film">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-2d-animation-test-kling-4-5-vs-happywan-vs-seedance-2-5-99501660"></a>
 <a href="https://x.com/atlas_cloud_ai/status/2132843895499501660"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132843652687020032/pu/img/daIASqp6EXNVD3W4.jpg" width="240" alt="2D animation test: Kling 4.5 vs HappyWan vs Seedance 2.5"></a><br>
@@ -191,6 +209,8 @@ Same opening frame and prompt, 45 seconds, one run each, blind-judged by GPT-6.3
 <a href="https://x.com/atlas_cloud_ai">@atlas_cloud_ai</a>
 <br><a href="https://x.com/atlas_cloud_ai/status/2132843895499501660">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-same-prompt-one-take-test-vs-seedance-2-5-pro-and-happywan-84707755"></a>
 <a href="https://x.com/sands321_/status/2133093133684707755"><img src="https://pbs.twimg.com/amplify_video_thumb/2133092909264293888/img/rgiQ07Xwvdcyxg2x.jpg" width="240" alt="Same-prompt one-take test vs Seedance 2.5 Pro and HappyWan"></a><br>
@@ -200,6 +220,7 @@ A 16-second courtyard-to-café one-take with Mandarin ordering, run on Kling 4.5
 <a href="https://x.com/sands321_">@sands321_</a>
 <br><a href="https://x.com/sands321_/status/2133093133684707755">Post</a> · 2026-12-16
 </td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

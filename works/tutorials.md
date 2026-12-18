@@ -4,7 +4,7 @@
 
 Tutorials, workflows and how-to guides.
 
-13 works. This page shows 13.
+14 works. This page shows 14.
 
 <table>
 <tr>
@@ -68,6 +68,15 @@ OrctonAI connects Kling's MCP to OpenAI Codex, checks balance, writes the prompt
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-coin-chaining-kling-4-5-and-happy-wan-workflow-46929397"></a>
+<a href="https://x.com/aiehon_aya/status/2133404485946929397"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2133404437511049216/pu/img/bv29FxsgqbJj1JzW.jpg" width="240" alt="'Coin': chaining Kling 4.5 Preview and Happy Wan via character sheets"></a><br>
+<b><a href="https://x.com/aiehon_aya/status/2133404485946929397">'Coin': chaining Kling 4.5 Preview and Happy Wan via character sheets</a></b><br>
+2D phantom-thief anime workflow showing how generating a character sheet from the first Kling 4.5 clip keeps art style consistent when chaining into Happy Wan.<br>
+<sub>2D 怪盗动画工作流分享：先从可灵 4.5 Preview 前半段画面提取角色设定图，再衔接 Happy Wan 生成后续片段，跨模型也能保持画风统一。</sub><br>
+<a href="https://x.com/aiehon_aya">@aiehon_aya</a>
+<br><a href="https://x.com/aiehon_aya/status/2133404485946929397">Post</a> · 2026-12-17
+</td>
+<td width="33%" valign="top">
 <a id="x-anime-style-product-ads-reference-analysis-prompt-draft-first-workflow-24041061"></a>
 <a href="https://x.com/simonecanciello/status/2133303890624041061"><img src="https://pbs.twimg.com/amplify_video_thumb/2133303849867730944/img/xoHmveeMa30LITv6.jpg" width="240" alt="Anime-style product ads: reference analysis prompt + draft-first workflow"></a><br>
 <b><a href="https://x.com/simonecanciello/status/2133303890624041061">Anime-style product ads: reference analysis prompt + draft-first workflow</a></b><br>
@@ -86,6 +95,8 @@ Workflow for a 45-second sequence: character sheets, three 15-second scenes of f
 <a href="https://x.com/Arkatech">@Arkatech</a>
 <br><a href="https://x.com/Arkatech/status/2133075319145799969">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="web-kling-4-5-preview-long-takes-frames-and-drafts-pika-learn"></a>
 <a href="https://pika.art/learn/kling-4-5-preview-prompt-guide"><img src="https://pika.art/en/learn/kling-4-5-preview-prompt-guide/opengraph-image-1dz7z1?0579430eec9fe3ee" width="240" alt="Kling 4.5 Preview: long takes, frames and drafts (Pika Learn)"></a><br>
@@ -95,8 +106,6 @@ A guide to directing long takes, first and last frames, and drafts in Kling 4.5 
 <a href="https://pika.art">@Pika</a>
 <br><a href="https://pika.art/learn/kling-4-5-preview-prompt-guide">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="web-kling-4-5-preview-prompt-guide-for-45-second-clips-pixel-doj"></a>
 <p><em>No still preview</em></p>
@@ -115,6 +124,8 @@ How to write prompts, from a short story outline the model expands into shots to
 <a href="https://runware.ai">@Runware</a>
 <br><a href="https://runware.ai/docs/models/klingai-video-4-5-preview/guides/prompting">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="web-how-to-use-kling-4-5-preview-in-keyframes"></a>
 <a href="https://oakgen.ai/blog/kling-4-5-how-to-use"><img src="https://cdn.oakgen.ai/model-pages/kling-4-5-preview/cover-how-to-use.webp" width="240" alt="How to use Kling 4.5 Preview in Keyframes"></a><br>
@@ -124,8 +135,6 @@ First-video walkthrough: pick Keyframes in Kling's web app, select Kling 4.5 Pre
 <a href="https://oakgen.ai">@Oakgen.ai</a>
 <br><a href="https://oakgen.ai/blog/kling-4-5-how-to-use">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="web-kling-4-5-five-step-guide-480p-draft-then-final-dong-ai"></a>
 <p><em>No still preview</em></p>
@@ -135,7 +144,6 @@ Chinese beginner guide to Kling 4.5 Preview: 45-second clips, the 480p draft-to-
 <a href="https://dong.xs91.com">@懂AI (AI执行官)</a>
 <br><a href="https://dong.xs91.com/archives/15157.html">Post</a> · 2026-12-16
 </td>
-<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

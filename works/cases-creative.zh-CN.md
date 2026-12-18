@@ -4,7 +4,7 @@
 
 文字渲染、Logo 动画、画风保持等创意用法。
 
-共 6 条。本页 6 条。
+共 7 条。本页 7 条。
 
 <table>
 <tr>
@@ -18,6 +18,15 @@
 <br><a href="https://x.com/visualsbyAyra/status/2132981841564971240">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-live-news-report-takes-a-wild-turn-08839422"></a>
+<a href="https://x.com/AvaSmith771/status/2133228019208839422"><img src="https://pbs.twimg.com/amplify_video_thumb/2133213909012156417/img/1fLGfH-kA8ofcxp8.jpg" width="240" alt="常规新闻直播突发离奇反转"></a><br>
+<b><a href="https://x.com/AvaSmith771/status/2133228019208839422">常规新闻直播突发离奇反转</a></b><br>
+在 Renoise 上使用可灵 4.5 Preview 制作的创意短片，一场普通的现场新闻播报突然走向失控反转。<br>
+<sub>A routine live news broadcast escalates into an unexpected twist, created with Kling 4.5 Preview on Renoise.</sub><br>
+<a href="https://x.com/AvaSmith771">@AvaSmith771</a>
+<br><a href="https://x.com/AvaSmith771/status/2133228019208839422">原帖</a> · 2026-12-16
+</td>
+<td width="33%" valign="top">
 <a id="x-realistic-paws-and-fur-in-motion-93212287"></a>
 <a href="https://x.com/jessicaonweb/status/2132563790793212287"><img src="https://pbs.twimg.com/amplify_video_thumb/2132563713748086785/img/K3oa-g_hFu2LfDpM.jpg" width="240" alt="爪子落地和毛发运动很真实"></a><br>
 <b><a href="https://x.com/jessicaonweb/status/2132563790793212287">爪子落地和毛发运动很真实</a></b><br>
@@ -26,6 +35,8 @@
 <a href="https://x.com/jessicaonweb">@jessicaonweb</a>
 <br><a href="https://x.com/jessicaonweb/status/2132563790793212287">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-we-love-cats-09529057"></a>
 <a href="https://x.com/keshiAIart/status/2133171658609529057"><img src="https://pbs.twimg.com/amplify_video_thumb/2132873782541115398/img/sF2Xvx7w4EdFLvUo.jpg" width="240" alt="我们爱猫"></a><br>
@@ -35,8 +46,6 @@ keshiAIart 用可灵 4.5 Preview 做的猫咪短片，配文「我们爱猫！�
 <a href="https://x.com/keshiAIart">@keshiAIart</a>
 <br><a href="https://x.com/keshiAIart/status/2133171658609529057">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-title-logo-animation-05653812"></a>
 <a href="https://x.com/naoyuki_okada/status/2131310933905653812"><img src="https://pbs.twimg.com/amplify_video_thumb/2131310257708433408/img/8RaYK2HPu3zHEOzh.jpg" width="240" alt="标题 Logo 动画"></a><br>
@@ -55,6 +64,8 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 <a href="https://x.com/jerrod_lew">@jerrod_lew</a>
 <br><a href="https://x.com/jerrod_lew/status/2132205597953233129">原帖</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-japanese-text-rendered-right-on-a-book-cover-14310771"></a>
 <a href="https://x.com/os_shim/status/2131281035514310771"><img src="https://pbs.twimg.com/amplify_video_thumb/2131278381740335105/img/yR5yU0ehp7RfJ4zE.jpg" width="240" alt="书名日文也能写对"></a><br>
@@ -64,5 +75,7 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 <a href="https://x.com/os_shim">@os_shim</a>
 <br><a href="https://x.com/os_shim/status/2131281035514310771">原帖</a> · 2026-12-11
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
