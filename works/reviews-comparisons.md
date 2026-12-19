@@ -4,7 +4,7 @@
 
 Reviews, arena leaderboards and comparisons with other video models.
 
-22 works. This page shows 22.
+26 works. This page shows 26.
 
 <table>
 <tr>
@@ -85,6 +85,17 @@ The author reports $28.69 on Seedance 2.0 vs $8.27 on Kling 4.5 for the same fig
 <br><a href="https://x.com/GTOmindset/status/2132743272867217845">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-same-prompt-kling-4-5-preview-compared-with-seedance-2-6-87436146"></a>
+<a href="https://x.com/kantakanta1233/status/2133933973487436146"><img src="https://pbs.twimg.com/amplify_video_thumb/2133933764703326208/img/fYJyJOtPvX9VK-5X.jpg" width="240" alt="Same-prompt Kling 4.5 Preview compared with Seedance 2.6"></a><br>
+<b><a href="https://x.com/kantakanta1233/status/2133933973487436146">Same-prompt Kling 4.5 Preview compared with Seedance 2.6</a></b><br>
+A Kling 4.5 Preview clip on Sousaku AI generated with the same prompt as a quoted Seedance 2.6 clip, posted for comparison.<br>
+<sub>在 Sousaku AI 上用与所引用的 Seedance 2.6 相同的提示词生成 Kling 4.5 Preview 视频，供对比观看。</sub><br>
+<a href="https://x.com/kantakanta1233">@kantakanta1233</a>
+<br><a href="https://x.com/kantakanta1233/status/2133933973487436146">Post</a> · 2026-12-18
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-solo-leveling-statue-boss-fight-kling-4-5-vs-seedance-2-5-57192957"></a>
 <a href="https://x.com/_exsay/status/2132893208057192957"><img src="https://pbs.twimg.com/amplify_video_thumb/2132890282844700672/img/PKkvPR0oqC9vXECT.jpg" width="240" alt="Solo Leveling statue boss fight: Kling 4.5 vs Seedance 2.5"></a><br>
 <b><a href="https://x.com/_exsay/status/2132893208057192957">Solo Leveling statue boss fight: Kling 4.5 vs Seedance 2.5</a></b><br>
@@ -93,8 +104,6 @@ Same prompt and scene on both models. The author gives Kling 4.5 the win for cam
 <a href="https://x.com/_exsay">@_exsay</a>
 <br><a href="https://x.com/_exsay/status/2132893208057192957">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-sports-anime-kling-4-5-vs-seedance-2-5-42507842"></a>
 <a href="https://x.com/sunra_ai/status/2132795302742507842"><img src="https://pbs.twimg.com/amplify_video_thumb/2132734934410465280/img/lqSkX8qIoNtHoQiG.jpg" width="240" alt="Sports anime: Kling 4.5 vs Seedance 2.5"></a><br>
@@ -104,6 +113,17 @@ Sunra runs the same sports-anime swing scene on Kling 4.5 and Seedance 2.5.<br>
 <a href="https://x.com/sunra_ai">@sunra_ai</a>
 <br><a href="https://x.com/sunra_ai/status/2132795302742507842">Post</a> · 2026-12-15
 </td>
+<td width="33%" valign="top">
+<a id="x-same-story-cost-comparison-of-seedance-2-5-kling-4-5-and-minimax-h3-91653687"></a>
+<a href="https://x.com/ImaStudio_ai/status/2133753241091653687"><img src="https://pbs.twimg.com/amplify_video_thumb/2133752835292684288/img/dhv-781JagZRnlvM.jpg" width="240" alt="Same-story cost comparison of Seedance 2.5, Kling 4.5 and MiniMax H3"></a><br>
+<b><a href="https://x.com/ImaStudio_ai/status/2133753241091653687">Same-story cost comparison of Seedance 2.5, Kling 4.5 and MiniMax H3</a></b><br>
+Ima Studio compared the same animated adventure across Seedance 2.5, Kling 4.5 and MiniMax H3, listing Kling 4.5 at $0.072/s.<br>
+<sub>Ima Studio 用同一段动画冒险测试 Seedance 2.5、Kling 4.5 和 MiniMax H3，并列出 Kling 4.5 的生成成本为每秒 0.072 美元。</sub><br>
+<a href="https://x.com/ImaStudio_ai">@ImaStudio_ai</a>
+<br><a href="https://x.com/ImaStudio_ai/status/2133753241091653687">Post</a> · 2026-12-18
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-seedance-2-5-vs-kling-4-5-side-by-side-18636388"></a>
 <a href="https://x.com/double_burger_2/status/2133093265918636388"><img src="https://pbs.twimg.com/amplify_video_thumb/2133078321152065536/img/8g2aGzKUO--g05oE.jpg" width="240" alt="Seedance 2.5 vs Kling 4.5 side by side"></a><br>
@@ -122,8 +142,6 @@ Previs workflow comparison pitting 3D previs + HappyWan on OpenArt against a sin
 <a href="https://x.com/ponzponz15">@ponzponz15</a>
 <br><a href="https://x.com/ponzponz15/status/2133380135978143822">Post</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-mecha-iron-man-vs-mecha-doom-kling-4-5-vs-happywan-70340986"></a>
 <a href="https://x.com/hippieh0p/status/2133274488070340986"><img src="https://pbs.twimg.com/amplify_video_thumb/2133272862353997824/img/pCK9vAvsYGqHmgvb.jpg" width="240" alt="Mecha Iron Man vs Mecha Doom: Kling 4.5 vs HappyWan"></a><br>
@@ -132,6 +150,17 @@ Text-to-video comparison: the author finds Kling 4.5 better at action and prefer
 <sub>文生视频对比：作者觉得可灵 4.5 的动作更好，但更喜欢 HappyWan 的角色造型；HappyWan 一侧是从更长片段剪出来的。</sub><br>
 <a href="https://x.com/hippieh0p">@hippieh0p</a>
 <br><a href="https://x.com/hippieh0p/status/2133274488070340986">Post</a> · 2026-12-16
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-30-second-fictional-trailer-kling-4-5-preview-vs-seedance-2-6-25425883"></a>
+<a href="https://x.com/tilna_atelier/status/2133993199425425883"><img src="https://pbs.twimg.com/amplify_video_thumb/2133989864144306176/img/HVUnYHTU3wtKDVid.jpg" width="240" alt="30-second fictional trailer: Kling 4.5 Preview vs Seedance 2.6"></a><br>
+<b><a href="https://x.com/tilna_atelier/status/2133993199425425883">30-second fictional trailer: Kling 4.5 Preview vs Seedance 2.6</a></b><br>
+A same-prompt comparison of a 30-second fictional movie trailer, noting Kling 4.5 Preview’s lighting and scale and Seedance 2.6’s character consistency.<br>
+<sub>用相同提示词生成 30 秒虚构电影预告，比较 Kling 4.5 Preview 的光影与规模感，以及 Seedance 2.6 的角色一致性。</sub><br>
+<a href="https://x.com/tilna_atelier">@tilna_atelier</a>
+<br><a href="https://x.com/tilna_atelier/status/2133993199425425883">Post</a> · 2026-12-18
 </td>
 <td width="33%" valign="top">
 <a id="x-animation-test-kling-4-5-preview-vs-happywan-vs-magi-2-14325361"></a>
@@ -220,7 +249,15 @@ A 16-second courtyard-to-café one-take with Mandarin ordering, run on Kling 4.5
 <a href="https://x.com/sands321_">@sands321_</a>
 <br><a href="https://x.com/sands321_/status/2133093133684707755">Post</a> · 2026-12-16
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="x-flying-pelican-comparison-seedance-2-6-vs-kling-4-5-40662315"></a>
+<a href="https://x.com/vastxie/status/2134066177240662315"><img src="https://pbs.twimg.com/amplify_video_thumb/2133971094365425664/img/MSXz4itp1jZX5NrI.jpg" width="240" alt="Flying pelican comparison: Seedance 2.6 vs Kling 4.5"></a><br>
+<b><a href="https://x.com/vastxie/status/2134066177240662315">Flying pelican comparison: Seedance 2.6 vs Kling 4.5</a></b><br>
+A comparison of the same flying pelican, Seedance 2.6 (30s, 60fps) above and Kling 4.5 (45s) below; the author says Kling 4.5 still leads in character artistry and camera smoothne…<br>
+<sub>用同一只飞行的鹈鹕对比上方 Seedance 2.6（30 秒、60fps）与下方 Kling 4.5（45 秒）；作者认为 Kling 4.5 在角色艺术性和镜头丝滑度上仍有明显优势。</sub><br>
+<a href="https://x.com/vastxie">@vastxie</a>
+<br><a href="https://x.com/vastxie/status/2134066177240662315">Post</a> · 2026-12-18
+</td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

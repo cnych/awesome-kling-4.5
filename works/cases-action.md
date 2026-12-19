@@ -4,7 +4,7 @@
 
 Fights, chases, monsters and battle-scale action.
 
-17 works. This page shows 17.
+21 works. This page shows 21.
 
 <table>
 <tr>
@@ -18,6 +18,15 @@ Kling's city-monster fight: every move, counterattack and reaction in a single 4
 <br><a href="https://x.com/Kling_ai/status/2132628290359742484">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-gogeta-vs-luffy-zoro-and-sanji-84369602"></a>
+<a href="https://x.com/Mirag_Azahar/status/2133708179284369602"><img src="https://pbs.twimg.com/amplify_video_thumb/2133708139627175936/img/uj-yfHbtMUMEzO-X.jpg" width="240" alt="Gogeta vs Luffy, Zoro and Sanji"></a><br>
+<b><a href="https://x.com/Mirag_Azahar/status/2133708179284369602">Gogeta vs Luffy, Zoro and Sanji</a></b><br>
+A Kling 4.5 Preview fight video pitting Gogeta against Luffy, Zoro and Sanji.<br>
+<sub>使用 Kling 4.5 Preview 制作的悟吉塔对战路飞、索隆与山治的打斗视频。</sub><br>
+<a href="https://x.com/Mirag_Azahar">@Mirag_Azahar</a>
+<br><a href="https://x.com/Mirag_Azahar/status/2133708179284369602">Post</a> · 2026-12-17
+</td>
+<td width="33%" valign="top">
 <a id="x-anakin-vs-obi-wan-duel-04779446"></a>
 <a href="https://x.com/YapayZekaSerisi/status/2132858958704779446"><img src="https://pbs.twimg.com/amplify_video_thumb/2132858187745263616/img/wyQYBVGKCM8tfpE-.jpg" width="240" alt="Anakin vs Obi-Wan duel"></a><br>
 <b><a href="https://x.com/YapayZekaSerisi/status/2132858958704779446">Anakin vs Obi-Wan duel</a></b><br>
@@ -26,6 +35,8 @@ A Star Wars-style Anakin vs Obi-Wan duel made with Kling 4.5 Preview; the author
 <a href="https://x.com/YapayZekaSerisi">@YapayZekaSerisi</a>
 <br><a href="https://x.com/YapayZekaSerisi/status/2132858958704779446">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-football-close-up-into-a-wide-tracking-shot-41259105"></a>
 <a href="https://x.com/Professor_134/status/2131652339241259105"><img src="https://pbs.twimg.com/amplify_video_thumb/2131652261302714368/img/beDU1ZxRI9--M9KQ.jpg" width="240" alt="Football close-up into a wide tracking shot"></a><br>
@@ -35,8 +46,6 @@ The clip goes from a tight close-up into a fast wide tracking shot down the pitc
 <a href="https://x.com/Professor_134">@Professor_134</a>
 <br><a href="https://x.com/Professor_134/status/2131652339241259105">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-vertical-action-cam-one-take-48523365"></a>
 <a href="https://x.com/seiiiiiiiiiiru/status/2131273255348523365"><img src="https://pbs.twimg.com/amplify_video_thumb/2131270604729044992/img/e4VjJZmuh_Fu89oK.jpg" width="240" alt="Vertical action-cam one-take"></a><br>
@@ -56,6 +65,8 @@ Action sequence pitting Tifa against Chun-Li across a luxury hotel ballroom, hot
 <a href="https://x.com/dreamfightai">@dreamfightai</a>
 <br><a href="https://x.com/dreamfightai/status/2133717345772384267">Post</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-cyberpunk-test-at-45-seconds-1080p-60191238"></a>
 <a href="https://x.com/OrctonAI/status/2131813447860191238"><img src="https://pbs.twimg.com/amplify_video_thumb/2131812650052943872/img/anMyPqsfvulPmzbd.jpg" width="240" alt="Cyberpunk test at 45 seconds, 1080p"></a><br>
@@ -65,8 +76,6 @@ OrctonAI's cyberpunk test, 45 seconds at 1080p, noting better action, consistenc
 <a href="https://x.com/OrctonAI">@OrctonAI</a>
 <br><a href="https://x.com/OrctonAI/status/2131813447860191238">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-xqc-long-prompt-motorcycle-chase-vault-heist-42381016"></a>
 <a href="https://x.com/FellMentKE/status/2133612022642381016"><img src="https://pbs.twimg.com/amplify_video_thumb/2133611983006253056/img/tzQdS7jwmtbFY7pE.jpg" width="240" alt="Testing a complex motorcycle chase and vault heist prompt"></a><br>
@@ -85,6 +94,8 @@ The author's second Kling 4.5 Preview video puts two fighters in a boxing ring t
 <a href="https://x.com/ojiji2025">@ojiji2025</a>
 <br><a href="https://x.com/ojiji2025/status/2131707378940727722">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-two-dragons-battle-in-light-and-darkness-49063837"></a>
 <a href="https://x.com/renataro9/status/2131296117749063837"><img src="https://pbs.twimg.com/amplify_video_thumb/2131294804344717312/img/GOtKegdW_rXrWpRc.jpg" width="240" alt="Two dragons battle in light and darkness"></a><br>
@@ -94,8 +105,6 @@ An early-access test of two giant dragons fighting; the author praises the scale
 <a href="https://x.com/renataro9">@renataro9</a>
 <br><a href="https://x.com/renataro9/status/2131296117749063837">Post</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-korean-style-action-film-in-one-text-to-video-pass-86328885"></a>
 <a href="https://x.com/agi_aibusi/status/2131699087586328885"><img src="https://pbs.twimg.com/media/HZVSKEZaQAAMC7M.jpg" width="240" alt="Korean-style action film in one text-to-video pass"></a><br>
@@ -115,6 +124,8 @@ WuxiaRocks runs another wuxia fight through Kling 4.5 Preview during early acces
 <a href="https://x.com/WuxiaRocks">@WuxiaRocks</a>
 <br><a href="https://x.com/WuxiaRocks/status/2131636748774166987">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-two-level-market-chase-compared-with-kling-4-and-seedance-73935706"></a>
 <a href="https://x.com/shikoba_86/status/2131401051873935706"><img src="https://pbs.twimg.com/amplify_video_thumb/2131400881190866945/img/Ry1xyW-iFMNykVv-.jpg" width="240" alt="Two-level market chase, compared with Kling 4 and Seedance"></a><br>
@@ -124,8 +135,6 @@ A runner takes the ramp while the pursuer takes the stairs. The author compares 
 <a href="https://x.com/shikoba_86">@shikoba_86</a>
 <br><a href="https://x.com/shikoba_86/status/2131401051873935706">Post</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-skateboard-scene-from-a-one-shot-prompt-21140261"></a>
 <a href="https://x.com/mxvdxn/status/2131320303821140261"><img src="https://pbs.twimg.com/amplify_video_thumb/2131317746373947392/img/klNMvhP6NN2eSh6L.jpg" width="240" alt="Skateboard scene from a one-shot prompt"></a><br>
@@ -144,6 +153,8 @@ A 45-second single-frame-start battle where two fighters take on a relentless wa
 <a href="https://x.com/Kuriyama890">@Kuriyama890</a>
 <br><a href="https://x.com/Kuriyama890/status/2133221652414775639">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-demon-samurai-red-moon-shrine-guard-75666701"></a>
 <a href="https://x.com/JulienAIArt/status/2133585122775666701"><img src="https://pbs.twimg.com/amplify_video_thumb/2133585066760777729/img/0nctKqZeWhZQ7n_x.jpg" width="240" alt="Demon samurai climbing to the shrine guard under a red moon"></a><br>
@@ -153,8 +164,6 @@ Kling AI CPP showcase depicting a demon samurai with a mask of faces ascending t
 <a href="https://x.com/JulienAIArt">@JulienAIArt</a>
 <br><a href="https://x.com/JulienAIArt/status/2133585122775666701">Post</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-shatter-the-fate-feathers-vs-fire-kinovi-45289873"></a>
 <a href="https://x.com/bozzxyz/status/2133502443145289873"><img src="https://pbs.twimg.com/amplify_video_thumb/2133502142023671809/img/DXGRn5TAoLvU66kh.jpg" width="240" alt="Shatter the Fate: feathers vs fire synced to music on Kinovi AI"></a><br>
@@ -165,6 +174,26 @@ Feathers-versus-fire combat choreography on frozen ground with hits synced to th
 <br><a href="https://x.com/bozzxyz/status/2133502443145289873">Post</a> · 2026-12-17
 </td>
 <td width="33%" valign="top">
+<a id="x-ribbon-drill-live-action-mixed-with-hand-drawn-2d-60678356"></a>
+<a href="https://x.com/aiehon_aya/status/2134045995260678356"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2134045925643567104/pu/img/zzPUgDO_eNXHEq69.jpg" width="240" alt="Ribbon Drill, live action mixed with hand-drawn 2D"></a><br>
+<b><a href="https://x.com/aiehon_aya/status/2134045995260678356">Ribbon Drill, live action mixed with hand-drawn 2D</a></b><br>
+An action piece “Ribbon Drill” generated in one pass with Kling 4.5 Preview, mixing live action and hand-drawn 2D over 45 seconds and 15 cuts.<br>
+<sub>用 Kling 4.5 Preview 一次生成的动作片《Ribbon Drill》，混合实拍与手绘 2D，时长 45 秒、共 15 个镜头。</sub><br>
+<a href="https://x.com/aiehon_aya">@aiehon_aya</a>
+<br><a href="https://x.com/aiehon_aya/status/2134045995260678356">Post</a> · 2026-12-18
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-void-warrior-vs-abyssal-titan-storyboard-and-animation-99434920"></a>
+<a href="https://x.com/Deevid_AI/status/2133947897599434920"><img src="https://pbs.twimg.com/amplify_video_thumb/2133872907881422848/img/aaLv8ti58hyuWiTm.jpg" width="240" alt="Void warrior vs abyssal titan, storyboard and animation"></a><br>
+<b><a href="https://x.com/Deevid_AI/status/2133947897599434920">Void warrior vs abyssal titan, storyboard and animation</a></b><br>
+A 30-second clip with the storyboard below and Kling 4.5 Preview animation above, showing a void warrior fighting an abyssal titan, directed by GPT-6.3.<br>
+<sub>一段 30 秒视频，下方为分镜、上方为 Kling 4.5 Preview 动画，内容是虚空战士对抗深渊泰坦，由 GPT-6.3 导演。</sub><br>
+<a href="https://x.com/Deevid_AI">@Deevid_AI</a>
+<br><a href="https://x.com/Deevid_AI/status/2133947897599434920">Post</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
 <a id="x-water-dragon-vs-purple-lightning-duel-599841083"></a>
 <a href="https://x.com/Rokuhiro01/status/2133466100599841083"><img src="https://pbs.twimg.com/amplify_video_thumb/2133466074754805761/img/9ZCNXpxZHFVPWN4Z.jpg" width="240" alt="Water dragon vs purple lightning battle"></a><br>
 <b><a href="https://x.com/Rokuhiro01/status/2133466100599841083">Water dragon vs purple lightning battle</a></b><br>
@@ -173,6 +202,14 @@ Fantasy elemental duel pitting a water dragon against purple lightning, generate
 <a href="https://x.com/Rokuhiro01">@Rokuhiro01</a>
 <br><a href="https://x.com/Rokuhiro01/status/2133466100599841083">Post</a> · 2026-12-17
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="x-racing-battle-made-with-kling-4-5-preview-08621714"></a>
+<a href="https://x.com/ZEN1TH_Hwang/status/2133702659408621714"><img src="https://pbs.twimg.com/amplify_video_thumb/2133702533906653184/img/k2Ko2An7BgGCbvfO.jpg" width="240" alt="Racing battle made with Kling 4.5 Preview"></a><br>
+<b><a href="https://x.com/ZEN1TH_Hwang/status/2133702659408621714">Racing battle made with Kling 4.5 Preview</a></b><br>
+A racing battle the author says was previously hard to make, assembled from several Kling 4.5 Preview clips and edited by the author, with a self-written prompt.<br>
+<sub>作者称此前难以实现的赛车对战，用 Kling 4.5 Preview 生成多段素材后自行剪辑，提示词也由本人撰写。</sub><br>
+<a href="https://x.com/ZEN1TH_Hwang">@ZEN1TH_Hwang</a>
+<br><a href="https://x.com/ZEN1TH_Hwang/status/2133702659408621714">Post</a> · 2026-12-17
+</td>
 </tr>
 </table>
