@@ -61,7 +61,7 @@ Kling 4.5 Preview 是可灵 AI 下一代视频模型（即将推出的 Kling 4.5
 
 ### 热门案例：动作与大场面
 
-打斗、追逐、怪兽和战争等大动作场面。 这里先列 9 条，共 17 条。
+打斗、追逐、怪兽和战争等大动作场面。 这里先列 9 条，共 21 条。
 
 <table>
 <tr>
@@ -75,6 +75,15 @@ Kling 4.5 Preview 是可灵 AI 下一代视频模型（即将推出的 Kling 4.5
 <br><a href="https://x.com/Kling_ai/status/2132628290359742484">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-gogeta-vs-luffy-zoro-and-sanji-84369602"></a>
+<a href="https://x.com/Mirag_Azahar/status/2133708179284369602"><img src="assets/previews/x-gogeta-vs-luffy-zoro-and-sanji-84369602.gif" width="240" alt="悟吉塔对战路飞、索隆与山治"></a><br>
+<b><a href="https://x.com/Mirag_Azahar/status/2133708179284369602">悟吉塔对战路飞、索隆与山治</a></b><br>
+使用 Kling 4.5 Preview 制作的悟吉塔对战路飞、索隆与山治的打斗视频。<br>
+<sub>A Kling 4.5 Preview fight video pitting Gogeta against Luffy, Zoro and Sanji.</sub><br>
+<a href="https://x.com/Mirag_Azahar">@Mirag_Azahar</a>
+<br><a href="https://x.com/Mirag_Azahar/status/2133708179284369602">原帖</a> · 2026-12-17
+</td>
+<td width="33%" valign="top">
 <a id="x-anakin-vs-obi-wan-duel-04779446"></a>
 <a href="https://x.com/YapayZekaSerisi/status/2132858958704779446"><img src="https://pbs.twimg.com/amplify_video_thumb/2132858187745263616/img/wyQYBVGKCM8tfpE-.jpg" width="240" alt="安纳金对欧比旺：光剑对决"></a><br>
 <b><a href="https://x.com/YapayZekaSerisi/status/2132858958704779446">安纳金对欧比旺：光剑对决</a></b><br>
@@ -83,6 +92,8 @@ Kling 4.5 Preview 是可灵 AI 下一代视频模型（即将推出的 Kling 4.5
 <a href="https://x.com/YapayZekaSerisi">@YapayZekaSerisi</a>
 <br><a href="https://x.com/YapayZekaSerisi/status/2132858958704779446">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-football-close-up-into-a-wide-tracking-shot-41259105"></a>
 <a href="https://x.com/Professor_134/status/2131652339241259105"><img src="assets/previews/x-football-close-up-into-a-wide-tracking-shot-41259105.gif" width="240" alt="足球：从特写切到大范围跟拍"></a><br>
@@ -92,8 +103,6 @@ Kling 4.5 Preview 是可灵 AI 下一代视频模型（即将推出的 Kling 4.5
 <a href="https://x.com/Professor_134">@Professor_134</a>
 <br><a href="https://x.com/Professor_134/status/2131652339241259105">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-vertical-action-cam-one-take-48523365"></a>
 <a href="https://x.com/seiiiiiiiiiiru/status/2131273255348523365"><img src="assets/previews/x-vertical-action-cam-one-take-48523365.gif" width="240" alt="竖屏运动相机视角一镜到底"></a><br>
@@ -113,6 +122,8 @@ Kling 4.5 Preview 是可灵 AI 下一代视频模型（即将推出的 Kling 4.5
 <a href="https://x.com/dreamfightai">@dreamfightai</a>
 <br><a href="https://x.com/dreamfightai/status/2133717345772384267">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-cyberpunk-test-at-45-seconds-1080p-60191238"></a>
 <a href="https://x.com/OrctonAI/status/2131813447860191238"><img src="assets/previews/x-cyberpunk-test-at-45-seconds-1080p-60191238.gif" width="240" alt="赛博朋克测试：45 秒 1080p"></a><br>
@@ -122,8 +133,6 @@ OrctonAI 的赛博朋克测试，1080p 共 45 秒，作者认为动作、一致�
 <a href="https://x.com/OrctonAI">@OrctonAI</a>
 <br><a href="https://x.com/OrctonAI/status/2131813447860191238">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-xqc-long-prompt-motorcycle-chase-vault-heist-42381016"></a>
 <a href="https://x.com/FellMentKE/status/2133612022642381016"><img src="assets/previews/x-xqc-long-prompt-motorcycle-chase-vault-heist-42381016.gif" width="240" alt="长提示词实测：摩托追逐加金库劫案连续剧情"></a><br>
@@ -142,25 +151,16 @@ OrctonAI 的赛博朋克测试，1080p 共 45 秒，作者认为动作、一致�
 <a href="https://x.com/ojiji2025">@ojiji2025</a>
 <br><a href="https://x.com/ojiji2025/status/2131707378940727722">原帖</a> · 2026-12-12
 </td>
-<td width="33%" valign="top">
-<a id="x-two-dragons-battle-in-light-and-darkness-49063837"></a>
-<a href="https://x.com/renataro9/status/2131296117749063837"><img src="assets/previews/x-two-dragons-battle-in-light-and-darkness-49063837.gif" width="240" alt="光与暗的双龙大战"></a><br>
-<b><a href="https://x.com/renataro9/status/2131296117749063837">光与暗的双龙大战</a></b><br>
-抢先体验作品：两条巨龙交战。作者称赞鳞片质感和流畅动作，并在评论区放了 4.0 版本对比。<br>
-<sub>An early-access test of two giant dragons fighting; the author praises the scale texture and smooth motion and posts a Kling 4.0 version in the replies for comparison.</sub><br>
-<a href="https://x.com/renataro9">@renataro9</a>
-<br><a href="https://x.com/renataro9/status/2131296117749063837">原帖</a> · 2026-12-11
-</td>
 </tr>
 </table>
 
-[全部 17 条](works/cases-action.zh-CN.md)
+[全部 21 条](works/cases-action.zh-CN.md)
 
 <a id="cases-animation"></a>
 
 ### 热门案例：动漫与动画
 
-动漫、2D、定格和风格化动画。 这里先列 9 条，共 36 条。
+动漫、2D、定格和风格化动画。 这里先列 9 条，共 47 条。
 
 <table>
 <tr>
@@ -253,13 +253,13 @@ nbykos 的片段里，简洁线稿风格始终没走样，角色表情一点点�
 </tr>
 </table>
 
-[全部 36 条](works/cases-animation.zh-CN.md)
+[全部 47 条](works/cases-animation.zh-CN.md)
 
 <a id="cases-cinematic"></a>
 
 ### 热门案例：电影感叙事
 
-短片、对白戏、预告片和一镜到底的叙事。 这里先列 9 条，共 26 条。
+短片、对白戏、预告片和一镜到底的叙事。 这里先列 9 条，共 30 条。
 
 <table>
 <tr>
@@ -273,6 +273,15 @@ nbykos 的片段里，简洁线稿风格始终没走样，角色表情一点点�
 <br><a href="https://x.com/niulaibaola/status/2132334738216296730">原帖</a> · 2026-12-14
 </td>
 <td width="33%" valign="top">
+<a id="x-never-lose-your-color-07255190"></a>
+<a href="https://x.com/koldo2k/status/2133701770807255190"><img src="assets/previews/x-never-lose-your-color-07255190.gif" width="240" alt="短片《Never lose your color》"></a><br>
+<b><a href="https://x.com/koldo2k/status/2133701770807255190">短片《Never lose your color》</a></b><br>
+使用 Midjourney V9 与 Kling 4.5 Preview 制作、关于为保留色彩而战斗的短片。<br>
+<sub>A short made with Midjourney V9 and Kling 4.5 Preview about fighting to keep your color.</sub><br>
+<a href="https://x.com/koldo2k">@koldo2k</a>
+<br><a href="https://x.com/koldo2k/status/2133701770807255190">原帖</a> · 2026-12-17
+</td>
+<td width="33%" valign="top">
 <a id="x-astronaut-before-a-vast-alien-organism-54768841"></a>
 <a href="https://x.com/Alin_Reaper05/status/2131407100454768841"><img src="assets/previews/x-astronaut-before-a-vast-alien-organism-54768841.gif" width="240" alt="宇航员面对巨大的外星生物"></a><br>
 <b><a href="https://x.com/Alin_Reaper05/status/2131407100454768841">宇航员面对巨大的外星生物</a></b><br>
@@ -282,6 +291,8 @@ nbykos 的片段里，简洁线稿风格始终没走样，角色表情一点点�
 <br><a href="https://x.com/Alin_Reaper05/status/2131407100454768841">原帖</a> · 2026-12-11
 <br><a href="works/prompts.zh-CN.md#x-astronaut-before-a-vast-alien-organism-54768841">提示词全文</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-the-little-cat-who-saved-a-baby-42449289"></a>
 <a href="https://x.com/HeyZoyaKhan/status/2131389333542449289"><img src="assets/previews/x-the-little-cat-who-saved-a-baby-42449289.gif" width="240" alt="小猫救婴儿"></a><br>
@@ -291,8 +302,6 @@ nbykos 的片段里，简洁线稿风格始终没走样，角色表情一点点�
 <a href="https://x.com/HeyZoyaKhan">@HeyZoyaKhan</a>
 <br><a href="https://x.com/HeyZoyaKhan/status/2131389333542449289">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-welcome-to-steampunk-city-28092674"></a>
 <a href="https://x.com/dvorahfr/status/2132812120828092674"><img src="assets/previews/x-welcome-to-steampunk-city-28092674.gif" width="240" alt="欢迎来到蒸汽朋克之城"></a><br>
@@ -311,6 +320,8 @@ MayorKingAI 的第一支 4.5 Preview 作品，他看重画质、对提示词的�
 <a href="https://x.com/MayorKingAI">@MayorKingAI</a>
 <br><a href="https://x.com/MayorKingAI/status/2132224524632658042">原帖</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-a-child-pruning-scissors-and-a-giant-shadow-tree-62549182"></a>
 <a href="https://x.com/umesh_ai/status/2131292990962549182"><img src="assets/previews/x-a-child-pruning-scissors-and-a-giant-shadow-tree-62549182.gif" width="240" alt="孩子、修枝剪和巨大的树影"></a><br>
@@ -321,8 +332,6 @@ MayorKingAI 的第一支 4.5 Preview 作品，他看重画质、对提示词的�
 <br><a href="https://x.com/umesh_ai/status/2131292990962549182">原帖</a> · 2026-12-11
 <br><a href="works/prompts.zh-CN.md#x-a-child-pruning-scissors-and-a-giant-shadow-tree-62549182">提示词全文</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-multi-shot-sequence-from-one-prompt-no-edits-77855826"></a>
 <a href="https://x.com/ozansihay/status/2131336400477855826"><img src="assets/previews/x-multi-shot-sequence-from-one-prompt-no-edits-77855826.gif" width="240" alt="一条提示词生成多镜头，不剪辑"></a><br>
@@ -341,19 +350,10 @@ AI__TSUBAKI 认为画质比 4.0 明显提升，并介绍了先出 480p 草稿再
 <a href="https://x.com/AI__TSUBAKI">@AI__TSUBAKI</a>
 <br><a href="https://x.com/AI__TSUBAKI/status/2131282292756852950">原帖</a> · 2026-12-11
 </td>
-<td width="33%" valign="top">
-<a id="x-santa-black-returns-for-the-holidays-50770532"></a>
-<a href="https://x.com/Diesol/status/2131569913550770532"><img src="assets/previews/x-santa-black-returns-for-the-holidays-50770532.gif" width="240" alt="黑人圣诞老人回来了"></a><br>
-<b><a href="https://x.com/Diesol/status/2131569913550770532">黑人圣诞老人回来了</a></b><br>
-Diesol 用一次 45 秒生成，延续他每年节日都做的黑人圣诞老人故事。<br>
-<sub>Diesol brings back his holiday Santa Black story in one 45-second generation.</sub><br>
-<a href="https://x.com/Diesol">@Diesol</a>
-<br><a href="https://x.com/Diesol/status/2131569913550770532">原帖</a> · 2026-12-12
-</td>
 </tr>
 </table>
 
-[全部 26 条](works/cases-cinematic.zh-CN.md)
+[全部 30 条](works/cases-cinematic.zh-CN.md)
 
 <a id="cases-music"></a>
 
@@ -579,7 +579,7 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 
 ## 教程与工作流
 
-教程、工作流和上手指南。 这里先列 9 条，共 14 条。
+教程、工作流和上手指南。 这里先列 9 条，共 15 条。
 
 <table>
 <tr>
@@ -593,6 +593,15 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 <br><a href="https://x.com/sulfursz/status/2132538983020409120">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-step-by-step-ai-anime-fights-with-claude-and-kling-4-5-preview-93671840"></a>
+<a href="https://x.com/dogukanbuilds/status/2133698606393671840"><img src="assets/previews/x-step-by-step-ai-anime-fights-with-claude-and-kling-4-5-preview-93671840.gif" width="240" alt="用 Claude 与 Kling 4.5 Preview 逐步制作 AI 动漫打斗"></a><br>
+<b><a href="https://x.com/dogukanbuilds/status/2133698606393671840">用 Claude 与 Kling 4.5 Preview 逐步制作 AI 动漫打斗</a></b><br>
+介绍在 Fal 上用 Claude 和 Kling 4.5 Preview 制作 AI 动漫打斗的分步流程，先把整场打斗画成九格漫画页。<br>
+<sub>A step-by-step workflow for AI anime fights using Claude and Kling 4.5 Preview on Fal, starting by drawing the fight as a nine-panel manga page.</sub><br>
+<a href="https://x.com/dogukanbuilds">@dogukanbuilds</a>
+<br><a href="https://x.com/dogukanbuilds/status/2133698606393671840">原帖</a> · 2026-12-17
+</td>
+<td width="33%" valign="top">
 <a id="x-kling-4-5-preview-on-magnific-with-a-full-prompt-58923588"></a>
 <a href="https://x.com/techhalla/status/2132623978258923588"><img src="assets/previews/x-kling-4-5-preview-on-magnific-with-a-full-prompt-58923588.gif" width="240" alt="在 Magnific 用可灵 4.5 Preview，附完整提示词"></a><br>
 <b><a href="https://x.com/techhalla/status/2132623978258923588">在 Magnific 用可灵 4.5 Preview，附完整提示词</a></b><br>
@@ -602,6 +611,8 @@ techhalla 的串：在 Magnific 里使用，一条提示词，先 480p 草稿再
 <br><a href="https://x.com/techhalla/status/2132623978258923588">原帖</a> · 2026-12-15
 <br><a href="works/prompts.zh-CN.md#x-kling-4-5-preview-on-magnific-with-a-full-prompt-58923588">提示词全文</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-comfyui-workflow-lora-frames-astra-prompt-draft-then-upscale-40524821"></a>
 <a href="https://x.com/hellorob/status/2132975032540524821"><img src="https://pbs.twimg.com/amplify_video_thumb/2132974159432994816/img/RHZEwKgTVrUioIb8.jpg" width="240" alt="ComfyUI 工作流：LoRA 首尾帧 + Astra 写提示词 + 样片再放大"></a><br>
@@ -611,8 +622,6 @@ ComfyUI 流程：用 MiniMax H3 图像 LoRA 生成首尾帧，GPT-6.3 Astra 写�
 <a href="https://x.com/hellorob">@hellorob</a>
 <br><a href="https://x.com/hellorob/status/2132975032540524821">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-anime-short-directed-by-voice-notes-claude-higgsfield-mcp-kling-4-5-66377623"></a>
 <a href="https://x.com/PJaccetturo/status/2133359786666377623"><img src="https://pbs.twimg.com/amplify_video_thumb/2133355706527215616/img/LcoVfOk8jAHN3gQY.jpg" width="240" alt="用语音批注导演的动画短片：Claude + Higgsfield MCP + Kling 4.5"></a><br>
@@ -631,6 +640,8 @@ OrctonAI 把可灵 MCP 接到 OpenAI Codex，在同一个对话里查余额、�
 <a href="https://x.com/OrctonAI">@OrctonAI</a>
 <br><a href="https://x.com/OrctonAI/status/2133156620221780362">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-coin-chaining-kling-4-5-and-happy-wan-workflow-46929397"></a>
 <a href="https://x.com/aiehon_aya/status/2133404485946929397"><img src="assets/previews/x-coin-chaining-kling-4-5-and-happy-wan-workflow-46929397.gif" width="240" alt="跨模型工作流《Coin》：用角色设定图衔接可灵 4.5 与 Happy Wan"></a><br>
@@ -640,8 +651,6 @@ OrctonAI 把可灵 MCP 接到 OpenAI Codex，在同一个对话里查余额、�
 <a href="https://x.com/aiehon_aya">@aiehon_aya</a>
 <br><a href="https://x.com/aiehon_aya/status/2133404485946929397">原帖</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-anime-style-product-ads-reference-analysis-prompt-draft-first-workflow-24041061"></a>
 <a href="https://x.com/simonecanciello/status/2133303890624041061"><img src="https://pbs.twimg.com/amplify_video_thumb/2133303849867730944/img/xoHmveeMa30LITv6.jpg" width="240" alt="动漫风产品广告：参考片分析提示词 + 先样片后正片"></a><br>
@@ -661,25 +670,16 @@ OrctonAI 把可灵 MCP 接到 OpenAI Codex，在同一个对话里查余额、�
 <a href="https://x.com/Arkatech">@Arkatech</a>
 <br><a href="https://x.com/Arkatech/status/2133075319145799969">原帖</a> · 2026-12-16
 </td>
-<td width="33%" valign="top">
-<a id="web-kling-4-5-preview-long-takes-frames-and-drafts-pika-learn"></a>
-<a href="https://pika.art/learn/kling-4-5-preview-prompt-guide"><img src="https://pika.art/en/learn/kling-4-5-preview-prompt-guide/opengraph-image-1dz7z1?0579430eec9fe3ee" width="240" alt="可灵 4.5 Preview：长镜头、首尾帧和草稿（Pika 教程）"></a><br>
-<b><a href="https://pika.art/learn/kling-4-5-preview-prompt-guide">可灵 4.5 Preview：长镜头、首尾帧和草稿（Pika 教程）</a></b><br>
-讲如何在可灵 4.5 Preview 里调度长镜头、用首尾帧和草稿。<br>
-<sub>A guide to directing long takes, first and last frames, and drafts in Kling 4.5 Preview.</sub><br>
-<a href="https://pika.art">@Pika</a>
-<br><a href="https://pika.art/learn/kling-4-5-preview-prompt-guide">原帖</a> · 2026-12-15
-</td>
 </tr>
 </table>
 
-[全部 14 条](works/tutorials.zh-CN.md)
+[全部 15 条](works/tutorials.zh-CN.md)
 
 <a id="prompts"></a>
 
 ## 提示词
 
-作者公开了提示词原文的作品。点开「提示词」可看全文。 这里先列 9 条，共 16 条。
+作者公开了提示词原文的作品。点开「提示词」可看全文。 这里先列 9 条，共 17 条。
 
 <table>
 <tr>
@@ -780,7 +780,7 @@ techhalla 的串：在 Magnific 里使用，一条提示词，先 480p 草稿再
 </tr>
 </table>
 
-[全部 16 条](works/prompts.zh-CN.md)
+[全部 17 条](works/prompts.zh-CN.md)
 
 <a id="limits"></a>
 
@@ -839,7 +839,7 @@ h64g_ 记录了先 480p 预览再出 1080p 的流程，同时指出暂时用不�
 
 ## 评测、榜单与对比
 
-评测、竞技场榜单，以及和其他视频模型的对比。 这里先列 9 条，共 22 条。
+评测、竞技场榜单，以及和其他视频模型的对比。 这里先列 9 条，共 26 条。
 
 <table>
 <tr>
@@ -920,18 +920,18 @@ Intelligence_ai 的文生视频竞技场里，4.5 Preview 排第五，比 4.0 �
 <br><a href="https://x.com/GTOmindset/status/2132743272867217845">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
-<a id="x-solo-leveling-statue-boss-fight-kling-4-5-vs-seedance-2-5-57192957"></a>
-<a href="https://x.com/_exsay/status/2132893208057192957"><img src="https://pbs.twimg.com/amplify_video_thumb/2132890282844700672/img/PKkvPR0oqC9vXECT.jpg" width="240" alt="我独自升级石像 Boss 战：可灵 4.5 对比 Seedance 2.5"></a><br>
-<b><a href="https://x.com/_exsay/status/2132893208057192957">我独自升级石像 Boss 战：可灵 4.5 对比 Seedance 2.5</a></b><br>
-同一提示词、同一场景对比两个模型。作者认为可灵 4.5 在运镜、光影、打击分量和破坏细节上胜出，同时肯定 Seedance 2.5 的特写和手绘感。<br>
-<sub>Same prompt and scene on both models. The author gives Kling 4.5 the win for camera work, lighting, scale and destruction, while noting Seedance 2.5's strong close-ups and hand-dr…</sub><br>
-<a href="https://x.com/_exsay">@_exsay</a>
-<br><a href="https://x.com/_exsay/status/2132893208057192957">原帖</a> · 2026-12-15
+<a id="x-same-prompt-kling-4-5-preview-compared-with-seedance-2-6-87436146"></a>
+<a href="https://x.com/kantakanta1233/status/2133933973487436146"><img src="assets/previews/x-same-prompt-kling-4-5-preview-compared-with-seedance-2-6-87436146.gif" width="240" alt="同一提示词下的 Kling 4.5 Preview 与 Seedance 2.6 对比"></a><br>
+<b><a href="https://x.com/kantakanta1233/status/2133933973487436146">同一提示词下的 Kling 4.5 Preview 与 Seedance 2.6 对比</a></b><br>
+在 Sousaku AI 上用与所引用的 Seedance 2.6 相同的提示词生成 Kling 4.5 Preview 视频，供对比观看。<br>
+<sub>A Kling 4.5 Preview clip on Sousaku AI generated with the same prompt as a quoted Seedance 2.6 clip, posted for comparison.</sub><br>
+<a href="https://x.com/kantakanta1233">@kantakanta1233</a>
+<br><a href="https://x.com/kantakanta1233/status/2133933973487436146">原帖</a> · 2026-12-18
 </td>
 </tr>
 </table>
 
-[全部 22 条](works/reviews-comparisons.zh-CN.md)
+[全部 26 条](works/reviews-comparisons.zh-CN.md)
 
 <a id="tools-platforms"></a>
 

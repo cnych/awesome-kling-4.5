@@ -61,7 +61,7 @@ Kling 4.5 works you can open and watch. Each shelf shows a short list and links 
 
 ### Cases: Action & Spectacle
 
-Fights, chases, monsters and battle-scale action. Showing 9 of 17.
+Fights, chases, monsters and battle-scale action. Showing 9 of 21.
 
 <table>
 <tr>
@@ -75,6 +75,15 @@ Kling's city-monster fight: every move, counterattack and reaction in a single 4
 <br><a href="https://x.com/Kling_ai/status/2132628290359742484">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-gogeta-vs-luffy-zoro-and-sanji-84369602"></a>
+<a href="https://x.com/Mirag_Azahar/status/2133708179284369602"><img src="assets/previews/x-gogeta-vs-luffy-zoro-and-sanji-84369602.gif" width="240" alt="Gogeta vs Luffy, Zoro and Sanji"></a><br>
+<b><a href="https://x.com/Mirag_Azahar/status/2133708179284369602">Gogeta vs Luffy, Zoro and Sanji</a></b><br>
+A Kling 4.5 Preview fight video pitting Gogeta against Luffy, Zoro and Sanji.<br>
+<sub>使用 Kling 4.5 Preview 制作的悟吉塔对战路飞、索隆与山治的打斗视频。</sub><br>
+<a href="https://x.com/Mirag_Azahar">@Mirag_Azahar</a>
+<br><a href="https://x.com/Mirag_Azahar/status/2133708179284369602">Post</a> · 2026-12-17
+</td>
+<td width="33%" valign="top">
 <a id="x-anakin-vs-obi-wan-duel-04779446"></a>
 <a href="https://x.com/YapayZekaSerisi/status/2132858958704779446"><img src="https://pbs.twimg.com/amplify_video_thumb/2132858187745263616/img/wyQYBVGKCM8tfpE-.jpg" width="240" alt="Anakin vs Obi-Wan duel"></a><br>
 <b><a href="https://x.com/YapayZekaSerisi/status/2132858958704779446">Anakin vs Obi-Wan duel</a></b><br>
@@ -83,6 +92,8 @@ A Star Wars-style Anakin vs Obi-Wan duel made with Kling 4.5 Preview; the author
 <a href="https://x.com/YapayZekaSerisi">@YapayZekaSerisi</a>
 <br><a href="https://x.com/YapayZekaSerisi/status/2132858958704779446">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-football-close-up-into-a-wide-tracking-shot-41259105"></a>
 <a href="https://x.com/Professor_134/status/2131652339241259105"><img src="assets/previews/x-football-close-up-into-a-wide-tracking-shot-41259105.gif" width="240" alt="Football close-up into a wide tracking shot"></a><br>
@@ -92,8 +103,6 @@ The clip goes from a tight close-up into a fast wide tracking shot down the pitc
 <a href="https://x.com/Professor_134">@Professor_134</a>
 <br><a href="https://x.com/Professor_134/status/2131652339241259105">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-vertical-action-cam-one-take-48523365"></a>
 <a href="https://x.com/seiiiiiiiiiiru/status/2131273255348523365"><img src="assets/previews/x-vertical-action-cam-one-take-48523365.gif" width="240" alt="Vertical action-cam one-take"></a><br>
@@ -113,6 +122,8 @@ Action sequence pitting Tifa against Chun-Li across a luxury hotel ballroom, hot
 <a href="https://x.com/dreamfightai">@dreamfightai</a>
 <br><a href="https://x.com/dreamfightai/status/2133717345772384267">Post</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-cyberpunk-test-at-45-seconds-1080p-60191238"></a>
 <a href="https://x.com/OrctonAI/status/2131813447860191238"><img src="assets/previews/x-cyberpunk-test-at-45-seconds-1080p-60191238.gif" width="240" alt="Cyberpunk test at 45 seconds, 1080p"></a><br>
@@ -122,8 +133,6 @@ OrctonAI's cyberpunk test, 45 seconds at 1080p, noting better action, consistenc
 <a href="https://x.com/OrctonAI">@OrctonAI</a>
 <br><a href="https://x.com/OrctonAI/status/2131813447860191238">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-xqc-long-prompt-motorcycle-chase-vault-heist-42381016"></a>
 <a href="https://x.com/FellMentKE/status/2133612022642381016"><img src="assets/previews/x-xqc-long-prompt-motorcycle-chase-vault-heist-42381016.gif" width="240" alt="Testing a complex motorcycle chase and vault heist prompt"></a><br>
@@ -142,25 +151,16 @@ The author's second Kling 4.5 Preview video puts two fighters in a boxing ring t
 <a href="https://x.com/ojiji2025">@ojiji2025</a>
 <br><a href="https://x.com/ojiji2025/status/2131707378940727722">Post</a> · 2026-12-12
 </td>
-<td width="33%" valign="top">
-<a id="x-two-dragons-battle-in-light-and-darkness-49063837"></a>
-<a href="https://x.com/renataro9/status/2131296117749063837"><img src="assets/previews/x-two-dragons-battle-in-light-and-darkness-49063837.gif" width="240" alt="Two dragons battle in light and darkness"></a><br>
-<b><a href="https://x.com/renataro9/status/2131296117749063837">Two dragons battle in light and darkness</a></b><br>
-An early-access test of two giant dragons fighting; the author praises the scale texture and smooth motion and posts a Kling 4.0 version in the replies for comparison.<br>
-<sub>抢先体验作品：两条巨龙交战。作者称赞鳞片质感和流畅动作，并在评论区放了 4.0 版本对比。</sub><br>
-<a href="https://x.com/renataro9">@renataro9</a>
-<br><a href="https://x.com/renataro9/status/2131296117749063837">Post</a> · 2026-12-11
-</td>
 </tr>
 </table>
 
-[All 17](works/cases-action.md)
+[All 21](works/cases-action.md)
 
 <a id="cases-animation"></a>
 
 ### Cases: Anime & Animation
 
-Anime, 2D, stop-motion and stylized animation. Showing 9 of 36.
+Anime, 2D, stop-motion and stylized animation. Showing 9 of 47.
 
 <table>
 <tr>
@@ -253,13 +253,13 @@ The dessert fight from the Jujutsu Kaisen S3 finale, Yuta vs Ishigori, remade wi
 </tr>
 </table>
 
-[All 36](works/cases-animation.md)
+[All 47](works/cases-animation.md)
 
 <a id="cases-cinematic"></a>
 
 ### Cases: Cinematic Stories
 
-Short films, dialogue scenes, trailers and one-take storytelling. Showing 9 of 26.
+Short films, dialogue scenes, trailers and one-take storytelling. Showing 9 of 30.
 
 <table>
 <tr>
@@ -273,6 +273,15 @@ The author says 4.5 Preview not only follows the prompt but adds its own ideas i
 <br><a href="https://x.com/niulaibaola/status/2132334738216296730">Post</a> · 2026-12-14
 </td>
 <td width="33%" valign="top">
+<a id="x-never-lose-your-color-07255190"></a>
+<a href="https://x.com/koldo2k/status/2133701770807255190"><img src="assets/previews/x-never-lose-your-color-07255190.gif" width="240" alt="Never lose your color"></a><br>
+<b><a href="https://x.com/koldo2k/status/2133701770807255190">Never lose your color</a></b><br>
+A short made with Midjourney V9 and Kling 4.5 Preview about fighting to keep your color.<br>
+<sub>使用 Midjourney V9 与 Kling 4.5 Preview 制作、关于为保留色彩而战斗的短片。</sub><br>
+<a href="https://x.com/koldo2k">@koldo2k</a>
+<br><a href="https://x.com/koldo2k/status/2133701770807255190">Post</a> · 2026-12-17
+</td>
+<td width="33%" valign="top">
 <a id="x-astronaut-before-a-vast-alien-organism-54768841"></a>
 <a href="https://x.com/Alin_Reaper05/status/2131407100454768841"><img src="assets/previews/x-astronaut-before-a-vast-alien-organism-54768841.gif" width="240" alt="Astronaut before a vast alien organism"></a><br>
 <b><a href="https://x.com/Alin_Reaper05/status/2131407100454768841">Astronaut before a vast alien organism</a></b><br>
@@ -282,6 +291,8 @@ A sci-fi scene of a lone astronaut in a subterranean chamber; the author posts t
 <br><a href="https://x.com/Alin_Reaper05/status/2131407100454768841">Post</a> · 2026-12-11
 <br><a href="works/prompts.md#x-astronaut-before-a-vast-alien-organism-54768841">Full prompt</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-the-little-cat-who-saved-a-baby-42449289"></a>
 <a href="https://x.com/HeyZoyaKhan/status/2131389333542449289"><img src="assets/previews/x-the-little-cat-who-saved-a-baby-42449289.gif" width="240" alt="The little cat who saved a baby"></a><br>
@@ -291,8 +302,6 @@ A short story about a cat rescuing a baby, made during early access, showing cha
 <a href="https://x.com/HeyZoyaKhan">@HeyZoyaKhan</a>
 <br><a href="https://x.com/HeyZoyaKhan/status/2131389333542449289">Post</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-welcome-to-steampunk-city-28092674"></a>
 <a href="https://x.com/dvorahfr/status/2132812120828092674"><img src="assets/previews/x-welcome-to-steampunk-city-28092674.gif" width="240" alt="Welcome to steampunk city"></a><br>
@@ -311,6 +320,8 @@ MayorKingAI's first 4.5 Preview video; he points to image quality, prompt adhere
 <a href="https://x.com/MayorKingAI">@MayorKingAI</a>
 <br><a href="https://x.com/MayorKingAI/status/2132224524632658042">Post</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-a-child-pruning-scissors-and-a-giant-shadow-tree-62549182"></a>
 <a href="https://x.com/umesh_ai/status/2131292990962549182"><img src="assets/previews/x-a-child-pruning-scissors-and-a-giant-shadow-tree-62549182.gif" width="240" alt="A child, pruning scissors and a giant shadow tree"></a><br>
@@ -321,8 +332,6 @@ A 15-second poetic experiment: cutting a sapling's branch makes its huge shadow 
 <br><a href="https://x.com/umesh_ai/status/2131292990962549182">Post</a> · 2026-12-11
 <br><a href="works/prompts.md#x-a-child-pruning-scissors-and-a-giant-shadow-tree-62549182">Full prompt</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-multi-shot-sequence-from-one-prompt-no-edits-77855826"></a>
 <a href="https://x.com/ozansihay/status/2131336400477855826"><img src="assets/previews/x-multi-shot-sequence-from-one-prompt-no-edits-77855826.gif" width="240" alt="Multi-shot sequence from one prompt, no edits"></a><br>
@@ -341,19 +350,10 @@ AI__TSUBAKI calls it a clear quality jump from 4.0 and explains the 480p draft t
 <a href="https://x.com/AI__TSUBAKI">@AI__TSUBAKI</a>
 <br><a href="https://x.com/AI__TSUBAKI/status/2131282292756852950">Post</a> · 2026-12-11
 </td>
-<td width="33%" valign="top">
-<a id="x-santa-black-returns-for-the-holidays-50770532"></a>
-<a href="https://x.com/Diesol/status/2131569913550770532"><img src="assets/previews/x-santa-black-returns-for-the-holidays-50770532.gif" width="240" alt="Santa Black returns for the holidays"></a><br>
-<b><a href="https://x.com/Diesol/status/2131569913550770532">Santa Black returns for the holidays</a></b><br>
-Diesol brings back his holiday Santa Black story in one 45-second generation.<br>
-<sub>Diesol 用一次 45 秒生成，延续他每年节日都做的黑人圣诞老人故事。</sub><br>
-<a href="https://x.com/Diesol">@Diesol</a>
-<br><a href="https://x.com/Diesol/status/2131569913550770532">Post</a> · 2026-12-12
-</td>
 </tr>
 </table>
 
-[All 26](works/cases-cinematic.md)
+[All 30](works/cases-cinematic.md)
 
 <a id="cases-music"></a>
 
@@ -579,7 +579,7 @@ Launch post: up to 45 seconds per generation, prompts up to 16,000 tokens, stron
 
 ## Tutorials & Workflows
 
-Tutorials, workflows and how-to guides. Showing 9 of 14.
+Tutorials, workflows and how-to guides. Showing 9 of 15.
 
 <table>
 <tr>
@@ -593,6 +593,15 @@ A five-step workflow: draw an original page, crop start and end frames, direct m
 <br><a href="https://x.com/sulfursz/status/2132538983020409120">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-step-by-step-ai-anime-fights-with-claude-and-kling-4-5-preview-93671840"></a>
+<a href="https://x.com/dogukanbuilds/status/2133698606393671840"><img src="assets/previews/x-step-by-step-ai-anime-fights-with-claude-and-kling-4-5-preview-93671840.gif" width="240" alt="Step-by-step AI anime fights with Claude and Kling 4.5 Preview"></a><br>
+<b><a href="https://x.com/dogukanbuilds/status/2133698606393671840">Step-by-step AI anime fights with Claude and Kling 4.5 Preview</a></b><br>
+A step-by-step workflow for AI anime fights using Claude and Kling 4.5 Preview on Fal, starting by drawing the fight as a nine-panel manga page.<br>
+<sub>介绍在 Fal 上用 Claude 和 Kling 4.5 Preview 制作 AI 动漫打斗的分步流程，先把整场打斗画成九格漫画页。</sub><br>
+<a href="https://x.com/dogukanbuilds">@dogukanbuilds</a>
+<br><a href="https://x.com/dogukanbuilds/status/2133698606393671840">Post</a> · 2026-12-17
+</td>
+<td width="33%" valign="top">
 <a id="x-kling-4-5-preview-on-magnific-with-a-full-prompt-58923588"></a>
 <a href="https://x.com/techhalla/status/2132623978258923588"><img src="assets/previews/x-kling-4-5-preview-on-magnific-with-a-full-prompt-58923588.gif" width="240" alt="Kling 4.5 Preview on Magnific, with a full prompt"></a><br>
 <b><a href="https://x.com/techhalla/status/2132623978258923588">Kling 4.5 Preview on Magnific, with a full prompt</a></b><br>
@@ -602,6 +611,8 @@ techhalla's thread on using the model in Magnific: one prompt, 480p draft then 1
 <br><a href="https://x.com/techhalla/status/2132623978258923588">Post</a> · 2026-12-15
 <br><a href="works/prompts.md#x-kling-4-5-preview-on-magnific-with-a-full-prompt-58923588">Full prompt</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-comfyui-workflow-lora-frames-astra-prompt-draft-then-upscale-40524821"></a>
 <a href="https://x.com/hellorob/status/2132975032540524821"><img src="https://pbs.twimg.com/amplify_video_thumb/2132974159432994816/img/RHZEwKgTVrUioIb8.jpg" width="240" alt="ComfyUI workflow: LoRA frames, Astra prompt, draft then upscale"></a><br>
@@ -611,8 +622,6 @@ A ComfyUI pipeline: MiniMax H3 image LoRA for the first and last frames, GPT-6.3
 <a href="https://x.com/hellorob">@hellorob</a>
 <br><a href="https://x.com/hellorob/status/2132975032540524821">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-anime-short-directed-by-voice-notes-claude-higgsfield-mcp-kling-4-5-66377623"></a>
 <a href="https://x.com/PJaccetturo/status/2133359786666377623"><img src="https://pbs.twimg.com/amplify_video_thumb/2133355706527215616/img/LcoVfOk8jAHN3gQY.jpg" width="240" alt="Anime short directed by voice notes: Claude + Higgsfield MCP + Kling 4.5"></a><br>
@@ -631,6 +640,8 @@ OrctonAI connects Kling's MCP to OpenAI Codex, checks balance, writes the prompt
 <a href="https://x.com/OrctonAI">@OrctonAI</a>
 <br><a href="https://x.com/OrctonAI/status/2133156620221780362">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-coin-chaining-kling-4-5-and-happy-wan-workflow-46929397"></a>
 <a href="https://x.com/aiehon_aya/status/2133404485946929397"><img src="assets/previews/x-coin-chaining-kling-4-5-and-happy-wan-workflow-46929397.gif" width="240" alt="'Coin': chaining Kling 4.5 Preview and Happy Wan via character sheets"></a><br>
@@ -640,8 +651,6 @@ OrctonAI connects Kling's MCP to OpenAI Codex, checks balance, writes the prompt
 <a href="https://x.com/aiehon_aya">@aiehon_aya</a>
 <br><a href="https://x.com/aiehon_aya/status/2133404485946929397">Post</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-anime-style-product-ads-reference-analysis-prompt-draft-first-workflow-24041061"></a>
 <a href="https://x.com/simonecanciello/status/2133303890624041061"><img src="https://pbs.twimg.com/amplify_video_thumb/2133303849867730944/img/xoHmveeMa30LITv6.jpg" width="240" alt="Anime-style product ads: reference analysis prompt + draft-first workflow"></a><br>
@@ -661,25 +670,16 @@ Workflow for a 45-second sequence: character sheets, three 15-second scenes of f
 <a href="https://x.com/Arkatech">@Arkatech</a>
 <br><a href="https://x.com/Arkatech/status/2133075319145799969">Post</a> · 2026-12-16
 </td>
-<td width="33%" valign="top">
-<a id="web-kling-4-5-preview-long-takes-frames-and-drafts-pika-learn"></a>
-<a href="https://pika.art/learn/kling-4-5-preview-prompt-guide"><img src="https://pika.art/en/learn/kling-4-5-preview-prompt-guide/opengraph-image-1dz7z1?0579430eec9fe3ee" width="240" alt="Kling 4.5 Preview: long takes, frames and drafts (Pika Learn)"></a><br>
-<b><a href="https://pika.art/learn/kling-4-5-preview-prompt-guide">Kling 4.5 Preview: long takes, frames and drafts (Pika Learn)</a></b><br>
-A guide to directing long takes, first and last frames, and drafts in Kling 4.5 Preview.<br>
-<sub>讲如何在可灵 4.5 Preview 里调度长镜头、用首尾帧和草稿。</sub><br>
-<a href="https://pika.art">@Pika</a>
-<br><a href="https://pika.art/learn/kling-4-5-preview-prompt-guide">Post</a> · 2026-12-15
-</td>
 </tr>
 </table>
 
-[All 14](works/tutorials.md)
+[All 15](works/tutorials.md)
 
 <a id="prompts"></a>
 
 ## Prompts
 
-Works whose authors published the full prompt. Open "Prompt" to read it. Showing 9 of 16.
+Works whose authors published the full prompt. Open "Prompt" to read it. Showing 9 of 17.
 
 <table>
 <tr>
@@ -780,7 +780,7 @@ Text-to-video with no start frame: a young woman chases a departing train throug
 </tr>
 </table>
 
-[All 16](works/prompts.md)
+[All 17](works/prompts.md)
 
 <a id="limits"></a>
 
@@ -839,7 +839,7 @@ h64g_ notes the 480p preview then 1080p flow, and that Omni references weren't a
 
 ## Reviews, Leaderboards & Comparisons
 
-Reviews, arena leaderboards and comparisons with other video models. Showing 9 of 22.
+Reviews, arena leaderboards and comparisons with other video models. Showing 9 of 26.
 
 <table>
 <tr>
@@ -920,18 +920,18 @@ The author reports $28.69 on Seedance 2.0 vs $8.27 on Kling 4.5 for the same fig
 <br><a href="https://x.com/GTOmindset/status/2132743272867217845">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
-<a id="x-solo-leveling-statue-boss-fight-kling-4-5-vs-seedance-2-5-57192957"></a>
-<a href="https://x.com/_exsay/status/2132893208057192957"><img src="https://pbs.twimg.com/amplify_video_thumb/2132890282844700672/img/PKkvPR0oqC9vXECT.jpg" width="240" alt="Solo Leveling statue boss fight: Kling 4.5 vs Seedance 2.5"></a><br>
-<b><a href="https://x.com/_exsay/status/2132893208057192957">Solo Leveling statue boss fight: Kling 4.5 vs Seedance 2.5</a></b><br>
-Same prompt and scene on both models. The author gives Kling 4.5 the win for camera work, lighting, scale and destruction, while noting Seedance 2.5's strong close-ups and hand-dr…<br>
-<sub>同一提示词、同一场景对比两个模型。作者认为可灵 4.5 在运镜、光影、打击分量和破坏细节上胜出，同时肯定 Seedance 2.5 的特写和手绘感。</sub><br>
-<a href="https://x.com/_exsay">@_exsay</a>
-<br><a href="https://x.com/_exsay/status/2132893208057192957">Post</a> · 2026-12-15
+<a id="x-same-prompt-kling-4-5-preview-compared-with-seedance-2-6-87436146"></a>
+<a href="https://x.com/kantakanta1233/status/2133933973487436146"><img src="assets/previews/x-same-prompt-kling-4-5-preview-compared-with-seedance-2-6-87436146.gif" width="240" alt="Same-prompt Kling 4.5 Preview compared with Seedance 2.6"></a><br>
+<b><a href="https://x.com/kantakanta1233/status/2133933973487436146">Same-prompt Kling 4.5 Preview compared with Seedance 2.6</a></b><br>
+A Kling 4.5 Preview clip on Sousaku AI generated with the same prompt as a quoted Seedance 2.6 clip, posted for comparison.<br>
+<sub>在 Sousaku AI 上用与所引用的 Seedance 2.6 相同的提示词生成 Kling 4.5 Preview 视频，供对比观看。</sub><br>
+<a href="https://x.com/kantakanta1233">@kantakanta1233</a>
+<br><a href="https://x.com/kantakanta1233/status/2133933973487436146">Post</a> · 2026-12-18
 </td>
 </tr>
 </table>
 
-[All 22](works/reviews-comparisons.md)
+[All 26](works/reviews-comparisons.md)
 
 <a id="tools-platforms"></a>
 

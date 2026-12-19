@@ -4,7 +4,7 @@
 
 打斗、追逐、怪兽和战争等大动作场面。
 
-共 17 条。本页 17 条。
+共 21 条。本页 21 条。
 
 <table>
 <tr>
@@ -18,6 +18,15 @@
 <br><a href="https://x.com/Kling_ai/status/2132628290359742484">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-gogeta-vs-luffy-zoro-and-sanji-84369602"></a>
+<a href="https://x.com/Mirag_Azahar/status/2133708179284369602"><img src="https://pbs.twimg.com/amplify_video_thumb/2133708139627175936/img/uj-yfHbtMUMEzO-X.jpg" width="240" alt="悟吉塔对战路飞、索隆与山治"></a><br>
+<b><a href="https://x.com/Mirag_Azahar/status/2133708179284369602">悟吉塔对战路飞、索隆与山治</a></b><br>
+使用 Kling 4.5 Preview 制作的悟吉塔对战路飞、索隆与山治的打斗视频。<br>
+<sub>A Kling 4.5 Preview fight video pitting Gogeta against Luffy, Zoro and Sanji.</sub><br>
+<a href="https://x.com/Mirag_Azahar">@Mirag_Azahar</a>
+<br><a href="https://x.com/Mirag_Azahar/status/2133708179284369602">原帖</a> · 2026-12-17
+</td>
+<td width="33%" valign="top">
 <a id="x-anakin-vs-obi-wan-duel-04779446"></a>
 <a href="https://x.com/YapayZekaSerisi/status/2132858958704779446"><img src="https://pbs.twimg.com/amplify_video_thumb/2132858187745263616/img/wyQYBVGKCM8tfpE-.jpg" width="240" alt="安纳金对欧比旺：光剑对决"></a><br>
 <b><a href="https://x.com/YapayZekaSerisi/status/2132858958704779446">安纳金对欧比旺：光剑对决</a></b><br>
@@ -26,6 +35,8 @@
 <a href="https://x.com/YapayZekaSerisi">@YapayZekaSerisi</a>
 <br><a href="https://x.com/YapayZekaSerisi/status/2132858958704779446">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-football-close-up-into-a-wide-tracking-shot-41259105"></a>
 <a href="https://x.com/Professor_134/status/2131652339241259105"><img src="https://pbs.twimg.com/amplify_video_thumb/2131652261302714368/img/beDU1ZxRI9--M9KQ.jpg" width="240" alt="足球：从特写切到大范围跟拍"></a><br>
@@ -35,8 +46,6 @@
 <a href="https://x.com/Professor_134">@Professor_134</a>
 <br><a href="https://x.com/Professor_134/status/2131652339241259105">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-vertical-action-cam-one-take-48523365"></a>
 <a href="https://x.com/seiiiiiiiiiiru/status/2131273255348523365"><img src="https://pbs.twimg.com/amplify_video_thumb/2131270604729044992/img/e4VjJZmuh_Fu89oK.jpg" width="240" alt="竖屏运动相机视角一镜到底"></a><br>
@@ -56,6 +65,8 @@
 <a href="https://x.com/dreamfightai">@dreamfightai</a>
 <br><a href="https://x.com/dreamfightai/status/2133717345772384267">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-cyberpunk-test-at-45-seconds-1080p-60191238"></a>
 <a href="https://x.com/OrctonAI/status/2131813447860191238"><img src="https://pbs.twimg.com/amplify_video_thumb/2131812650052943872/img/anMyPqsfvulPmzbd.jpg" width="240" alt="赛博朋克测试：45 秒 1080p"></a><br>
@@ -65,8 +76,6 @@ OrctonAI 的赛博朋克测试，1080p 共 45 秒，作者认为动作、一致�
 <a href="https://x.com/OrctonAI">@OrctonAI</a>
 <br><a href="https://x.com/OrctonAI/status/2131813447860191238">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-xqc-long-prompt-motorcycle-chase-vault-heist-42381016"></a>
 <a href="https://x.com/FellMentKE/status/2133612022642381016"><img src="https://pbs.twimg.com/amplify_video_thumb/2133611983006253056/img/tzQdS7jwmtbFY7pE.jpg" width="240" alt="长提示词实测：摩托追逐加金库劫案连续剧情"></a><br>
@@ -85,6 +94,8 @@ OrctonAI 的赛博朋克测试，1080p 共 45 秒，作者认为动作、一致�
 <a href="https://x.com/ojiji2025">@ojiji2025</a>
 <br><a href="https://x.com/ojiji2025/status/2131707378940727722">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-two-dragons-battle-in-light-and-darkness-49063837"></a>
 <a href="https://x.com/renataro9/status/2131296117749063837"><img src="https://pbs.twimg.com/amplify_video_thumb/2131294804344717312/img/GOtKegdW_rXrWpRc.jpg" width="240" alt="光与暗的双龙大战"></a><br>
@@ -94,8 +105,6 @@ OrctonAI 的赛博朋克测试，1080p 共 45 秒，作者认为动作、一致�
 <a href="https://x.com/renataro9">@renataro9</a>
 <br><a href="https://x.com/renataro9/status/2131296117749063837">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-korean-style-action-film-in-one-text-to-video-pass-86328885"></a>
 <a href="https://x.com/agi_aibusi/status/2131699087586328885"><img src="https://pbs.twimg.com/media/HZVSKEZaQAAMC7M.jpg" width="240" alt="一次文生视频出的韩式动作片"></a><br>
@@ -115,6 +124,8 @@ WuxiaRocks 在抢先体验期再做了一段武侠打斗，作者说模型对打
 <a href="https://x.com/WuxiaRocks">@WuxiaRocks</a>
 <br><a href="https://x.com/WuxiaRocks/status/2131636748774166987">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-two-level-market-chase-compared-with-kling-4-and-seedance-73935706"></a>
 <a href="https://x.com/shikoba_86/status/2131401051873935706"><img src="https://pbs.twimg.com/amplify_video_thumb/2131400881190866945/img/Ry1xyW-iFMNykVv-.jpg" width="240" alt="双层市场追逐戏，对比可灵 4 和 Seedance"></a><br>
@@ -124,8 +135,6 @@ WuxiaRocks 在抢先体验期再做了一段武侠打斗，作者说模型对打
 <a href="https://x.com/shikoba_86">@shikoba_86</a>
 <br><a href="https://x.com/shikoba_86/status/2131401051873935706">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-skateboard-scene-from-a-one-shot-prompt-21140261"></a>
 <a href="https://x.com/mxvdxn/status/2131320303821140261"><img src="https://pbs.twimg.com/amplify_video_thumb/2131317746373947392/img/klNMvhP6NN2eSh6L.jpg" width="240" alt="一条提示词生成的滑板场景"></a><br>
@@ -144,6 +153,8 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <a href="https://x.com/Kuriyama890">@Kuriyama890</a>
 <br><a href="https://x.com/Kuriyama890/status/2133221652414775639">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-demon-samurai-red-moon-shrine-guard-75666701"></a>
 <a href="https://x.com/JulienAIArt/status/2133585122775666701"><img src="https://pbs.twimg.com/amplify_video_thumb/2133585066760777729/img/0nctKqZeWhZQ7n_x.jpg" width="240" alt="红月下的鬼面武士与神社守卫对决"></a><br>
@@ -153,8 +164,6 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <a href="https://x.com/JulienAIArt">@JulienAIArt</a>
 <br><a href="https://x.com/JulienAIArt/status/2133585122775666701">原帖</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-shatter-the-fate-feathers-vs-fire-kinovi-45289873"></a>
 <a href="https://x.com/bozzxyz/status/2133502443145289873"><img src="https://pbs.twimg.com/amplify_video_thumb/2133502142023671809/img/DXGRn5TAoLvU66kh.jpg" width="240" alt="《Shatter the Fate》：冰原羽焰对决与音乐踩点"></a><br>
@@ -165,6 +174,26 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <br><a href="https://x.com/bozzxyz/status/2133502443145289873">原帖</a> · 2026-12-17
 </td>
 <td width="33%" valign="top">
+<a id="x-ribbon-drill-live-action-mixed-with-hand-drawn-2d-60678356"></a>
+<a href="https://x.com/aiehon_aya/status/2134045995260678356"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2134045925643567104/pu/img/zzPUgDO_eNXHEq69.jpg" width="240" alt="《Ribbon Drill》：实拍与手绘 2D 混合动作片"></a><br>
+<b><a href="https://x.com/aiehon_aya/status/2134045995260678356">《Ribbon Drill》：实拍与手绘 2D 混合动作片</a></b><br>
+用 Kling 4.5 Preview 一次生成的动作片《Ribbon Drill》，混合实拍与手绘 2D，时长 45 秒、共 15 个镜头。<br>
+<sub>An action piece “Ribbon Drill” generated in one pass with Kling 4.5 Preview, mixing live action and hand-drawn 2D over 45 seconds and 15 cuts.</sub><br>
+<a href="https://x.com/aiehon_aya">@aiehon_aya</a>
+<br><a href="https://x.com/aiehon_aya/status/2134045995260678356">原帖</a> · 2026-12-18
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-void-warrior-vs-abyssal-titan-storyboard-and-animation-99434920"></a>
+<a href="https://x.com/Deevid_AI/status/2133947897599434920"><img src="https://pbs.twimg.com/amplify_video_thumb/2133872907881422848/img/aaLv8ti58hyuWiTm.jpg" width="240" alt="虚空战士对战深渊泰坦：分镜与动画对照"></a><br>
+<b><a href="https://x.com/Deevid_AI/status/2133947897599434920">虚空战士对战深渊泰坦：分镜与动画对照</a></b><br>
+一段 30 秒视频，下方为分镜、上方为 Kling 4.5 Preview 动画，内容是虚空战士对抗深渊泰坦，由 GPT-6.3 导演。<br>
+<sub>A 30-second clip with the storyboard below and Kling 4.5 Preview animation above, showing a void warrior fighting an abyssal titan, directed by GPT-6.3.</sub><br>
+<a href="https://x.com/Deevid_AI">@Deevid_AI</a>
+<br><a href="https://x.com/Deevid_AI/status/2133947897599434920">原帖</a> · 2026-12-18
+</td>
+<td width="33%" valign="top">
 <a id="x-water-dragon-vs-purple-lightning-duel-599841083"></a>
 <a href="https://x.com/Rokuhiro01/status/2133466100599841083"><img src="https://pbs.twimg.com/amplify_video_thumb/2133466074754805761/img/9ZCNXpxZHFVPWN4Z.jpg" width="240" alt="水龙对决紫电：三秒定生死特效动作片"></a><br>
 <b><a href="https://x.com/Rokuhiro01/status/2133466100599841083">水龙对决紫电：三秒定生死特效动作片</a></b><br>
@@ -173,6 +202,14 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <a href="https://x.com/Rokuhiro01">@Rokuhiro01</a>
 <br><a href="https://x.com/Rokuhiro01/status/2133466100599841083">原帖</a> · 2026-12-17
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="x-racing-battle-made-with-kling-4-5-preview-08621714"></a>
+<a href="https://x.com/ZEN1TH_Hwang/status/2133702659408621714"><img src="https://pbs.twimg.com/amplify_video_thumb/2133702533906653184/img/k2Ko2An7BgGCbvfO.jpg" width="240" alt="用 Kling 4.5 Preview 制作的赛车对战"></a><br>
+<b><a href="https://x.com/ZEN1TH_Hwang/status/2133702659408621714">用 Kling 4.5 Preview 制作的赛车对战</a></b><br>
+作者称此前难以实现的赛车对战，用 Kling 4.5 Preview 生成多段素材后自行剪辑，提示词也由本人撰写。<br>
+<sub>A racing battle the author says was previously hard to make, assembled from several Kling 4.5 Preview clips and edited by the author, with a self-written prompt.</sub><br>
+<a href="https://x.com/ZEN1TH_Hwang">@ZEN1TH_Hwang</a>
+<br><a href="https://x.com/ZEN1TH_Hwang/status/2133702659408621714">原帖</a> · 2026-12-17
+</td>
 </tr>
 </table>
