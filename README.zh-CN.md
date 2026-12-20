@@ -61,7 +61,7 @@ Kling 4.5 Preview 是可灵 AI 下一代视频模型（即将推出的 Kling 4.5
 
 ### 热门案例：动作与大场面
 
-打斗、追逐、怪兽和战争等大动作场面。 这里先列 9 条，共 21 条。
+打斗、追逐、怪兽和战争等大动作场面。 这里先列 9 条，共 25 条。
 
 <table>
 <tr>
@@ -104,6 +104,15 @@ Kling 4.5 Preview 是可灵 AI 下一代视频模型（即将推出的 Kling 4.5
 <br><a href="https://x.com/Professor_134/status/2131652339241259105">原帖</a> · 2026-12-12
 </td>
 <td width="33%" valign="top">
+<a id="x-god-of-war-vs-jormungandr-made-with-kling-4-5-56729456"></a>
+<a href="https://x.com/hajimiFanTing/status/2134299512256729456"><img src="assets/previews/x-god-of-war-vs-jormungandr-made-with-kling-4-5-56729456.gif" width="240" alt="战神对战耶梦加得，由可灵 4.5 制作"></a><br>
+<b><a href="https://x.com/hajimiFanTing/status/2134299512256729456">战神对战耶梦加得，由可灵 4.5 制作</a></b><br>
+战神与耶梦加得对战的视频，作者注明由可灵 4.5 制作。<br>
+<sub>A fight between the God of War and Jörmungandr, credited by the author as made with Kling 4.5.</sub><br>
+<a href="https://x.com/hajimiFanTing">@hajimiFanTing</a>
+<br><a href="https://x.com/hajimiFanTing/status/2134299512256729456">原帖</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
 <a id="x-vertical-action-cam-one-take-48523365"></a>
 <a href="https://x.com/seiiiiiiiiiiru/status/2131273255348523365"><img src="assets/previews/x-vertical-action-cam-one-take-48523365.gif" width="240" alt="竖屏运动相机视角一镜到底"></a><br>
 <b><a href="https://x.com/seiiiiiiiiiiru/status/2131273255348523365">竖屏运动相机视角一镜到底</a></b><br>
@@ -113,6 +122,8 @@ Kling 4.5 Preview 是可灵 AI 下一代视频模型（即将推出的 Kling 4.5
 <br><a href="https://x.com/seiiiiiiiiiiru/status/2131273255348523365">原帖</a> · 2026-12-11
 <br><a href="works/prompts.zh-CN.md#x-vertical-action-cam-one-take-48523365">提示词全文</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-tifa-vs-chun-li-multi-location-fight-72384267"></a>
 <a href="https://x.com/dreamfightai/status/2133717345772384267"><img src="assets/previews/x-tifa-vs-chun-li-multi-location-fight-72384267.gif" width="240" alt="蒂法对决春丽：多场景连续打斗"></a><br>
@@ -122,8 +133,6 @@ Kling 4.5 Preview 是可灵 AI 下一代视频模型（即将推出的 Kling 4.5
 <a href="https://x.com/dreamfightai">@dreamfightai</a>
 <br><a href="https://x.com/dreamfightai/status/2133717345772384267">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-cyberpunk-test-at-45-seconds-1080p-60191238"></a>
 <a href="https://x.com/OrctonAI/status/2131813447860191238"><img src="assets/previews/x-cyberpunk-test-at-45-seconds-1080p-60191238.gif" width="240" alt="赛博朋克测试：45 秒 1080p"></a><br>
@@ -142,25 +151,16 @@ OrctonAI 的赛博朋克测试，1080p 共 45 秒，作者认为动作、一致�
 <a href="https://x.com/FellMentKE">@FellMentKE</a>
 <br><a href="https://x.com/FellMentKE/status/2133612022642381016">原帖</a> · 2026-12-17
 </td>
-<td width="33%" valign="top">
-<a id="x-boxing-ring-fight-scene-40727722"></a>
-<a href="https://x.com/ojiji2025/status/2131707378940727722"><img src="assets/previews/x-boxing-ring-fight-scene-40727722.gif" width="240" alt="拳台对打场景"></a><br>
-<b><a href="https://x.com/ojiji2025/status/2131707378940727722">拳台对打场景</a></b><br>
-作者的第二支 4.5 Preview 作品，把两名拳手放进拳台，看模型怎么处理对打。<br>
-<sub>The author's second Kling 4.5 Preview video puts two fighters in a boxing ring to see how it handles a fight.</sub><br>
-<a href="https://x.com/ojiji2025">@ojiji2025</a>
-<br><a href="https://x.com/ojiji2025/status/2131707378940727722">原帖</a> · 2026-12-12
-</td>
 </tr>
 </table>
 
-[全部 21 条](works/cases-action.zh-CN.md)
+[全部 25 条](works/cases-action.zh-CN.md)
 
 <a id="cases-animation"></a>
 
 ### 热门案例：动漫与动画
 
-动漫、2D、定格和风格化动画。 这里先列 9 条，共 47 条。
+动漫、2D、定格和风格化动画。 这里先列 9 条，共 58 条。
 
 <table>
 <tr>
@@ -253,13 +253,13 @@ nbykos 的片段里，简洁线稿风格始终没走样，角色表情一点点�
 </tr>
 </table>
 
-[全部 47 条](works/cases-animation.zh-CN.md)
+[全部 58 条](works/cases-animation.zh-CN.md)
 
 <a id="cases-cinematic"></a>
 
 ### 热门案例：电影感叙事
 
-短片、对白戏、预告片和一镜到底的叙事。 这里先列 9 条，共 30 条。
+短片、对白戏、预告片和一镜到底的叙事。 这里先列 9 条，共 34 条。
 
 <table>
 <tr>
@@ -333,6 +333,15 @@ MayorKingAI 的第一支 4.5 Preview 作品，他看重画质、对提示词的�
 <br><a href="works/prompts.zh-CN.md#x-a-child-pruning-scissors-and-a-giant-shadow-tree-62549182">提示词全文</a>
 </td>
 <td width="33%" valign="top">
+<a id="x-original-cinematic-action-film-for-the-kling-4-5-preview-competition-72780342"></a>
+<a href="https://x.com/Diplomeme/status/2134215586372780342"><img src="assets/previews/x-original-cinematic-action-film-for-the-kling-4-5-preview-competition-72780342.gif" width="240" alt="为可灵 4.5 预览版动作片比赛制作的原创电影感动作短片"></a><br>
+<b><a href="https://x.com/Diplomeme/status/2134215586372780342">为可灵 4.5 预览版动作片比赛制作的原创电影感动作短片</a></b><br>
+参加可灵 4.5 预览版动作片比赛的原创电影感动作短片，作者称在可灵官网用可灵 4.5 预览版生成。<br>
+<sub>An original cinematic action film entered in the Kling 4.5 Preview action film competition, generated with Kling 4.5 preview on Kling AI.</sub><br>
+<a href="https://x.com/Diplomeme">@Diplomeme</a>
+<br><a href="https://x.com/Diplomeme/status/2134215586372780342">原帖</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
 <a id="x-multi-shot-sequence-from-one-prompt-no-edits-77855826"></a>
 <a href="https://x.com/ozansihay/status/2131336400477855826"><img src="assets/previews/x-multi-shot-sequence-from-one-prompt-no-edits-77855826.gif" width="240" alt="一条提示词生成多镜头，不剪辑"></a><br>
 <b><a href="https://x.com/ozansihay/status/2131336400477855826">一条提示词生成多镜头，不剪辑</a></b><br>
@@ -341,19 +350,10 @@ ozansihay 展示的是一次生成、未剪辑的成片，里面有多个镜头�
 <a href="https://x.com/ozansihay">@ozansihay</a>
 <br><a href="https://x.com/ozansihay/status/2131336400477855826">原帖</a> · 2026-12-11
 </td>
-<td width="33%" valign="top">
-<a id="x-early-test-a-step-up-from-4-0-with-draft-mode-56852950"></a>
-<a href="https://x.com/AI__TSUBAKI/status/2131282292756852950"><img src="assets/previews/x-early-test-a-step-up-from-4-0-with-draft-mode-56852950.gif" width="240" alt="早期测试：比 4.0 明显进步，附草稿模式"></a><br>
-<b><a href="https://x.com/AI__TSUBAKI/status/2131282292756852950">早期测试：比 4.0 明显进步，附草稿模式</a></b><br>
-AI__TSUBAKI 认为画质比 4.0 明显提升，并介绍了先出 480p 草稿再出 1080p 的流程。<br>
-<sub>AI__TSUBAKI calls it a clear quality jump from 4.0 and explains the 480p draft then 1080p render flow.</sub><br>
-<a href="https://x.com/AI__TSUBAKI">@AI__TSUBAKI</a>
-<br><a href="https://x.com/AI__TSUBAKI/status/2131282292756852950">原帖</a> · 2026-12-11
-</td>
 </tr>
 </table>
 
-[全部 30 条](works/cases-cinematic.zh-CN.md)
+[全部 34 条](works/cases-cinematic.zh-CN.md)
 
 <a id="cases-music"></a>
 
@@ -579,7 +579,7 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 
 ## 教程与工作流
 
-教程、工作流和上手指南。 这里先列 9 条，共 15 条。
+教程、工作流和上手指南。 这里先列 9 条，共 16 条。
 
 <table>
 <tr>
@@ -632,6 +632,17 @@ ComfyUI 流程：用 MiniMax H3 图像 LoRA 生成首尾帧，GPT-6.3 Astra 写�
 <br><a href="https://x.com/PJaccetturo/status/2133359786666377623">原帖</a> · 2026-12-17
 </td>
 <td width="33%" valign="top">
+<a id="x-gpt-6-3-astra-scenes-turned-into-film-by-kling-4-5-in-15-minutes-50897579"></a>
+<a href="https://x.com/eluchocha/status/2134222959950897579"><img src="assets/previews/x-gpt-6-3-astra-scenes-turned-into-film-by-kling-4-5-in-15-minutes-50897579.gif" width="240" alt="Astra 写场景、可灵 4.5 成片，约 15 分钟完成"></a><br>
+<b><a href="https://x.com/eluchocha/status/2134222959950897579">Astra 写场景、可灵 4.5 成片，约 15 分钟完成</a></b><br>
+Astra 用代码写出场景，再由可灵 4.5 做成影片，作者称用时 15 分钟。<br>
+<sub>A workflow in which Astra wrote the scenes in code and Kling 4.5 turned them into film, which the author says took 15 minutes.</sub><br>
+<a href="https://x.com/eluchocha">@eluchocha</a>
+<br><a href="https://x.com/eluchocha/status/2134222959950897579">原帖</a> · 2026-12-19
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-driving-kling-4-5-preview-over-mcp-from-codex-21780362"></a>
 <a href="https://x.com/OrctonAI/status/2133156620221780362"><img src="assets/previews/x-driving-kling-4-5-preview-over-mcp-from-codex-21780362.gif" width="240" alt="在 Codex 里通过 MCP 调可灵 4.5 Preview"></a><br>
 <b><a href="https://x.com/OrctonAI/status/2133156620221780362">在 Codex 里通过 MCP 调可灵 4.5 Preview</a></b><br>
@@ -640,8 +651,6 @@ OrctonAI 把可灵 MCP 接到 OpenAI Codex，在同一个对话里查余额、�
 <a href="https://x.com/OrctonAI">@OrctonAI</a>
 <br><a href="https://x.com/OrctonAI/status/2133156620221780362">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-coin-chaining-kling-4-5-and-happy-wan-workflow-46929397"></a>
 <a href="https://x.com/aiehon_aya/status/2133404485946929397"><img src="assets/previews/x-coin-chaining-kling-4-5-and-happy-wan-workflow-46929397.gif" width="240" alt="跨模型工作流《Coin》：用角色设定图衔接可灵 4.5 与 Happy Wan"></a><br>
@@ -661,25 +670,16 @@ OrctonAI 把可灵 MCP 接到 OpenAI Codex，在同一个对话里查余额、�
 <br><a href="https://x.com/simonecanciello/status/2133303890624041061">原帖</a> · 2026-12-16
 <br><a href="works/prompts.zh-CN.md#x-anime-style-product-ads-reference-analysis-prompt-draft-first-workflow-24041061">提示词全文</a>
 </td>
-<td width="33%" valign="top">
-<a id="x-cinderline-a-15-shot-storyboard-as-the-first-frame-45799969"></a>
-<a href="https://x.com/Arkatech/status/2133075319145799969"><img src="https://pbs.twimg.com/amplify_video_thumb/2133075292239351808/img/cVzlZoWtRA0eNsFJ.jpg" width="240" alt="CINDERLINE：把 15 格分镜塞进首帧"></a><br>
-<b><a href="https://x.com/Arkatech/status/2133075319145799969">CINDERLINE：把 15 格分镜塞进首帧</a></b><br>
-45 秒片段的做法：先定角色设定图，把内容拆成 3 个 15 秒场景、每场 5 个 3 秒节拍，再把 15 个镜头拼成一张 16:9 分镜图作为可灵 4.5 Preview 的首帧，动作和节奏写在提示词里。<br>
-<sub>Workflow for a 45-second sequence: character sheets, three 15-second scenes of five 3-second beats, and all 15 shots combined into one 16:9 storyboard used as Kling 4.5 Preview's…</sub><br>
-<a href="https://x.com/Arkatech">@Arkatech</a>
-<br><a href="https://x.com/Arkatech/status/2133075319145799969">原帖</a> · 2026-12-16
-</td>
 </tr>
 </table>
 
-[全部 15 条](works/tutorials.zh-CN.md)
+[全部 16 条](works/tutorials.zh-CN.md)
 
 <a id="prompts"></a>
 
 ## 提示词
 
-作者公开了提示词原文的作品。点开「提示词」可看全文。 这里先列 9 条，共 17 条。
+作者公开了提示词原文的作品。点开「提示词」可看全文。 这里先列 9 条，共 19 条。
 
 <table>
 <tr>
@@ -768,19 +768,19 @@ techhalla 的串：在 Magnific 里使用，一条提示词，先 480p 草稿再
 <br><a href="works/prompts.zh-CN.md#x-korean-style-action-film-in-one-text-to-video-pass-86328885">提示词全文</a>
 </td>
 <td width="33%" valign="top">
-<a id="x-every-door-opens-onto-a-different-place-91142508"></a>
-<a href="https://x.com/eattheethos/status/2133014676091142508"><img src="assets/previews/x-every-door-opens-onto-a-different-place-91142508.gif" width="240" alt="每扇门后都是另一个地方"></a><br>
-<b><a href="https://x.com/eattheethos/status/2133014676091142508">每扇门后都是另一个地方</a></b><br>
-不用首帧的文生视频：年轻女子追赶即将开走的火车，每穿过一扇门就到了另一个地方。很长的提示词在回复里。<br>
-<sub>Text-to-video with no start frame: a young woman chases a departing train through doors that open onto different places. The long prompt is in the reply.</sub><br>
-<a href="https://x.com/eattheethos">@eattheethos</a>
-<br><a href="https://x.com/eattheethos/status/2133014676091142508">原帖</a> · 2026-12-16
-<br><a href="works/prompts.zh-CN.md#x-every-door-opens-onto-a-different-place-91142508">提示词全文</a>
+<a id="x-flooded-server-cathedral-brick-protocol-with-a-published-prompt-77219878"></a>
+<a href="https://x.com/abulu8/status/2134064397677219878"><img src="assets/previews/x-flooded-server-cathedral-brick-protocol-with-a-published-prompt-77219878.gif" width="240" alt="《积木协议：淹没的服务器教堂》，作者公开了完整提示词"></a><br>
+<b><a href="https://x.com/abulu8/status/2134064397677219878">《积木协议：淹没的服务器教堂》，作者公开了完整提示词</a></b><br>
+作者在 Nadou Pro 用可灵 4.5 预览版制作的积木定格动画，并在帖中公开了完整提示词。<br>
+<sub>A brickfilm made with Kling 4.5 Preview in Nadou Pro. The author published the full prompt in the post.</sub><br>
+<a href="https://x.com/abulu8">@abulu8</a>
+<br><a href="https://x.com/abulu8/status/2134064397677219878">原帖</a> · 2026-12-18
+<br><a href="works/prompts.zh-CN.md#x-flooded-server-cathedral-brick-protocol-with-a-published-prompt-77219878">提示词全文</a>
 </td>
 </tr>
 </table>
 
-[全部 17 条](works/prompts.zh-CN.md)
+[全部 19 条](works/prompts.zh-CN.md)
 
 <a id="limits"></a>
 
@@ -839,7 +839,7 @@ h64g_ 记录了先 480p 预览再出 1080p 的流程，同时指出暂时用不�
 
 ## 评测、榜单与对比
 
-评测、竞技场榜单，以及和其他视频模型的对比。 这里先列 9 条，共 26 条。
+评测、竞技场榜单，以及和其他视频模型的对比。 这里先列 9 条，共 30 条。
 
 <table>
 <tr>
@@ -931,7 +931,7 @@ Intelligence_ai 的文生视频竞技场里，4.5 Preview 排第五，比 4.0 �
 </tr>
 </table>
 
-[全部 26 条](works/reviews-comparisons.zh-CN.md)
+[全部 30 条](works/reviews-comparisons.zh-CN.md)
 
 <a id="tools-platforms"></a>
 

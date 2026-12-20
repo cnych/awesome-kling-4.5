@@ -4,7 +4,7 @@
 
 Tutorials, workflows and how-to guides.
 
-15 works. This page shows 15.
+16 works. This page shows 16.
 
 <table>
 <tr>
@@ -68,6 +68,15 @@ Thread breaking down an anime short by director Shakhnazar Borboev: Claude drove
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-gpt-6-3-astra-scenes-turned-into-film-by-kling-4-5-in-15-minutes-50897579"></a>
+<a href="https://x.com/eluchocha/status/2134222959950897579"><img src="https://pbs.twimg.com/amplify_video_thumb/2134221304953790464/img/uPT3mqHeRs0i34ip.jpg" width="240" alt="GPT-6.3 Astra scenes turned into film by Kling 4.5 in 15 minutes"></a><br>
+<b><a href="https://x.com/eluchocha/status/2134222959950897579">GPT-6.3 Astra scenes turned into film by Kling 4.5 in 15 minutes</a></b><br>
+A workflow in which Astra wrote the scenes in code and Kling 4.5 turned them into film, which the author says took 15 minutes.<br>
+<sub>Astra 用代码写出场景，再由可灵 4.5 做成影片，作者称用时 15 分钟。</sub><br>
+<a href="https://x.com/eluchocha">@eluchocha</a>
+<br><a href="https://x.com/eluchocha/status/2134222959950897579">Post</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
 <a id="x-driving-kling-4-5-preview-over-mcp-from-codex-21780362"></a>
 <a href="https://x.com/OrctonAI/status/2133156620221780362"><img src="https://pbs.twimg.com/amplify_video_thumb/2133154680544907264/img/nxvVntFUm59nHVVj.jpg" width="240" alt="Driving Kling 4.5 Preview over MCP from Codex"></a><br>
 <b><a href="https://x.com/OrctonAI/status/2133156620221780362">Driving Kling 4.5 Preview over MCP from Codex</a></b><br>
@@ -85,6 +94,8 @@ OrctonAI connects Kling's MCP to OpenAI Codex, checks balance, writes the prompt
 <a href="https://x.com/aiehon_aya">@aiehon_aya</a>
 <br><a href="https://x.com/aiehon_aya/status/2133404485946929397">Post</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-anime-style-product-ads-reference-analysis-prompt-draft-first-workflow-24041061"></a>
 <a href="https://x.com/simonecanciello/status/2133303890624041061"><img src="https://pbs.twimg.com/amplify_video_thumb/2133303849867730944/img/xoHmveeMa30LITv6.jpg" width="240" alt="Anime-style product ads: reference analysis prompt + draft-first workflow"></a><br>
@@ -95,8 +106,6 @@ Three-step workflow for anime-style product ads: have GPT-6.3 Astra analyze a 25
 <br><a href="https://x.com/simonecanciello/status/2133303890624041061">Post</a> · 2026-12-16
 <details><summary>Prompt</summary><p>Analyze this anime reference and extract its exact visual style, character design, background art, color palette, lighting, animation, camera angles, comedic timing, voice acting and sound design. Write a detailed video generation prompt for an original 25-second anime scene using the same aesthetic. New scenario: {your idea}.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-cinderline-a-15-shot-storyboard-as-the-first-frame-45799969"></a>
 <a href="https://x.com/Arkatech/status/2133075319145799969"><img src="https://pbs.twimg.com/amplify_video_thumb/2133075292239351808/img/cVzlZoWtRA0eNsFJ.jpg" width="240" alt="CINDERLINE: a 15-shot storyboard as the first frame"></a><br>
@@ -115,6 +124,8 @@ A guide to directing long takes, first and last frames, and drafts in Kling 4.5 
 <a href="https://pika.art">@Pika</a>
 <br><a href="https://pika.art/learn/kling-4-5-preview-prompt-guide">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="web-kling-4-5-preview-prompt-guide-for-45-second-clips-pixel-doj"></a>
 <p><em>No still preview</em></p>
@@ -124,8 +135,6 @@ Pixel Dojo's guide to structuring prompts for 45-second Kling 4.5 Preview clips.
 <a href="https://pixeldojo.ai">@Pixel Dojo</a>
 <br><a href="https://pixeldojo.ai/guides/kling-4-5-preview-prompting-guide">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="web-prompting-kling-4-5-preview-runware-docs"></a>
 <a href="https://runware.ai/docs/models/klingai-video-4-5-preview/guides/prompting"><img src="https://runware.ai/docs/assets/img/og/models/klingai-video-4-5-preview/guides/prompting.png" width="240" alt="Prompting Kling 4.5 Preview (Runware docs)"></a><br>
@@ -144,6 +153,8 @@ First-video walkthrough: pick Keyframes in Kling's web app, select Kling 4.5 Pre
 <a href="https://oakgen.ai">@Oakgen.ai</a>
 <br><a href="https://oakgen.ai/blog/kling-4-5-how-to-use">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="web-kling-4-5-five-step-guide-480p-draft-then-final-dong-ai"></a>
 <p><em>No still preview</em></p>
@@ -153,5 +164,7 @@ Chinese beginner guide to Kling 4.5 Preview: 45-second clips, the 480p draft-to-
 <a href="https://dong.xs91.com">@懂AI (AI执行官)</a>
 <br><a href="https://dong.xs91.com/archives/15157.html">Post</a> · 2026-12-16
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

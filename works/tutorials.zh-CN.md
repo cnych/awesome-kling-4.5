@@ -4,7 +4,7 @@
 
 教程、工作流和上手指南。
 
-共 15 条。本页 15 条。
+共 16 条。本页 16 条。
 
 <table>
 <tr>
@@ -68,6 +68,15 @@ ComfyUI 流程：用 MiniMax H3 图像 LoRA 生成首尾帧，GPT-6.3 Astra 写�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-gpt-6-3-astra-scenes-turned-into-film-by-kling-4-5-in-15-minutes-50897579"></a>
+<a href="https://x.com/eluchocha/status/2134222959950897579"><img src="https://pbs.twimg.com/amplify_video_thumb/2134221304953790464/img/uPT3mqHeRs0i34ip.jpg" width="240" alt="Astra 写场景、可灵 4.5 成片，约 15 分钟完成"></a><br>
+<b><a href="https://x.com/eluchocha/status/2134222959950897579">Astra 写场景、可灵 4.5 成片，约 15 分钟完成</a></b><br>
+Astra 用代码写出场景，再由可灵 4.5 做成影片，作者称用时 15 分钟。<br>
+<sub>A workflow in which Astra wrote the scenes in code and Kling 4.5 turned them into film, which the author says took 15 minutes.</sub><br>
+<a href="https://x.com/eluchocha">@eluchocha</a>
+<br><a href="https://x.com/eluchocha/status/2134222959950897579">原帖</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
 <a id="x-driving-kling-4-5-preview-over-mcp-from-codex-21780362"></a>
 <a href="https://x.com/OrctonAI/status/2133156620221780362"><img src="https://pbs.twimg.com/amplify_video_thumb/2133154680544907264/img/nxvVntFUm59nHVVj.jpg" width="240" alt="在 Codex 里通过 MCP 调可灵 4.5 Preview"></a><br>
 <b><a href="https://x.com/OrctonAI/status/2133156620221780362">在 Codex 里通过 MCP 调可灵 4.5 Preview</a></b><br>
@@ -85,6 +94,8 @@ OrctonAI 把可灵 MCP 接到 OpenAI Codex，在同一个对话里查余额、�
 <a href="https://x.com/aiehon_aya">@aiehon_aya</a>
 <br><a href="https://x.com/aiehon_aya/status/2133404485946929397">原帖</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-anime-style-product-ads-reference-analysis-prompt-draft-first-workflow-24041061"></a>
 <a href="https://x.com/simonecanciello/status/2133303890624041061"><img src="https://pbs.twimg.com/amplify_video_thumb/2133303849867730944/img/xoHmveeMa30LITv6.jpg" width="240" alt="动漫风产品广告：参考片分析提示词 + 先样片后正片"></a><br>
@@ -95,8 +106,6 @@ OrctonAI 把可灵 MCP 接到 OpenAI Codex，在同一个对话里查余额、�
 <br><a href="https://x.com/simonecanciello/status/2133303890624041061">原帖</a> · 2026-12-16
 <details><summary>提示词</summary><p>Analyze this anime reference and extract its exact visual style, character design, background art, color palette, lighting, animation, camera angles, comedic timing, voice acting and sound design. Write a detailed video generation prompt for an original 25-second anime scene using the same aesthetic. New scenario: {your idea}.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-cinderline-a-15-shot-storyboard-as-the-first-frame-45799969"></a>
 <a href="https://x.com/Arkatech/status/2133075319145799969"><img src="https://pbs.twimg.com/amplify_video_thumb/2133075292239351808/img/cVzlZoWtRA0eNsFJ.jpg" width="240" alt="CINDERLINE：把 15 格分镜塞进首帧"></a><br>
@@ -115,6 +124,8 @@ OrctonAI 把可灵 MCP 接到 OpenAI Codex，在同一个对话里查余额、�
 <a href="https://pika.art">@Pika</a>
 <br><a href="https://pika.art/learn/kling-4-5-preview-prompt-guide">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="web-kling-4-5-preview-prompt-guide-for-45-second-clips-pixel-doj"></a>
 <p><em>无静帧预览</em></p>
@@ -124,8 +135,6 @@ Pixel Dojo 讲怎么给 45 秒的可灵 4.5 Preview 片段组织提示词结构�
 <a href="https://pixeldojo.ai">@Pixel Dojo</a>
 <br><a href="https://pixeldojo.ai/guides/kling-4-5-preview-prompting-guide">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="web-prompting-kling-4-5-preview-runware-docs"></a>
 <a href="https://runware.ai/docs/models/klingai-video-4-5-preview/guides/prompting"><img src="https://runware.ai/docs/assets/img/og/models/klingai-video-4-5-preview/guides/prompting.png" width="240" alt="可灵 4.5 Preview 提示词写法（Runware 文档）"></a><br>
@@ -144,6 +153,8 @@ Pixel Dojo 讲怎么给 45 秒的可灵 4.5 Preview 片段组织提示词结构�
 <a href="https://oakgen.ai">@Oakgen.ai</a>
 <br><a href="https://oakgen.ai/blog/kling-4-5-how-to-use">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="web-kling-4-5-five-step-guide-480p-draft-then-final-dong-ai"></a>
 <p><em>无静帧预览</em></p>
@@ -153,5 +164,7 @@ Pixel Dojo 讲怎么给 45 秒的可灵 4.5 Preview 片段组织提示词结构�
 <a href="https://dong.xs91.com">@懂AI (AI执行官)</a>
 <br><a href="https://dong.xs91.com/archives/15157.html">原帖</a> · 2026-12-16
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
