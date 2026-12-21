@@ -61,7 +61,7 @@ Kling 4.5 Preview 是可灵 AI 下一代视频模型（即将推出的 Kling 4.5
 
 ### 热门案例：动作与大场面
 
-打斗、追逐、怪兽和战争等大动作场面。 这里先列 9 条，共 21 条。
+打斗、追逐、怪兽和战争等大动作场面。 这里先列 9 条，共 22 条。
 
 <table>
 <tr>
@@ -154,13 +154,13 @@ OrctonAI 的赛博朋克测试，1080p 共 45 秒，作者认为动作、一致�
 </tr>
 </table>
 
-[全部 21 条](works/cases-action.zh-CN.md)
+[全部 22 条](works/cases-action.zh-CN.md)
 
 <a id="cases-animation"></a>
 
 ### 热门案例：动漫与动画
 
-动漫、2D、定格和风格化动画。 这里先列 9 条，共 47 条。
+动漫、2D、定格和风格化动画。 这里先列 9 条，共 56 条。
 
 <table>
 <tr>
@@ -253,13 +253,13 @@ nbykos 的片段里，简洁线稿风格始终没走样，角色表情一点点�
 </tr>
 </table>
 
-[全部 47 条](works/cases-animation.zh-CN.md)
+[全部 56 条](works/cases-animation.zh-CN.md)
 
 <a id="cases-cinematic"></a>
 
 ### 热门案例：电影感叙事
 
-短片、对白戏、预告片和一镜到底的叙事。 这里先列 9 条，共 30 条。
+短片、对白戏、预告片和一镜到底的叙事。 这里先列 9 条，共 37 条。
 
 <table>
 <tr>
@@ -353,13 +353,13 @@ AI__TSUBAKI 认为画质比 4.0 明显提升，并介绍了先出 480p 草稿再
 </tr>
 </table>
 
-[全部 30 条](works/cases-cinematic.zh-CN.md)
+[全部 37 条](works/cases-cinematic.zh-CN.md)
 
 <a id="cases-music"></a>
 
 ### 热门案例：音乐与口型
 
-MV、唱歌和口型同步。 这里先列 6 条，共 6 条。
+MV、唱歌和口型同步。 这里先列 7 条，共 7 条。
 
 <table>
 <tr>
@@ -420,15 +420,28 @@ azed_ai 说片中的歌词并没有写在提示词里。<br>
 <br><a href="https://x.com/opener_ai/status/2132013361030103531">原帖</a> · 2026-12-13
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-chorus-music-video-for-jirai-funjatta-made-with-kling-4-5-preview-33203272"></a>
+<a href="https://x.com/daxwalkerp/status/2134619836433203272"><img src="assets/previews/x-chorus-music-video-for-jirai-funjatta-made-with-kling-4-5-preview-33203272.gif" width="240" alt="用 Kling 4.5 Preview 制作的新曲《地雷、踏んじゃった？》副歌 MV"></a><br>
+<b><a href="https://x.com/daxwalkerp/status/2134619836433203272">用 Kling 4.5 Preview 制作的新曲《地雷、踏んじゃった？》副歌 MV</a></b><br>
+新曲副歌 MV。因 Muse 视频额度用完，作者让 Muse 构思提示词，再用 Kling 4.5 Preview 制作。回复里说后来把运镜、舞蹈和表情写得更细。提示词原文没有公开。<br>
+<sub>Chorus music video for a new song. The Muse video quota had run out, so the author had Muse draft the prompt and made the video in Kling 4.5 Preview. A reply says later takes spec…</sub><br>
+<a href="https://x.com/daxwalkerp">@daxwalkerp</a>
+<br><a href="https://x.com/daxwalkerp/status/2134619836433203272">原帖</a> · 2026-12-20
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
-[全部 6 条](works/cases-music.zh-CN.md)
+[全部 7 条](works/cases-music.zh-CN.md)
 
 <a id="cases-creative"></a>
 
 ### 热门案例：文字、风格与创意
 
-文字渲染、Logo 动画、画风保持等创意用法。 这里先列 7 条，共 7 条。
+文字渲染、Logo 动画、画风保持等创意用法。 这里先列 9 条，共 10 条。
 
 <table>
 <tr>
@@ -499,12 +512,28 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 <a href="https://x.com/os_shim">@os_shim</a>
 <br><a href="https://x.com/os_shim/status/2131281035514310771">原帖</a> · 2026-12-11
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="x-the-holiday-smile-3000-christmas-commercial-80555862"></a>
+<a href="https://x.com/AlexMoonAi/status/2134749776180555862"><img src="assets/previews/x-the-holiday-smile-3000-christmas-commercial-80555862.gif" width="240" alt="《The Holiday Smile 3000》圣诞广告短片"></a><br>
+<b><a href="https://x.com/AlexMoonAi/status/2134749776180555862">《The Holiday Smile 3000》圣诞广告短片</a></b><br>
+用 Kling 4.5 Preview 制作的 1960 年代特艺彩色情景喜剧风格圣诞广告：强行的节日欢乐演变成餐桌混乱、食物乱飞，还有一只比满屋人都清醒的猫。<br>
+<sub>A 1960s Technicolor sitcom-style Christmas commercial made with Kling 4.5 Preview, where forced holiday cheer turns into dinner-table chaos, flying food, and a cat with better jud…</sub><br>
+<a href="https://x.com/AlexMoonAi">@AlexMoonAi</a>
+<br><a href="https://x.com/AlexMoonAi/status/2134749776180555862">原帖</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
+<a id="x-hux-human-x-ai-made-with-happywan-and-kling-4-5-04850507"></a>
+<a href="https://x.com/beanstheredone/status/2134422115004850507"><img src="assets/previews/x-hux-human-x-ai-made-with-happywan-and-kling-4-5-04850507.gif" width="240" alt="用 Happywan 与 Kling 4.5 制作的《HuX: Human X Ai》"></a><br>
+<b><a href="https://x.com/beanstheredone/status/2134422115004850507">用 Happywan 与 Kling 4.5 制作的《HuX: Human X Ai》</a></b><br>
+作品《HuX: Human X Ai》，标注使用 Happywan 与 Kling 4.5，并在 Higgsfield 制作。画面包括两名角色对上被黑龙缠绕的巨汉，以及云层中升起的殿宇。<br>
+<sub>The piece “HuX: Human X Ai,” credited to Happywan and Kling 4.5 and made in Higgsfield. Frames show fighters facing a large man wrapped in a dark dragon, then a temple rising thro…</sub><br>
+<a href="https://x.com/beanstheredone">@beanstheredone</a>
+<br><a href="https://x.com/beanstheredone/status/2134422115004850507">原帖</a> · 2026-12-19
+</td>
 </tr>
 </table>
 
-[全部 7 条](works/cases-creative.zh-CN.md)
+[全部 10 条](works/cases-creative.zh-CN.md)
 
 <a id="official"></a>
 
@@ -579,7 +608,7 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 
 ## 教程与工作流
 
-教程、工作流和上手指南。 这里先列 9 条，共 15 条。
+教程、工作流和上手指南。 这里先列 9 条，共 17 条。
 
 <table>
 <tr>
@@ -623,6 +652,15 @@ ComfyUI 流程：用 MiniMax H3 图像 LoRA 生成首尾帧，GPT-6.3 Astra 写�
 <br><a href="https://x.com/hellorob/status/2132975032540524821">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-kling-4-5-animation-director-master-skill-from-four-anime-showdowns-50795237"></a>
+<a href="https://x.com/joshesye/status/2134604471950795237"><img src="https://pbs.twimg.com/media/HZ-hYzjWIAAiq0o.jpg" width="240" alt="四场动漫对决整理出的「可灵 4.5 动画导演大师」Skill"></a><br>
+<b><a href="https://x.com/joshesye/status/2134604471950795237">四场动漫对决整理出的「可灵 4.5 动画导演大师」Skill</a></b><br>
+作者用可灵 4.5 做了四场动漫对决，并把聊剧情、写 MJ 首帧、拆 32 镜动作描述和样片返工改提示词的流程整理成导演 Skill。制作过程写在引用的文章里。<br>
+<sub>The author made four anime battles with Kling 4.5 and packed the workflow—story, Midjourney first frames, 32-shot action descriptions, and prompt revisions—into a director skill.…</sub><br>
+<a href="https://x.com/joshesye">@joshesye</a>
+<br><a href="https://x.com/joshesye/status/2134604471950795237">原帖</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
 <a id="x-anime-short-directed-by-voice-notes-claude-higgsfield-mcp-kling-4-5-66377623"></a>
 <a href="https://x.com/PJaccetturo/status/2133359786666377623"><img src="https://pbs.twimg.com/amplify_video_thumb/2133355706527215616/img/LcoVfOk8jAHN3gQY.jpg" width="240" alt="用语音批注导演的动画短片：Claude + Higgsfield MCP + Kling 4.5"></a><br>
 <b><a href="https://x.com/PJaccetturo/status/2133359786666377623">用语音批注导演的动画短片：Claude + Higgsfield MCP + Kling 4.5</a></b><br>
@@ -631,6 +669,8 @@ ComfyUI 流程：用 MiniMax H3 图像 LoRA 生成首尾帧，GPT-6.3 Astra 写�
 <a href="https://x.com/PJaccetturo">@PJaccetturo</a>
 <br><a href="https://x.com/PJaccetturo/status/2133359786666377623">原帖</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-driving-kling-4-5-preview-over-mcp-from-codex-21780362"></a>
 <a href="https://x.com/OrctonAI/status/2133156620221780362"><img src="assets/previews/x-driving-kling-4-5-preview-over-mcp-from-codex-21780362.gif" width="240" alt="在 Codex 里通过 MCP 调可灵 4.5 Preview"></a><br>
@@ -640,8 +680,6 @@ OrctonAI 把可灵 MCP 接到 OpenAI Codex，在同一个对话里查余额、�
 <a href="https://x.com/OrctonAI">@OrctonAI</a>
 <br><a href="https://x.com/OrctonAI/status/2133156620221780362">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-coin-chaining-kling-4-5-and-happy-wan-workflow-46929397"></a>
 <a href="https://x.com/aiehon_aya/status/2133404485946929397"><img src="assets/previews/x-coin-chaining-kling-4-5-and-happy-wan-workflow-46929397.gif" width="240" alt="跨模型工作流《Coin》：用角色设定图衔接可灵 4.5 与 Happy Wan"></a><br>
@@ -661,25 +699,16 @@ OrctonAI 把可灵 MCP 接到 OpenAI Codex，在同一个对话里查余额、�
 <br><a href="https://x.com/simonecanciello/status/2133303890624041061">原帖</a> · 2026-12-16
 <br><a href="works/prompts.zh-CN.md#x-anime-style-product-ads-reference-analysis-prompt-draft-first-workflow-24041061">提示词全文</a>
 </td>
-<td width="33%" valign="top">
-<a id="x-cinderline-a-15-shot-storyboard-as-the-first-frame-45799969"></a>
-<a href="https://x.com/Arkatech/status/2133075319145799969"><img src="https://pbs.twimg.com/amplify_video_thumb/2133075292239351808/img/cVzlZoWtRA0eNsFJ.jpg" width="240" alt="CINDERLINE：把 15 格分镜塞进首帧"></a><br>
-<b><a href="https://x.com/Arkatech/status/2133075319145799969">CINDERLINE：把 15 格分镜塞进首帧</a></b><br>
-45 秒片段的做法：先定角色设定图，把内容拆成 3 个 15 秒场景、每场 5 个 3 秒节拍，再把 15 个镜头拼成一张 16:9 分镜图作为可灵 4.5 Preview 的首帧，动作和节奏写在提示词里。<br>
-<sub>Workflow for a 45-second sequence: character sheets, three 15-second scenes of five 3-second beats, and all 15 shots combined into one 16:9 storyboard used as Kling 4.5 Preview's…</sub><br>
-<a href="https://x.com/Arkatech">@Arkatech</a>
-<br><a href="https://x.com/Arkatech/status/2133075319145799969">原帖</a> · 2026-12-16
-</td>
 </tr>
 </table>
 
-[全部 15 条](works/tutorials.zh-CN.md)
+[全部 17 条](works/tutorials.zh-CN.md)
 
 <a id="prompts"></a>
 
 ## 提示词
 
-作者公开了提示词原文的作品。点开「提示词」可看全文。 这里先列 9 条，共 17 条。
+作者公开了提示词原文的作品。点开「提示词」可看全文。 这里先列 9 条，共 19 条。
 
 <table>
 <tr>
@@ -780,13 +809,13 @@ techhalla 的串：在 Magnific 里使用，一条提示词，先 480p 草稿再
 </tr>
 </table>
 
-[全部 17 条](works/prompts.zh-CN.md)
+[全部 19 条](works/prompts.zh-CN.md)
 
 <a id="limits"></a>
 
 ## 局限与观察
 
-目前能看到的局限、瑕疵和使用限制。 这里先列 4 条，共 4 条。
+目前能看到的局限、瑕疵和使用限制。 这里先列 5 条，共 5 条。
 
 <table>
 <tr>
@@ -828,18 +857,26 @@ h64g_ 记录了先 480p 预览再出 1080p 的流程，同时指出暂时用不�
 <a href="https://x.com/h64g_">@h64g_</a>
 <br><a href="https://x.com/h64g_/status/2131305945875759151">原帖</a> · 2026-12-11
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="x-first-kling-4-5-one-shot-heavenly-gate-then-floatier-characters-00613781"></a>
+<a href="https://x.com/masterandli/status/2134440177900613781"><img src="assets/previews/x-first-kling-4-5-one-shot-heavenly-gate-then-floatier-characters-00613781.gif" width="240" alt="第一次用可灵 4.5：天门段落之后人物有点飘"></a><br>
+<b><a href="https://x.com/masterandli/status/2134440177900613781">第一次用可灵 4.5：天门段落之后人物有点飘</a></b><br>
+第一次用可灵 4.5 一次性生成。作者说前面天门段落很突出，后面效果一般、人物有点飘，共消耗 Libtv 404 积分。<br>
+<sub>A first one-shot generation with Kling 4.5. The author says the opening heavenly-gate section was striking, later parts were weaker and characters looked floaty, and the run cost…</sub><br>
+<a href="https://x.com/masterandli">@masterandli</a>
+<br><a href="https://x.com/masterandli/status/2134440177900613781">原帖</a> · 2026-12-20
+</td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
 
-[全部 4 条](works/limits.zh-CN.md)
+[全部 5 条](works/limits.zh-CN.md)
 
 <a id="reviews-comparisons"></a>
 
 ## 评测、榜单与对比
 
-评测、竞技场榜单，以及和其他视频模型的对比。 这里先列 9 条，共 26 条。
+评测、竞技场榜单，以及和其他视频模型的对比。 这里先列 9 条，共 29 条。
 
 <table>
 <tr>
@@ -931,7 +968,7 @@ Intelligence_ai 的文生视频竞技场里，4.5 Preview 排第五，比 4.0 �
 </tr>
 </table>
 
-[全部 26 条](works/reviews-comparisons.zh-CN.md)
+[全部 29 条](works/reviews-comparisons.zh-CN.md)
 
 <a id="tools-platforms"></a>
 

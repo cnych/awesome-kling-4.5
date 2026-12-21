@@ -4,7 +4,7 @@
 
 Short films, dialogue scenes, trailers and one-take storytelling.
 
-30 works. This page shows 30.
+37 works. This page shows 37.
 
 <table>
 <tr>
@@ -286,6 +286,73 @@ A Kling 4.5 Preview test made in Magnific, framed as a statement about a world t
 <br><a href="https://x.com/DavidFBarruz/status/2133886782806917551">Post</a> · 2026-12-18
 </td>
 <td width="33%" valign="top">
+<a id="x-ruined-house-clip-made-with-kling-4-5-preview-with-a-cockroach-warning-02692667"></a>
+<a href="https://x.com/akazomesirou/status/2134529690702692667"><img src="https://pbs.twimg.com/amplify_video_thumb/2134528839300874240/img/3OWJTi5FQR1LpDJD.jpg" width="240" alt="Ruined-house clip made with Kling 4.5 Preview, with a cockroach warning"></a><br>
+<b><a href="https://x.com/akazomesirou/status/2134529690702692667">Ruined-house clip made with Kling 4.5 Preview, with a cockroach warning</a></b><br>
+The author shares a Kling 4.5 Preview clip they enjoyed making and warns viewers about cockroaches. The frames show a ruined house, a coat-wearing figure, meat roasting over a fir…<br>
+<sub>作者分享一段用 Kling 4.5 Preview 做出、并觉得制作过程愉快的影像，同时提醒注意蟑螂。画面包括废屋、穿大衣的人、火上烤肉，以及门口的火光。</sub><br>
+<a href="https://x.com/akazomesirou">@akazomesirou</a>
+<br><a href="https://x.com/akazomesirou/status/2134529690702692667">Post</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
+<a id="x-bad-granny-made-with-kling-4-5-preview-and-seedream-93180316"></a>
+<a href="https://x.com/iamBounce/status/2134422606493180316"><img src="https://pbs.twimg.com/amplify_video_thumb/2134422314586411009/img/lIcLpLdZ0WDyeecL.jpg" width="240" alt="BAD GRANNY made with Kling 4.5 Preview and Seedream"></a><br>
+<b><a href="https://x.com/iamBounce/status/2134422606493180316">BAD GRANNY made with Kling 4.5 Preview and Seedream</a></b><br>
+The short “BAD GRANNY,” made with Kling 4.5 Preview and Seedream in Higgsfield. The author later linked the full project page.<br>
+<sub>短片《BAD GRANNY》，在 Higgsfield 中使用 Kling 4.5 Preview 和 Seedream 制作。作者随后在回复里给出了完整项目页。</sub><br>
+<a href="https://x.com/iamBounce">@iamBounce</a>
+<br><a href="https://x.com/iamBounce/status/2134422606493180316">Post</a> · 2026-12-19
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-45-seconds-of-kling-4-5-from-a-single-prompt-no-sheet-or-start-frame-04491831"></a>
+<a href="https://x.com/fatitihlara/status/2134645703104491831"><img src="https://pbs.twimg.com/amplify_video_thumb/2134645549962043392/img/riWkQgVhwD2NMcw8.jpg" width="240" alt="45 seconds of Kling 4.5 from a single prompt, no sheet or start frame"></a><br>
+<b><a href="https://x.com/fatitihlara/status/2134645703104491831">45 seconds of Kling 4.5 from a single prompt, no sheet or start frame</a></b><br>
+The author says a single prompt on Kling 4.5, with no sheet and no start frame, produced 45 seconds of footage. The clip is an anime scene in snow: a boot steps down, a bandaged h…<br>
+<sub>作者表示在可灵 4.5 上只用一条提示词、不用角色设定图也不用起始帧，就能生成 45 秒视频。画面是雪中的动画场景：靴子落下、缠着绷带的手出现，白发人物躺在冰雪之间。</sub><br>
+<a href="https://x.com/fatitihlara">@fatitihlara</a>
+<br><a href="https://x.com/fatitihlara/status/2134645703104491831">Post</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
+<a id="x-catch-it-made-with-kling-4-5-preview-77821169"></a>
+<a href="https://x.com/echonovastudio/status/2134422146977821169"><img src="https://pbs.twimg.com/amplify_video_thumb/2134421636249997312/img/nDsEVf7sS-b05lum.jpg" width="240" alt="Catch It, made with Kling 4.5 Preview"></a><br>
+<b><a href="https://x.com/echonovastudio/status/2134422146977821169">Catch It, made with Kling 4.5 Preview</a></b><br>
+The piece “Catch It,” made with Kling 4.5 Preview in Higgsfield. The opening frame shows a dog holding a yellow ball in its mouth.<br>
+<sub>在 Higgsfield 中用 Kling 4.5 Preview 制作的作品《Catch It》。开场画面是一只狗嘴里衔着黄球。</sub><br>
+<a href="https://x.com/echonovastudio">@echonovastudio</a>
+<br><a href="https://x.com/echonovastudio/status/2134422146977821169">Post</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
+<a id="x-el-ultimo-sello-made-with-kling-4-5-44201963"></a>
+<a href="https://x.com/MartinV95225385/status/2134422353044201963"><img src="https://pbs.twimg.com/amplify_video_thumb/2134422041361035264/img/TtnvGIpGVRTKX0v_.jpg" width="240" alt="el ultimo sello, made with Kling 4.5"></a><br>
+<b><a href="https://x.com/MartinV95225385/status/2134422353044201963">el ultimo sello, made with Kling 4.5</a></b><br>
+The piece “el ultimo sello,” made with Kling 4.5 in Higgsfield. The opening frame shows a man aiming toward a small figure standing in a circular spotlight.<br>
+<sub>在 Higgsfield 中用 Kling 4.5 制作的作品《el ultimo sello》。开场画面是一名男子瞄准远处圆形光斑中的小人影。</sub><br>
+<a href="https://x.com/MartinV95225385">@MartinV95225385</a>
+<br><a href="https://x.com/MartinV95225385/status/2134422353044201963">Post</a> · 2026-12-19
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-last-light-made-with-kling-4-5-44801267"></a>
+<a href="https://x.com/LaDontePrince/status/2134422174844801267"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2134422092263174144/pu/img/03hs7zCDWGKRS_dL.jpg" width="240" alt="LAST LIGHT made with Kling 4.5"></a><br>
+<b><a href="https://x.com/LaDontePrince/status/2134422174844801267">LAST LIGHT made with Kling 4.5</a></b><br>
+The piece “LAST LIGHT,” made with Kling 4.5 in Higgsfield. The opening frame shows a man in a dark coat standing in an empty arena at sunset.<br>
+<sub>在 Higgsfield 中用 Kling 4.5 制作的作品《LAST LIGHT》。开场画面是日落时分，一名穿深色外套的男子站在空荡的竞技场里。</sub><br>
+<a href="https://x.com/LaDontePrince">@LaDontePrince</a>
+<br><a href="https://x.com/LaDontePrince/status/2134422174844801267">Post</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
+<a id="x-run-time-made-with-kling-4-5-40030002"></a>
+<a href="https://x.com/Corail_Creation/status/2134422105840030002"><img src="https://pbs.twimg.com/amplify_video_thumb/2134422005994672128/img/L1anG9HILTLysZYE.jpg" width="240" alt="RUN:TIME made with Kling 4.5"></a><br>
+<b><a href="https://x.com/Corail_Creation/status/2134422105840030002">RUN:TIME made with Kling 4.5</a></b><br>
+The piece “RUN:TIME,” labeled Kling 4.5 and made in Higgsfield. The opening frame is a close-up of a digital watch reading 1:30.<br>
+<sub>标注为 Kling 4.5、在 Higgsfield 制作的作品《RUN:TIME》。开场画面是一只显示 1:30 的电子表特写。</sub><br>
+<a href="https://x.com/Corail_Creation">@Corail_Creation</a>
+<br><a href="https://x.com/Corail_Creation/status/2134422105840030002">Post</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
 <a id="x-one-man-14-emotions-14-places-in-one-take-36383917"></a>
 <a href="https://x.com/janmexico/status/2133366746136383917"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2133366705040613376/pu/img/Brz-3nH-A4dilZZb.jpg" width="240" alt="One man, 14 emotions, 14 places in one take"></a><br>
 <b><a href="https://x.com/janmexico/status/2133366746136383917">One man, 14 emotions, 14 places in one take</a></b><br>
@@ -295,6 +362,8 @@ A 45-second text-to-video acting test in Kling 4.5 Preview: one actor snaps betw
 <br><a href="https://x.com/janmexico/status/2133366746136383917">Post</a> · 2026-12-17
 <details><summary>Prompt</summary><p>Arricam LT, Cooke S4/i primes, 35mm Kodak Vision3 500T, 1.85:1 spherical, T2.8, shallow depth of field, halation on highlights, fine organic grain, lifted milky blacks, low contrast, no sharpening, no HDR.<br><br>Living Skin grade: natural skin as the hero tone, each location's own light as the field, true-to-life midtones as the base, soft warm shadows that never reach black, real atmosphere in every place (snow, heat haze, sea spray, rain). Handheld with micro-drift, never locked off. Naturalistic performance, real dialogue sync, no music.<br><br>The same man in every shot: early 30s, dark wavy hair, short stubble, brown eyes, white t-shirt. Hyper-real skin with visible pores, fine hair, freckles and natural imperfections, no retouching. Every shot ends with him snapping his fingers in close-up and a hard cut to the next location on the snap.<br><br>[00:00-00:03] Shot 1: Extreme close-up of his eyes in a dark room, calm and neutral, a single tear forming. Macro, slow push in. He snaps.<br>[00:03-00:06] Shot 2: Sunny beach at noon: he bursts into joyful laughter, eyes crinkling, sea breeze in his hair. Close-up, low angle, slow orbit. He snaps.<br>[00:06-00:09] Shot 3: Snowstorm at night: he shivers, frightened, breath fogging, snowflakes landing on his eyelashes. Extreme close-up. He snaps.<br>[00:09-00:12] Shot 4: Desert at sunset in heat haze: sweat runs down his temple, jaw clenched in anger, nostrils flaring. Macro on the skin, crash zoom. He snaps.<br>[00:12-00:15] Shot 5: Rainy neon city street: he looks up in wonder, mouth open, rain on his face. Close-up, worm's eye view. He snaps.<br>[00:15-00:18] Shot 6: Autumn forest with golden leaves floating in zero gravity around him: serene smile, eyes closed. Close-up, slow 360 orbit. He snaps.<br>[00:18-00:21] Shot 7: Hospital corridor under cold light: devastating grief, face crumpling, tears streaming. Extreme close-up, near-still handheld. He snaps.<br>[00:21-00:24] Shot 8: Rooftop party with fireworks: ecstatic shout of triumph, fist raised, colourful light on his face. Low angle, crash zoom. He snaps.<br>[00:24-00:27] Shot 9: Foggy pier at dawn: suspicious glance over his shoulder, eyes narrowing. Close-up, slow push in. He snaps.<br>[00:27-00:30] Shot 10: Tropical waterfall: shocked surprise, eyebrows up, water droplets frozen mid-air. Macro, bullet-time orbit. He snaps.<br>[00:30-00:33] Shot 11: Burning building at night with embers drifting: pure rage, screaming, veins in his neck. Low angle, deep slow motion. He snaps.<br>[00:33-00:37] Shot 12: Quiet kitchen in morning light: tender, loving smile at someone off-camera, eyes glistening. Close-up, gentle push in. He snaps.<br>[00:37-00:41] Shot 13: Extreme close-up of his iris reflecting each previous location flashing by. Macro, crash zoom into the pupil. He snaps.<br>[00:41-00:45] Shot 14: Final beat: back in the dark room, a slow knowing smile, one tear rolling down his cheek, light slowly rising across his face. Close-up, slow orbit, decelerating.<br>Audio: Natural diegetic sound only — crisp finger snaps on every cut, waves, wind, snowstorm, rain, crackling fire, waterfall, fireworks, laughter, sobbing breath, shout of triumph. High-quality sound effects and full sound design throughout. No music, no score.<br><br>NO BGM — no background music of any kind. No score, no soundtrack, no instrumental,<br>no underscore, no ambient musical pad, no drone, no tone bed, no swell, no sting,<br>no humming, no singing, no whistling, no lyrics. Diegetic sound effects and room<br>tone only. Nothing musical anywhere at any point.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-cinematic-visual-storytelling-experiment-15096959"></a>
 <a href="https://x.com/DaggupatiC/status/2133978363715096959"><img src="https://pbs.twimg.com/amplify_video_thumb/2133976977115947008/img/XxYGgmPlEdyi9Izf.jpg" width="240" alt="Cinematic visual storytelling experiment"></a><br>
@@ -304,5 +373,7 @@ An experiment in AI-generated visuals and cinematic movement created with Kling 
 <a href="https://x.com/DaggupatiC">@DaggupatiC</a>
 <br><a href="https://x.com/DaggupatiC/status/2133978363715096959">Post</a> · 2026-12-18
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

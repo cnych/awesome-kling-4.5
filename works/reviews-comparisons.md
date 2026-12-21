@@ -4,7 +4,7 @@
 
 Reviews, arena leaderboards and comparisons with other video models.
 
-26 works. This page shows 26.
+29 works. This page shows 29.
 
 <table>
 <tr>
@@ -150,6 +150,35 @@ Text-to-video comparison: the author finds Kling 4.5 better at action and prefer
 <sub>文生视频对比：作者觉得可灵 4.5 的动作更好，但更喜欢 HappyWan 的角色造型；HappyWan 一侧是从更长片段剪出来的。</sub><br>
 <a href="https://x.com/hippieh0p">@hippieh0p</a>
 <br><a href="https://x.com/hippieh0p/status/2133274488070340986">Post</a> · 2026-12-16
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-anime-studio-vs-kling-4-5-preview-on-a-ruined-street-shot-73853634"></a>
+<a href="https://x.com/akazomesirou/status/2134515981573853634"><img src="https://pbs.twimg.com/amplify_video_thumb/2134514516931354624/img/rSfASZ9AHAOAd5Ti.jpg" width="240" alt="Anime Studio vs. Kling 4.5 Preview on a ruined-street shot"></a><br>
+<b><a href="https://x.com/akazomesirou/status/2134515981573853634">Anime Studio vs. Kling 4.5 Preview on a ruined-street shot</a></b><br>
+The first clip is Anime Studio and the second is Kling 4.5 Preview. The author likes Anime Studio but finds a shooting angle weaker, and notes Fallout-like buildings.<br>
+<sub>第一段为 Anime Studio，第二段为 Kling 4.5 Preview。作者认为 Anime Studio 不错，但射击角度稍可惜，并提到出现了很有辐射风格的建筑。</sub><br>
+<a href="https://x.com/akazomesirou">@akazomesirou</a>
+<br><a href="https://x.com/akazomesirou/status/2134515981573853634">Post</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
+<a id="x-anime-studio-vs-kling-4-5-preview-on-impact-and-shot-continuity-36662845"></a>
+<a href="https://x.com/akazomesirou/status/2134607745936662845"><img src="https://pbs.twimg.com/amplify_video_thumb/2134606876704911360/img/OPO32ksZ8vl9gKGK.jpg" width="240" alt="Anime Studio vs. Kling 4.5 Preview on impact and shot continuity"></a><br>
+<b><a href="https://x.com/akazomesirou/status/2134607745936662845">Anime Studio vs. Kling 4.5 Preview on impact and shot continuity</a></b><br>
+The first clip is Anime Studio and the second is Kling 4.5 Preview. The author says Anime Studio has more impact but some weak spots, while Kling 4.5 Preview connects shots better.<br>
+<sub>第一段是 Anime Studio，第二段是 Kling 4.5 Preview。作者认为前者更有迫力但有些可惜之处，后者画面衔接更出色。</sub><br>
+<a href="https://x.com/akazomesirou">@akazomesirou</a>
+<br><a href="https://x.com/akazomesirou/status/2134607745936662845">Post</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
+<a id="x-meta-muse-video-2-0-vs-kling-4-5-preview-on-a-thai-ink-wash-idea-26688768"></a>
+<a href="https://x.com/jaschua/status/2134622342726688768"><img src="https://pbs.twimg.com/amplify_video_thumb/2133757808751648768/img/uZ9j4SGm_bUTBqPE.jpg" width="240" alt="Meta Muse Video 2.0 vs. Kling 4.5 Preview on a Thai ink-wash idea"></a><br>
+<b><a href="https://x.com/jaschua/status/2134622342726688768">Meta Muse Video 2.0 vs. Kling 4.5 Preview on a Thai ink-wash idea</a></b><br>
+Same Thai ink-wash idea with no reference images: Muse 2.0 on top (30 s, 720p) and Kling 4.5 Preview below (45 s, 480p draft), from a drop of ink to a Lanna temple mountain, a wom…<br>
+<sub>同一泰式水墨构思、无参考图：上方为 Muse 2.0（30 秒、720p），下方为 Kling 4.5 Preview（45 秒、480p 草稿），从一滴墨展开到兰纳寺庙山、撑红色博桑伞的女子与那伽，再到柚木桌上的实物。</sub><br>
+<a href="https://x.com/jaschua">@jaschua</a>
+<br><a href="https://x.com/jaschua/status/2134622342726688768">Post</a> · 2026-12-20
 </td>
 </tr>
 <tr>

@@ -4,7 +4,7 @@
 
 目前能看到的局限、瑕疵和使用限制。
 
-共 4 条。本页 4 条。
+共 5 条。本页 5 条。
 
 <table>
 <tr>
@@ -46,7 +46,15 @@ h64g_ 记录了先 480p 预览再出 1080p 的流程，同时指出暂时用不�
 <a href="https://x.com/h64g_">@h64g_</a>
 <br><a href="https://x.com/h64g_/status/2131305945875759151">原帖</a> · 2026-12-11
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="x-first-kling-4-5-one-shot-heavenly-gate-then-floatier-characters-00613781"></a>
+<a href="https://x.com/masterandli/status/2134440177900613781"><img src="https://pbs.twimg.com/amplify_video_thumb/2134440025307705344/img/88YUqasSwWp5ldCd.jpg" width="240" alt="第一次用可灵 4.5：天门段落之后人物有点飘"></a><br>
+<b><a href="https://x.com/masterandli/status/2134440177900613781">第一次用可灵 4.5：天门段落之后人物有点飘</a></b><br>
+第一次用可灵 4.5 一次性生成。作者说前面天门段落很突出，后面效果一般、人物有点飘，共消耗 Libtv 404 积分。<br>
+<sub>A first one-shot generation with Kling 4.5. The author says the opening heavenly-gate section was striking, later parts were weaker and characters looked floaty, and the run cost…</sub><br>
+<a href="https://x.com/masterandli">@masterandli</a>
+<br><a href="https://x.com/masterandli/status/2134440177900613781">原帖</a> · 2026-12-20
+</td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
