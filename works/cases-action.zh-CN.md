@@ -4,7 +4,7 @@
 
 打斗、追逐、怪兽和战争等大动作场面。
 
-共 21 条。本页 21 条。
+共 22 条。本页 22 条。
 
 <table>
 <tr>
@@ -194,6 +194,15 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <br><a href="https://x.com/Deevid_AI/status/2133947897599434920">原帖</a> · 2026-12-18
 </td>
 <td width="33%" valign="top">
+<a id="x-rooftop-kung-fu-battle-under-a-full-moon-83909656"></a>
+<a href="https://x.com/Ayu_AI_0912/status/2134548504483909656"><img src="https://pbs.twimg.com/amplify_video_thumb/2134547346902138880/img/IzL-BrdX3bsqC5w2.jpg" width="240" alt="满月下的天台功夫对战"></a><br>
+<b><a href="https://x.com/Ayu_AI_0912/status/2134548504483909656">满月下的天台功夫对战</a></b><br>
+满月下，两名女子在湿漉漉的城市天台上打功夫。作者标明用 Kling 4.5 Preview 制作。<br>
+<sub>An anime kung fu fight between two women on a wet city rooftop under a full moon, made with Kling 4.5 Preview.</sub><br>
+<a href="https://x.com/Ayu_AI_0912">@Ayu_AI_0912</a>
+<br><a href="https://x.com/Ayu_AI_0912/status/2134548504483909656">原帖</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
 <a id="x-water-dragon-vs-purple-lightning-duel-599841083"></a>
 <a href="https://x.com/Rokuhiro01/status/2133466100599841083"><img src="https://pbs.twimg.com/amplify_video_thumb/2133466074754805761/img/9ZCNXpxZHFVPWN4Z.jpg" width="240" alt="水龙对决紫电：三秒定生死特效动作片"></a><br>
 <b><a href="https://x.com/Rokuhiro01/status/2133466100599841083">水龙对决紫电：三秒定生死特效动作片</a></b><br>
@@ -202,6 +211,8 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <a href="https://x.com/Rokuhiro01">@Rokuhiro01</a>
 <br><a href="https://x.com/Rokuhiro01/status/2133466100599841083">原帖</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-racing-battle-made-with-kling-4-5-preview-08621714"></a>
 <a href="https://x.com/ZEN1TH_Hwang/status/2133702659408621714"><img src="https://pbs.twimg.com/amplify_video_thumb/2133702533906653184/img/k2Ko2An7BgGCbvfO.jpg" width="240" alt="用 Kling 4.5 Preview 制作的赛车对战"></a><br>
@@ -211,5 +222,7 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <a href="https://x.com/ZEN1TH_Hwang">@ZEN1TH_Hwang</a>
 <br><a href="https://x.com/ZEN1TH_Hwang/status/2133702659408621714">原帖</a> · 2026-12-17
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

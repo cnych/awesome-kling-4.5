@@ -4,7 +4,7 @@
 
 MV、唱歌和口型同步。
 
-共 6 条。本页 6 条。
+共 7 条。本页 7 条。
 
 <table>
 <tr>
@@ -64,5 +64,18 @@ azed_ai 说片中的歌词并没有写在提示词里。<br>
 <a href="https://x.com/opener_ai">@opener_ai</a>
 <br><a href="https://x.com/opener_ai/status/2132013361030103531">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-chorus-music-video-for-jirai-funjatta-made-with-kling-4-5-preview-33203272"></a>
+<a href="https://x.com/daxwalkerp/status/2134619836433203272"><img src="https://pbs.twimg.com/amplify_video_thumb/2134552070233718784/img/eGd6NpRBPRa0lASG.jpg" width="240" alt="用 Kling 4.5 Preview 制作的新曲《地雷、踏んじゃった？》副歌 MV"></a><br>
+<b><a href="https://x.com/daxwalkerp/status/2134619836433203272">用 Kling 4.5 Preview 制作的新曲《地雷、踏んじゃった？》副歌 MV</a></b><br>
+新曲副歌 MV。因 Muse 视频额度用完，作者让 Muse 构思提示词，再用 Kling 4.5 Preview 制作。回复里说后来把运镜、舞蹈和表情写得更细。提示词原文没有公开。<br>
+<sub>Chorus music video for a new song. The Muse video quota had run out, so the author had Muse draft the prompt and made the video in Kling 4.5 Preview. A reply says later takes spec…</sub><br>
+<a href="https://x.com/daxwalkerp">@daxwalkerp</a>
+<br><a href="https://x.com/daxwalkerp/status/2134619836433203272">原帖</a> · 2026-12-20
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

@@ -4,7 +4,7 @@
 
 Fights, chases, monsters and battle-scale action.
 
-21 works. This page shows 21.
+22 works. This page shows 22.
 
 <table>
 <tr>
@@ -194,6 +194,15 @@ A 30-second clip with the storyboard below and Kling 4.5 Preview animation above
 <br><a href="https://x.com/Deevid_AI/status/2133947897599434920">Post</a> · 2026-12-18
 </td>
 <td width="33%" valign="top">
+<a id="x-rooftop-kung-fu-battle-under-a-full-moon-83909656"></a>
+<a href="https://x.com/Ayu_AI_0912/status/2134548504483909656"><img src="https://pbs.twimg.com/amplify_video_thumb/2134547346902138880/img/IzL-BrdX3bsqC5w2.jpg" width="240" alt="Rooftop kung fu battle under a full moon"></a><br>
+<b><a href="https://x.com/Ayu_AI_0912/status/2134548504483909656">Rooftop kung fu battle under a full moon</a></b><br>
+An anime kung fu fight between two women on a wet city rooftop under a full moon, made with Kling 4.5 Preview.<br>
+<sub>满月下，两名女子在湿漉漉的城市天台上打功夫。作者标明用 Kling 4.5 Preview 制作。</sub><br>
+<a href="https://x.com/Ayu_AI_0912">@Ayu_AI_0912</a>
+<br><a href="https://x.com/Ayu_AI_0912/status/2134548504483909656">Post</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
 <a id="x-water-dragon-vs-purple-lightning-duel-599841083"></a>
 <a href="https://x.com/Rokuhiro01/status/2133466100599841083"><img src="https://pbs.twimg.com/amplify_video_thumb/2133466074754805761/img/9ZCNXpxZHFVPWN4Z.jpg" width="240" alt="Water dragon vs purple lightning battle"></a><br>
 <b><a href="https://x.com/Rokuhiro01/status/2133466100599841083">Water dragon vs purple lightning battle</a></b><br>
@@ -202,6 +211,8 @@ Fantasy elemental duel pitting a water dragon against purple lightning, generate
 <a href="https://x.com/Rokuhiro01">@Rokuhiro01</a>
 <br><a href="https://x.com/Rokuhiro01/status/2133466100599841083">Post</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-racing-battle-made-with-kling-4-5-preview-08621714"></a>
 <a href="https://x.com/ZEN1TH_Hwang/status/2133702659408621714"><img src="https://pbs.twimg.com/amplify_video_thumb/2133702533906653184/img/k2Ko2An7BgGCbvfO.jpg" width="240" alt="Racing battle made with Kling 4.5 Preview"></a><br>
@@ -211,5 +222,7 @@ A racing battle the author says was previously hard to make, assembled from seve
 <a href="https://x.com/ZEN1TH_Hwang">@ZEN1TH_Hwang</a>
 <br><a href="https://x.com/ZEN1TH_Hwang/status/2133702659408621714">Post</a> · 2026-12-17
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
