@@ -4,7 +4,7 @@
 
 Tutorials, workflows and how-to guides.
 
-17 works. This page shows 17.
+18 works. This page shows 18.
 
 <table>
 <tr>
@@ -77,6 +77,15 @@ Thread breaking down an anime short by director Shakhnazar Borboev: Claude drove
 <br><a href="https://x.com/PJaccetturo/status/2133359786666377623">Post</a> · 2026-12-17
 </td>
 <td width="33%" valign="top">
+<a id="x-gpt-6-3-astra-scenes-turned-into-film-by-kling-4-5-in-15-minutes-50897579"></a>
+<a href="https://x.com/eluchocha/status/2134222959950897579"><img src="https://pbs.twimg.com/amplify_video_thumb/2134221304953790464/img/uPT3mqHeRs0i34ip.jpg" width="240" alt="GPT-6.3 Astra scenes turned into film by Kling 4.5 in 15 minutes"></a><br>
+<b><a href="https://x.com/eluchocha/status/2134222959950897579">GPT-6.3 Astra scenes turned into film by Kling 4.5 in 15 minutes</a></b><br>
+A workflow in which Astra wrote the scenes in code and Kling 4.5 turned them into film, which the author says took 15 minutes.<br>
+<sub>Astra 用代码写出场景，再由可灵 4.5 做成影片，作者称用时 15 分钟。</sub><br>
+<a href="https://x.com/eluchocha">@eluchocha</a>
+<br><a href="https://x.com/eluchocha/status/2134222959950897579">Post</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
 <a id="x-driving-kling-4-5-preview-over-mcp-from-codex-21780362"></a>
 <a href="https://x.com/OrctonAI/status/2133156620221780362"><img src="https://pbs.twimg.com/amplify_video_thumb/2133154680544907264/img/nxvVntFUm59nHVVj.jpg" width="240" alt="Driving Kling 4.5 Preview over MCP from Codex"></a><br>
 <b><a href="https://x.com/OrctonAI/status/2133156620221780362">Driving Kling 4.5 Preview over MCP from Codex</a></b><br>
@@ -85,6 +94,8 @@ OrctonAI connects Kling's MCP to OpenAI Codex, checks balance, writes the prompt
 <a href="https://x.com/OrctonAI">@OrctonAI</a>
 <br><a href="https://x.com/OrctonAI/status/2133156620221780362">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-coin-chaining-kling-4-5-and-happy-wan-workflow-46929397"></a>
 <a href="https://x.com/aiehon_aya/status/2133404485946929397"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2133404437511049216/pu/img/bv29FxsgqbJj1JzW.jpg" width="240" alt="'Coin': chaining Kling 4.5 Preview and Happy Wan via character sheets"></a><br>
@@ -94,8 +105,6 @@ OrctonAI connects Kling's MCP to OpenAI Codex, checks balance, writes the prompt
 <a href="https://x.com/aiehon_aya">@aiehon_aya</a>
 <br><a href="https://x.com/aiehon_aya/status/2133404485946929397">Post</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-anime-style-product-ads-reference-analysis-prompt-draft-first-workflow-24041061"></a>
 <a href="https://x.com/simonecanciello/status/2133303890624041061"><img src="https://pbs.twimg.com/amplify_video_thumb/2133303849867730944/img/xoHmveeMa30LITv6.jpg" width="240" alt="Anime-style product ads: reference analysis prompt + draft-first workflow"></a><br>
@@ -116,6 +125,8 @@ A storyboard test combining Midjourney v9 and Kling 4.5, using start/end frames 
 <br><a href="https://x.com/SherechoZhe/status/2134639518481588382">Post</a> · 2026-12-20
 <details><summary>Prompt</summary><p>【整体视觉风格】<br><br>45秒，16:9，中国都市奇幻二维手绘动画电影。高质量二维原画，干净流畅的人物线稿，大面积赛璐璐平涂，半写实手绘森林背景，具有真实空间透视的环境设计。高速动作具有手绘动画特有的动态形变、瞬间残影和冲击帧。<br><br>夏日下午，阳光穿过森林茂密的树冠，金黄色光斑与深绿色树影交错，随着人物高速移动，明暗光影连续扫过人物面部和身体。<br><br>整段影片具有强烈的电影级动作叙事，快速跟拍、高低机位切换、前景遮挡转场、极具张力的广角透视、瞬间急停与高速爆发。动作连续衔接，攻防之间没有等待，所有攻击均具有明确的力量传递、惯性、碰撞反馈与环境破坏。<br><br>【人物锁定】<br><br>全片只有两个人物。<br><br>女警：银白色齐下颌短发，深蓝色鸭舌帽，亮蓝色短款夹克，米白色V形拼接，橙色臂章，浅灰白色长裤，黑色作战靴，黑色半指手套。身材高挑灵活，擅长高速移动与近身战斗，能够操控森林中的树木、树根、枝条和藤蔓。<br><br>反派：紫色头发，紫色瞳孔，尖耳朵，黑色针织帽，薄荷色几何拼接夹克，深紫色内搭，深棕色长裤，灰白运动鞋，腰间银色金属挂链。能够操控岩石、改变地形，并变身为巨大的岩石怪物。<br><br>全程保持人物身份、服装、发型与外貌一致。巨石怪物由反派本人原地变身，绝不额外生成第三个人物。<br><br>【00—06秒｜森林公园高速追逐】<br><br>第一帧直接展现女警和反派两个人正在森林公园的石阶道路上高速奔跑，完整双人全身同框。<br><br>摄影机位于女警左后方，距离地面约50厘米，略微向上仰拍，紧贴女警的奔跑方向高速跟随。女警位于前景，紫发反派位于前方中景，两人沿着森林石阶向山上全速奔跑。<br><br>女警身体前倾，双臂快速交替摆动，每一步跨越两级台阶，银白色短发和蓝色夹克衣摆被气流向后掀起。反派迅速跨过石阶，腰间银色挂链剧烈摆动，鞋底卷起大片枯叶。<br><br>摄影机从女警后方低机位快速升高，穿过树枝间隙，切换至高空俯拍视角，清晰展现两个人沿着蜿蜒的森林小道高速追逐。两人之间的距离不断缩短。<br><br>开场必须直接看到两个完整奔跑的人物，禁止独立的脚步特写，禁止突然出现第三个人的脚、腿、身体或主观视角中的奔跑双脚。<br><br>【06—13秒｜反派回身，巨岩轰击】<br><br>反派奔跑中突然回头，紫色瞳孔瞬间收缩，右手向身体侧下方猛然一抓。<br><br>道路旁边整片山体岩层瞬间发生剧烈震动，地面裂缝高速向四周蔓延，粗大的树根被连带拔起。三块直径超过两米、接近轿车大小的巨大不规则岩石从山坡中强行撕裂出来，裹挟着泥土、断裂树根和大量碎石悬浮升空。<br><br>反派保持向前奔跑，猛然扭转腰胯，右臂向身后全力挥出。<br><br>三块巨岩瞬间以炮弹般的速度朝女警轰击过去，巨大的岩石高速旋转，压迫空气，沿途的树枝被撞断，大量树叶被气浪掀飞。<br><br>镜头切至女警肩后视角，第一块巨石急速逼近，几乎瞬间占满整个画面。<br><br>女警立即向左侧伸出手掌，一根粗壮藤蔓从树冠中极速射出，缠住她的前臂，猛然收紧，将她整个人高速拉向侧上方。<br><br>巨岩从她脚下擦过，轰然砸入石阶。<br><br>大面积石阶瞬间崩塌，厚重石板被冲击波掀翻，木质护栏成片断裂，巨石沿着山道连续翻滚，犁出一道巨大的破坏沟壑。<br><br>第二块和第三块巨岩接连撞击山坡，山石崩裂，参天大树被撞得剧烈倾斜，浓重尘浪向两侧扩散。<br><br>摄影机高空俯拍整个破坏范围，女警借助藤蔓荡出烟尘，松开藤蔓，翻身落地，毫不停顿地继续追赶。<br><br>【13—20秒｜深入森林，巨石怪物变身】<br><br>摄影机贴近女警侧面高速跟拍，粗壮树干连续从镜头前方掠过，利用树干遮挡自然切换至森林深处。<br><br>两人冲入一片被高大树木包围的林中空地，地面布满裸露树根、苔藓、落叶和巨大山石。<br><br>反派突然急停，双脚在泥土中犁出深深的刹车痕迹，猛然转身面对女警。<br><br>短暂半秒的寂静。<br><br>地面上的碎石开始剧烈跳动，反派脚下的土地向外崩裂。<br><br>他双臂向上猛然抬起，整片森林地面发生大规模隆起，数十块巨大的岩石从地底破土而出，周围山坡上的巨石同时脱离地面，疯狂向他的身体聚集。<br><br>极低机位仰拍，摄影机快速向后拉远，展现反派身体急剧膨胀的过程。<br><br>巨大的玄武岩块首先聚合形成粗壮的双腿，随后沿着腰部、脊背和肩膀高速堆叠，形成一具超过六米高的巨大岩石怪物。<br><br>两条巨型岩石手臂由大量彼此分离的破碎巨石组成，无数棱角锋利的岩石碎块悬浮在巨大岩块之间，岩块之间存在明显的空气间隙，裂隙深处透出微弱的紫色异能光芒。<br><br>岩石怪物的拳头如同一辆汽车般巨大，肩膀撞断周围树枝，脚下地面因承受不住重量而塌陷，冲击气浪将周围的落叶和尘土向四周猛烈推开。<br><br>保留反派紫色眼睛与头部的身份特征。<br><br>女警站在画面下方，巨石怪物占据画面上方大部分空间，形成极端的体型差异和视觉压迫感。<br><br>禁止光滑石膏般的手臂，禁止规则的石头盔甲，岩石必须呈现自然爆裂、断层、棱角、悬浮巨岩聚合的结构。<br><br>【20—29秒｜核心战斗：巨岩重拳对抗巨型木盾】<br><br>岩石怪物完成变身的瞬间立即发动攻击。<br><br>它右脚向前猛烈踏出一步，脚下土地轰然塌陷，庞大的身体向前倾压，腰部旋转，肩膀带动整条巨型岩石右臂，以极快速度向女警正面轰出一拳。<br><br>镜头位于女警身后极低机位，巨大的岩石拳头携带猛烈风压迎面压来，周围树木受到气流冲击向后弯折。<br><br>女警猛然后撤半步，双脚前后分开，降低身体重心，双手向身体两侧展开，随后向胸前猛然合拢。<br><br>地面瞬间大面积破裂。<br><br>数十根粗壮的树根从泥土中猛烈钻出，周围树木的枝条极速向女警身前延伸，粗大的藤蔓如同巨蛇般交错缠绕。<br><br>巨大的木质枝干横向排列，树根纵向穿插，层层叠叠的藤蔓疯狂收紧，在女警身前瞬间构筑出一面五米宽、三米高、具有厚重弧形结构的巨型木质护盾。<br><br>护盾完整横亘在女警与巨石怪物之间，底部粗大的根系深深扎入地面。<br><br>切换至侧面超广角全景。<br><br>画面左侧是双手向前支撑的女警，中央是巨大的编织木盾，画面右侧是挥出巨拳的岩石怪物。<br><br>巨大的岩石拳头以毁灭性的力量正面撞击木盾中心！<br><br>撞击瞬间出现极短暂的两帧动画冲击定格，紧接着爆发出沉重的低频轰鸣。<br><br>强烈的冲击波以拳头接触木盾的位置为中心向四周扩散，大量树叶、碎木、尘土和石块同时向外爆射，摄影机受到冲击产生短促猛烈震动。<br><br>木盾中央被撞得剧烈向内凹陷，数根粗大的木梁发出断裂声，女警双臂受力弯曲，身体被巨大的力量向后推移，两只黑色作战靴在泥土中犁出深深的沟槽。<br><br>女警咬紧牙关，双掌再次向前猛推，更多树根从地底钻出，迅速补强木盾。<br><br>巨大的木质护盾突然绷紧回弹。<br><br>岩石怪物的拳头从撞击中心开始出现密集裂纹，裂缝瞬间沿着整条前臂高速扩散。<br><br>下一瞬间，岩石怪物巨大的右拳与前臂轰然爆裂！<br><br>数十块巨大的破碎岩石向四面八方猛烈飞散，巨石砸断周围树木，滚落地面的岩块掀起二次尘浪，岩石怪物的庞大身体因反作用力失去平衡，向后踉跄。<br><br>【29—36秒｜木盾解体，藤蔓绞杀，巨人后空翻】<br><br>女警抓住岩石怪物失去平衡的一瞬间，立刻发动反击。<br><br>她将原本向前支撑的双手猛然向左右两侧拉开。<br><br>摄影机保持侧面连续视角，清晰展现同一面巨型木盾发生形态变化的全过程。<br><br>木盾从中央开始沿着原有编织结构迅速解体，原本紧密交错的木枝散开，重新变成数十根具有生命力的粗壮藤蔓。<br><br>女警身体向前踏出一步，双臂猛然向前挥动。<br><br>所有藤蔓如同离弦的巨型长鞭，同时从地面和半空高速向岩石怪物冲去。<br><br>两股主要藤蔓分别沿着巨人的身体左右两侧包抄，向它的腰部和背后快速缠绕，其余藤蔓从地面向上封锁它的双腿。<br><br>镜头从藤蔓之间快速穿梭，切换至巨人腰部附近的近距离视角，粗壮的藤蔓已经擦过岩石表面，即将完成绞合。<br><br>巨石怪物突然向后撤步，双腿猛烈弯曲蓄力，巨大的脚掌将地面踩出两个深坑。<br><br>它以与庞大体型形成强烈反差的惊人爆发力向后蹬地，整个六米高的岩石身体腾空而起，完成一次快速而沉重的后空翻。<br><br>摄影机迅速拉至大全景，完整展现巨石怪物腾空翻转的巨大运动弧线。<br><br>数十根藤蔓在它刚才腰部所在的位置猛烈交叉收紧，瞬间扑空。巨人身体上的碎石因旋转惯性向外飞散。<br><br>巨石怪物双脚重重砸落在远处的山坡上，地面大面积龟裂，泥土和碎石像浪潮一样向两侧掀起。<br><br>【36—41秒｜解除变身，继续追逐】<br><br>巨石怪物刚刚落地，身体表面的巨型岩块便开始向外脱落。<br><br>整个庞大的岩石躯体迅速崩解，数吨巨石轰然坠地，顺着山坡滚落。<br><br>紫发反派恢复原本的人类形态，从崩裂的岩石和浓重尘土中冲出，迅速向森林最高处逃跑。<br><br>女警右手向前一挥，藤蔓瞬间缠住前方高大的树枝。她借助藤蔓的收缩力量高速向前弹射，越过地面的巨大碎石，继续追击。<br><br>镜头紧贴女警肩后穿出森林，深绿色阴影瞬间切换为明亮开阔的山顶观景台。<br><br>石铺地面、木质长椅、深色木栏杆，以及远处延伸至地平线的现代化城市天际线同时出现在画面中。<br><br>【41—45秒｜跃下高台】<br><br>紫发反派全速冲过观景平台，女警从长椅侧面快速切入，伸手即将抓住他的后背。<br><br>特写，反派腰间的银色挂链从女警指尖擦过。<br><br>反派毫不犹豫地踩上木质围栏，借力纵身一跃，整个人向山下的城市方向飞出。<br><br>女警冲到围栏边缘，双手抓住栏杆，身体因惯性向前倾斜，最终停住。<br><br>摄影机顺着女警的视线越过围栏。<br><br>紫发反派的身体在广阔的城市天际线上短暂停留，随后迅速向下坠落，衣摆和金属挂链向上扬起。<br><br>他在坠落过程中微微回头，露出一丝挑衅的笑容。<br><br>画面在下坠过程中结束，为下一段城市追逐留下衔接空间。<br><br>【声音与画面限制】<br><br>无背景音乐，无对白，无字幕。<br><br>强调两人的奔跑脚步声、树叶摩擦声、岩层撕裂声、巨石高速破风声、树根破土声、木材受压断裂声、巨拳撞击木盾的低频冲击声、岩石爆裂声、藤蔓挥舞声以及最后高空坠落的风声。<br><br>全程保持二维手绘动画质感，禁止真人写实化、三维游戏CG质感、过度魔法光效、额外人物、人物复制、额外肢体、角色服装变化、无意义的慢动作、回合制站桩打斗、攻击落空却没有环境反馈。<br><br>所有攻击和防御动作连续衔接，力的方向清晰，巨物具有重量感和爆发速度。</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-cinderline-a-15-shot-storyboard-as-the-first-frame-45799969"></a>
 <a href="https://x.com/Arkatech/status/2133075319145799969"><img src="https://pbs.twimg.com/amplify_video_thumb/2133075292239351808/img/cVzlZoWtRA0eNsFJ.jpg" width="240" alt="CINDERLINE: a 15-shot storyboard as the first frame"></a><br>
@@ -125,8 +136,6 @@ Workflow for a 45-second sequence: character sheets, three 15-second scenes of f
 <a href="https://x.com/Arkatech">@Arkatech</a>
 <br><a href="https://x.com/Arkatech/status/2133075319145799969">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="web-kling-4-5-preview-long-takes-frames-and-drafts-pika-learn"></a>
 <a href="https://pika.art/learn/kling-4-5-preview-prompt-guide"><img src="https://pika.art/en/learn/kling-4-5-preview-prompt-guide/opengraph-image-1dz7z1?0579430eec9fe3ee" width="240" alt="Kling 4.5 Preview: long takes, frames and drafts (Pika Learn)"></a><br>
@@ -145,6 +154,8 @@ Pixel Dojo's guide to structuring prompts for 45-second Kling 4.5 Preview clips.
 <a href="https://pixeldojo.ai">@Pixel Dojo</a>
 <br><a href="https://pixeldojo.ai/guides/kling-4-5-preview-prompting-guide">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="web-prompting-kling-4-5-preview-runware-docs"></a>
 <a href="https://runware.ai/docs/models/klingai-video-4-5-preview/guides/prompting"><img src="https://runware.ai/docs/assets/img/og/models/klingai-video-4-5-preview/guides/prompting.png" width="240" alt="Prompting Kling 4.5 Preview (Runware docs)"></a><br>
@@ -154,8 +165,6 @@ How to write prompts, from a short story outline the model expands into shots to
 <a href="https://runware.ai">@Runware</a>
 <br><a href="https://runware.ai/docs/models/klingai-video-4-5-preview/guides/prompting">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="web-how-to-use-kling-4-5-preview-in-keyframes"></a>
 <a href="https://oakgen.ai/blog/kling-4-5-how-to-use"><img src="https://cdn.oakgen.ai/model-pages/kling-4-5-preview/cover-how-to-use.webp" width="240" alt="How to use Kling 4.5 Preview in Keyframes"></a><br>
@@ -174,6 +183,5 @@ Chinese beginner guide to Kling 4.5 Preview: 45-second clips, the 480p draft-to-
 <a href="https://dong.xs91.com">@懂AI (AI执行官)</a>
 <br><a href="https://dong.xs91.com/archives/15157.html">Post</a> · 2026-12-16
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

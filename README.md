@@ -61,7 +61,7 @@ Kling 4.5 works you can open and watch. Each shelf shows a short list and links 
 
 ### Cases: Action & Spectacle
 
-Fights, chases, monsters and battle-scale action. Showing 9 of 22.
+Fights, chases, monsters and battle-scale action. Showing 9 of 26.
 
 <table>
 <tr>
@@ -104,6 +104,15 @@ The clip goes from a tight close-up into a fast wide tracking shot down the pitc
 <br><a href="https://x.com/Professor_134/status/2131652339241259105">Post</a> · 2026-12-12
 </td>
 <td width="33%" valign="top">
+<a id="x-god-of-war-vs-jormungandr-made-with-kling-4-5-56729456"></a>
+<a href="https://x.com/hajimiFanTing/status/2134299512256729456"><img src="assets/previews/x-god-of-war-vs-jormungandr-made-with-kling-4-5-56729456.gif" width="240" alt="God of War vs Jörmungandr, made with Kling 4.5"></a><br>
+<b><a href="https://x.com/hajimiFanTing/status/2134299512256729456">God of War vs Jörmungandr, made with Kling 4.5</a></b><br>
+A fight between the God of War and Jörmungandr, credited by the author as made with Kling 4.5.<br>
+<sub>战神与耶梦加得对战的视频，作者注明由可灵 4.5 制作。</sub><br>
+<a href="https://x.com/hajimiFanTing">@hajimiFanTing</a>
+<br><a href="https://x.com/hajimiFanTing/status/2134299512256729456">Post</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
 <a id="x-vertical-action-cam-one-take-48523365"></a>
 <a href="https://x.com/seiiiiiiiiiiru/status/2131273255348523365"><img src="assets/previews/x-vertical-action-cam-one-take-48523365.gif" width="240" alt="Vertical action-cam one-take"></a><br>
 <b><a href="https://x.com/seiiiiiiiiiiru/status/2131273255348523365">Vertical action-cam one-take</a></b><br>
@@ -113,6 +122,8 @@ A 45-second 9:16 continuous take at real-time speed. The author posts the full p
 <br><a href="https://x.com/seiiiiiiiiiiru/status/2131273255348523365">Post</a> · 2026-12-11
 <br><a href="works/prompts.md#x-vertical-action-cam-one-take-48523365">Full prompt</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-tifa-vs-chun-li-multi-location-fight-72384267"></a>
 <a href="https://x.com/dreamfightai/status/2133717345772384267"><img src="assets/previews/x-tifa-vs-chun-li-multi-location-fight-72384267.gif" width="240" alt="Tifa vs Chun-Li multi-location fight"></a><br>
@@ -122,8 +133,6 @@ Action sequence pitting Tifa against Chun-Li across a luxury hotel ballroom, hot
 <a href="https://x.com/dreamfightai">@dreamfightai</a>
 <br><a href="https://x.com/dreamfightai/status/2133717345772384267">Post</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-cyberpunk-test-at-45-seconds-1080p-60191238"></a>
 <a href="https://x.com/OrctonAI/status/2131813447860191238"><img src="assets/previews/x-cyberpunk-test-at-45-seconds-1080p-60191238.gif" width="240" alt="Cyberpunk test at 45 seconds, 1080p"></a><br>
@@ -142,25 +151,16 @@ Kling 4.5 Preview follows every twist of a long multi-beat prompt combining a mo
 <a href="https://x.com/FellMentKE">@FellMentKE</a>
 <br><a href="https://x.com/FellMentKE/status/2133612022642381016">Post</a> · 2026-12-17
 </td>
-<td width="33%" valign="top">
-<a id="x-boxing-ring-fight-scene-40727722"></a>
-<a href="https://x.com/ojiji2025/status/2131707378940727722"><img src="assets/previews/x-boxing-ring-fight-scene-40727722.gif" width="240" alt="Boxing ring fight scene"></a><br>
-<b><a href="https://x.com/ojiji2025/status/2131707378940727722">Boxing ring fight scene</a></b><br>
-The author's second Kling 4.5 Preview video puts two fighters in a boxing ring to see how it handles a fight.<br>
-<sub>作者的第二支 4.5 Preview 作品，把两名拳手放进拳台，看模型怎么处理对打。</sub><br>
-<a href="https://x.com/ojiji2025">@ojiji2025</a>
-<br><a href="https://x.com/ojiji2025/status/2131707378940727722">Post</a> · 2026-12-12
-</td>
 </tr>
 </table>
 
-[All 22](works/cases-action.md)
+[All 26](works/cases-action.md)
 
 <a id="cases-animation"></a>
 
 ### Cases: Anime & Animation
 
-Anime, 2D, stop-motion and stylized animation. Showing 9 of 56.
+Anime, 2D, stop-motion and stylized animation. Showing 9 of 67.
 
 <table>
 <tr>
@@ -253,13 +253,13 @@ The dessert fight from the Jujutsu Kaisen S3 finale, Yuta vs Ishigori, remade wi
 </tr>
 </table>
 
-[All 56](works/cases-animation.md)
+[All 67](works/cases-animation.md)
 
 <a id="cases-cinematic"></a>
 
 ### Cases: Cinematic Stories
 
-Short films, dialogue scenes, trailers and one-take storytelling. Showing 9 of 37.
+Short films, dialogue scenes, trailers and one-take storytelling. Showing 9 of 41.
 
 <table>
 <tr>
@@ -333,6 +333,15 @@ A 15-second poetic experiment: cutting a sapling's branch makes its huge shadow 
 <br><a href="works/prompts.md#x-a-child-pruning-scissors-and-a-giant-shadow-tree-62549182">Full prompt</a>
 </td>
 <td width="33%" valign="top">
+<a id="x-original-cinematic-action-film-for-the-kling-4-5-preview-competition-72780342"></a>
+<a href="https://x.com/Diplomeme/status/2134215586372780342"><img src="assets/previews/x-original-cinematic-action-film-for-the-kling-4-5-preview-competition-72780342.gif" width="240" alt="Original cinematic action film for the Kling 4.5 Preview competition"></a><br>
+<b><a href="https://x.com/Diplomeme/status/2134215586372780342">Original cinematic action film for the Kling 4.5 Preview competition</a></b><br>
+An original cinematic action film entered in the Kling 4.5 Preview action film competition, generated with Kling 4.5 preview on Kling AI.<br>
+<sub>参加可灵 4.5 预览版动作片比赛的原创电影感动作短片，作者称在可灵官网用可灵 4.5 预览版生成。</sub><br>
+<a href="https://x.com/Diplomeme">@Diplomeme</a>
+<br><a href="https://x.com/Diplomeme/status/2134215586372780342">Post</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
 <a id="x-multi-shot-sequence-from-one-prompt-no-edits-77855826"></a>
 <a href="https://x.com/ozansihay/status/2131336400477855826"><img src="assets/previews/x-multi-shot-sequence-from-one-prompt-no-edits-77855826.gif" width="240" alt="Multi-shot sequence from one prompt, no edits"></a><br>
 <b><a href="https://x.com/ozansihay/status/2131336400477855826">Multi-shot sequence from one prompt, no edits</a></b><br>
@@ -341,19 +350,10 @@ ozansihay shows a single run with several shots and camera angles, unedited.<br>
 <a href="https://x.com/ozansihay">@ozansihay</a>
 <br><a href="https://x.com/ozansihay/status/2131336400477855826">Post</a> · 2026-12-11
 </td>
-<td width="33%" valign="top">
-<a id="x-early-test-a-step-up-from-4-0-with-draft-mode-56852950"></a>
-<a href="https://x.com/AI__TSUBAKI/status/2131282292756852950"><img src="assets/previews/x-early-test-a-step-up-from-4-0-with-draft-mode-56852950.gif" width="240" alt="Early test: a step up from 4.0, with Draft Mode"></a><br>
-<b><a href="https://x.com/AI__TSUBAKI/status/2131282292756852950">Early test: a step up from 4.0, with Draft Mode</a></b><br>
-AI__TSUBAKI calls it a clear quality jump from 4.0 and explains the 480p draft then 1080p render flow.<br>
-<sub>AI__TSUBAKI 认为画质比 4.0 明显提升，并介绍了先出 480p 草稿再出 1080p 的流程。</sub><br>
-<a href="https://x.com/AI__TSUBAKI">@AI__TSUBAKI</a>
-<br><a href="https://x.com/AI__TSUBAKI/status/2131282292756852950">Post</a> · 2026-12-11
-</td>
 </tr>
 </table>
 
-[All 37](works/cases-cinematic.md)
+[All 41](works/cases-cinematic.md)
 
 <a id="cases-music"></a>
 
@@ -608,7 +608,7 @@ Launch post: up to 45 seconds per generation, prompts up to 16,000 tokens, stron
 
 ## Tutorials & Workflows
 
-Tutorials, workflows and how-to guides. Showing 9 of 17.
+Tutorials, workflows and how-to guides. Showing 9 of 18.
 
 <table>
 <tr>
@@ -672,6 +672,15 @@ Thread breaking down an anime short by director Shakhnazar Borboev: Claude drove
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-gpt-6-3-astra-scenes-turned-into-film-by-kling-4-5-in-15-minutes-50897579"></a>
+<a href="https://x.com/eluchocha/status/2134222959950897579"><img src="assets/previews/x-gpt-6-3-astra-scenes-turned-into-film-by-kling-4-5-in-15-minutes-50897579.gif" width="240" alt="GPT-6.3 Astra scenes turned into film by Kling 4.5 in 15 minutes"></a><br>
+<b><a href="https://x.com/eluchocha/status/2134222959950897579">GPT-6.3 Astra scenes turned into film by Kling 4.5 in 15 minutes</a></b><br>
+A workflow in which Astra wrote the scenes in code and Kling 4.5 turned them into film, which the author says took 15 minutes.<br>
+<sub>Astra 用代码写出场景，再由可灵 4.5 做成影片，作者称用时 15 分钟。</sub><br>
+<a href="https://x.com/eluchocha">@eluchocha</a>
+<br><a href="https://x.com/eluchocha/status/2134222959950897579">Post</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
 <a id="x-driving-kling-4-5-preview-over-mcp-from-codex-21780362"></a>
 <a href="https://x.com/OrctonAI/status/2133156620221780362"><img src="assets/previews/x-driving-kling-4-5-preview-over-mcp-from-codex-21780362.gif" width="240" alt="Driving Kling 4.5 Preview over MCP from Codex"></a><br>
 <b><a href="https://x.com/OrctonAI/status/2133156620221780362">Driving Kling 4.5 Preview over MCP from Codex</a></b><br>
@@ -689,26 +698,16 @@ OrctonAI connects Kling's MCP to OpenAI Codex, checks balance, writes the prompt
 <a href="https://x.com/aiehon_aya">@aiehon_aya</a>
 <br><a href="https://x.com/aiehon_aya/status/2133404485946929397">Post</a> · 2026-12-17
 </td>
-<td width="33%" valign="top">
-<a id="x-anime-style-product-ads-reference-analysis-prompt-draft-first-workflow-24041061"></a>
-<a href="https://x.com/simonecanciello/status/2133303890624041061"><img src="https://pbs.twimg.com/amplify_video_thumb/2133303849867730944/img/xoHmveeMa30LITv6.jpg" width="240" alt="Anime-style product ads: reference analysis prompt + draft-first workflow"></a><br>
-<b><a href="https://x.com/simonecanciello/status/2133303890624041061">Anime-style product ads: reference analysis prompt + draft-first workflow</a></b><br>
-Three-step workflow for anime-style product ads: have GPT-6.3 Astra analyze a 25-second anime reference and write a new prompt (the instruction is shared), test it in Kling 4.5 dr…<br>
-<sub>三步做动漫风产品广告：让 GPT-6.3 Astra 分析一段 25 秒动漫参考并写出新提示词（作者公开了这段指令），先用可灵 4.5 样片测试，满意再出 1080p。</sub><br>
-<a href="https://x.com/simonecanciello">@simonecanciello</a>
-<br><a href="https://x.com/simonecanciello/status/2133303890624041061">Post</a> · 2026-12-16
-<br><a href="works/prompts.md#x-anime-style-product-ads-reference-analysis-prompt-draft-first-workflow-24041061">Full prompt</a>
-</td>
 </tr>
 </table>
 
-[All 17](works/tutorials.md)
+[All 18](works/tutorials.md)
 
 <a id="prompts"></a>
 
 ## Prompts
 
-Works whose authors published the full prompt. Open "Prompt" to read it. Showing 9 of 19.
+Works whose authors published the full prompt. Open "Prompt" to read it. Showing 9 of 21.
 
 <table>
 <tr>
@@ -797,19 +796,19 @@ A necromancer's ritual wakes something far bigger than him. The full prompt is i
 <br><a href="works/prompts.md#x-korean-style-action-film-in-one-text-to-video-pass-86328885">Full prompt</a>
 </td>
 <td width="33%" valign="top">
-<a id="x-every-door-opens-onto-a-different-place-91142508"></a>
-<a href="https://x.com/eattheethos/status/2133014676091142508"><img src="assets/previews/x-every-door-opens-onto-a-different-place-91142508.gif" width="240" alt="Every door opens onto a different place"></a><br>
-<b><a href="https://x.com/eattheethos/status/2133014676091142508">Every door opens onto a different place</a></b><br>
-Text-to-video with no start frame: a young woman chases a departing train through doors that open onto different places. The long prompt is in the reply.<br>
-<sub>不用首帧的文生视频：年轻女子追赶即将开走的火车，每穿过一扇门就到了另一个地方。很长的提示词在回复里。</sub><br>
-<a href="https://x.com/eattheethos">@eattheethos</a>
-<br><a href="https://x.com/eattheethos/status/2133014676091142508">Post</a> · 2026-12-16
-<br><a href="works/prompts.md#x-every-door-opens-onto-a-different-place-91142508">Full prompt</a>
+<a id="x-flooded-server-cathedral-brick-protocol-with-a-published-prompt-77219878"></a>
+<a href="https://x.com/abulu8/status/2134064397677219878"><img src="assets/previews/x-flooded-server-cathedral-brick-protocol-with-a-published-prompt-77219878.gif" width="240" alt="Flooded Server Cathedral — Brick Protocol, with a published prompt"></a><br>
+<b><a href="https://x.com/abulu8/status/2134064397677219878">Flooded Server Cathedral — Brick Protocol, with a published prompt</a></b><br>
+A brickfilm made with Kling 4.5 Preview in Nadou Pro. The author published the full prompt in the post.<br>
+<sub>作者在 Nadou Pro 用可灵 4.5 预览版制作的积木定格动画，并在帖中公开了完整提示词。</sub><br>
+<a href="https://x.com/abulu8">@abulu8</a>
+<br><a href="https://x.com/abulu8/status/2134064397677219878">Post</a> · 2026-12-18
+<br><a href="works/prompts.md#x-flooded-server-cathedral-brick-protocol-with-a-published-prompt-77219878">Full prompt</a>
 </td>
 </tr>
 </table>
 
-[All 19](works/prompts.md)
+[All 21](works/prompts.md)
 
 <a id="limits"></a>
 
@@ -876,7 +875,7 @@ A first one-shot generation with Kling 4.5. The author says the opening heavenly
 
 ## Reviews, Leaderboards & Comparisons
 
-Reviews, arena leaderboards and comparisons with other video models. Showing 9 of 29.
+Reviews, arena leaderboards and comparisons with other video models. Showing 9 of 33.
 
 <table>
 <tr>
@@ -968,7 +967,7 @@ A Kling 4.5 Preview clip on Sousaku AI generated with the same prompt as a quote
 </tr>
 </table>
 
-[All 29](works/reviews-comparisons.md)
+[All 33](works/reviews-comparisons.md)
 
 <a id="tools-platforms"></a>
 
