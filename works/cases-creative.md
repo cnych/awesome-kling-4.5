@@ -4,7 +4,7 @@
 
 Text rendering, logo animation, style transfer and other creative uses.
 
-7 works. This page shows 7.
+10 works. This page shows 10.
 
 <table>
 <tr>
@@ -74,6 +74,35 @@ Unedited 45-second text-to-video; the author notes better Japanese understanding
 <sub>未剪辑的 45 秒文生视频，作者说日语理解明显变好，没有参考图也把书名文字写对了。</sub><br>
 <a href="https://x.com/os_shim">@os_shim</a>
 <br><a href="https://x.com/os_shim/status/2131281035514310771">Post</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="x-the-holiday-smile-3000-christmas-commercial-80555862"></a>
+<a href="https://x.com/AlexMoonAi/status/2134749776180555862"><img src="https://pbs.twimg.com/amplify_video_thumb/2134748303929606146/img/WMiF1cMkKt6m80N9.jpg" width="240" alt="The Holiday Smile 3000 Christmas commercial"></a><br>
+<b><a href="https://x.com/AlexMoonAi/status/2134749776180555862">The Holiday Smile 3000 Christmas commercial</a></b><br>
+A 1960s Technicolor sitcom-style Christmas commercial made with Kling 4.5 Preview, where forced holiday cheer turns into dinner-table chaos, flying food, and a cat with better jud…<br>
+<sub>用 Kling 4.5 Preview 制作的 1960 年代特艺彩色情景喜剧风格圣诞广告：强行的节日欢乐演变成餐桌混乱、食物乱飞，还有一只比满屋人都清醒的猫。</sub><br>
+<a href="https://x.com/AlexMoonAi">@AlexMoonAi</a>
+<br><a href="https://x.com/AlexMoonAi/status/2134749776180555862">Post</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
+<a id="x-hux-human-x-ai-made-with-happywan-and-kling-4-5-04850507"></a>
+<a href="https://x.com/beanstheredone/status/2134422115004850507"><img src="https://pbs.twimg.com/amplify_video_thumb/2134421897114992640/img/XxHf0aBprCoAgVaA.jpg" width="240" alt="HuX: Human X Ai, made with Happywan and Kling 4.5"></a><br>
+<b><a href="https://x.com/beanstheredone/status/2134422115004850507">HuX: Human X Ai, made with Happywan and Kling 4.5</a></b><br>
+The piece “HuX: Human X Ai,” credited to Happywan and Kling 4.5 and made in Higgsfield. Frames show fighters facing a large man wrapped in a dark dragon, then a temple rising thro…<br>
+<sub>作品《HuX: Human X Ai》，标注使用 Happywan 与 Kling 4.5，并在 Higgsfield 制作。画面包括两名角色对上被黑龙缠绕的巨汉，以及云层中升起的殿宇。</sub><br>
+<a href="https://x.com/beanstheredone">@beanstheredone</a>
+<br><a href="https://x.com/beanstheredone/status/2134422115004850507">Post</a> · 2026-12-19
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-elemental-clash-image-to-video-test-on-kling-4-5-preview-01931273"></a>
+<a href="https://x.com/DityaZayn/status/2134519876001931273"><img src="https://pbs.twimg.com/amplify_video_thumb/2134519542147936256/img/uc8s58Al1YDzdSNe.jpg" width="240" alt="ELEMENTAL CLASH image-to-video test on Kling 4.5 Preview"></a><br>
+<b><a href="https://x.com/DityaZayn/status/2134519876001931273">ELEMENTAL CLASH image-to-video test on Kling 4.5 Preview</a></b><br>
+An image-to-video test titled “ELEMENTAL CLASH.” The post says it was made with PixVerse and Kling 4.5 Preview, and the frames carry a PixVerse / Kling 4.5 Preview mark. Two fight…<br>
+<sub>题为《ELEMENTAL CLASH》的图生视频测试。帖文写明使用 PixVerse 与 Kling 4.5 Preview，画面上也有 PixVerse / Kling 4.5 Preview 标记。两名角色分别带着水与火的效果对撞。</sub><br>
+<a href="https://x.com/DityaZayn">@DityaZayn</a>
+<br><a href="https://x.com/DityaZayn/status/2134519876001931273">Post</a> · 2026-12-20
 </td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>

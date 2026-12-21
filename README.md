@@ -61,7 +61,7 @@ Kling 4.5 works you can open and watch. Each shelf shows a short list and links 
 
 ### Cases: Action & Spectacle
 
-Fights, chases, monsters and battle-scale action. Showing 9 of 25.
+Fights, chases, monsters and battle-scale action. Showing 9 of 26.
 
 <table>
 <tr>
@@ -154,13 +154,13 @@ Kling 4.5 Preview follows every twist of a long multi-beat prompt combining a mo
 </tr>
 </table>
 
-[All 25](works/cases-action.md)
+[All 26](works/cases-action.md)
 
 <a id="cases-animation"></a>
 
 ### Cases: Anime & Animation
 
-Anime, 2D, stop-motion and stylized animation. Showing 9 of 58.
+Anime, 2D, stop-motion and stylized animation. Showing 9 of 67.
 
 <table>
 <tr>
@@ -253,13 +253,13 @@ The dessert fight from the Jujutsu Kaisen S3 finale, Yuta vs Ishigori, remade wi
 </tr>
 </table>
 
-[All 58](works/cases-animation.md)
+[All 67](works/cases-animation.md)
 
 <a id="cases-cinematic"></a>
 
 ### Cases: Cinematic Stories
 
-Short films, dialogue scenes, trailers and one-take storytelling. Showing 9 of 34.
+Short films, dialogue scenes, trailers and one-take storytelling. Showing 9 of 41.
 
 <table>
 <tr>
@@ -353,13 +353,13 @@ ozansihay shows a single run with several shots and camera angles, unedited.<br>
 </tr>
 </table>
 
-[All 34](works/cases-cinematic.md)
+[All 41](works/cases-cinematic.md)
 
 <a id="cases-music"></a>
 
 ### Cases: Music & Lip-sync
 
-Music videos, singing and lip sync. Showing 6 of 6.
+Music videos, singing and lip sync. Showing 7 of 7.
 
 <table>
 <tr>
@@ -420,15 +420,28 @@ The author generates a 30-second clip from a prompt, then asks GPT-6.3 Astra for
 <br><a href="https://x.com/opener_ai/status/2132013361030103531">Post</a> · 2026-12-13
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-chorus-music-video-for-jirai-funjatta-made-with-kling-4-5-preview-33203272"></a>
+<a href="https://x.com/daxwalkerp/status/2134619836433203272"><img src="assets/previews/x-chorus-music-video-for-jirai-funjatta-made-with-kling-4-5-preview-33203272.gif" width="240" alt="Chorus music video for Jirai Funjatta made with Kling 4.5 Preview"></a><br>
+<b><a href="https://x.com/daxwalkerp/status/2134619836433203272">Chorus music video for Jirai Funjatta made with Kling 4.5 Preview</a></b><br>
+Chorus music video for a new song. The Muse video quota had run out, so the author had Muse draft the prompt and made the video in Kling 4.5 Preview. A reply says later takes spec…<br>
+<sub>新曲副歌 MV。因 Muse 视频额度用完，作者让 Muse 构思提示词，再用 Kling 4.5 Preview 制作。回复里说后来把运镜、舞蹈和表情写得更细。提示词原文没有公开。</sub><br>
+<a href="https://x.com/daxwalkerp">@daxwalkerp</a>
+<br><a href="https://x.com/daxwalkerp/status/2134619836433203272">Post</a> · 2026-12-20
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
-[All 6](works/cases-music.md)
+[All 7](works/cases-music.md)
 
 <a id="cases-creative"></a>
 
 ### Cases: Text, Style & Creative
 
-Text rendering, logo animation, style transfer and other creative uses. Showing 7 of 7.
+Text rendering, logo animation, style transfer and other creative uses. Showing 9 of 10.
 
 <table>
 <tr>
@@ -499,12 +512,28 @@ Unedited 45-second text-to-video; the author notes better Japanese understanding
 <a href="https://x.com/os_shim">@os_shim</a>
 <br><a href="https://x.com/os_shim/status/2131281035514310771">Post</a> · 2026-12-11
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="x-the-holiday-smile-3000-christmas-commercial-80555862"></a>
+<a href="https://x.com/AlexMoonAi/status/2134749776180555862"><img src="assets/previews/x-the-holiday-smile-3000-christmas-commercial-80555862.gif" width="240" alt="The Holiday Smile 3000 Christmas commercial"></a><br>
+<b><a href="https://x.com/AlexMoonAi/status/2134749776180555862">The Holiday Smile 3000 Christmas commercial</a></b><br>
+A 1960s Technicolor sitcom-style Christmas commercial made with Kling 4.5 Preview, where forced holiday cheer turns into dinner-table chaos, flying food, and a cat with better jud…<br>
+<sub>用 Kling 4.5 Preview 制作的 1960 年代特艺彩色情景喜剧风格圣诞广告：强行的节日欢乐演变成餐桌混乱、食物乱飞，还有一只比满屋人都清醒的猫。</sub><br>
+<a href="https://x.com/AlexMoonAi">@AlexMoonAi</a>
+<br><a href="https://x.com/AlexMoonAi/status/2134749776180555862">Post</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
+<a id="x-hux-human-x-ai-made-with-happywan-and-kling-4-5-04850507"></a>
+<a href="https://x.com/beanstheredone/status/2134422115004850507"><img src="assets/previews/x-hux-human-x-ai-made-with-happywan-and-kling-4-5-04850507.gif" width="240" alt="HuX: Human X Ai, made with Happywan and Kling 4.5"></a><br>
+<b><a href="https://x.com/beanstheredone/status/2134422115004850507">HuX: Human X Ai, made with Happywan and Kling 4.5</a></b><br>
+The piece “HuX: Human X Ai,” credited to Happywan and Kling 4.5 and made in Higgsfield. Frames show fighters facing a large man wrapped in a dark dragon, then a temple rising thro…<br>
+<sub>作品《HuX: Human X Ai》，标注使用 Happywan 与 Kling 4.5，并在 Higgsfield 制作。画面包括两名角色对上被黑龙缠绕的巨汉，以及云层中升起的殿宇。</sub><br>
+<a href="https://x.com/beanstheredone">@beanstheredone</a>
+<br><a href="https://x.com/beanstheredone/status/2134422115004850507">Post</a> · 2026-12-19
+</td>
 </tr>
 </table>
 
-[All 7](works/cases-creative.md)
+[All 10](works/cases-creative.md)
 
 <a id="official"></a>
 
@@ -579,7 +608,7 @@ Launch post: up to 45 seconds per generation, prompts up to 16,000 tokens, stron
 
 ## Tutorials & Workflows
 
-Tutorials, workflows and how-to guides. Showing 9 of 16.
+Tutorials, workflows and how-to guides. Showing 9 of 18.
 
 <table>
 <tr>
@@ -623,6 +652,15 @@ A ComfyUI pipeline: MiniMax H3 image LoRA for the first and last frames, GPT-6.3
 <br><a href="https://x.com/hellorob/status/2132975032540524821">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-kling-4-5-animation-director-master-skill-from-four-anime-showdowns-50795237"></a>
+<a href="https://x.com/joshesye/status/2134604471950795237"><img src="https://pbs.twimg.com/media/HZ-hYzjWIAAiq0o.jpg" width="240" alt="Kling 4.5 Animation Director Master skill from four anime showdowns"></a><br>
+<b><a href="https://x.com/joshesye/status/2134604471950795237">Kling 4.5 Animation Director Master skill from four anime showdowns</a></b><br>
+The author made four anime battles with Kling 4.5 and packed the workflow—story, Midjourney first frames, 32-shot action descriptions, and prompt revisions—into a director skill.…<br>
+<sub>作者用可灵 4.5 做了四场动漫对决，并把聊剧情、写 MJ 首帧、拆 32 镜动作描述和样片返工改提示词的流程整理成导演 Skill。制作过程写在引用的文章里。</sub><br>
+<a href="https://x.com/joshesye">@joshesye</a>
+<br><a href="https://x.com/joshesye/status/2134604471950795237">Post</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
 <a id="x-anime-short-directed-by-voice-notes-claude-higgsfield-mcp-kling-4-5-66377623"></a>
 <a href="https://x.com/PJaccetturo/status/2133359786666377623"><img src="https://pbs.twimg.com/amplify_video_thumb/2133355706527215616/img/LcoVfOk8jAHN3gQY.jpg" width="240" alt="Anime short directed by voice notes: Claude + Higgsfield MCP + Kling 4.5"></a><br>
 <b><a href="https://x.com/PJaccetturo/status/2133359786666377623">Anime short directed by voice notes: Claude + Higgsfield MCP + Kling 4.5</a></b><br>
@@ -631,6 +669,8 @@ Thread breaking down an anime short by director Shakhnazar Borboev: Claude drove
 <a href="https://x.com/PJaccetturo">@PJaccetturo</a>
 <br><a href="https://x.com/PJaccetturo/status/2133359786666377623">Post</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-gpt-6-3-astra-scenes-turned-into-film-by-kling-4-5-in-15-minutes-50897579"></a>
 <a href="https://x.com/eluchocha/status/2134222959950897579"><img src="assets/previews/x-gpt-6-3-astra-scenes-turned-into-film-by-kling-4-5-in-15-minutes-50897579.gif" width="240" alt="GPT-6.3 Astra scenes turned into film by Kling 4.5 in 15 minutes"></a><br>
@@ -640,8 +680,6 @@ A workflow in which Astra wrote the scenes in code and Kling 4.5 turned them int
 <a href="https://x.com/eluchocha">@eluchocha</a>
 <br><a href="https://x.com/eluchocha/status/2134222959950897579">Post</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-driving-kling-4-5-preview-over-mcp-from-codex-21780362"></a>
 <a href="https://x.com/OrctonAI/status/2133156620221780362"><img src="assets/previews/x-driving-kling-4-5-preview-over-mcp-from-codex-21780362.gif" width="240" alt="Driving Kling 4.5 Preview over MCP from Codex"></a><br>
@@ -660,26 +698,16 @@ OrctonAI connects Kling's MCP to OpenAI Codex, checks balance, writes the prompt
 <a href="https://x.com/aiehon_aya">@aiehon_aya</a>
 <br><a href="https://x.com/aiehon_aya/status/2133404485946929397">Post</a> · 2026-12-17
 </td>
-<td width="33%" valign="top">
-<a id="x-anime-style-product-ads-reference-analysis-prompt-draft-first-workflow-24041061"></a>
-<a href="https://x.com/simonecanciello/status/2133303890624041061"><img src="https://pbs.twimg.com/amplify_video_thumb/2133303849867730944/img/xoHmveeMa30LITv6.jpg" width="240" alt="Anime-style product ads: reference analysis prompt + draft-first workflow"></a><br>
-<b><a href="https://x.com/simonecanciello/status/2133303890624041061">Anime-style product ads: reference analysis prompt + draft-first workflow</a></b><br>
-Three-step workflow for anime-style product ads: have GPT-6.3 Astra analyze a 25-second anime reference and write a new prompt (the instruction is shared), test it in Kling 4.5 dr…<br>
-<sub>三步做动漫风产品广告：让 GPT-6.3 Astra 分析一段 25 秒动漫参考并写出新提示词（作者公开了这段指令），先用可灵 4.5 样片测试，满意再出 1080p。</sub><br>
-<a href="https://x.com/simonecanciello">@simonecanciello</a>
-<br><a href="https://x.com/simonecanciello/status/2133303890624041061">Post</a> · 2026-12-16
-<br><a href="works/prompts.md#x-anime-style-product-ads-reference-analysis-prompt-draft-first-workflow-24041061">Full prompt</a>
-</td>
 </tr>
 </table>
 
-[All 16](works/tutorials.md)
+[All 18](works/tutorials.md)
 
 <a id="prompts"></a>
 
 ## Prompts
 
-Works whose authors published the full prompt. Open "Prompt" to read it. Showing 9 of 19.
+Works whose authors published the full prompt. Open "Prompt" to read it. Showing 9 of 21.
 
 <table>
 <tr>
@@ -780,13 +808,13 @@ A brickfilm made with Kling 4.5 Preview in Nadou Pro. The author published the f
 </tr>
 </table>
 
-[All 19](works/prompts.md)
+[All 21](works/prompts.md)
 
 <a id="limits"></a>
 
 ## Limits & Observations
 
-Known limits, artifacts and access restrictions. Showing 4 of 4.
+Known limits, artifacts and access restrictions. Showing 5 of 5.
 
 <table>
 <tr>
@@ -828,18 +856,26 @@ h64g_ notes the 480p preview then 1080p flow, and that Omni references weren't a
 <a href="https://x.com/h64g_">@h64g_</a>
 <br><a href="https://x.com/h64g_/status/2131305945875759151">Post</a> · 2026-12-11
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="x-first-kling-4-5-one-shot-heavenly-gate-then-floatier-characters-00613781"></a>
+<a href="https://x.com/masterandli/status/2134440177900613781"><img src="assets/previews/x-first-kling-4-5-one-shot-heavenly-gate-then-floatier-characters-00613781.gif" width="240" alt="First Kling 4.5 one-shot: heavenly gate, then floatier characters"></a><br>
+<b><a href="https://x.com/masterandli/status/2134440177900613781">First Kling 4.5 one-shot: heavenly gate, then floatier characters</a></b><br>
+A first one-shot generation with Kling 4.5. The author says the opening heavenly-gate section was striking, later parts were weaker and characters looked floaty, and the run cost…<br>
+<sub>第一次用可灵 4.5 一次性生成。作者说前面天门段落很突出，后面效果一般、人物有点飘，共消耗 Libtv 404 积分。</sub><br>
+<a href="https://x.com/masterandli">@masterandli</a>
+<br><a href="https://x.com/masterandli/status/2134440177900613781">Post</a> · 2026-12-20
+</td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
 
-[All 4](works/limits.md)
+[All 5](works/limits.md)
 
 <a id="reviews-comparisons"></a>
 
 ## Reviews, Leaderboards & Comparisons
 
-Reviews, arena leaderboards and comparisons with other video models. Showing 9 of 30.
+Reviews, arena leaderboards and comparisons with other video models. Showing 9 of 33.
 
 <table>
 <tr>
@@ -931,7 +967,7 @@ A Kling 4.5 Preview clip on Sousaku AI generated with the same prompt as a quote
 </tr>
 </table>
 
-[All 30](works/reviews-comparisons.md)
+[All 33](works/reviews-comparisons.md)
 
 <a id="tools-platforms"></a>
 

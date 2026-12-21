@@ -4,7 +4,7 @@
 
 短片、对白戏、预告片和一镜到底的叙事。
 
-共 34 条。本页 34 条。
+共 41 条。本页 41 条。
 
 <table>
 <tr>
@@ -295,6 +295,26 @@ davincisdigital 的抢先体验，重点看画面质感和运镜。<br>
 <br><a href="https://x.com/DavidFBarruz/status/2133886782806917551">原帖</a> · 2026-12-18
 </td>
 <td width="33%" valign="top">
+<a id="x-ruined-house-clip-made-with-kling-4-5-preview-with-a-cockroach-warning-02692667"></a>
+<a href="https://x.com/akazomesirou/status/2134529690702692667"><img src="https://pbs.twimg.com/amplify_video_thumb/2134528839300874240/img/3OWJTi5FQR1LpDJD.jpg" width="240" alt="带蟑螂提醒、用 Kling 4.5 Preview 做的废屋影像"></a><br>
+<b><a href="https://x.com/akazomesirou/status/2134529690702692667">带蟑螂提醒、用 Kling 4.5 Preview 做的废屋影像</a></b><br>
+作者分享一段用 Kling 4.5 Preview 做出、并觉得制作过程愉快的影像，同时提醒注意蟑螂。画面包括废屋、穿大衣的人、火上烤肉，以及门口的火光。<br>
+<sub>The author shares a Kling 4.5 Preview clip they enjoyed making and warns viewers about cockroaches. The frames show a ruined house, a coat-wearing figure, meat roasting over a fir…</sub><br>
+<a href="https://x.com/akazomesirou">@akazomesirou</a>
+<br><a href="https://x.com/akazomesirou/status/2134529690702692667">原帖</a> · 2026-12-20
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-bad-granny-made-with-kling-4-5-preview-and-seedream-93180316"></a>
+<a href="https://x.com/iamBounce/status/2134422606493180316"><img src="https://pbs.twimg.com/amplify_video_thumb/2134422314586411009/img/lIcLpLdZ0WDyeecL.jpg" width="240" alt="用 Kling 4.5 Preview 与 Seedream 制作的《BAD GRANNY》"></a><br>
+<b><a href="https://x.com/iamBounce/status/2134422606493180316">用 Kling 4.5 Preview 与 Seedream 制作的《BAD GRANNY》</a></b><br>
+短片《BAD GRANNY》，在 Higgsfield 中使用 Kling 4.5 Preview 和 Seedream 制作。作者随后在回复里给出了完整项目页。<br>
+<sub>The short “BAD GRANNY,” made with Kling 4.5 Preview and Seedream in Higgsfield. The author later linked the full project page.</sub><br>
+<a href="https://x.com/iamBounce">@iamBounce</a>
+<br><a href="https://x.com/iamBounce/status/2134422606493180316">原帖</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
 <a id="x-stray-pixel-made-with-kling-4-5-preview-and-seedream-5-5-23427483"></a>
 <a href="https://x.com/NOMVDIC99/status/2134087463123427483"><img src="https://pbs.twimg.com/amplify_video_thumb/2134086036284149760/img/al0rEXXSgK7N4FFw.jpg" width="240" alt="《流浪像素》，用可灵 4.5 预览版与 Seedream 5.5 制作"></a><br>
 <b><a href="https://x.com/NOMVDIC99/status/2134087463123427483">《流浪像素》，用可灵 4.5 预览版与 Seedream 5.5 制作</a></b><br>
@@ -303,8 +323,6 @@ davincisdigital 的抢先体验，重点看画面质感和运镜。<br>
 <a href="https://x.com/NOMVDIC99">@NOMVDIC99</a>
 <br><a href="https://x.com/NOMVDIC99/status/2134087463123427483">原帖</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-tomato-and-egg-stir-fry-video-model-kling-4-5-34838868"></a>
 <a href="https://x.com/lingqing_m38299/status/2134152074434838868"><img src="https://pbs.twimg.com/amplify_video_thumb/2134151856893136896/img/xcIF1QPEHFf7iv-5.jpg" width="240" alt="番茄炒蛋，视频模型为可灵 4.5"></a><br>
@@ -313,6 +331,17 @@ davincisdigital 的抢先体验，重点看画面质感和运镜。<br>
 <sub>A clip titled tomato and egg stir-fry, with the video model listed as Kling 4.5.</sub><br>
 <a href="https://x.com/lingqing_m38299">@lingqing_m38299</a>
 <br><a href="https://x.com/lingqing_m38299/status/2134152074434838868">原帖</a> · 2026-12-19
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-45-seconds-of-kling-4-5-from-a-single-prompt-no-sheet-or-start-frame-04491831"></a>
+<a href="https://x.com/fatitihlara/status/2134645703104491831"><img src="https://pbs.twimg.com/amplify_video_thumb/2134645549962043392/img/riWkQgVhwD2NMcw8.jpg" width="240" alt="不用设定图和起始帧、仅用一条提示词生成的 45 秒可灵 4.5 视频"></a><br>
+<b><a href="https://x.com/fatitihlara/status/2134645703104491831">不用设定图和起始帧、仅用一条提示词生成的 45 秒可灵 4.5 视频</a></b><br>
+作者表示在可灵 4.5 上只用一条提示词、不用角色设定图也不用起始帧，就能生成 45 秒视频。画面是雪中的动画场景：靴子落下、缠着绷带的手出现，白发人物躺在冰雪之间。<br>
+<sub>The author says a single prompt on Kling 4.5, with no sheet and no start frame, produced 45 seconds of footage. The clip is an anime scene in snow: a boot steps down, a bandaged h…</sub><br>
+<a href="https://x.com/fatitihlara">@fatitihlara</a>
+<br><a href="https://x.com/fatitihlara/status/2134645703104491831">原帖</a> · 2026-12-20
 </td>
 <td width="33%" valign="top">
 <a id="x-everyday-human-drama-kling-vs-happy-wan-pixverse-33239256"></a>
@@ -324,6 +353,46 @@ davincisdigital 的抢先体验，重点看画面质感和运镜。<br>
 <br><a href="https://x.com/old_pgmrs_will/status/2134305944033239256">原帖</a> · 2026-12-19
 </td>
 <td width="33%" valign="top">
+<a id="x-catch-it-made-with-kling-4-5-preview-77821169"></a>
+<a href="https://x.com/echonovastudio/status/2134422146977821169"><img src="https://pbs.twimg.com/amplify_video_thumb/2134421636249997312/img/nDsEVf7sS-b05lum.jpg" width="240" alt="用 Kling 4.5 Preview 制作的《Catch It》"></a><br>
+<b><a href="https://x.com/echonovastudio/status/2134422146977821169">用 Kling 4.5 Preview 制作的《Catch It》</a></b><br>
+在 Higgsfield 中用 Kling 4.5 Preview 制作的作品《Catch It》。开场画面是一只狗嘴里衔着黄球。<br>
+<sub>The piece “Catch It,” made with Kling 4.5 Preview in Higgsfield. The opening frame shows a dog holding a yellow ball in its mouth.</sub><br>
+<a href="https://x.com/echonovastudio">@echonovastudio</a>
+<br><a href="https://x.com/echonovastudio/status/2134422146977821169">原帖</a> · 2026-12-19
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-el-ultimo-sello-made-with-kling-4-5-44201963"></a>
+<a href="https://x.com/MartinV95225385/status/2134422353044201963"><img src="https://pbs.twimg.com/amplify_video_thumb/2134422041361035264/img/TtnvGIpGVRTKX0v_.jpg" width="240" alt="用 Kling 4.5 制作的《el ultimo sello》"></a><br>
+<b><a href="https://x.com/MartinV95225385/status/2134422353044201963">用 Kling 4.5 制作的《el ultimo sello》</a></b><br>
+在 Higgsfield 中用 Kling 4.5 制作的作品《el ultimo sello》。开场画面是一名男子瞄准远处圆形光斑中的小人影。<br>
+<sub>The piece “el ultimo sello,” made with Kling 4.5 in Higgsfield. The opening frame shows a man aiming toward a small figure standing in a circular spotlight.</sub><br>
+<a href="https://x.com/MartinV95225385">@MartinV95225385</a>
+<br><a href="https://x.com/MartinV95225385/status/2134422353044201963">原帖</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
+<a id="x-last-light-made-with-kling-4-5-44801267"></a>
+<a href="https://x.com/LaDontePrince/status/2134422174844801267"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2134422092263174144/pu/img/03hs7zCDWGKRS_dL.jpg" width="240" alt="用 Kling 4.5 制作的《LAST LIGHT》"></a><br>
+<b><a href="https://x.com/LaDontePrince/status/2134422174844801267">用 Kling 4.5 制作的《LAST LIGHT》</a></b><br>
+在 Higgsfield 中用 Kling 4.5 制作的作品《LAST LIGHT》。开场画面是日落时分，一名穿深色外套的男子站在空荡的竞技场里。<br>
+<sub>The piece “LAST LIGHT,” made with Kling 4.5 in Higgsfield. The opening frame shows a man in a dark coat standing in an empty arena at sunset.</sub><br>
+<a href="https://x.com/LaDontePrince">@LaDontePrince</a>
+<br><a href="https://x.com/LaDontePrince/status/2134422174844801267">原帖</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
+<a id="x-run-time-made-with-kling-4-5-40030002"></a>
+<a href="https://x.com/Corail_Creation/status/2134422105840030002"><img src="https://pbs.twimg.com/amplify_video_thumb/2134422005994672128/img/L1anG9HILTLysZYE.jpg" width="240" alt="用 Kling 4.5 制作的《RUN:TIME》"></a><br>
+<b><a href="https://x.com/Corail_Creation/status/2134422105840030002">用 Kling 4.5 制作的《RUN:TIME》</a></b><br>
+标注为 Kling 4.5、在 Higgsfield 制作的作品《RUN:TIME》。开场画面是一只显示 1:30 的电子表特写。<br>
+<sub>The piece “RUN:TIME,” labeled Kling 4.5 and made in Higgsfield. The opening frame is a close-up of a digital watch reading 1:30.</sub><br>
+<a href="https://x.com/Corail_Creation">@Corail_Creation</a>
+<br><a href="https://x.com/Corail_Creation/status/2134422105840030002">原帖</a> · 2026-12-19
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-one-man-14-emotions-14-places-in-one-take-36383917"></a>
 <a href="https://x.com/janmexico/status/2133366746136383917"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2133366705040613376/pu/img/Brz-3nH-A4dilZZb.jpg" width="240" alt="一个人、14 种情绪、14 个地点，一条直出"></a><br>
 <b><a href="https://x.com/janmexico/status/2133366746136383917">一个人、14 种情绪、14 个地点，一条直出</a></b><br>
@@ -333,8 +402,6 @@ davincisdigital 的抢先体验，重点看画面质感和运镜。<br>
 <br><a href="https://x.com/janmexico/status/2133366746136383917">原帖</a> · 2026-12-17
 <details><summary>提示词</summary><p>Arricam LT, Cooke S4/i primes, 35mm Kodak Vision3 500T, 1.85:1 spherical, T2.8, shallow depth of field, halation on highlights, fine organic grain, lifted milky blacks, low contrast, no sharpening, no HDR.<br><br>Living Skin grade: natural skin as the hero tone, each location's own light as the field, true-to-life midtones as the base, soft warm shadows that never reach black, real atmosphere in every place (snow, heat haze, sea spray, rain). Handheld with micro-drift, never locked off. Naturalistic performance, real dialogue sync, no music.<br><br>The same man in every shot: early 30s, dark wavy hair, short stubble, brown eyes, white t-shirt. Hyper-real skin with visible pores, fine hair, freckles and natural imperfections, no retouching. Every shot ends with him snapping his fingers in close-up and a hard cut to the next location on the snap.<br><br>[00:00-00:03] Shot 1: Extreme close-up of his eyes in a dark room, calm and neutral, a single tear forming. Macro, slow push in. He snaps.<br>[00:03-00:06] Shot 2: Sunny beach at noon: he bursts into joyful laughter, eyes crinkling, sea breeze in his hair. Close-up, low angle, slow orbit. He snaps.<br>[00:06-00:09] Shot 3: Snowstorm at night: he shivers, frightened, breath fogging, snowflakes landing on his eyelashes. Extreme close-up. He snaps.<br>[00:09-00:12] Shot 4: Desert at sunset in heat haze: sweat runs down his temple, jaw clenched in anger, nostrils flaring. Macro on the skin, crash zoom. He snaps.<br>[00:12-00:15] Shot 5: Rainy neon city street: he looks up in wonder, mouth open, rain on his face. Close-up, worm's eye view. He snaps.<br>[00:15-00:18] Shot 6: Autumn forest with golden leaves floating in zero gravity around him: serene smile, eyes closed. Close-up, slow 360 orbit. He snaps.<br>[00:18-00:21] Shot 7: Hospital corridor under cold light: devastating grief, face crumpling, tears streaming. Extreme close-up, near-still handheld. He snaps.<br>[00:21-00:24] Shot 8: Rooftop party with fireworks: ecstatic shout of triumph, fist raised, colourful light on his face. Low angle, crash zoom. He snaps.<br>[00:24-00:27] Shot 9: Foggy pier at dawn: suspicious glance over his shoulder, eyes narrowing. Close-up, slow push in. He snaps.<br>[00:27-00:30] Shot 10: Tropical waterfall: shocked surprise, eyebrows up, water droplets frozen mid-air. Macro, bullet-time orbit. He snaps.<br>[00:30-00:33] Shot 11: Burning building at night with embers drifting: pure rage, screaming, veins in his neck. Low angle, deep slow motion. He snaps.<br>[00:33-00:37] Shot 12: Quiet kitchen in morning light: tender, loving smile at someone off-camera, eyes glistening. Close-up, gentle push in. He snaps.<br>[00:37-00:41] Shot 13: Extreme close-up of his iris reflecting each previous location flashing by. Macro, crash zoom into the pupil. He snaps.<br>[00:41-00:45] Shot 14: Final beat: back in the dark room, a slow knowing smile, one tear rolling down his cheek, light slowly rising across his face. Close-up, slow orbit, decelerating.<br>Audio: Natural diegetic sound only — crisp finger snaps on every cut, waves, wind, snowstorm, rain, crackling fire, waterfall, fireworks, laughter, sobbing breath, shout of triumph. High-quality sound effects and full sound design throughout. No music, no score.<br><br>NO BGM — no background music of any kind. No score, no soundtrack, no instrumental,<br>no underscore, no ambient musical pad, no drone, no tone bed, no swell, no sting,<br>no humming, no singing, no whistling, no lyrics. Diegetic sound effects and room<br>tone only. Nothing musical anywhere at any point.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-cinematic-visual-storytelling-experiment-15096959"></a>
 <a href="https://x.com/DaggupatiC/status/2133978363715096959"><img src="https://pbs.twimg.com/amplify_video_thumb/2133976977115947008/img/XxYGgmPlEdyi9Izf.jpg" width="240" alt="电影感视觉叙事实验"></a><br>
@@ -344,7 +411,6 @@ davincisdigital 的抢先体验，重点看画面质感和运镜。<br>
 <a href="https://x.com/DaggupatiC">@DaggupatiC</a>
 <br><a href="https://x.com/DaggupatiC/status/2133978363715096959">原帖</a> · 2026-12-18
 </td>
-<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

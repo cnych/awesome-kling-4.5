@@ -4,7 +4,7 @@
 
 Fights, chases, monsters and battle-scale action.
 
-25 works. This page shows 25.
+26 works. This page shows 26.
 
 <table>
 <tr>
@@ -203,6 +203,17 @@ A 30-second clip with the storyboard below and Kling 4.5 Preview animation above
 <br><a href="https://x.com/Deevid_AI/status/2133947897599434920">Post</a> · 2026-12-18
 </td>
 <td width="33%" valign="top">
+<a id="x-rooftop-kung-fu-battle-under-a-full-moon-83909656"></a>
+<a href="https://x.com/Ayu_AI_0912/status/2134548504483909656"><img src="https://pbs.twimg.com/amplify_video_thumb/2134547346902138880/img/IzL-BrdX3bsqC5w2.jpg" width="240" alt="Rooftop kung fu battle under a full moon"></a><br>
+<b><a href="https://x.com/Ayu_AI_0912/status/2134548504483909656">Rooftop kung fu battle under a full moon</a></b><br>
+An anime kung fu fight between two women on a wet city rooftop under a full moon, made with Kling 4.5 Preview.<br>
+<sub>满月下，两名女子在湿漉漉的城市天台上打功夫。作者标明用 Kling 4.5 Preview 制作。</sub><br>
+<a href="https://x.com/Ayu_AI_0912">@Ayu_AI_0912</a>
+<br><a href="https://x.com/Ayu_AI_0912/status/2134548504483909656">Post</a> · 2026-12-20
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-lee-sin-vs-hercules-made-with-kling-4-5-and-astra-6-3-84791463"></a>
 <a href="https://x.com/StargreyIA/status/2134063929684791463"><img src="https://pbs.twimg.com/amplify_video_thumb/2134063875288961024/img/KIOIF7uVpKtsJrb8.jpg" width="240" alt="Lee Sin vs Hercules, made with Kling 4.5 and Astra 6.3"></a><br>
 <b><a href="https://x.com/StargreyIA/status/2134063929684791463">Lee Sin vs Hercules, made with Kling 4.5 and Astra 6.3</a></b><br>
@@ -211,8 +222,6 @@ A Lee Sin versus Hercules clip labeled Kling 4.5 x Astra 6.3.<br>
 <a href="https://x.com/StargreyIA">@StargreyIA</a>
 <br><a href="https://x.com/StargreyIA/status/2134063929684791463">Post</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-water-dragon-vs-purple-lightning-duel-599841083"></a>
 <a href="https://x.com/Rokuhiro01/status/2133466100599841083"><img src="https://pbs.twimg.com/amplify_video_thumb/2133466074754805761/img/9ZCNXpxZHFVPWN4Z.jpg" width="240" alt="Water dragon vs purple lightning battle"></a><br>
@@ -231,6 +240,8 @@ A racing battle the author says was previously hard to make, assembled from seve
 <a href="https://x.com/ZEN1TH_Hwang">@ZEN1TH_Hwang</a>
 <br><a href="https://x.com/ZEN1TH_Hwang/status/2133702659408621714">Post</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-action-prompt-that-stays-sharp-on-kling-4-5-preview-20702473"></a>
 <a href="https://x.com/28inkya/status/2134115130820702473"><img src="https://pbs.twimg.com/amplify_video_thumb/2134115092228907008/img/WLE7XK9XfYK1ERff.jpg" width="240" alt="Action prompt that stays sharp on Kling 4.5 Preview"></a><br>
@@ -240,8 +251,6 @@ An action clip generated with Kling 4.5 Preview; the author says this prompt had
 <a href="https://x.com/28inkya">@28inkya</a>
 <br><a href="https://x.com/28inkya/status/2134115130820702473">Post</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-yellow-signal-rainy-dawn-chase-through-seoul-10082933"></a>
 <a href="https://x.com/ShinHyundong/status/2134145727010082933"><img src="https://pbs.twimg.com/amplify_video_thumb/2134145651860725760/img/ZOA4MHF6sFikT0qR.jpg" width="240" alt="Yellow Signal: a rainy dawn chase through Seoul for a yellow paper airplane"></a><br>
@@ -251,7 +260,6 @@ A rainy dawn chase through Seoul for a yellow paper airplane, made with Kling 4.
 <a href="https://x.com/ShinHyundong">@ShinHyundong</a>
 <br><a href="https://x.com/ShinHyundong/status/2134145727010082933">Post</a> · 2026-12-19
 </td>
-<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

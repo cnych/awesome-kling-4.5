@@ -4,7 +4,7 @@
 
 Known limits, artifacts and access restrictions.
 
-4 works. This page shows 4.
+5 works. This page shows 5.
 
 <table>
 <tr>
@@ -46,7 +46,15 @@ h64g_ notes the 480p preview then 1080p flow, and that Omni references weren't a
 <a href="https://x.com/h64g_">@h64g_</a>
 <br><a href="https://x.com/h64g_/status/2131305945875759151">Post</a> · 2026-12-11
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="x-first-kling-4-5-one-shot-heavenly-gate-then-floatier-characters-00613781"></a>
+<a href="https://x.com/masterandli/status/2134440177900613781"><img src="https://pbs.twimg.com/amplify_video_thumb/2134440025307705344/img/88YUqasSwWp5ldCd.jpg" width="240" alt="First Kling 4.5 one-shot: heavenly gate, then floatier characters"></a><br>
+<b><a href="https://x.com/masterandli/status/2134440177900613781">First Kling 4.5 one-shot: heavenly gate, then floatier characters</a></b><br>
+A first one-shot generation with Kling 4.5. The author says the opening heavenly-gate section was striking, later parts were weaker and characters looked floaty, and the run cost…<br>
+<sub>第一次用可灵 4.5 一次性生成。作者说前面天门段落很突出，后面效果一般、人物有点飘，共消耗 Libtv 404 积分。</sub><br>
+<a href="https://x.com/masterandli">@masterandli</a>
+<br><a href="https://x.com/masterandli/status/2134440177900613781">Post</a> · 2026-12-20
+</td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
