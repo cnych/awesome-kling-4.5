@@ -4,7 +4,7 @@
 
 MV、唱歌和口型同步。
 
-共 7 条。本页 7 条。
+共 8 条。本页 8 条。
 
 <table>
 <tr>
@@ -27,6 +27,17 @@ MV、唱歌和口型同步。
 <br><a href="https://x.com/miilesus/status/2131785424183996543">原帖</a> · 2026-12-13
 </td>
 <td width="33%" valign="top">
+<a id="x-testing-a-muse-mv-prompt-in-kling-4-5-with-a-pseudo-reference-to-video-37440427"></a>
+<a href="https://x.com/Eris_Create_Lab/status/2134843343037440427"><img src="https://pbs.twimg.com/amplify_video_thumb/2134842324811407360/img/8Dsnu4tF43EgTAmP.jpg" width="240" alt="把 Muse 用的 MV 提示词拿到可灵 4.5 上试，并用伪参考生视频绕开限制"></a><br>
+<b><a href="https://x.com/Eris_Create_Lab/status/2134843343037440427">把 Muse 用的 MV 提示词拿到可灵 4.5 上试，并用伪参考生视频绕开限制</a></b><br>
+作者把原先给 Muse 写的 MV 提示词拿到 arub.ai 的可灵 4.5 上试。作者称可灵 4.5 不支持参考生视频，于是用伪参考生视频生成，再在剪辑里切掉首帧。帖文带有推荐码。<br>
+<sub>The author reused an MV prompt written for Muse and ran it in Kling 4.5 on arub.ai. They say Kling 4.5 has no reference-to-video, so they used a pseudo reference-to-video pass and…</sub><br>
+<a href="https://x.com/Eris_Create_Lab">@Eris_Create_Lab</a>
+<br><a href="https://x.com/Eris_Create_Lab/status/2134843343037440427">原帖</a> · 2026-12-21
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-street-dance-music-video-68645842"></a>
 <a href="https://x.com/thetripathi58/status/2131753198268645842"><img src="https://pbs.twimg.com/amplify_video_thumb/2131753146464841728/img/t9inXBeJWIAnl-YW.jpg" width="240" alt="街舞 MV"></a><br>
 <b><a href="https://x.com/thetripathi58/status/2131753198268645842">街舞 MV</a></b><br>
@@ -35,8 +46,6 @@ MV、唱歌和口型同步。
 <a href="https://x.com/thetripathi58">@thetripathi58</a>
 <br><a href="https://x.com/thetripathi58/status/2131753198268645842">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-lyrics-it-wrote-on-its-own-42965885"></a>
 <a href="https://x.com/azed_ai/status/2131881714242965885"><img src="https://pbs.twimg.com/amplify_video_thumb/2131881638544240640/img/AB9-TqioUgVSxB5x.jpg" width="240" alt="没写歌词它也唱了"></a><br>
@@ -55,6 +64,8 @@ azed_ai 说片中的歌词并没有写在提示词里。<br>
 <a href="https://x.com/minima_ai">@minima_ai</a>
 <br><a href="https://x.com/minima_ai/status/2133215090103263668">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-30-second-clip-music-added-with-astra-and-yue-30103531"></a>
 <a href="https://x.com/opener_ai/status/2132013361030103531"><img src="https://pbs.twimg.com/amplify_video_thumb/2132012251892858880/img/TkNzjWEkxQpwCQQu.jpg" width="240" alt="30 秒片段，配乐用 Astra 和 YuE 补"></a><br>
@@ -64,8 +75,6 @@ azed_ai 说片中的歌词并没有写在提示词里。<br>
 <a href="https://x.com/opener_ai">@opener_ai</a>
 <br><a href="https://x.com/opener_ai/status/2132013361030103531">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-chorus-music-video-for-jirai-funjatta-made-with-kling-4-5-preview-33203272"></a>
 <a href="https://x.com/daxwalkerp/status/2134619836433203272"><img src="https://pbs.twimg.com/amplify_video_thumb/2134552070233718784/img/eGd6NpRBPRa0lASG.jpg" width="240" alt="用 Kling 4.5 Preview 制作的新曲《地雷、踏んじゃった？》副歌 MV"></a><br>
@@ -75,7 +84,6 @@ azed_ai 说片中的歌词并没有写在提示词里。<br>
 <a href="https://x.com/daxwalkerp">@daxwalkerp</a>
 <br><a href="https://x.com/daxwalkerp/status/2134619836433203272">原帖</a> · 2026-12-20
 </td>
-<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

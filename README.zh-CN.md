@@ -61,7 +61,7 @@ Kling 4.5 Preview 是可灵 AI 下一代视频模型（即将推出的 Kling 4.5
 
 ### 热门案例：动作与大场面
 
-打斗、追逐、怪兽和战争等大动作场面。 这里先列 9 条，共 26 条。
+打斗、追逐、怪兽和战争等大动作场面。 这里先列 9 条，共 29 条。
 
 <table>
 <tr>
@@ -154,13 +154,13 @@ OrctonAI 的赛博朋克测试，1080p 共 45 秒，作者认为动作、一致�
 </tr>
 </table>
 
-[全部 26 条](works/cases-action.zh-CN.md)
+[全部 29 条](works/cases-action.zh-CN.md)
 
 <a id="cases-animation"></a>
 
 ### 热门案例：动漫与动画
 
-动漫、2D、定格和风格化动画。 这里先列 9 条，共 67 条。
+动漫、2D、定格和风格化动画。 这里先列 9 条，共 79 条。
 
 <table>
 <tr>
@@ -203,6 +203,15 @@ nbykos 的片段里，简洁线稿风格始终没走样，角色表情一点点�
 <br><a href="https://x.com/Skyebrows/status/2133264283098362262">原帖</a> · 2026-12-16
 </td>
 <td width="33%" valign="top">
+<a id="x-modulo-yuji-itadori-vs-prime-gojo-made-with-gpt-6-3-astra-and-kling-4-10284216"></a>
+<a href="https://x.com/AyomipoOduntan/status/2134813661210284216"><img src="assets/previews/x-modulo-yuji-itadori-vs-prime-gojo-made-with-gpt-6-3-astra-and-kling-4-10284216.gif" width="240" alt="GPT 6.3 Astra 与可灵 4.5 制作的模块虎杖悠仁对战全盛五条悟"></a><br>
+<b><a href="https://x.com/AyomipoOduntan/status/2134813661210284216">GPT 6.3 Astra 与可灵 4.5 制作的模块虎杖悠仁对战全盛五条悟</a></b><br>
+《咒术回战》同人动画：模块虎杖悠仁对上全盛时期的五条悟。帖文标注 GPT 6.3 Astra 与 Kling 4.5。画面里两人对峙，随后五条悟抬手卷入回旋力场，再爆出红白冲击。<br>
+<sub>A Jujutsu Kaisen fan animation of Modulo Yuji Itadori facing Prime Gojo. The post credits GPT 6.3 Astra and Kling 4.5. Frames show the two facing off, then Gojo raising a hand int…</sub><br>
+<a href="https://x.com/AyomipoOduntan">@AyomipoOduntan</a>
+<br><a href="https://x.com/AyomipoOduntan/status/2134813661210284216">原帖</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
 <a id="x-fingolfin-vs-morgoth-39-cuts-in-one-generation-00383027"></a>
 <a href="https://x.com/pt5films/status/2132859394400383027"><img src="assets/previews/x-fingolfin-vs-morgoth-39-cuts-in-one-generation-00383027.gif" width="240" alt="芬国昐对决魔苟斯：一次生成 39 个镜头"></a><br>
 <b><a href="https://x.com/pt5films/status/2132859394400383027">芬国昐对决魔苟斯：一次生成 39 个镜头</a></b><br>
@@ -212,6 +221,8 @@ nbykos 的片段里，简洁线稿风格始终没走样，角色表情一点点�
 <br><a href="https://x.com/pt5films/status/2132859394400383027">原帖</a> · 2026-12-15
 <br><a href="works/prompts.zh-CN.md#x-fingolfin-vs-morgoth-39-cuts-in-one-generation-00383027">提示词全文</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-saitama-vs-orochi-remade-in-one-45s-generation-51755053"></a>
 <a href="https://x.com/Ezjie2/status/2132918914451755053"><img src="https://pbs.twimg.com/amplify_video_thumb/2132918766673494016/img/8u4Ld_kUk4USJvjG.jpg" width="240" alt="琦玉大战大蛇：一次 45 秒生成的重制版"></a><br>
@@ -221,8 +232,15 @@ nbykos 的片段里，简洁线稿风格始终没走样，角色表情一点点�
 <a href="https://x.com/Ezjie2">@Ezjie2</a>
 <br><a href="https://x.com/Ezjie2/status/2132918914451755053">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="x-toji-fushiguro-vs-jogo-a-jujutsu-kaisen-animation-made-with-kling-4-5-39821708"></a>
+<a href="https://x.com/YaseenK7212/status/2134789415939821708"><img src="assets/previews/x-toji-fushiguro-vs-jogo-a-jujutsu-kaisen-animation-made-with-kling-4-5-39821708.gif" width="240" alt="伏黑甚尔对战漏瑚：《咒术回战》动画，用可灵 4.5 Preview 制作"></a><br>
+<b><a href="https://x.com/YaseenK7212/status/2134789415939821708">伏黑甚尔对战漏瑚：《咒术回战》动画，用可灵 4.5 Preview 制作</a></b><br>
+约三分钟的《咒术回战》动画，伏黑甚尔对战漏瑚，帖文写明 Kling 4.5 Preview。开场是甚尔持刀的背影，后面出现裂开的白色面具和近身交锋。<br>
+<sub>A roughly three-minute Jujutsu Kaisen animation of Toji Fushiguro against Jogo, posted as Kling 4.5 Preview. The opening frame shows Toji from behind with a blade; later frames sh…</sub><br>
+<a href="https://x.com/YaseenK7212">@YaseenK7212</a>
+<br><a href="https://x.com/YaseenK7212/status/2134789415939821708">原帖</a> · 2026-12-20
+</td>
 <td width="33%" valign="top">
 <a id="x-maki-vs-naoya-jujutsu-kaisen-fight-remake-74610926"></a>
 <a href="https://x.com/Ezjie2/status/2132957036174610926"><img src="https://pbs.twimg.com/amplify_video_thumb/2132955437435666432/img/QpCkNG2tD6R1LU4P.jpg" width="240" alt="咒术回战真希对直哉：打斗重制"></a><br>
@@ -232,34 +250,16 @@ nbykos 的片段里，简洁线稿风格始终没走样，角色表情一点点�
 <a href="https://x.com/Ezjie2">@Ezjie2</a>
 <br><a href="https://x.com/Ezjie2/status/2132957036174610926">原帖</a> · 2026-12-15
 </td>
-<td width="33%" valign="top">
-<a id="x-cat-agent-mission-complete-07332050"></a>
-<a href="https://x.com/h64g_/status/2131573656107332050"><img src="assets/previews/x-cat-agent-mission-complete-07332050.gif" width="240" alt="猫咪特工：「任务完成」"></a><br>
-<b><a href="https://x.com/h64g_/status/2131573656107332050">猫咪特工：「任务完成」</a></b><br>
-一段动漫小品，台词有「任务完成」「喵」「那我们逃吧？」，作者对效果很意外。<br>
-<sub>A short anime skit with lines like &quot;Mission complete&quot;, &quot;Nya&quot; and &quot;Shall we run?&quot;; the author is surprised by how good it is.</sub><br>
-<a href="https://x.com/h64g_">@h64g_</a>
-<br><a href="https://x.com/h64g_/status/2131573656107332050">原帖</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="x-yuta-vs-ishigori-in-a-single-480p-draft-44553736"></a>
-<a href="https://x.com/Ezjie2/status/2132888013944553736"><img src="https://pbs.twimg.com/amplify_video_thumb/2132887944922869760/img/-cEjZ_9CyhwAMM6e.jpg" width="240" alt="乙骨对石流：一次 480p 样片直出"></a><br>
-<b><a href="https://x.com/Ezjie2/status/2132888013944553736">乙骨对石流：一次 480p 样片直出</a></b><br>
-咒术回战第三季结局乙骨对石流的“甜点”之战，用文字提示词以 480p 样片一次生成 45 秒，并与原片对比。<br>
-<sub>The dessert fight from the Jujutsu Kaisen S3 finale, Yuta vs Ishigori, remade with Kling 4.5 from a text prompt in one 45-second 480p draft generation, compared with the original.</sub><br>
-<a href="https://x.com/Ezjie2">@Ezjie2</a>
-<br><a href="https://x.com/Ezjie2/status/2132888013944553736">原帖</a> · 2026-12-15
-</td>
 </tr>
 </table>
 
-[全部 67 条](works/cases-animation.zh-CN.md)
+[全部 79 条](works/cases-animation.zh-CN.md)
 
 <a id="cases-cinematic"></a>
 
 ### 热门案例：电影感叙事
 
-短片、对白戏、预告片和一镜到底的叙事。 这里先列 9 条，共 41 条。
+短片、对白戏、预告片和一镜到底的叙事。 这里先列 9 条，共 43 条。
 
 <table>
 <tr>
@@ -353,13 +353,13 @@ ozansihay 展示的是一次生成、未剪辑的成片，里面有多个镜头�
 </tr>
 </table>
 
-[全部 41 条](works/cases-cinematic.zh-CN.md)
+[全部 43 条](works/cases-cinematic.zh-CN.md)
 
 <a id="cases-music"></a>
 
 ### 热门案例：音乐与口型
 
-MV、唱歌和口型同步。 这里先列 7 条，共 7 条。
+MV、唱歌和口型同步。 这里先列 8 条，共 8 条。
 
 <table>
 <tr>
@@ -382,6 +382,17 @@ MV、唱歌和口型同步。 这里先列 7 条，共 7 条。
 <br><a href="https://x.com/miilesus/status/2131785424183996543">原帖</a> · 2026-12-13
 </td>
 <td width="33%" valign="top">
+<a id="x-testing-a-muse-mv-prompt-in-kling-4-5-with-a-pseudo-reference-to-video-37440427"></a>
+<a href="https://x.com/Eris_Create_Lab/status/2134843343037440427"><img src="assets/previews/x-testing-a-muse-mv-prompt-in-kling-4-5-with-a-pseudo-reference-to-video-37440427.gif" width="240" alt="把 Muse 用的 MV 提示词拿到可灵 4.5 上试，并用伪参考生视频绕开限制"></a><br>
+<b><a href="https://x.com/Eris_Create_Lab/status/2134843343037440427">把 Muse 用的 MV 提示词拿到可灵 4.5 上试，并用伪参考生视频绕开限制</a></b><br>
+作者把原先给 Muse 写的 MV 提示词拿到 arub.ai 的可灵 4.5 上试。作者称可灵 4.5 不支持参考生视频，于是用伪参考生视频生成，再在剪辑里切掉首帧。帖文带有推荐码。<br>
+<sub>The author reused an MV prompt written for Muse and ran it in Kling 4.5 on arub.ai. They say Kling 4.5 has no reference-to-video, so they used a pseudo reference-to-video pass and…</sub><br>
+<a href="https://x.com/Eris_Create_Lab">@Eris_Create_Lab</a>
+<br><a href="https://x.com/Eris_Create_Lab/status/2134843343037440427">原帖</a> · 2026-12-21
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-street-dance-music-video-68645842"></a>
 <a href="https://x.com/thetripathi58/status/2131753198268645842"><img src="assets/previews/x-street-dance-music-video-68645842.gif" width="240" alt="街舞 MV"></a><br>
 <b><a href="https://x.com/thetripathi58/status/2131753198268645842">街舞 MV</a></b><br>
@@ -390,8 +401,6 @@ MV、唱歌和口型同步。 这里先列 7 条，共 7 条。
 <a href="https://x.com/thetripathi58">@thetripathi58</a>
 <br><a href="https://x.com/thetripathi58/status/2131753198268645842">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-lyrics-it-wrote-on-its-own-42965885"></a>
 <a href="https://x.com/azed_ai/status/2131881714242965885"><img src="assets/previews/x-lyrics-it-wrote-on-its-own-42965885.gif" width="240" alt="没写歌词它也唱了"></a><br>
@@ -410,6 +419,8 @@ azed_ai 说片中的歌词并没有写在提示词里。<br>
 <a href="https://x.com/minima_ai">@minima_ai</a>
 <br><a href="https://x.com/minima_ai/status/2133215090103263668">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-30-second-clip-music-added-with-astra-and-yue-30103531"></a>
 <a href="https://x.com/opener_ai/status/2132013361030103531"><img src="assets/previews/x-30-second-clip-music-added-with-astra-and-yue-30103531.gif" width="240" alt="30 秒片段，配乐用 Astra 和 YuE 补"></a><br>
@@ -419,8 +430,6 @@ azed_ai 说片中的歌词并没有写在提示词里。<br>
 <a href="https://x.com/opener_ai">@opener_ai</a>
 <br><a href="https://x.com/opener_ai/status/2132013361030103531">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-chorus-music-video-for-jirai-funjatta-made-with-kling-4-5-preview-33203272"></a>
 <a href="https://x.com/daxwalkerp/status/2134619836433203272"><img src="assets/previews/x-chorus-music-video-for-jirai-funjatta-made-with-kling-4-5-preview-33203272.gif" width="240" alt="用 Kling 4.5 Preview 制作的新曲《地雷、踏んじゃった？》副歌 MV"></a><br>
@@ -431,17 +440,16 @@ azed_ai 说片中的歌词并没有写在提示词里。<br>
 <br><a href="https://x.com/daxwalkerp/status/2134619836433203272">原帖</a> · 2026-12-20
 </td>
 <td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>
 
-[全部 7 条](works/cases-music.zh-CN.md)
+[全部 8 条](works/cases-music.zh-CN.md)
 
 <a id="cases-creative"></a>
 
 ### 热门案例：文字、风格与创意
 
-文字渲染、Logo 动画、画风保持等创意用法。 这里先列 9 条，共 10 条。
+文字渲染、Logo 动画、画风保持等创意用法。 这里先列 9 条，共 12 条。
 
 <table>
 <tr>
@@ -484,6 +492,15 @@ keshiAIart 用可灵 4.5 Preview 做的猫咪短片，配文「我们爱猫！�
 <br><a href="https://x.com/keshiAIart/status/2133171658609529057">原帖</a> · 2026-12-16
 </td>
 <td width="33%" valign="top">
+<a id="x-comical-kling-4-5-preview-video-timed-to-a-suno-song-with-timestamps-37433518"></a>
+<a href="https://x.com/Nokosu_kansoku/status/2134936942437433518"><img src="assets/previews/x-comical-kling-4-5-preview-video-timed-to-a-suno-song-with-timestamps-37433518.gif" width="240" alt="按 Suno 歌曲时间戳生成的可灵 4.5 Preview 滑稽动作短片"></a><br>
+<b><a href="https://x.com/Nokosu_kansoku/status/2134936942437433518">按 Suno 歌曲时间戳生成的可灵 4.5 Preview 滑稽动作短片</a></b><br>
+作者先用 Suno 做歌，再按节奏标时间戳，用 Kling 4.5 Preview 生成画面，并说这种滑稽动作也能做出来。画面包括黄色背景前的头盔角色、细长剪影，以及角色被拉长躺下。<br>
+<sub>The author made a song in Suno, marked timestamps to its rhythm, and generated the picture in Kling 4.5 Preview. They note that even comical motion works. Frames show a helmeted f…</sub><br>
+<a href="https://x.com/Nokosu_kansoku">@Nokosu_kansoku</a>
+<br><a href="https://x.com/Nokosu_kansoku/status/2134936942437433518">原帖</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
 <a id="x-title-logo-animation-05653812"></a>
 <a href="https://x.com/naoyuki_okada/status/2131310933905653812"><img src="assets/previews/x-title-logo-animation-05653812.gif" width="240" alt="标题 Logo 动画"></a><br>
 <b><a href="https://x.com/naoyuki_okada/status/2131310933905653812">标题 Logo 动画</a></b><br>
@@ -492,6 +509,8 @@ naoyuki_okada 做了一段标题 Logo 动画，说简单的分步指示都被准
 <a href="https://x.com/naoyuki_okada">@naoyuki_okada</a>
 <br><a href="https://x.com/naoyuki_okada/status/2131310933905653812">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-graphic-magnific-one-images-style-kept-53233129"></a>
 <a href="https://x.com/jerrod_lew/status/2132205597953233129"><img src="assets/previews/x-graphic-magnific-one-images-style-kept-53233129.gif" width="240" alt="Magnific One 平面图，画风不走样"></a><br>
@@ -501,8 +520,6 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 <a href="https://x.com/jerrod_lew">@jerrod_lew</a>
 <br><a href="https://x.com/jerrod_lew/status/2132205597953233129">原帖</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-japanese-text-rendered-right-on-a-book-cover-14310771"></a>
 <a href="https://x.com/os_shim/status/2131281035514310771"><img src="assets/previews/x-japanese-text-rendered-right-on-a-book-cover-14310771.gif" width="240" alt="书名日文也能写对"></a><br>
@@ -521,19 +538,10 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 <a href="https://x.com/AlexMoonAi">@AlexMoonAi</a>
 <br><a href="https://x.com/AlexMoonAi/status/2134749776180555862">原帖</a> · 2026-12-20
 </td>
-<td width="33%" valign="top">
-<a id="x-hux-human-x-ai-made-with-happywan-and-kling-4-5-04850507"></a>
-<a href="https://x.com/beanstheredone/status/2134422115004850507"><img src="assets/previews/x-hux-human-x-ai-made-with-happywan-and-kling-4-5-04850507.gif" width="240" alt="用 Happywan 与 Kling 4.5 制作的《HuX: Human X Ai》"></a><br>
-<b><a href="https://x.com/beanstheredone/status/2134422115004850507">用 Happywan 与 Kling 4.5 制作的《HuX: Human X Ai》</a></b><br>
-作品《HuX: Human X Ai》，标注使用 Happywan 与 Kling 4.5，并在 Higgsfield 制作。画面包括两名角色对上被黑龙缠绕的巨汉，以及云层中升起的殿宇。<br>
-<sub>The piece “HuX: Human X Ai,” credited to Happywan and Kling 4.5 and made in Higgsfield. Frames show fighters facing a large man wrapped in a dark dragon, then a temple rising thro…</sub><br>
-<a href="https://x.com/beanstheredone">@beanstheredone</a>
-<br><a href="https://x.com/beanstheredone/status/2134422115004850507">原帖</a> · 2026-12-19
-</td>
 </tr>
 </table>
 
-[全部 10 条](works/cases-creative.zh-CN.md)
+[全部 12 条](works/cases-creative.zh-CN.md)
 
 <a id="official"></a>
 
@@ -608,7 +616,7 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 
 ## 教程与工作流
 
-教程、工作流和上手指南。 这里先列 9 条，共 18 条。
+教程、工作流和上手指南。 这里先列 9 条，共 21 条。
 
 <table>
 <tr>
@@ -631,6 +639,17 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 <br><a href="https://x.com/dogukanbuilds/status/2133698606393671840">原帖</a> · 2026-12-17
 </td>
 <td width="33%" valign="top">
+<a id="x-reaching-kling-4-5-preview-through-kling-mcp-inside-codex-with-gpt-6-a-64367313"></a>
+<a href="https://x.com/nrqa__/status/2135058762264367313"><img src="assets/previews/x-reaching-kling-4-5-preview-through-kling-mcp-inside-codex-with-gpt-6-a-64367313.gif" width="240" alt="在 Codex 里用 Kling MCP 调用可灵 4.5 Preview，分镜由 GPT-6 Astra 写出"></a><br>
+<b><a href="https://x.com/nrqa__/status/2135058762264367313">在 Codex 里用 Kling MCP 调用可灵 4.5 Preview，分镜由 GPT-6 Astra 写出</a></b><br>
+工作流说明：GPT-6 Astra 写出从雨夜到落雪的夜行列车分镜，再由 Kling MCP 交给可灵 4.5 Preview，一次生成 45 秒。作者称车窗框全程固定，第 26 秒车厢灯亮起。帖文写到 480p 在 12 月 21 日 24:00（UTC+8）前为每秒 0.014 美元，这条成片大约 0.63 美元。<br>
+<sub>A workflow note: GPT-6 Astra wrote the shots for a night train ride from rain into snow, and Kling MCP sent them to Kling 4.5 Preview for one 45-second generation. The author says…</sub><br>
+<a href="https://x.com/nrqa__">@nrqa__</a>
+<br><a href="https://x.com/nrqa__/status/2135058762264367313">原帖</a> · 2026-12-21
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-kling-4-5-preview-on-magnific-with-a-full-prompt-58923588"></a>
 <a href="https://x.com/techhalla/status/2132623978258923588"><img src="assets/previews/x-kling-4-5-preview-on-magnific-with-a-full-prompt-58923588.gif" width="240" alt="在 Magnific 用可灵 4.5 Preview，附完整提示词"></a><br>
 <b><a href="https://x.com/techhalla/status/2132623978258923588">在 Magnific 用可灵 4.5 Preview，附完整提示词</a></b><br>
@@ -640,8 +659,6 @@ techhalla 的串：在 Magnific 里使用，一条提示词，先 480p 草稿再
 <br><a href="https://x.com/techhalla/status/2132623978258923588">原帖</a> · 2026-12-15
 <br><a href="works/prompts.zh-CN.md#x-kling-4-5-preview-on-magnific-with-a-full-prompt-58923588">提示词全文</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-comfyui-workflow-lora-frames-astra-prompt-draft-then-upscale-40524821"></a>
 <a href="https://x.com/hellorob/status/2132975032540524821"><img src="https://pbs.twimg.com/amplify_video_thumb/2132974159432994816/img/RHZEwKgTVrUioIb8.jpg" width="240" alt="ComfyUI 工作流：LoRA 首尾帧 + Astra 写提示词 + 样片再放大"></a><br>
@@ -660,6 +677,8 @@ ComfyUI 流程：用 MiniMax H3 图像 LoRA 生成首尾帧，GPT-6.3 Astra 写�
 <a href="https://x.com/joshesye">@joshesye</a>
 <br><a href="https://x.com/joshesye/status/2134604471950795237">原帖</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-anime-short-directed-by-voice-notes-claude-higgsfield-mcp-kling-4-5-66377623"></a>
 <a href="https://x.com/PJaccetturo/status/2133359786666377623"><img src="https://pbs.twimg.com/amplify_video_thumb/2133355706527215616/img/LcoVfOk8jAHN3gQY.jpg" width="240" alt="用语音批注导演的动画短片：Claude + Higgsfield MCP + Kling 4.5"></a><br>
@@ -669,8 +688,16 @@ ComfyUI 流程：用 MiniMax H3 图像 LoRA 生成首尾帧，GPT-6.3 Astra 写�
 <a href="https://x.com/PJaccetturo">@PJaccetturo</a>
 <br><a href="https://x.com/PJaccetturo/status/2133359786666377623">原帖</a> · 2026-12-17
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="x-ten-transition-and-effect-ideas-for-kling-4-5-preview-51604025"></a>
+<a href="https://x.com/zhouluobo/status/2134979696651604025"><img src="https://pbs.twimg.com/media/HaDN4yHXMAAJRxe.jpg" width="240" alt="可灵 4.5 Preview 的十种转场和特效做法"></a><br>
+<b><a href="https://x.com/zhouluobo/status/2134979696651604025">可灵 4.5 Preview 的十种转场和特效做法</a></b><br>
+十张可灵 4.5 Preview 转场和特效卡片，从一镜到底穿梭、微距穿越，到水面倒影翻转。每张卡片都写了步骤、导演参数和英文提示词公式。<br>
+<sub>Ten Kling 4.5 Preview transition and effect cards, from a one-take flythrough and a macro pass-through to a water-reflection flip. Each card prints a workflow, directing notes, an…</sub><br>
+<a href="https://x.com/zhouluobo">@zhouluobo</a>
+<br><a href="https://x.com/zhouluobo/status/2134979696651604025">原帖</a> · 2026-12-21
+<br><a href="works/prompts.zh-CN.md#x-ten-transition-and-effect-ideas-for-kling-4-5-preview-51604025">提示词全文</a>
+</td>
 <td width="33%" valign="top">
 <a id="x-gpt-6-3-astra-scenes-turned-into-film-by-kling-4-5-in-15-minutes-50897579"></a>
 <a href="https://x.com/eluchocha/status/2134222959950897579"><img src="assets/previews/x-gpt-6-3-astra-scenes-turned-into-film-by-kling-4-5-in-15-minutes-50897579.gif" width="240" alt="Astra 写场景、可灵 4.5 成片，约 15 分钟完成"></a><br>
@@ -680,34 +707,16 @@ Astra 用代码写出场景，再由可灵 4.5 做成影片，作者称用时 15
 <a href="https://x.com/eluchocha">@eluchocha</a>
 <br><a href="https://x.com/eluchocha/status/2134222959950897579">原帖</a> · 2026-12-19
 </td>
-<td width="33%" valign="top">
-<a id="x-driving-kling-4-5-preview-over-mcp-from-codex-21780362"></a>
-<a href="https://x.com/OrctonAI/status/2133156620221780362"><img src="assets/previews/x-driving-kling-4-5-preview-over-mcp-from-codex-21780362.gif" width="240" alt="在 Codex 里通过 MCP 调可灵 4.5 Preview"></a><br>
-<b><a href="https://x.com/OrctonAI/status/2133156620221780362">在 Codex 里通过 MCP 调可灵 4.5 Preview</a></b><br>
-OrctonAI 把可灵 MCP 接到 OpenAI Codex，在同一个对话里查余额、写提示词、出视频，并用 3×3 分镜当首帧。<br>
-<sub>OrctonAI connects Kling's MCP to OpenAI Codex, checks balance, writes the prompt and generates in one chat, and uses a 3×3 storyboard as the first frame.</sub><br>
-<a href="https://x.com/OrctonAI">@OrctonAI</a>
-<br><a href="https://x.com/OrctonAI/status/2133156620221780362">原帖</a> · 2026-12-16
-</td>
-<td width="33%" valign="top">
-<a id="x-coin-chaining-kling-4-5-and-happy-wan-workflow-46929397"></a>
-<a href="https://x.com/aiehon_aya/status/2133404485946929397"><img src="assets/previews/x-coin-chaining-kling-4-5-and-happy-wan-workflow-46929397.gif" width="240" alt="跨模型工作流《Coin》：用角色设定图衔接可灵 4.5 与 Happy Wan"></a><br>
-<b><a href="https://x.com/aiehon_aya/status/2133404485946929397">跨模型工作流《Coin》：用角色设定图衔接可灵 4.5 与 Happy Wan</a></b><br>
-2D 怪盗动画工作流分享：先从可灵 4.5 Preview 前半段画面提取角色设定图，再衔接 Happy Wan 生成后续片段，跨模型也能保持画风统一。<br>
-<sub>2D phantom-thief anime workflow showing how generating a character sheet from the first Kling 4.5 clip keeps art style consistent when chaining into Happy Wan.</sub><br>
-<a href="https://x.com/aiehon_aya">@aiehon_aya</a>
-<br><a href="https://x.com/aiehon_aya/status/2133404485946929397">原帖</a> · 2026-12-17
-</td>
 </tr>
 </table>
 
-[全部 18 条](works/tutorials.zh-CN.md)
+[全部 21 条](works/tutorials.zh-CN.md)
 
 <a id="prompts"></a>
 
 ## 提示词
 
-作者公开了提示词原文的作品。点开「提示词」可看全文。 这里先列 9 条，共 21 条。
+作者公开了提示词原文的作品。点开「提示词」可看全文。 这里先列 9 条，共 24 条。
 
 <table>
 <tr>
@@ -808,7 +817,7 @@ techhalla 的串：在 Magnific 里使用，一条提示词，先 480p 草稿再
 </tr>
 </table>
 
-[全部 21 条](works/prompts.zh-CN.md)
+[全部 24 条](works/prompts.zh-CN.md)
 
 <a id="limits"></a>
 
@@ -875,7 +884,7 @@ h64g_ 记录了先 480p 预览再出 1080p 的流程，同时指出暂时用不�
 
 ## 评测、榜单与对比
 
-评测、竞技场榜单，以及和其他视频模型的对比。 这里先列 9 条，共 33 条。
+评测、竞技场榜单，以及和其他视频模型的对比。 这里先列 9 条，共 36 条。
 
 <table>
 <tr>
@@ -967,7 +976,7 @@ Intelligence_ai 的文生视频竞技场里，4.5 Preview 排第五，比 4.0 �
 </tr>
 </table>
 
-[全部 33 条](works/reviews-comparisons.zh-CN.md)
+[全部 36 条](works/reviews-comparisons.zh-CN.md)
 
 <a id="tools-platforms"></a>
 

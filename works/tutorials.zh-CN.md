@@ -4,7 +4,7 @@
 
 教程、工作流和上手指南。
 
-共 18 条。本页 18 条。
+共 21 条。本页 21 条。
 
 <table>
 <tr>
@@ -27,6 +27,17 @@
 <br><a href="https://x.com/dogukanbuilds/status/2133698606393671840">原帖</a> · 2026-12-17
 </td>
 <td width="33%" valign="top">
+<a id="x-reaching-kling-4-5-preview-through-kling-mcp-inside-codex-with-gpt-6-a-64367313"></a>
+<a href="https://x.com/nrqa__/status/2135058762264367313"><img src="https://pbs.twimg.com/amplify_video_thumb/2135058728420597760/img/azImD610QFY5NkDP.jpg" width="240" alt="在 Codex 里用 Kling MCP 调用可灵 4.5 Preview，分镜由 GPT-6 Astra 写出"></a><br>
+<b><a href="https://x.com/nrqa__/status/2135058762264367313">在 Codex 里用 Kling MCP 调用可灵 4.5 Preview，分镜由 GPT-6 Astra 写出</a></b><br>
+工作流说明：GPT-6 Astra 写出从雨夜到落雪的夜行列车分镜，再由 Kling MCP 交给可灵 4.5 Preview，一次生成 45 秒。作者称车窗框全程固定，第 26 秒车厢灯亮起。帖文写到 480p 在 12 月 21 日 24:00（UTC+8）前为每秒 0.014 美元，这条成片大约 0.63 美元。<br>
+<sub>A workflow note: GPT-6 Astra wrote the shots for a night train ride from rain into snow, and Kling MCP sent them to Kling 4.5 Preview for one 45-second generation. The author says…</sub><br>
+<a href="https://x.com/nrqa__">@nrqa__</a>
+<br><a href="https://x.com/nrqa__/status/2135058762264367313">原帖</a> · 2026-12-21
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-start-end-frame-action-workflow-in-under-15-minutes-02362326"></a>
 <p><em>无静帧预览</em></p>
 <b><a href="https://x.com/mdmadeit/status/2132854728602362326">首尾帧动作片工作流：15 分钟出片</a></b><br>
@@ -35,8 +46,6 @@
 <a href="https://x.com/mdmadeit">@mdmadeit</a>
 <br><a href="https://x.com/mdmadeit/status/2132854728602362326">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-kling-4-5-preview-on-magnific-with-a-full-prompt-58923588"></a>
 <a href="https://x.com/techhalla/status/2132623978258923588"><img src="https://pbs.twimg.com/amplify_video_thumb/2132621442839691264/img/2UonZmOqJ0Me1eB_.jpg" width="240" alt="在 Magnific 用可灵 4.5 Preview，附完整提示词"></a><br>
@@ -56,6 +65,8 @@ ComfyUI 流程：用 MiniMax H3 图像 LoRA 生成首尾帧，GPT-6.3 Astra 写�
 <a href="https://x.com/hellorob">@hellorob</a>
 <br><a href="https://x.com/hellorob/status/2132975032540524821">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-kling-4-5-animation-director-master-skill-from-four-anime-showdowns-50795237"></a>
 <a href="https://x.com/joshesye/status/2134604471950795237"><img src="https://pbs.twimg.com/media/HZ-hYzjWIAAiq0o.jpg" width="240" alt="四场动漫对决整理出的「可灵 4.5 动画导演大师」Skill"></a><br>
@@ -65,8 +76,6 @@ ComfyUI 流程：用 MiniMax H3 图像 LoRA 生成首尾帧，GPT-6.3 Astra 写�
 <a href="https://x.com/joshesye">@joshesye</a>
 <br><a href="https://x.com/joshesye/status/2134604471950795237">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-anime-short-directed-by-voice-notes-claude-higgsfield-mcp-kling-4-5-66377623"></a>
 <a href="https://x.com/PJaccetturo/status/2133359786666377623"><img src="https://pbs.twimg.com/amplify_video_thumb/2133355706527215616/img/LcoVfOk8jAHN3gQY.jpg" width="240" alt="用语音批注导演的动画短片：Claude + Higgsfield MCP + Kling 4.5"></a><br>
@@ -76,6 +85,18 @@ ComfyUI 流程：用 MiniMax H3 图像 LoRA 生成首尾帧，GPT-6.3 Astra 写�
 <a href="https://x.com/PJaccetturo">@PJaccetturo</a>
 <br><a href="https://x.com/PJaccetturo/status/2133359786666377623">原帖</a> · 2026-12-17
 </td>
+<td width="33%" valign="top">
+<a id="x-ten-transition-and-effect-ideas-for-kling-4-5-preview-51604025"></a>
+<a href="https://x.com/zhouluobo/status/2134979696651604025"><img src="https://pbs.twimg.com/media/HaDN4yHXMAAJRxe.jpg" width="240" alt="可灵 4.5 Preview 的十种转场和特效做法"></a><br>
+<b><a href="https://x.com/zhouluobo/status/2134979696651604025">可灵 4.5 Preview 的十种转场和特效做法</a></b><br>
+十张可灵 4.5 Preview 转场和特效卡片，从一镜到底穿梭、微距穿越，到水面倒影翻转。每张卡片都写了步骤、导演参数和英文提示词公式。<br>
+<sub>Ten Kling 4.5 Preview transition and effect cards, from a one-take flythrough and a macro pass-through to a water-reflection flip. Each card prints a workflow, directing notes, an…</sub><br>
+<a href="https://x.com/zhouluobo">@zhouluobo</a>
+<br><a href="https://x.com/zhouluobo/status/2134979696651604025">原帖</a> · 2026-12-21
+<details><summary>提示词</summary><p>Continuous unbroken FPV one-take flythrough, camera accelerates from a rainy neon city street straight through an open tall window into a warm sunlit vintage bookstore, smooth motion blur at edges, seamless lighting shift from cool blue to warm amber, rushing wind transitioning to cozy indoor ambience stereo audio --ar 9:16<br><br>Extreme macro pass-through transition, camera dives straight through the glowing center aperture of golden mechanical watch gears, seamlessly emerging into a vast swirling cosmic nebula, smooth shift from macro shallow depth to wide-angle epic scale, crisp ticking gears morphing into deep cosmic whoosh stereo audio --ar 9:16<br><br>Cinematic Hitchcock dolly zoom vertigo shot, lone person standing still in the center of a long misty neon corridor, camera physically pulls back while zooming in tightly, subject stays exact same size as background rapidly stretches and warps dramatically, tense rising strings and deep heartbeat stereo audio --ar 9:16<br><br>Cinematic bullet-time 360-degree orbital shot, athletic figure frozen mid-air during a rooftop leap, countless crystal raindrops and shattered glass suspended completely still in space, smooth rapid camera orbit around subject before time snaps back to full speed, deep time-freeze bass hum snapping into loud rain splash stereo audio --ar 9:16<br><br>High-fashion match-cut outfit transformation, stylish model performs a crisp 360 spin in a clean studio, casual streetwear seamlessly ripples into a flowing iridescent futuristic trench coat mid-turn with luminous fabric waves, consistent face and locked camera framing, crisp fabric whoosh and punchy bass drop stereo audio --ar 9:16<br><br>Cinematic particle shatter and reform VFX, classical marble sculpture cracks and explodes into glowing golden embers and floating shards in slow motion, swirling magnetically through volumetric light to seamlessly reform into a sleek chrome figure, crisp stone shatter snapping into resonant metallic chime stereo audio --ar 9:16<br><br>Epic day-to-night hyperlapse transition, locked-off camera overlooking a waterfront city skyline, dramatic clouds racing overhead as golden sunset rapidly shifts to deep starry night, skyscraper windows illuminating sequentially with glowing long-exposure traffic light trails, sweeping ambient synth and distant city hum stereo audio --ar 9:16<br><br>&quot;Dynamic realism-to-hand-drawn flash-cut VFX, photorealistic street runner sprinting on wet neon asphalt suddenly erupts at peak impact into stark high-contrast hand-drawn ink anime impact frames with explosive yellow speed lines and raw brush strokes before snapping back to realism, heavy bass drop and electric crackle stereo audio --ar 9:16&quot;<br><br>Cinematic film noir selective color shot, high-contrast black-and-white rainy city street with monochrome crowd, only one vivid crimson red umbrella and its glowing red reflection on wet cobblestones remain in full color, slow smooth push-in as the woman turns with subtle emotional gaze, steady rain and melancholic solo cello stereo audio --ar 9:16<br><br>&quot;Surreal water reflection flip transition, camera glides low over a large rain puddle reflecting a glowing futuristic neon skyline upside down, single raindrop creates gentle ripples as camera dives smoothly into the reflection and rotates 180 degrees upright into the gleaming mirror city, soft water ripple morphing into ethereal synth swell stereo audio --ar 9:16&quot;</p></details>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-gpt-6-3-astra-scenes-turned-into-film-by-kling-4-5-in-15-minutes-50897579"></a>
 <a href="https://x.com/eluchocha/status/2134222959950897579"><img src="https://pbs.twimg.com/amplify_video_thumb/2134221304953790464/img/uPT3mqHeRs0i34ip.jpg" width="240" alt="Astra 写场景、可灵 4.5 成片，约 15 分钟完成"></a><br>
@@ -94,8 +115,6 @@ OrctonAI 把可灵 MCP 接到 OpenAI Codex，在同一个对话里查余额、�
 <a href="https://x.com/OrctonAI">@OrctonAI</a>
 <br><a href="https://x.com/OrctonAI/status/2133156620221780362">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-coin-chaining-kling-4-5-and-happy-wan-workflow-46929397"></a>
 <a href="https://x.com/aiehon_aya/status/2133404485946929397"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2133404437511049216/pu/img/bv29FxsgqbJj1JzW.jpg" width="240" alt="跨模型工作流《Coin》：用角色设定图衔接可灵 4.5 与 Happy Wan"></a><br>
@@ -105,6 +124,8 @@ OrctonAI 把可灵 MCP 接到 OpenAI Codex，在同一个对话里查余额、�
 <a href="https://x.com/aiehon_aya">@aiehon_aya</a>
 <br><a href="https://x.com/aiehon_aya/status/2133404485946929397">原帖</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-anime-style-product-ads-reference-analysis-prompt-draft-first-workflow-24041061"></a>
 <a href="https://x.com/simonecanciello/status/2133303890624041061"><img src="https://pbs.twimg.com/amplify_video_thumb/2133303849867730944/img/xoHmveeMa30LITv6.jpg" width="240" alt="动漫风产品广告：参考片分析提示词 + 先样片后正片"></a><br>
@@ -124,6 +145,15 @@ OrctonAI 把可灵 MCP 接到 OpenAI Codex，在同一个对话里查余额、�
 <a href="https://x.com/SherechoZhe">@SherechoZhe</a>
 <br><a href="https://x.com/SherechoZhe/status/2134639518481588382">原帖</a> · 2026-12-20
 <details><summary>提示词</summary><p>【整体视觉风格】<br><br>45秒，16:9，中国都市奇幻二维手绘动画电影。高质量二维原画，干净流畅的人物线稿，大面积赛璐璐平涂，半写实手绘森林背景，具有真实空间透视的环境设计。高速动作具有手绘动画特有的动态形变、瞬间残影和冲击帧。<br><br>夏日下午，阳光穿过森林茂密的树冠，金黄色光斑与深绿色树影交错，随着人物高速移动，明暗光影连续扫过人物面部和身体。<br><br>整段影片具有强烈的电影级动作叙事，快速跟拍、高低机位切换、前景遮挡转场、极具张力的广角透视、瞬间急停与高速爆发。动作连续衔接，攻防之间没有等待，所有攻击均具有明确的力量传递、惯性、碰撞反馈与环境破坏。<br><br>【人物锁定】<br><br>全片只有两个人物。<br><br>女警：银白色齐下颌短发，深蓝色鸭舌帽，亮蓝色短款夹克，米白色V形拼接，橙色臂章，浅灰白色长裤，黑色作战靴，黑色半指手套。身材高挑灵活，擅长高速移动与近身战斗，能够操控森林中的树木、树根、枝条和藤蔓。<br><br>反派：紫色头发，紫色瞳孔，尖耳朵，黑色针织帽，薄荷色几何拼接夹克，深紫色内搭，深棕色长裤，灰白运动鞋，腰间银色金属挂链。能够操控岩石、改变地形，并变身为巨大的岩石怪物。<br><br>全程保持人物身份、服装、发型与外貌一致。巨石怪物由反派本人原地变身，绝不额外生成第三个人物。<br><br>【00—06秒｜森林公园高速追逐】<br><br>第一帧直接展现女警和反派两个人正在森林公园的石阶道路上高速奔跑，完整双人全身同框。<br><br>摄影机位于女警左后方，距离地面约50厘米，略微向上仰拍，紧贴女警的奔跑方向高速跟随。女警位于前景，紫发反派位于前方中景，两人沿着森林石阶向山上全速奔跑。<br><br>女警身体前倾，双臂快速交替摆动，每一步跨越两级台阶，银白色短发和蓝色夹克衣摆被气流向后掀起。反派迅速跨过石阶，腰间银色挂链剧烈摆动，鞋底卷起大片枯叶。<br><br>摄影机从女警后方低机位快速升高，穿过树枝间隙，切换至高空俯拍视角，清晰展现两个人沿着蜿蜒的森林小道高速追逐。两人之间的距离不断缩短。<br><br>开场必须直接看到两个完整奔跑的人物，禁止独立的脚步特写，禁止突然出现第三个人的脚、腿、身体或主观视角中的奔跑双脚。<br><br>【06—13秒｜反派回身，巨岩轰击】<br><br>反派奔跑中突然回头，紫色瞳孔瞬间收缩，右手向身体侧下方猛然一抓。<br><br>道路旁边整片山体岩层瞬间发生剧烈震动，地面裂缝高速向四周蔓延，粗大的树根被连带拔起。三块直径超过两米、接近轿车大小的巨大不规则岩石从山坡中强行撕裂出来，裹挟着泥土、断裂树根和大量碎石悬浮升空。<br><br>反派保持向前奔跑，猛然扭转腰胯，右臂向身后全力挥出。<br><br>三块巨岩瞬间以炮弹般的速度朝女警轰击过去，巨大的岩石高速旋转，压迫空气，沿途的树枝被撞断，大量树叶被气浪掀飞。<br><br>镜头切至女警肩后视角，第一块巨石急速逼近，几乎瞬间占满整个画面。<br><br>女警立即向左侧伸出手掌，一根粗壮藤蔓从树冠中极速射出，缠住她的前臂，猛然收紧，将她整个人高速拉向侧上方。<br><br>巨岩从她脚下擦过，轰然砸入石阶。<br><br>大面积石阶瞬间崩塌，厚重石板被冲击波掀翻，木质护栏成片断裂，巨石沿着山道连续翻滚，犁出一道巨大的破坏沟壑。<br><br>第二块和第三块巨岩接连撞击山坡，山石崩裂，参天大树被撞得剧烈倾斜，浓重尘浪向两侧扩散。<br><br>摄影机高空俯拍整个破坏范围，女警借助藤蔓荡出烟尘，松开藤蔓，翻身落地，毫不停顿地继续追赶。<br><br>【13—20秒｜深入森林，巨石怪物变身】<br><br>摄影机贴近女警侧面高速跟拍，粗壮树干连续从镜头前方掠过，利用树干遮挡自然切换至森林深处。<br><br>两人冲入一片被高大树木包围的林中空地，地面布满裸露树根、苔藓、落叶和巨大山石。<br><br>反派突然急停，双脚在泥土中犁出深深的刹车痕迹，猛然转身面对女警。<br><br>短暂半秒的寂静。<br><br>地面上的碎石开始剧烈跳动，反派脚下的土地向外崩裂。<br><br>他双臂向上猛然抬起，整片森林地面发生大规模隆起，数十块巨大的岩石从地底破土而出，周围山坡上的巨石同时脱离地面，疯狂向他的身体聚集。<br><br>极低机位仰拍，摄影机快速向后拉远，展现反派身体急剧膨胀的过程。<br><br>巨大的玄武岩块首先聚合形成粗壮的双腿，随后沿着腰部、脊背和肩膀高速堆叠，形成一具超过六米高的巨大岩石怪物。<br><br>两条巨型岩石手臂由大量彼此分离的破碎巨石组成，无数棱角锋利的岩石碎块悬浮在巨大岩块之间，岩块之间存在明显的空气间隙，裂隙深处透出微弱的紫色异能光芒。<br><br>岩石怪物的拳头如同一辆汽车般巨大，肩膀撞断周围树枝，脚下地面因承受不住重量而塌陷，冲击气浪将周围的落叶和尘土向四周猛烈推开。<br><br>保留反派紫色眼睛与头部的身份特征。<br><br>女警站在画面下方，巨石怪物占据画面上方大部分空间，形成极端的体型差异和视觉压迫感。<br><br>禁止光滑石膏般的手臂，禁止规则的石头盔甲，岩石必须呈现自然爆裂、断层、棱角、悬浮巨岩聚合的结构。<br><br>【20—29秒｜核心战斗：巨岩重拳对抗巨型木盾】<br><br>岩石怪物完成变身的瞬间立即发动攻击。<br><br>它右脚向前猛烈踏出一步，脚下土地轰然塌陷，庞大的身体向前倾压，腰部旋转，肩膀带动整条巨型岩石右臂，以极快速度向女警正面轰出一拳。<br><br>镜头位于女警身后极低机位，巨大的岩石拳头携带猛烈风压迎面压来，周围树木受到气流冲击向后弯折。<br><br>女警猛然后撤半步，双脚前后分开，降低身体重心，双手向身体两侧展开，随后向胸前猛然合拢。<br><br>地面瞬间大面积破裂。<br><br>数十根粗壮的树根从泥土中猛烈钻出，周围树木的枝条极速向女警身前延伸，粗大的藤蔓如同巨蛇般交错缠绕。<br><br>巨大的木质枝干横向排列，树根纵向穿插，层层叠叠的藤蔓疯狂收紧，在女警身前瞬间构筑出一面五米宽、三米高、具有厚重弧形结构的巨型木质护盾。<br><br>护盾完整横亘在女警与巨石怪物之间，底部粗大的根系深深扎入地面。<br><br>切换至侧面超广角全景。<br><br>画面左侧是双手向前支撑的女警，中央是巨大的编织木盾，画面右侧是挥出巨拳的岩石怪物。<br><br>巨大的岩石拳头以毁灭性的力量正面撞击木盾中心！<br><br>撞击瞬间出现极短暂的两帧动画冲击定格，紧接着爆发出沉重的低频轰鸣。<br><br>强烈的冲击波以拳头接触木盾的位置为中心向四周扩散，大量树叶、碎木、尘土和石块同时向外爆射，摄影机受到冲击产生短促猛烈震动。<br><br>木盾中央被撞得剧烈向内凹陷，数根粗大的木梁发出断裂声，女警双臂受力弯曲，身体被巨大的力量向后推移，两只黑色作战靴在泥土中犁出深深的沟槽。<br><br>女警咬紧牙关，双掌再次向前猛推，更多树根从地底钻出，迅速补强木盾。<br><br>巨大的木质护盾突然绷紧回弹。<br><br>岩石怪物的拳头从撞击中心开始出现密集裂纹，裂缝瞬间沿着整条前臂高速扩散。<br><br>下一瞬间，岩石怪物巨大的右拳与前臂轰然爆裂！<br><br>数十块巨大的破碎岩石向四面八方猛烈飞散，巨石砸断周围树木，滚落地面的岩块掀起二次尘浪，岩石怪物的庞大身体因反作用力失去平衡，向后踉跄。<br><br>【29—36秒｜木盾解体，藤蔓绞杀，巨人后空翻】<br><br>女警抓住岩石怪物失去平衡的一瞬间，立刻发动反击。<br><br>她将原本向前支撑的双手猛然向左右两侧拉开。<br><br>摄影机保持侧面连续视角，清晰展现同一面巨型木盾发生形态变化的全过程。<br><br>木盾从中央开始沿着原有编织结构迅速解体，原本紧密交错的木枝散开，重新变成数十根具有生命力的粗壮藤蔓。<br><br>女警身体向前踏出一步，双臂猛然向前挥动。<br><br>所有藤蔓如同离弦的巨型长鞭，同时从地面和半空高速向岩石怪物冲去。<br><br>两股主要藤蔓分别沿着巨人的身体左右两侧包抄，向它的腰部和背后快速缠绕，其余藤蔓从地面向上封锁它的双腿。<br><br>镜头从藤蔓之间快速穿梭，切换至巨人腰部附近的近距离视角，粗壮的藤蔓已经擦过岩石表面，即将完成绞合。<br><br>巨石怪物突然向后撤步，双腿猛烈弯曲蓄力，巨大的脚掌将地面踩出两个深坑。<br><br>它以与庞大体型形成强烈反差的惊人爆发力向后蹬地，整个六米高的岩石身体腾空而起，完成一次快速而沉重的后空翻。<br><br>摄影机迅速拉至大全景，完整展现巨石怪物腾空翻转的巨大运动弧线。<br><br>数十根藤蔓在它刚才腰部所在的位置猛烈交叉收紧，瞬间扑空。巨人身体上的碎石因旋转惯性向外飞散。<br><br>巨石怪物双脚重重砸落在远处的山坡上，地面大面积龟裂，泥土和碎石像浪潮一样向两侧掀起。<br><br>【36—41秒｜解除变身，继续追逐】<br><br>巨石怪物刚刚落地，身体表面的巨型岩块便开始向外脱落。<br><br>整个庞大的岩石躯体迅速崩解，数吨巨石轰然坠地，顺着山坡滚落。<br><br>紫发反派恢复原本的人类形态，从崩裂的岩石和浓重尘土中冲出，迅速向森林最高处逃跑。<br><br>女警右手向前一挥，藤蔓瞬间缠住前方高大的树枝。她借助藤蔓的收缩力量高速向前弹射，越过地面的巨大碎石，继续追击。<br><br>镜头紧贴女警肩后穿出森林，深绿色阴影瞬间切换为明亮开阔的山顶观景台。<br><br>石铺地面、木质长椅、深色木栏杆，以及远处延伸至地平线的现代化城市天际线同时出现在画面中。<br><br>【41—45秒｜跃下高台】<br><br>紫发反派全速冲过观景平台，女警从长椅侧面快速切入，伸手即将抓住他的后背。<br><br>特写，反派腰间的银色挂链从女警指尖擦过。<br><br>反派毫不犹豫地踩上木质围栏，借力纵身一跃，整个人向山下的城市方向飞出。<br><br>女警冲到围栏边缘，双手抓住栏杆，身体因惯性向前倾斜，最终停住。<br><br>摄影机顺着女警的视线越过围栏。<br><br>紫发反派的身体在广阔的城市天际线上短暂停留，随后迅速向下坠落，衣摆和金属挂链向上扬起。<br><br>他在坠落过程中微微回头，露出一丝挑衅的笑容。<br><br>画面在下坠过程中结束，为下一段城市追逐留下衔接空间。<br><br>【声音与画面限制】<br><br>无背景音乐，无对白，无字幕。<br><br>强调两人的奔跑脚步声、树叶摩擦声、岩层撕裂声、巨石高速破风声、树根破土声、木材受压断裂声、巨拳撞击木盾的低频冲击声、岩石爆裂声、藤蔓挥舞声以及最后高空坠落的风声。<br><br>全程保持二维手绘动画质感，禁止真人写实化、三维游戏CG质感、过度魔法光效、额外人物、人物复制、额外肢体、角色服装变化、无意义的慢动作、回合制站桩打斗、攻击落空却没有环境反馈。<br><br>所有攻击和防御动作连续衔接，力的方向清晰，巨物具有重量感和爆发速度。</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="x-how-to-make-free-kling-4-5-videos-with-animation-rendering-korean-lip-60858370"></a>
+<a href="https://x.com/ginipigi/status/2134889985660858370"><img src="https://pbs.twimg.com/amplify_video_thumb/2134889850033913856/img/_dRSISPMw3Z_zKP3.jpg" width="240" alt="免费做可灵 4.5 视频：动画渲染、韩语口型、配乐和字幕"></a><br>
+<b><a href="https://x.com/ginipigi/status/2134889985660858370">免费做可灵 4.5 视频：动画渲染、韩语口型、配乐和字幕</a></b><br>
+韩文教程，介绍如何免费做可灵 4.5 视频：动画渲染、韩语口型配音、配乐音效和字幕，由作者称为「点击」的安卓智能体一次完成。作者提到字幕样式不统一、有小错字，以及没放参考图时角色脸会变，并说免费额度大约每天四分钟。<br>
+<sub>A Korean how-to for free Kling 4.5 video: animation rendering, Korean lip-sync dubbing, music, sound effects, and subtitles through an Android agent the author calls Click. The au…</sub><br>
+<a href="https://x.com/ginipigi">@ginipigi</a>
+<br><a href="https://x.com/ginipigi/status/2134889985660858370">原帖</a> · 2026-12-21
 </td>
 </tr>
 <tr>

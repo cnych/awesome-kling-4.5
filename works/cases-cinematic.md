@@ -4,7 +4,7 @@
 
 Short films, dialogue scenes, trailers and one-take storytelling.
 
-41 works. This page shows 41.
+43 works. This page shows 43.
 
 <table>
 <tr>
@@ -128,6 +128,15 @@ A necromancer's ritual wakes something far bigger than him. The full prompt is i
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-water-texture-piece-when-water-blooms-made-with-kling-4-5-preview-93913512"></a>
+<a href="https://x.com/glitter_11924/status/2134968499193913512"><img src="https://pbs.twimg.com/amplify_video_thumb/2134968032804134912/img/VT1-W11ySCgVhXBu.jpg" width="240" alt="Water-texture piece “When Water Blooms,” made with Kling 4.5 Preview"></a><br>
+<b><a href="https://x.com/glitter_11924/status/2134968499193913512">Water-texture piece “When Water Blooms,” made with Kling 4.5 Preview</a></b><br>
+A water-texture piece titled “When Water Blooms,” made with Kling 4.5 Preview. The author writes that water never keeps the same shape from one moment to the next. Frames show a g…<br>
+<sub>题为「When Water Blooms」的水质感短片，用 Kling 4.5 Preview 制作。作者写道，水下一瞬间就不再是同一个形状。画面先是水花中的少女，随后隔着流动的水看见她的脸。</sub><br>
+<a href="https://x.com/glitter_11924">@glitter_11924</a>
+<br><a href="https://x.com/glitter_11924/status/2134968499193913512">Post</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
 <a id="x-every-door-opens-onto-a-different-place-91142508"></a>
 <a href="https://x.com/eattheethos/status/2133014676091142508"><img src="https://pbs.twimg.com/amplify_video_thumb/2133013491309260800/img/H8ArhQZ5DzcYU1sE.jpg" width="240" alt="Every door opens onto a different place"></a><br>
 <b><a href="https://x.com/eattheethos/status/2133014676091142508">Every door opens onto a different place</a></b><br>
@@ -146,6 +155,8 @@ A short detective drama: one question unravels a man's story. LudovicCreator's f
 <a href="https://x.com/LudovicCreator">@LudovicCreator</a>
 <br><a href="https://x.com/LudovicCreator/status/2131362085292638380">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-a-10-beat-dark-fantasy-trailer-from-text-only-92832686"></a>
 <a href="https://x.com/Israa_Ali2077/status/2132606158292832686"><img src="https://pbs.twimg.com/amplify_video_thumb/2132605921532469248/img/I7rivPddqDaCJMHm.jpg" width="240" alt="A 10-beat dark-fantasy trailer from text only"></a><br>
@@ -155,8 +166,6 @@ A 30-second fan trailer for The Doom of Valyria with lens specs and sound cues, 
 <a href="https://x.com/Israa_Ali2077">@Israa_Ali2077</a>
 <br><a href="https://x.com/Israa_Ali2077/status/2132606158292832686">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-lifeboat-crew-in-a-winter-gale-no-cuts-42258103"></a>
 <a href="https://x.com/HBCoop_/status/2132219829042258103"><img src="https://pbs.twimg.com/amplify_video_thumb/2132219762658914304/img/WurKx7ECQTBO2568.jpg" width="240" alt="Lifeboat crew in a winter gale, no cuts"></a><br>
@@ -176,6 +185,8 @@ A heroine runs late with toast in her mouth in classic J-drama style, then the s
 <a href="https://x.com/lucas_ben_ai">@lucas_ben_ai</a>
 <br><a href="https://x.com/lucas_ben_ai/status/2131726525808685127">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-grandma-knows-how-to-do-everything-93120853"></a>
 <a href="https://x.com/azed_ai/status/2132837631193120853"><img src="https://pbs.twimg.com/amplify_video_thumb/2132837586242859008/img/4MBe-bSjCuC9x4aa.jpg" width="240" alt="Grandma knows how to do everything"></a><br>
@@ -185,8 +196,6 @@ azed_ai's short clip, captioned &quot;Grandma knows how to do everything!&quot;<
 <a href="https://x.com/azed_ai">@azed_ai</a>
 <br><a href="https://x.com/azed_ai/status/2132837631193120853">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-acting-and-camera-control-in-one-take-70556329"></a>
 <a href="https://x.com/Nokosu_kansoku/status/2131901925570556329"><img src="https://pbs.twimg.com/amplify_video_thumb/2131845831884185600/img/6BqfdCyie70ulgIo.jpg" width="240" alt="Acting and camera control in one take"></a><br>
@@ -206,6 +215,8 @@ A 45-second photoreal dialogue scene at a rainy-evening dinner table; the prompt
 <br><a href="https://x.com/LudovicCreator/status/2132188893336183266">Post</a> · 2026-12-14
 <details><summary>Prompt</summary><p>[Global Setting] 45-second dramatic dialogue scene, 16:9, 4K, photoreal, cinematic family drama. A warm, cozy family dining room on a rainy evening: a long wooden table, a white tablecloth, a roast chicken, vegetables and a bottle of red wine, two lit candles, a low warm pendant lamp above the table, rain streaming down a dark window in the background, family photos on the wall. Warm amber light on the faces, deep soft shadows. Multiple shots with hard cuts. Clear lip sync. No music, no text on screen, no subtitles.<br><br>[Characters]<br>MARTIN, THE FATHER: a man around sixty, short grey hair, a neat grey beard, reading glasses on a cord around his neck, wearing a dark green knitted sweater over a collared shirt. Quiet, restrained, hiding his pain. He sits at the LEFT end of the table.<br>RUTH, THE MOTHER: a woman in her late fifties, shoulder-length silver-blonde hair, small pearl earrings, wearing a soft burgundy cardigan. Calm, determined, sad but sure. She sits at the RIGHT end of the table, facing Martin.<br>LEO, THE SON: a man around thirty, short brown hair, light stubble, wearing a light blue shirt with rolled-up sleeves. Warm, relaxed at first, then lost. He sits in the middle of the long side of the table, facing the camera, between his parents.<br><br>[Spatial layout, fixed] The table is long and horizontal in the frame. Martin at the left end, looking frame right. Ruth at the right end, looking frame left. Leo in the middle, behind the table, facing the camera, turning his head left to his father and right to his mother. The window with the rain is behind Leo. The camera always stays on the front side of the table. Nobody changes seats. Exactly three people in the room.<br><br>[0–5s] Wide shot, slightly high: the three of them at dinner, warm candlelight, rain on the window. Martin and Leo eat; cutlery clinks softly. Ruth has not touched her plate; she turns her wine glass slowly.<br><br>[5–9s] Medium close-up of Leo, 85mm. He notices his mother's plate and says lightly, with a small smile, in English: &quot;Mom, you've barely touched your food.&quot;<br><br>[9–14s] Medium close-up of Ruth, 85mm. She puts down her glass, takes a breath, looks at Leo, then at Martin, and says, in English: &quot;Leo… your father and I have something to tell you.&quot;<br><br>[14–18s] Medium close-up of Martin, 85mm. He slowly puts down his fork, without looking up, and says quietly, in English: &quot;Ruth. Not tonight.&quot;<br><br>[18–24s] Close-up of Ruth. She looks straight at Martin and says calmly, in English: &quot;If not tonight, then never.&quot; A long beat. She turns to her son: &quot;I'm leaving.&quot;<br><br>[24–28s] Close-up of Leo. His smile fades. He looks from one parent to the other, confused, and says, in English: &quot;Leaving… what? Leaving where?&quot;<br><br>[28–33s] Close-up of Ruth. Her eyes fill with tears, but her voice stays soft, in English: &quot;Leaving him, sweetheart.&quot;<br><br>[33–37s] Close-up of Leo. He slowly turns his head toward his father and says, almost pleading, in English: &quot;Dad? Say something.&quot;<br><br>[37–43s] Close-up of Martin. He finally looks up, his eyes wet behind a tired smile, and says very quietly, in English: &quot;I've known for a year. I just hoped she'd change her mind.&quot;<br><br>[43–45s] Wide shot, same as the opening but from a slightly lower angle: the three of them sit in total silence, Leo between his parents, frozen. A candle flame trembles. Rain on the window. Hold.<br><br>[Camera] Intimate, restrained family drama coverage: a wide establishing shot, then medium close-ups and close-ups with an 85mm lens, each character always filmed from the front side of the table, slight slow push-ins on the emotional lines, shallow depth of field with soft candle bokeh. A new angle for each shot. Eyelines always consistent: Martin looks right, Ruth looks left, Leo turns between them.<br><br>[Audio] Soft rain against the window, the gentle clink of cutlery and plates, a wine glass turning on the tablecloth, a fork placed down on a plate, a chair creaking, quiet breathing, a clock ticking in the silence. Natural, close, intimate voices: Martin low and tired, Ruth soft and steady, Leo warm, then shaken. No music.<br><br>[Consistency] Same three characters, same clothes, same seats in every shot. Only the speaking character moves their lips; the others stay silent. These are the only lines of dialogue, exactly as written. Clean anatomy, five fingers on each hand. No other people.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-a-crocodile-gentleman-and-a-cup-of-tea-00920036"></a>
 <a href="https://x.com/kraqvoid/status/2131290559100920036"><img src="https://pbs.twimg.com/media/HZPnDKGaQAA0082.jpg" width="240" alt="A crocodile gentleman and a cup of tea"></a><br>
@@ -215,8 +226,6 @@ A 45-second photoreal dialogue scene at a rainy-evening dinner table; the prompt
 <a href="https://x.com/kraqvoid">@kraqvoid</a>
 <br><a href="https://x.com/kraqvoid/status/2131290559100920036">Post</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-first-look-cinematic-texture-and-camera-motion-21995440"></a>
 <a href="https://x.com/davincisdigital/status/2131379976221995440"><img src="https://pbs.twimg.com/amplify_video_thumb/2131379568116174848/img/3DSuDQh0ezb3PsZF.jpg" width="240" alt="First look: cinematic texture and camera motion"></a><br>
@@ -235,6 +244,8 @@ One prompt, one generation, 45 seconds styled as a resurfaced 1980s fantasy movi
 <a href="https://x.com/mad_mask">@mad_mask</a>
 <br><a href="https://x.com/mad_mask/status/2131275781242225044">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-an-older-prompt-now-with-45-seconds-to-breathe-46818825"></a>
 <a href="https://x.com/katamaris4ever/status/2131454735546818825"><img src="https://pbs.twimg.com/amplify_video_thumb/2131453565000388608/img/G4KIKnE51pNnF4kC.jpg" width="240" alt="An older prompt, now with 45 seconds to breathe"></a><br>
@@ -244,8 +255,6 @@ The author reruns an older prompt and says the model fills the gaps well with th
 <a href="https://x.com/katamaris4ever">@katamaris4ever</a>
 <br><a href="https://x.com/katamaris4ever/status/2131454735546818825">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-the-shot-another-tool-couldn-t-get-51404052"></a>
 <a href="https://x.com/FlyoverBase/status/2131532760351404052"><img src="https://pbs.twimg.com/amplify_video_thumb/2131531736479670272/img/2jWzo16gHrMBxQC2.jpg" width="240" alt="The shot another tool couldn't get"></a><br>
@@ -264,6 +273,17 @@ A 60-second short film about a robot trainer, made with Kling 4.5 Preview.<br>
 <a href="https://x.com/Dheepanratnam">@Dheepanratnam</a>
 <br><a href="https://x.com/Dheepanratnam/status/2131477066520359100">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-three-bible-story-videos-made-with-kling-4-5-preview-47842798"></a>
+<a href="https://x.com/TheGospelStory1/status/2135029809247842798"><img src="https://pbs.twimg.com/amplify_video_thumb/2135029776540680192/img/i5-jAU3G3G4-VC4T.jpg" width="240" alt="Three Bible-story videos made with Kling 4.5 Preview"></a><br>
+<b><a href="https://x.com/TheGospelStory1/status/2135029809247842798">Three Bible-story videos made with Kling 4.5 Preview</a></b><br>
+Three Bible-story videos the author says were made with Kling 4.5 Preview, with thanks to VidMuse and Filmera. Frames show a garden meeting, a man at a barred door, and a crucifix…<br>
+<sub>作者称用 Kling 4.5 Preview 做了三段圣经故事视频，并感谢 VidMuse 与 Filmera。画面包括园中相遇、铁栏门前的人，以及城墙外的十字架刑场。作者希望模型以后支持视频延长和音频参考。</sub><br>
+<a href="https://x.com/TheGospelStory1">@TheGospelStory1</a>
+<br><a href="https://x.com/TheGospelStory1/status/2135029809247842798">Post</a> · 2026-12-21
+</td>
 <td width="33%" valign="top">
 <a id="x-infinite-improbability-drive-test-with-a-seedance-comparison-01355572"></a>
 <a href="https://x.com/plasm0/status/2131894892901355572"><img src="https://pbs.twimg.com/amplify_video_thumb/2131894608053362688/img/pZvK-oi5hkmVAybJ.jpg" width="240" alt="Infinite Improbability Drive test, with a Seedance comparison"></a><br>
@@ -274,8 +294,6 @@ A sci-fi comedy on a starship bridge with a locked symmetrical frame; the 45-sec
 <br><a href="https://x.com/plasm0/status/2131894892901355572">Post</a> · 2026-12-13
 <details><summary>Prompt</summary><p>A photorealistic sci-fi comedy shot on a real practical starship bridge set, like a big-budget comedy film. The camera stays locked in the same wide symmetrical framing on the four crew members in their flight chairs for the whole video, with small handheld shake on impacts. The crew are VASQUEZ (front left, pilot, woman with a black bob), DALE (back left, engineer, nervous ginger man), MEI (back right, science officer, East Asian woman with long black hair) and CAPTAIN OKAFOR (front right, bearded Black man). They activate an experimental Probability Drive, and reality starts violently swapping between absurd versions of themselves.<br><br>Rules for every reality shift: each shift is an instant hard cut on a musical beat. The four characters always stay in the same four chair positions, the chairs are never empty, and each character stays recognizable in every form by keeping their signature trait: Vasquez's black bob, Dale's ginger hair, Mei's long black hair and the Captain's beard. Their voices stay the same people but take on the texture of each material. The bridge set stays the same unless stated otherwise. The music is one continuous jaunty comedic orchestral melody at a steady tempo, but its instrumentation switches instantly to match each reality.<br><br>0–3s (Normal Reality): The bridge shakes and a deep engine hum rises. Alarms beep.<br>CAPTAIN: &quot;Engaging the Probability Drive in three, two—&quot;<br>DALE (over him): &quot;Sir, I really don't think this is a—&quot;<br>CAPTAIN: &quot;ONE!&quot;<br>A bright flash and a deep WHUMP.<br><br>3–14s (Burst 1, about one reality per second, Dale's sentence continuing across the shifts):<br>— Knitted Yarn: the crew are soft knitted dolls in a felt bridge. A soft fabric thud, and the music on toy piano. DALE (muffled, woolly): &quot;—good—&quot;<br>— Glazed Donuts: the crew are four giant glazed donuts with sprinkles, each wearing a tiny wig matching their hair. A sticky squish, and the music on ukulele. DALE (squishy): &quot;—idea—&quot;<br>— 8-Bit Pixel Art: blocky pixel-art crew on a pixel bridge. A chiptune bleep, and the music in chiptune. DALE (bitcrushed): &quot;—I'm—&quot;<br>— Claymation: lumpy clay figures with wide eyes and fingerprints visible in the clay. A clay squelch, and the music on accordion. DALE: &quot;—just—&quot;<br>— Marble Statues: classical white marble busts on the chairs. Heavy stone grinding, and the music as a pipe organ chord. DALE (echoing): &quot;—SAYING—&quot;<br>— Gingerbread: cookies with icing uniforms. A cookie crunch.<br>— Water: liquid held in human shapes, sloshing. A bubble bloop.<br>— Balloon Animals: latex balloon figures squeaking in the chairs. A balloon squeak.<br>— Origami: folded-paper figures in paper uniforms. A paper crinkle.<br>— Wind-Up Tin Robots: rusty tin toys with keys turning in their backs. A clockwork rattle.<br>— Garden Gnomes: ceramic gnomes, the Captain gnome with a beard. A ceramic clink.<br><br>14–18s (Normal Reality, brief): The crew snaps back, panting and disoriented. The music cuts out except for the engine hum.<br>MEI (touching her face): &quot;Did I just have SPRINKLES?&quot;<br>CAPTAIN: &quot;Status report!&quot;<br>DALE (hysterical, over the Captain): &quot;We're everything, Captain! We're EVERYTHING!&quot;<br>VASQUEZ (at the same time, deadpan): &quot;I was a cookie. I was a cookie, sir.&quot;<br>Another flash and WHUMP.<br><br>18–30s (Burst 2, faster, about two realities per second, with the music switching instrument on every cut):<br>Rubber ducks in sunglasses (squeak squeak); four chrome toasters popping toast (a toaster DING); fluffy cumulus clouds with faces drifting in the chairs (a wind whoosh); crystal glass sculptures refracting light (a wine-glass ring); bold halftone pop-art comic panels (a camera shutter); four hot dogs in buns wearing headsets (a ketchup splat); rough pencil sketches on paper (pencil scratching); kittens in tiny uniforms (four meows in the crew's voices); inflatable waving tube men flailing (wind flapping); iridescent soap bubbles (pop, pop); a renaissance oil painting with crackled varnish (an opera soprano note); fuzzy googly-eyed felt puppet monsters (a chicken cluck); stacks of fluffy pancakes dripping syrup (a sizzle); sushi rolls (a gong); snowmen melting (a drip); bowling pins (a strike crash).<br><br>30–35s (Escalation, with the bridge itself now changing): the bridge becomes a bouncy castle with the crew bouncing (a boing); then a bathtub full of foam (a splash); then black-and-white silent film with scratches and a jittery frame rate and a title card reading &quot;OH NO&quot; (rinky-dink piano); then a child's crayon drawing scribbled on paper (crayon scratch); then a cubist painting where eyes and noses sit in the wrong places (a discordant piano chord).<br><br>35–38s (Void): Everything collapses into a pure white empty void. Silence. Only the crew's empty uniforms float in midair, holding human shape.<br>CAPTAIN (tiny, echoing voice): &quot;...Dale?&quot;<br>DALE (tiny): &quot;...Yes, sir?&quot;<br>CAPTAIN (tiny): &quot;...Never again.&quot;<br><br>38–45s (Normal Reality): A massive SLAM as the crew crashes back into their bodies on the bridge, the music landing on one triumphant final orchestral chord. A huge ringed planet fills the window. Everyone is dazed and nauseous. Dale gags into his hand. Mei's hair sticks up with static. Rainbow sprinkles fall off the Captain's shoulder. A lone soap bubble drifts past and pops. The Captain lets out a long, loud burp.<br>CAPTAIN (weakly): &quot;...We're here.&quot;<br>He turns to the pilot's chair. Where Vasquez sat is now a terracotta pot with a pink petunia wearing her uniform collar and a tiny black bob wig. A beat.<br>PETUNIA (in Vasquez's deadpan voice, sighing): &quot;Oh no. Not again.&quot;<br>Hold on the final frame.<br><br>Sound design: a crisp foley sound effect on every single cut, synced exactly to the visual change. The voices keep each character's identity while taking on the texture of each material. The music never stops its melody, only its instrument changes, until the silence of the void.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-two-cars-drifting-at-night-in-one-45-second-generation-57970351"></a>
 <a href="https://x.com/janmexico/status/2133729041957970351"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2133728987385876480/pu/img/D0HQYdQBlQksA6Il.jpg" width="240" alt="Two cars drifting at night in one 45-second generation"></a><br>
@@ -285,6 +303,8 @@ A 45-second night scene of smoke, sparks and two drifting cars, made in one Klin
 <a href="https://x.com/janmexico">@janmexico</a>
 <br><a href="https://x.com/janmexico/status/2133729041957970351">Post</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-a-kling-4-5-preview-test-about-a-world-still-at-war-06917551"></a>
 <a href="https://x.com/DavidFBarruz/status/2133886782806917551"><img src="https://pbs.twimg.com/amplify_video_thumb/2133886697427361792/img/OLoQu9dRFUx5MgvW.jpg" width="240" alt="A Kling 4.5 Preview test about a world still at war"></a><br>
@@ -303,8 +323,6 @@ The author shares a Kling 4.5 Preview clip they enjoyed making and warns viewers
 <a href="https://x.com/akazomesirou">@akazomesirou</a>
 <br><a href="https://x.com/akazomesirou/status/2134529690702692667">Post</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-bad-granny-made-with-kling-4-5-preview-and-seedream-93180316"></a>
 <a href="https://x.com/iamBounce/status/2134422606493180316"><img src="https://pbs.twimg.com/amplify_video_thumb/2134422314586411009/img/lIcLpLdZ0WDyeecL.jpg" width="240" alt="BAD GRANNY made with Kling 4.5 Preview and Seedream"></a><br>
@@ -314,6 +332,8 @@ The short “BAD GRANNY,” made with Kling 4.5 Preview and Seedream in Higgsfie
 <a href="https://x.com/iamBounce">@iamBounce</a>
 <br><a href="https://x.com/iamBounce/status/2134422606493180316">Post</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-stray-pixel-made-with-kling-4-5-preview-and-seedream-5-5-23427483"></a>
 <a href="https://x.com/NOMVDIC99/status/2134087463123427483"><img src="https://pbs.twimg.com/amplify_video_thumb/2134086036284149760/img/al0rEXXSgK7N4FFw.jpg" width="240" alt="Stray Pixel, made with Kling 4.5 Preview and Seedream 5.5"></a><br>
@@ -332,8 +352,6 @@ A clip titled tomato and egg stir-fry, with the video model listed as Kling 4.5.
 <a href="https://x.com/lingqing_m38299">@lingqing_m38299</a>
 <br><a href="https://x.com/lingqing_m38299/status/2134152074434838868">Post</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-45-seconds-of-kling-4-5-from-a-single-prompt-no-sheet-or-start-frame-04491831"></a>
 <a href="https://x.com/fatitihlara/status/2134645703104491831"><img src="https://pbs.twimg.com/amplify_video_thumb/2134645549962043392/img/riWkQgVhwD2NMcw8.jpg" width="240" alt="45 seconds of Kling 4.5 from a single prompt, no sheet or start frame"></a><br>
@@ -343,6 +361,8 @@ The author says a single prompt on Kling 4.5, with no sheet and no start frame, 
 <a href="https://x.com/fatitihlara">@fatitihlara</a>
 <br><a href="https://x.com/fatitihlara/status/2134645703104491831">Post</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-everyday-human-drama-kling-vs-happy-wan-pixverse-33239256"></a>
 <a href="https://x.com/old_pgmrs_will/status/2134305944033239256"><img src="https://pbs.twimg.com/amplify_video_thumb/2134305102710403072/img/LhZnPPOARYumnFPy.jpg" width="240" alt="Everyday human drama in Kling 4.5 Preview, compared with Happy Wan and PixVerse V7"></a><br>
@@ -361,8 +381,6 @@ The piece “Catch It,” made with Kling 4.5 Preview in Higgsfield. The opening
 <a href="https://x.com/echonovastudio">@echonovastudio</a>
 <br><a href="https://x.com/echonovastudio/status/2134422146977821169">Post</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-el-ultimo-sello-made-with-kling-4-5-44201963"></a>
 <a href="https://x.com/MartinV95225385/status/2134422353044201963"><img src="https://pbs.twimg.com/amplify_video_thumb/2134422041361035264/img/TtnvGIpGVRTKX0v_.jpg" width="240" alt="el ultimo sello, made with Kling 4.5"></a><br>
@@ -372,6 +390,8 @@ The piece “el ultimo sello,” made with Kling 4.5 in Higgsfield. The opening 
 <a href="https://x.com/MartinV95225385">@MartinV95225385</a>
 <br><a href="https://x.com/MartinV95225385/status/2134422353044201963">Post</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-last-light-made-with-kling-4-5-44801267"></a>
 <a href="https://x.com/LaDontePrince/status/2134422174844801267"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2134422092263174144/pu/img/03hs7zCDWGKRS_dL.jpg" width="240" alt="LAST LIGHT made with Kling 4.5"></a><br>
@@ -390,8 +410,6 @@ The piece “RUN:TIME,” labeled Kling 4.5 and made in Higgsfield. The opening 
 <a href="https://x.com/Corail_Creation">@Corail_Creation</a>
 <br><a href="https://x.com/Corail_Creation/status/2134422105840030002">Post</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-one-man-14-emotions-14-places-in-one-take-36383917"></a>
 <a href="https://x.com/janmexico/status/2133366746136383917"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2133366705040613376/pu/img/Brz-3nH-A4dilZZb.jpg" width="240" alt="One man, 14 emotions, 14 places in one take"></a><br>
@@ -402,6 +420,8 @@ A 45-second text-to-video acting test in Kling 4.5 Preview: one actor snaps betw
 <br><a href="https://x.com/janmexico/status/2133366746136383917">Post</a> · 2026-12-17
 <details><summary>Prompt</summary><p>Arricam LT, Cooke S4/i primes, 35mm Kodak Vision3 500T, 1.85:1 spherical, T2.8, shallow depth of field, halation on highlights, fine organic grain, lifted milky blacks, low contrast, no sharpening, no HDR.<br><br>Living Skin grade: natural skin as the hero tone, each location's own light as the field, true-to-life midtones as the base, soft warm shadows that never reach black, real atmosphere in every place (snow, heat haze, sea spray, rain). Handheld with micro-drift, never locked off. Naturalistic performance, real dialogue sync, no music.<br><br>The same man in every shot: early 30s, dark wavy hair, short stubble, brown eyes, white t-shirt. Hyper-real skin with visible pores, fine hair, freckles and natural imperfections, no retouching. Every shot ends with him snapping his fingers in close-up and a hard cut to the next location on the snap.<br><br>[00:00-00:03] Shot 1: Extreme close-up of his eyes in a dark room, calm and neutral, a single tear forming. Macro, slow push in. He snaps.<br>[00:03-00:06] Shot 2: Sunny beach at noon: he bursts into joyful laughter, eyes crinkling, sea breeze in his hair. Close-up, low angle, slow orbit. He snaps.<br>[00:06-00:09] Shot 3: Snowstorm at night: he shivers, frightened, breath fogging, snowflakes landing on his eyelashes. Extreme close-up. He snaps.<br>[00:09-00:12] Shot 4: Desert at sunset in heat haze: sweat runs down his temple, jaw clenched in anger, nostrils flaring. Macro on the skin, crash zoom. He snaps.<br>[00:12-00:15] Shot 5: Rainy neon city street: he looks up in wonder, mouth open, rain on his face. Close-up, worm's eye view. He snaps.<br>[00:15-00:18] Shot 6: Autumn forest with golden leaves floating in zero gravity around him: serene smile, eyes closed. Close-up, slow 360 orbit. He snaps.<br>[00:18-00:21] Shot 7: Hospital corridor under cold light: devastating grief, face crumpling, tears streaming. Extreme close-up, near-still handheld. He snaps.<br>[00:21-00:24] Shot 8: Rooftop party with fireworks: ecstatic shout of triumph, fist raised, colourful light on his face. Low angle, crash zoom. He snaps.<br>[00:24-00:27] Shot 9: Foggy pier at dawn: suspicious glance over his shoulder, eyes narrowing. Close-up, slow push in. He snaps.<br>[00:27-00:30] Shot 10: Tropical waterfall: shocked surprise, eyebrows up, water droplets frozen mid-air. Macro, bullet-time orbit. He snaps.<br>[00:30-00:33] Shot 11: Burning building at night with embers drifting: pure rage, screaming, veins in his neck. Low angle, deep slow motion. He snaps.<br>[00:33-00:37] Shot 12: Quiet kitchen in morning light: tender, loving smile at someone off-camera, eyes glistening. Close-up, gentle push in. He snaps.<br>[00:37-00:41] Shot 13: Extreme close-up of his iris reflecting each previous location flashing by. Macro, crash zoom into the pupil. He snaps.<br>[00:41-00:45] Shot 14: Final beat: back in the dark room, a slow knowing smile, one tear rolling down his cheek, light slowly rising across his face. Close-up, slow orbit, decelerating.<br>Audio: Natural diegetic sound only — crisp finger snaps on every cut, waves, wind, snowstorm, rain, crackling fire, waterfall, fireworks, laughter, sobbing breath, shout of triumph. High-quality sound effects and full sound design throughout. No music, no score.<br><br>NO BGM — no background music of any kind. No score, no soundtrack, no instrumental,<br>no underscore, no ambient musical pad, no drone, no tone bed, no swell, no sting,<br>no humming, no singing, no whistling, no lyrics. Diegetic sound effects and room<br>tone only. Nothing musical anywhere at any point.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-cinematic-visual-storytelling-experiment-15096959"></a>
 <a href="https://x.com/DaggupatiC/status/2133978363715096959"><img src="https://pbs.twimg.com/amplify_video_thumb/2133976977115947008/img/XxYGgmPlEdyi9Izf.jpg" width="240" alt="Cinematic visual storytelling experiment"></a><br>
@@ -411,6 +431,7 @@ An experiment in AI-generated visuals and cinematic movement created with Kling 
 <a href="https://x.com/DaggupatiC">@DaggupatiC</a>
 <br><a href="https://x.com/DaggupatiC/status/2133978363715096959">Post</a> · 2026-12-18
 </td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

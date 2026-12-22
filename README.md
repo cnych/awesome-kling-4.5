@@ -61,7 +61,7 @@ Kling 4.5 works you can open and watch. Each shelf shows a short list and links 
 
 ### Cases: Action & Spectacle
 
-Fights, chases, monsters and battle-scale action. Showing 9 of 26.
+Fights, chases, monsters and battle-scale action. Showing 9 of 29.
 
 <table>
 <tr>
@@ -154,13 +154,13 @@ Kling 4.5 Preview follows every twist of a long multi-beat prompt combining a mo
 </tr>
 </table>
 
-[All 26](works/cases-action.md)
+[All 29](works/cases-action.md)
 
 <a id="cases-animation"></a>
 
 ### Cases: Anime & Animation
 
-Anime, 2D, stop-motion and stylized animation. Showing 9 of 67.
+Anime, 2D, stop-motion and stylized animation. Showing 9 of 79.
 
 <table>
 <tr>
@@ -203,6 +203,15 @@ High-energy Dragon Ball fan animation pitting DBAF Goku against Beerus, made wit
 <br><a href="https://x.com/Skyebrows/status/2133264283098362262">Post</a> · 2026-12-16
 </td>
 <td width="33%" valign="top">
+<a id="x-modulo-yuji-itadori-vs-prime-gojo-made-with-gpt-6-3-astra-and-kling-4-10284216"></a>
+<a href="https://x.com/AyomipoOduntan/status/2134813661210284216"><img src="assets/previews/x-modulo-yuji-itadori-vs-prime-gojo-made-with-gpt-6-3-astra-and-kling-4-10284216.gif" width="240" alt="Modulo Yuji Itadori vs Prime Gojo, made with GPT 6.3 Astra and Kling 4.5"></a><br>
+<b><a href="https://x.com/AyomipoOduntan/status/2134813661210284216">Modulo Yuji Itadori vs Prime Gojo, made with GPT 6.3 Astra and Kling 4.5</a></b><br>
+A Jujutsu Kaisen fan animation of Modulo Yuji Itadori facing Prime Gojo. The post credits GPT 6.3 Astra and Kling 4.5. Frames show the two facing off, then Gojo raising a hand int…<br>
+<sub>《咒术回战》同人动画：模块虎杖悠仁对上全盛时期的五条悟。帖文标注 GPT 6.3 Astra 与 Kling 4.5。画面里两人对峙，随后五条悟抬手卷入回旋力场，再爆出红白冲击。</sub><br>
+<a href="https://x.com/AyomipoOduntan">@AyomipoOduntan</a>
+<br><a href="https://x.com/AyomipoOduntan/status/2134813661210284216">Post</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
 <a id="x-fingolfin-vs-morgoth-39-cuts-in-one-generation-00383027"></a>
 <a href="https://x.com/pt5films/status/2132859394400383027"><img src="assets/previews/x-fingolfin-vs-morgoth-39-cuts-in-one-generation-00383027.gif" width="240" alt="Fingolfin vs Morgoth: 39 cuts in one generation"></a><br>
 <b><a href="https://x.com/pt5films/status/2132859394400383027">Fingolfin vs Morgoth: 39 cuts in one generation</a></b><br>
@@ -212,6 +221,8 @@ An ink-style anime take on Tolkien's duel: 45 seconds and 39 cuts from one gener
 <br><a href="https://x.com/pt5films/status/2132859394400383027">Post</a> · 2026-12-15
 <br><a href="works/prompts.md#x-fingolfin-vs-morgoth-39-cuts-in-one-generation-00383027">Full prompt</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-saitama-vs-orochi-remade-in-one-45s-generation-51755053"></a>
 <a href="https://x.com/Ezjie2/status/2132918914451755053"><img src="https://pbs.twimg.com/amplify_video_thumb/2132918766673494016/img/8u4Ld_kUk4USJvjG.jpg" width="240" alt="Saitama vs Orochi remade in one 45s generation"></a><br>
@@ -221,8 +232,15 @@ Fan remake of the One Punch Man S3 finale fight, Saitama vs Orochi, shown next t
 <a href="https://x.com/Ezjie2">@Ezjie2</a>
 <br><a href="https://x.com/Ezjie2/status/2132918914451755053">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="x-toji-fushiguro-vs-jogo-a-jujutsu-kaisen-animation-made-with-kling-4-5-39821708"></a>
+<a href="https://x.com/YaseenK7212/status/2134789415939821708"><img src="assets/previews/x-toji-fushiguro-vs-jogo-a-jujutsu-kaisen-animation-made-with-kling-4-5-39821708.gif" width="240" alt="Toji Fushiguro vs Jogo, a Jujutsu Kaisen animation made with Kling 4.5 Preview"></a><br>
+<b><a href="https://x.com/YaseenK7212/status/2134789415939821708">Toji Fushiguro vs Jogo, a Jujutsu Kaisen animation made with Kling 4.5 Preview</a></b><br>
+A roughly three-minute Jujutsu Kaisen animation of Toji Fushiguro against Jogo, posted as Kling 4.5 Preview. The opening frame shows Toji from behind with a blade; later frames sh…<br>
+<sub>约三分钟的《咒术回战》动画，伏黑甚尔对战漏瑚，帖文写明 Kling 4.5 Preview。开场是甚尔持刀的背影，后面出现裂开的白色面具和近身交锋。</sub><br>
+<a href="https://x.com/YaseenK7212">@YaseenK7212</a>
+<br><a href="https://x.com/YaseenK7212/status/2134789415939821708">Post</a> · 2026-12-20
+</td>
 <td width="33%" valign="top">
 <a id="x-maki-vs-naoya-jujutsu-kaisen-fight-remake-74610926"></a>
 <a href="https://x.com/Ezjie2/status/2132957036174610926"><img src="https://pbs.twimg.com/amplify_video_thumb/2132955437435666432/img/QpCkNG2tD6R1LU4P.jpg" width="240" alt="Maki vs Naoya, Jujutsu Kaisen fight remake"></a><br>
@@ -232,34 +250,16 @@ Jujutsu Kaisen's Maki vs Naoya payoff scene remade with Kling 4.5 (top) against 
 <a href="https://x.com/Ezjie2">@Ezjie2</a>
 <br><a href="https://x.com/Ezjie2/status/2132957036174610926">Post</a> · 2026-12-15
 </td>
-<td width="33%" valign="top">
-<a id="x-cat-agent-mission-complete-07332050"></a>
-<a href="https://x.com/h64g_/status/2131573656107332050"><img src="assets/previews/x-cat-agent-mission-complete-07332050.gif" width="240" alt="Cat agent: &quot;Mission complete&quot;"></a><br>
-<b><a href="https://x.com/h64g_/status/2131573656107332050">Cat agent: &quot;Mission complete&quot;</a></b><br>
-A short anime skit with lines like &quot;Mission complete&quot;, &quot;Nya&quot; and &quot;Shall we run?&quot;; the author is surprised by how good it is.<br>
-<sub>一段动漫小品，台词有「任务完成」「喵」「那我们逃吧？」，作者对效果很意外。</sub><br>
-<a href="https://x.com/h64g_">@h64g_</a>
-<br><a href="https://x.com/h64g_/status/2131573656107332050">Post</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="x-yuta-vs-ishigori-in-a-single-480p-draft-44553736"></a>
-<a href="https://x.com/Ezjie2/status/2132888013944553736"><img src="https://pbs.twimg.com/amplify_video_thumb/2132887944922869760/img/-cEjZ_9CyhwAMM6e.jpg" width="240" alt="Yuta vs Ishigori in a single 480p draft"></a><br>
-<b><a href="https://x.com/Ezjie2/status/2132888013944553736">Yuta vs Ishigori in a single 480p draft</a></b><br>
-The dessert fight from the Jujutsu Kaisen S3 finale, Yuta vs Ishigori, remade with Kling 4.5 from a text prompt in one 45-second 480p draft generation, compared with the original.<br>
-<sub>咒术回战第三季结局乙骨对石流的“甜点”之战，用文字提示词以 480p 样片一次生成 45 秒，并与原片对比。</sub><br>
-<a href="https://x.com/Ezjie2">@Ezjie2</a>
-<br><a href="https://x.com/Ezjie2/status/2132888013944553736">Post</a> · 2026-12-15
-</td>
 </tr>
 </table>
 
-[All 67](works/cases-animation.md)
+[All 79](works/cases-animation.md)
 
 <a id="cases-cinematic"></a>
 
 ### Cases: Cinematic Stories
 
-Short films, dialogue scenes, trailers and one-take storytelling. Showing 9 of 41.
+Short films, dialogue scenes, trailers and one-take storytelling. Showing 9 of 43.
 
 <table>
 <tr>
@@ -353,13 +353,13 @@ ozansihay shows a single run with several shots and camera angles, unedited.<br>
 </tr>
 </table>
 
-[All 41](works/cases-cinematic.md)
+[All 43](works/cases-cinematic.md)
 
 <a id="cases-music"></a>
 
 ### Cases: Music & Lip-sync
 
-Music videos, singing and lip sync. Showing 7 of 7.
+Music videos, singing and lip sync. Showing 8 of 8.
 
 <table>
 <tr>
@@ -382,6 +382,17 @@ Image from Midjourney V9, prompt from GPT-6.3 Astra, video from Kling 4.5 Previe
 <br><a href="https://x.com/miilesus/status/2131785424183996543">Post</a> · 2026-12-13
 </td>
 <td width="33%" valign="top">
+<a id="x-testing-a-muse-mv-prompt-in-kling-4-5-with-a-pseudo-reference-to-video-37440427"></a>
+<a href="https://x.com/Eris_Create_Lab/status/2134843343037440427"><img src="assets/previews/x-testing-a-muse-mv-prompt-in-kling-4-5-with-a-pseudo-reference-to-video-37440427.gif" width="240" alt="Testing a Muse MV prompt in Kling 4.5 with a pseudo reference-to-video workaround"></a><br>
+<b><a href="https://x.com/Eris_Create_Lab/status/2134843343037440427">Testing a Muse MV prompt in Kling 4.5 with a pseudo reference-to-video workaround</a></b><br>
+The author reused an MV prompt written for Muse and ran it in Kling 4.5 on arub.ai. They say Kling 4.5 has no reference-to-video, so they used a pseudo reference-to-video pass and…<br>
+<sub>作者把原先给 Muse 写的 MV 提示词拿到 arub.ai 的可灵 4.5 上试。作者称可灵 4.5 不支持参考生视频，于是用伪参考生视频生成，再在剪辑里切掉首帧。帖文带有推荐码。</sub><br>
+<a href="https://x.com/Eris_Create_Lab">@Eris_Create_Lab</a>
+<br><a href="https://x.com/Eris_Create_Lab/status/2134843343037440427">Post</a> · 2026-12-21
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-street-dance-music-video-68645842"></a>
 <a href="https://x.com/thetripathi58/status/2131753198268645842"><img src="assets/previews/x-street-dance-music-video-68645842.gif" width="240" alt="Street-dance music video"></a><br>
 <b><a href="https://x.com/thetripathi58/status/2131753198268645842">Street-dance music video</a></b><br>
@@ -390,8 +401,6 @@ Street-dance moves with rhythmic camera movement and smooth transitions.<br>
 <a href="https://x.com/thetripathi58">@thetripathi58</a>
 <br><a href="https://x.com/thetripathi58/status/2131753198268645842">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-lyrics-it-wrote-on-its-own-42965885"></a>
 <a href="https://x.com/azed_ai/status/2131881714242965885"><img src="assets/previews/x-lyrics-it-wrote-on-its-own-42965885.gif" width="240" alt="Lyrics it wrote on its own"></a><br>
@@ -410,6 +419,8 @@ Animated music video teaser pairing GPT-6.3 Astra, Kling 4.5 on Higgsfield, and 
 <a href="https://x.com/minima_ai">@minima_ai</a>
 <br><a href="https://x.com/minima_ai/status/2133215090103263668">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-30-second-clip-music-added-with-astra-and-yue-30103531"></a>
 <a href="https://x.com/opener_ai/status/2132013361030103531"><img src="assets/previews/x-30-second-clip-music-added-with-astra-and-yue-30103531.gif" width="240" alt="30-second clip, music added with Astra and YuE"></a><br>
@@ -419,8 +430,6 @@ The author generates a 30-second clip from a prompt, then asks GPT-6.3 Astra for
 <a href="https://x.com/opener_ai">@opener_ai</a>
 <br><a href="https://x.com/opener_ai/status/2132013361030103531">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-chorus-music-video-for-jirai-funjatta-made-with-kling-4-5-preview-33203272"></a>
 <a href="https://x.com/daxwalkerp/status/2134619836433203272"><img src="assets/previews/x-chorus-music-video-for-jirai-funjatta-made-with-kling-4-5-preview-33203272.gif" width="240" alt="Chorus music video for Jirai Funjatta made with Kling 4.5 Preview"></a><br>
@@ -431,17 +440,16 @@ Chorus music video for a new song. The Muse video quota had run out, so the auth
 <br><a href="https://x.com/daxwalkerp/status/2134619836433203272">Post</a> · 2026-12-20
 </td>
 <td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>
 
-[All 7](works/cases-music.md)
+[All 8](works/cases-music.md)
 
 <a id="cases-creative"></a>
 
 ### Cases: Text, Style & Creative
 
-Text rendering, logo animation, style transfer and other creative uses. Showing 9 of 10.
+Text rendering, logo animation, style transfer and other creative uses. Showing 9 of 12.
 
 <table>
 <tr>
@@ -484,6 +492,15 @@ keshiAIart's cat clip made with Kling 4.5 Preview, captioned &quot;We love cats!
 <br><a href="https://x.com/keshiAIart/status/2133171658609529057">Post</a> · 2026-12-16
 </td>
 <td width="33%" valign="top">
+<a id="x-comical-kling-4-5-preview-video-timed-to-a-suno-song-with-timestamps-37433518"></a>
+<a href="https://x.com/Nokosu_kansoku/status/2134936942437433518"><img src="assets/previews/x-comical-kling-4-5-preview-video-timed-to-a-suno-song-with-timestamps-37433518.gif" width="240" alt="Comical Kling 4.5 Preview video timed to a Suno song with timestamps"></a><br>
+<b><a href="https://x.com/Nokosu_kansoku/status/2134936942437433518">Comical Kling 4.5 Preview video timed to a Suno song with timestamps</a></b><br>
+The author made a song in Suno, marked timestamps to its rhythm, and generated the picture in Kling 4.5 Preview. They note that even comical motion works. Frames show a helmeted f…<br>
+<sub>作者先用 Suno 做歌，再按节奏标时间戳，用 Kling 4.5 Preview 生成画面，并说这种滑稽动作也能做出来。画面包括黄色背景前的头盔角色、细长剪影，以及角色被拉长躺下。</sub><br>
+<a href="https://x.com/Nokosu_kansoku">@Nokosu_kansoku</a>
+<br><a href="https://x.com/Nokosu_kansoku/status/2134936942437433518">Post</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
 <a id="x-title-logo-animation-05653812"></a>
 <a href="https://x.com/naoyuki_okada/status/2131310933905653812"><img src="assets/previews/x-title-logo-animation-05653812.gif" width="240" alt="Title logo animation"></a><br>
 <b><a href="https://x.com/naoyuki_okada/status/2131310933905653812">Title logo animation</a></b><br>
@@ -492,6 +509,8 @@ naoyuki_okada makes a title logo animation and says simple staging instructions 
 <a href="https://x.com/naoyuki_okada">@naoyuki_okada</a>
 <br><a href="https://x.com/naoyuki_okada/status/2131310933905653812">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-graphic-magnific-one-images-style-kept-53233129"></a>
 <a href="https://x.com/jerrod_lew/status/2132205597953233129"><img src="assets/previews/x-graphic-magnific-one-images-style-kept-53233129.gif" width="240" alt="Graphic Magnific One images, style kept"></a><br>
@@ -501,8 +520,6 @@ jerrod_lew feeds graphic images from Magnific One and says the style holds with 
 <a href="https://x.com/jerrod_lew">@jerrod_lew</a>
 <br><a href="https://x.com/jerrod_lew/status/2132205597953233129">Post</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-japanese-text-rendered-right-on-a-book-cover-14310771"></a>
 <a href="https://x.com/os_shim/status/2131281035514310771"><img src="assets/previews/x-japanese-text-rendered-right-on-a-book-cover-14310771.gif" width="240" alt="Japanese text rendered right on a book cover"></a><br>
@@ -521,19 +538,10 @@ A 1960s Technicolor sitcom-style Christmas commercial made with Kling 4.5 Previe
 <a href="https://x.com/AlexMoonAi">@AlexMoonAi</a>
 <br><a href="https://x.com/AlexMoonAi/status/2134749776180555862">Post</a> · 2026-12-20
 </td>
-<td width="33%" valign="top">
-<a id="x-hux-human-x-ai-made-with-happywan-and-kling-4-5-04850507"></a>
-<a href="https://x.com/beanstheredone/status/2134422115004850507"><img src="assets/previews/x-hux-human-x-ai-made-with-happywan-and-kling-4-5-04850507.gif" width="240" alt="HuX: Human X Ai, made with Happywan and Kling 4.5"></a><br>
-<b><a href="https://x.com/beanstheredone/status/2134422115004850507">HuX: Human X Ai, made with Happywan and Kling 4.5</a></b><br>
-The piece “HuX: Human X Ai,” credited to Happywan and Kling 4.5 and made in Higgsfield. Frames show fighters facing a large man wrapped in a dark dragon, then a temple rising thro…<br>
-<sub>作品《HuX: Human X Ai》，标注使用 Happywan 与 Kling 4.5，并在 Higgsfield 制作。画面包括两名角色对上被黑龙缠绕的巨汉，以及云层中升起的殿宇。</sub><br>
-<a href="https://x.com/beanstheredone">@beanstheredone</a>
-<br><a href="https://x.com/beanstheredone/status/2134422115004850507">Post</a> · 2026-12-19
-</td>
 </tr>
 </table>
 
-[All 10](works/cases-creative.md)
+[All 12](works/cases-creative.md)
 
 <a id="official"></a>
 
@@ -608,7 +616,7 @@ Launch post: up to 45 seconds per generation, prompts up to 16,000 tokens, stron
 
 ## Tutorials & Workflows
 
-Tutorials, workflows and how-to guides. Showing 9 of 18.
+Tutorials, workflows and how-to guides. Showing 9 of 21.
 
 <table>
 <tr>
@@ -631,6 +639,17 @@ A step-by-step workflow for AI anime fights using Claude and Kling 4.5 Preview o
 <br><a href="https://x.com/dogukanbuilds/status/2133698606393671840">Post</a> · 2026-12-17
 </td>
 <td width="33%" valign="top">
+<a id="x-reaching-kling-4-5-preview-through-kling-mcp-inside-codex-with-gpt-6-a-64367313"></a>
+<a href="https://x.com/nrqa__/status/2135058762264367313"><img src="assets/previews/x-reaching-kling-4-5-preview-through-kling-mcp-inside-codex-with-gpt-6-a-64367313.gif" width="240" alt="Reaching Kling 4.5 Preview through Kling MCP inside Codex with GPT-6 Astra"></a><br>
+<b><a href="https://x.com/nrqa__/status/2135058762264367313">Reaching Kling 4.5 Preview through Kling MCP inside Codex with GPT-6 Astra</a></b><br>
+A workflow note: GPT-6 Astra wrote the shots for a night train ride from rain into snow, and Kling MCP sent them to Kling 4.5 Preview for one 45-second generation. The author says…<br>
+<sub>工作流说明：GPT-6 Astra 写出从雨夜到落雪的夜行列车分镜，再由 Kling MCP 交给可灵 4.5 Preview，一次生成 45 秒。作者称车窗框全程固定，第 26 秒车厢灯亮起。帖文写到 480p 在 12 月 21 日 24:00（UTC+8）前为每秒 0.014 美元，这条成片大约 0.63 美元。</sub><br>
+<a href="https://x.com/nrqa__">@nrqa__</a>
+<br><a href="https://x.com/nrqa__/status/2135058762264367313">Post</a> · 2026-12-21
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-kling-4-5-preview-on-magnific-with-a-full-prompt-58923588"></a>
 <a href="https://x.com/techhalla/status/2132623978258923588"><img src="assets/previews/x-kling-4-5-preview-on-magnific-with-a-full-prompt-58923588.gif" width="240" alt="Kling 4.5 Preview on Magnific, with a full prompt"></a><br>
 <b><a href="https://x.com/techhalla/status/2132623978258923588">Kling 4.5 Preview on Magnific, with a full prompt</a></b><br>
@@ -640,8 +659,6 @@ techhalla's thread on using the model in Magnific: one prompt, 480p draft then 1
 <br><a href="https://x.com/techhalla/status/2132623978258923588">Post</a> · 2026-12-15
 <br><a href="works/prompts.md#x-kling-4-5-preview-on-magnific-with-a-full-prompt-58923588">Full prompt</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-comfyui-workflow-lora-frames-astra-prompt-draft-then-upscale-40524821"></a>
 <a href="https://x.com/hellorob/status/2132975032540524821"><img src="https://pbs.twimg.com/amplify_video_thumb/2132974159432994816/img/RHZEwKgTVrUioIb8.jpg" width="240" alt="ComfyUI workflow: LoRA frames, Astra prompt, draft then upscale"></a><br>
@@ -660,6 +677,8 @@ The author made four anime battles with Kling 4.5 and packed the workflow—stor
 <a href="https://x.com/joshesye">@joshesye</a>
 <br><a href="https://x.com/joshesye/status/2134604471950795237">Post</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-anime-short-directed-by-voice-notes-claude-higgsfield-mcp-kling-4-5-66377623"></a>
 <a href="https://x.com/PJaccetturo/status/2133359786666377623"><img src="https://pbs.twimg.com/amplify_video_thumb/2133355706527215616/img/LcoVfOk8jAHN3gQY.jpg" width="240" alt="Anime short directed by voice notes: Claude + Higgsfield MCP + Kling 4.5"></a><br>
@@ -669,8 +688,16 @@ Thread breaking down an anime short by director Shakhnazar Borboev: Claude drove
 <a href="https://x.com/PJaccetturo">@PJaccetturo</a>
 <br><a href="https://x.com/PJaccetturo/status/2133359786666377623">Post</a> · 2026-12-17
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="x-ten-transition-and-effect-ideas-for-kling-4-5-preview-51604025"></a>
+<a href="https://x.com/zhouluobo/status/2134979696651604025"><img src="https://pbs.twimg.com/media/HaDN4yHXMAAJRxe.jpg" width="240" alt="Ten transition and effect ideas for Kling 4.5 Preview"></a><br>
+<b><a href="https://x.com/zhouluobo/status/2134979696651604025">Ten transition and effect ideas for Kling 4.5 Preview</a></b><br>
+Ten Kling 4.5 Preview transition and effect cards, from a one-take flythrough and a macro pass-through to a water-reflection flip. Each card prints a workflow, directing notes, an…<br>
+<sub>十张可灵 4.5 Preview 转场和特效卡片，从一镜到底穿梭、微距穿越，到水面倒影翻转。每张卡片都写了步骤、导演参数和英文提示词公式。</sub><br>
+<a href="https://x.com/zhouluobo">@zhouluobo</a>
+<br><a href="https://x.com/zhouluobo/status/2134979696651604025">Post</a> · 2026-12-21
+<br><a href="works/prompts.md#x-ten-transition-and-effect-ideas-for-kling-4-5-preview-51604025">Full prompt</a>
+</td>
 <td width="33%" valign="top">
 <a id="x-gpt-6-3-astra-scenes-turned-into-film-by-kling-4-5-in-15-minutes-50897579"></a>
 <a href="https://x.com/eluchocha/status/2134222959950897579"><img src="assets/previews/x-gpt-6-3-astra-scenes-turned-into-film-by-kling-4-5-in-15-minutes-50897579.gif" width="240" alt="GPT-6.3 Astra scenes turned into film by Kling 4.5 in 15 minutes"></a><br>
@@ -680,34 +707,16 @@ A workflow in which Astra wrote the scenes in code and Kling 4.5 turned them int
 <a href="https://x.com/eluchocha">@eluchocha</a>
 <br><a href="https://x.com/eluchocha/status/2134222959950897579">Post</a> · 2026-12-19
 </td>
-<td width="33%" valign="top">
-<a id="x-driving-kling-4-5-preview-over-mcp-from-codex-21780362"></a>
-<a href="https://x.com/OrctonAI/status/2133156620221780362"><img src="assets/previews/x-driving-kling-4-5-preview-over-mcp-from-codex-21780362.gif" width="240" alt="Driving Kling 4.5 Preview over MCP from Codex"></a><br>
-<b><a href="https://x.com/OrctonAI/status/2133156620221780362">Driving Kling 4.5 Preview over MCP from Codex</a></b><br>
-OrctonAI connects Kling's MCP to OpenAI Codex, checks balance, writes the prompt and generates in one chat, and uses a 3×3 storyboard as the first frame.<br>
-<sub>OrctonAI 把可灵 MCP 接到 OpenAI Codex，在同一个对话里查余额、写提示词、出视频，并用 3×3 分镜当首帧。</sub><br>
-<a href="https://x.com/OrctonAI">@OrctonAI</a>
-<br><a href="https://x.com/OrctonAI/status/2133156620221780362">Post</a> · 2026-12-16
-</td>
-<td width="33%" valign="top">
-<a id="x-coin-chaining-kling-4-5-and-happy-wan-workflow-46929397"></a>
-<a href="https://x.com/aiehon_aya/status/2133404485946929397"><img src="assets/previews/x-coin-chaining-kling-4-5-and-happy-wan-workflow-46929397.gif" width="240" alt="'Coin': chaining Kling 4.5 Preview and Happy Wan via character sheets"></a><br>
-<b><a href="https://x.com/aiehon_aya/status/2133404485946929397">'Coin': chaining Kling 4.5 Preview and Happy Wan via character sheets</a></b><br>
-2D phantom-thief anime workflow showing how generating a character sheet from the first Kling 4.5 clip keeps art style consistent when chaining into Happy Wan.<br>
-<sub>2D 怪盗动画工作流分享：先从可灵 4.5 Preview 前半段画面提取角色设定图，再衔接 Happy Wan 生成后续片段，跨模型也能保持画风统一。</sub><br>
-<a href="https://x.com/aiehon_aya">@aiehon_aya</a>
-<br><a href="https://x.com/aiehon_aya/status/2133404485946929397">Post</a> · 2026-12-17
-</td>
 </tr>
 </table>
 
-[All 18](works/tutorials.md)
+[All 21](works/tutorials.md)
 
 <a id="prompts"></a>
 
 ## Prompts
 
-Works whose authors published the full prompt. Open "Prompt" to read it. Showing 9 of 21.
+Works whose authors published the full prompt. Open "Prompt" to read it. Showing 9 of 24.
 
 <table>
 <tr>
@@ -808,7 +817,7 @@ A brickfilm made with Kling 4.5 Preview in Nadou Pro. The author published the f
 </tr>
 </table>
 
-[All 21](works/prompts.md)
+[All 24](works/prompts.md)
 
 <a id="limits"></a>
 
@@ -875,7 +884,7 @@ A first one-shot generation with Kling 4.5. The author says the opening heavenly
 
 ## Reviews, Leaderboards & Comparisons
 
-Reviews, arena leaderboards and comparisons with other video models. Showing 9 of 33.
+Reviews, arena leaderboards and comparisons with other video models. Showing 9 of 36.
 
 <table>
 <tr>
@@ -967,7 +976,7 @@ A Kling 4.5 Preview clip on Sousaku AI generated with the same prompt as a quote
 </tr>
 </table>
 
-[All 33](works/reviews-comparisons.md)
+[All 36](works/reviews-comparisons.md)
 
 <a id="tools-platforms"></a>
 

@@ -4,7 +4,7 @@
 
 Fights, chases, monsters and battle-scale action.
 
-26 works. This page shows 26.
+29 works. This page shows 29.
 
 <table>
 <tr>
@@ -145,6 +145,17 @@ A runner takes the ramp while the pursuer takes the stairs. The author compares 
 <br><a href="https://x.com/shikoba_86/status/2131401051873935706">Post</a> · 2026-12-11
 </td>
 <td width="33%" valign="top">
+<a id="x-short-titled-professional-demolition-crew-made-with-kling-4-5-36127397"></a>
+<a href="https://x.com/niulaibaola/status/2134859001536127397"><img src="https://pbs.twimg.com/amplify_video_thumb/2134843637943115776/img/CfSZ8yZ8oSvIrXVt.jpg" width="240" alt="Short titled Professional Demolition Crew, made with Kling 4.5"></a><br>
+<b><a href="https://x.com/niulaibaola/status/2134859001536127397">Short titled Professional Demolition Crew, made with Kling 4.5</a></b><br>
+A short titled 《专业拆迁队》, credited to Kling 4.5. Frames show a silver-haired swordswoman in a ruined street, a red energy slash along a wall above the city, and a close view of a bl…<br>
+<sub>题为《专业拆迁队》的短片，作者标注可灵 4.5。画面包括废墟街道上持刀的银发女子、城市高墙上的红色能量斩击，以及机械手握住刀身的特写。</sub><br>
+<a href="https://x.com/niulaibaola">@niulaibaola</a>
+<br><a href="https://x.com/niulaibaola/status/2134859001536127397">Post</a> · 2026-12-21
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-skateboard-scene-from-a-one-shot-prompt-21140261"></a>
 <a href="https://x.com/mxvdxn/status/2131320303821140261"><img src="https://pbs.twimg.com/amplify_video_thumb/2131317746373947392/img/klNMvhP6NN2eSh6L.jpg" width="240" alt="Skateboard scene from a one-shot prompt"></a><br>
 <b><a href="https://x.com/mxvdxn/status/2131320303821140261">Skateboard scene from a one-shot prompt</a></b><br>
@@ -153,8 +164,6 @@ mxvdxn tests a skateboard scene up to 45 seconds generated from a single prompt 
 <a href="https://x.com/mxvdxn">@mxvdxn</a>
 <br><a href="https://x.com/mxvdxn/status/2131320303821140261">Post</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-two-vs-one-45s-rooftop-to-moving-train-14775639"></a>
 <a href="https://x.com/Kuriyama890/status/2133221652414775639"><img src="https://pbs.twimg.com/amplify_video_thumb/2133220322522652672/img/9ET7DGNlpBiDPXyZ.jpg" width="240" alt="Two vs one: 45s single take from rooftop onto a moving train"></a><br>
@@ -173,6 +182,8 @@ Kling AI CPP showcase depicting a demon samurai with a mask of faces ascending t
 <a href="https://x.com/JulienAIArt">@JulienAIArt</a>
 <br><a href="https://x.com/JulienAIArt/status/2133585122775666701">Post</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-shatter-the-fate-feathers-vs-fire-kinovi-45289873"></a>
 <a href="https://x.com/bozzxyz/status/2133502443145289873"><img src="https://pbs.twimg.com/amplify_video_thumb/2133502142023671809/img/DXGRn5TAoLvU66kh.jpg" width="240" alt="Shatter the Fate: feathers vs fire synced to music on Kinovi AI"></a><br>
@@ -182,8 +193,6 @@ Feathers-versus-fire combat choreography on frozen ground with hits synced to th
 <a href="https://x.com/bozzxyz">@bozzxyz</a>
 <br><a href="https://x.com/bozzxyz/status/2133502443145289873">Post</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-ribbon-drill-live-action-mixed-with-hand-drawn-2d-60678356"></a>
 <a href="https://x.com/aiehon_aya/status/2134045995260678356"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2134045925643567104/pu/img/zzPUgDO_eNXHEq69.jpg" width="240" alt="Ribbon Drill, live action mixed with hand-drawn 2D"></a><br>
@@ -202,6 +211,8 @@ A 30-second clip with the storyboard below and Kling 4.5 Preview animation above
 <a href="https://x.com/Deevid_AI">@Deevid_AI</a>
 <br><a href="https://x.com/Deevid_AI/status/2133947897599434920">Post</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-rooftop-kung-fu-battle-under-a-full-moon-83909656"></a>
 <a href="https://x.com/Ayu_AI_0912/status/2134548504483909656"><img src="https://pbs.twimg.com/amplify_video_thumb/2134547346902138880/img/IzL-BrdX3bsqC5w2.jpg" width="240" alt="Rooftop kung fu battle under a full moon"></a><br>
@@ -211,8 +222,6 @@ An anime kung fu fight between two women on a wet city rooftop under a full moon
 <a href="https://x.com/Ayu_AI_0912">@Ayu_AI_0912</a>
 <br><a href="https://x.com/Ayu_AI_0912/status/2134548504483909656">Post</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-lee-sin-vs-hercules-made-with-kling-4-5-and-astra-6-3-84791463"></a>
 <a href="https://x.com/StargreyIA/status/2134063929684791463"><img src="https://pbs.twimg.com/amplify_video_thumb/2134063875288961024/img/KIOIF7uVpKtsJrb8.jpg" width="240" alt="Lee Sin vs Hercules, made with Kling 4.5 and Astra 6.3"></a><br>
@@ -231,6 +240,8 @@ Fantasy elemental duel pitting a water dragon against purple lightning, generate
 <a href="https://x.com/Rokuhiro01">@Rokuhiro01</a>
 <br><a href="https://x.com/Rokuhiro01/status/2133466100599841083">Post</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-racing-battle-made-with-kling-4-5-preview-08621714"></a>
 <a href="https://x.com/ZEN1TH_Hwang/status/2133702659408621714"><img src="https://pbs.twimg.com/amplify_video_thumb/2133702533906653184/img/k2Ko2An7BgGCbvfO.jpg" width="240" alt="Racing battle made with Kling 4.5 Preview"></a><br>
@@ -240,8 +251,6 @@ A racing battle the author says was previously hard to make, assembled from seve
 <a href="https://x.com/ZEN1TH_Hwang">@ZEN1TH_Hwang</a>
 <br><a href="https://x.com/ZEN1TH_Hwang/status/2133702659408621714">Post</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-action-prompt-that-stays-sharp-on-kling-4-5-preview-20702473"></a>
 <a href="https://x.com/28inkya/status/2134115130820702473"><img src="https://pbs.twimg.com/amplify_video_thumb/2134115092228907008/img/WLE7XK9XfYK1ERff.jpg" width="240" alt="Action prompt that stays sharp on Kling 4.5 Preview"></a><br>
@@ -259,6 +268,26 @@ A rainy dawn chase through Seoul for a yellow paper airplane, made with Kling 4.
 <sub>雨中黎明穿越首尔、追逐一架黄色纸飞机的片段，作者称在 Higgsfield 用可灵 4.5 预览版为 Runtime Sakuga 制作。</sub><br>
 <a href="https://x.com/ShinHyundong">@ShinHyundong</a>
 <br><a href="https://x.com/ShinHyundong/status/2134145727010082933">Post</a> · 2026-12-19
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-scripture-accurate-david-vs-goliath-made-with-kling-4-5-83107103"></a>
+<a href="https://x.com/sebasagh_/status/2134791597183107103"><img src="https://pbs.twimg.com/amplify_video_thumb/2134790397687664641/img/dgZ7kVzDVKPegem3.jpg" width="240" alt="Scripture-accurate David vs Goliath made with Kling 4.5"></a><br>
+<b><a href="https://x.com/sebasagh_/status/2134791597183107103">Scripture-accurate David vs Goliath made with Kling 4.5</a></b><br>
+A David and Goliath scene the author calls scripture accurate, made with Kling 4.5. The opening shows a boy with a sling facing an armored giant under a red sky; a later frame sho…<br>
+<sub>作者称为按圣经描写制作的大卫与歌利亚场面，用 Kling 4.5 完成。开场是红天下持甩石带的少年面对披甲巨人，随后画面落到巨人覆鳞的肩甲和战场。</sub><br>
+<a href="https://x.com/sebasagh_">@sebasagh_</a>
+<br><a href="https://x.com/sebasagh_/status/2134791597183107103">Post</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
+<a id="x-koro-vs-aizawa-fight-made-with-kling-4-5-preview-69021673"></a>
+<a href="https://x.com/tsmotion7/status/2134966736269021673"><img src="https://pbs.twimg.com/amplify_video_thumb/2134966707051483136/img/1ZB8nSNZ_sWF-l5K.jpg" width="240" alt="Koro vs Aizawa fight made with Kling 4.5 Preview"></a><br>
+<b><a href="https://x.com/tsmotion7/status/2134966736269021673">Koro vs Aizawa fight made with Kling 4.5 Preview</a></b><br>
+A fight between Koro-sensei and Aizawa, labeled Kling 4.5 Preview. Frames show Koro-sensei’s split yellow-and-purple face, a close eye, and Aizawa with his capture scarf.<br>
+<sub>杀老师对战相泽消太，帖文标注 Kling 4.5 Preview。画面包括杀老师黄紫两半的脸、眼睛特写，以及围着捕捉布的相泽。</sub><br>
+<a href="https://x.com/tsmotion7">@tsmotion7</a>
+<br><a href="https://x.com/tsmotion7/status/2134966736269021673">Post</a> · 2026-12-21
 </td>
 <td width="33%" valign="top"></td>
 </tr>

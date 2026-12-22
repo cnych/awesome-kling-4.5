@@ -4,7 +4,7 @@
 
 Text rendering, logo animation, style transfer and other creative uses.
 
-10 works. This page shows 10.
+12 works. This page shows 12.
 
 <table>
 <tr>
@@ -47,6 +47,15 @@ keshiAIart's cat clip made with Kling 4.5 Preview, captioned &quot;We love cats!
 <br><a href="https://x.com/keshiAIart/status/2133171658609529057">Post</a> · 2026-12-16
 </td>
 <td width="33%" valign="top">
+<a id="x-comical-kling-4-5-preview-video-timed-to-a-suno-song-with-timestamps-37433518"></a>
+<a href="https://x.com/Nokosu_kansoku/status/2134936942437433518"><img src="https://pbs.twimg.com/amplify_video_thumb/2134833871032348672/img/8JP2DkQrxzE4BC4u.jpg" width="240" alt="Comical Kling 4.5 Preview video timed to a Suno song with timestamps"></a><br>
+<b><a href="https://x.com/Nokosu_kansoku/status/2134936942437433518">Comical Kling 4.5 Preview video timed to a Suno song with timestamps</a></b><br>
+The author made a song in Suno, marked timestamps to its rhythm, and generated the picture in Kling 4.5 Preview. They note that even comical motion works. Frames show a helmeted f…<br>
+<sub>作者先用 Suno 做歌，再按节奏标时间戳，用 Kling 4.5 Preview 生成画面，并说这种滑稽动作也能做出来。画面包括黄色背景前的头盔角色、细长剪影，以及角色被拉长躺下。</sub><br>
+<a href="https://x.com/Nokosu_kansoku">@Nokosu_kansoku</a>
+<br><a href="https://x.com/Nokosu_kansoku/status/2134936942437433518">Post</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
 <a id="x-title-logo-animation-05653812"></a>
 <a href="https://x.com/naoyuki_okada/status/2131310933905653812"><img src="https://pbs.twimg.com/amplify_video_thumb/2131310257708433408/img/8RaYK2HPu3zHEOzh.jpg" width="240" alt="Title logo animation"></a><br>
 <b><a href="https://x.com/naoyuki_okada/status/2131310933905653812">Title logo animation</a></b><br>
@@ -55,6 +64,8 @@ naoyuki_okada makes a title logo animation and says simple staging instructions 
 <a href="https://x.com/naoyuki_okada">@naoyuki_okada</a>
 <br><a href="https://x.com/naoyuki_okada/status/2131310933905653812">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-graphic-magnific-one-images-style-kept-53233129"></a>
 <a href="https://x.com/jerrod_lew/status/2132205597953233129"><img src="https://pbs.twimg.com/amplify_video_thumb/2132205178363559937/img/UvJqlOMtPt9zOZu0.jpg" width="240" alt="Graphic Magnific One images, style kept"></a><br>
@@ -64,8 +75,6 @@ jerrod_lew feeds graphic images from Magnific One and says the style holds with 
 <a href="https://x.com/jerrod_lew">@jerrod_lew</a>
 <br><a href="https://x.com/jerrod_lew/status/2132205597953233129">Post</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-japanese-text-rendered-right-on-a-book-cover-14310771"></a>
 <a href="https://x.com/os_shim/status/2131281035514310771"><img src="https://pbs.twimg.com/amplify_video_thumb/2131278381740335105/img/yR5yU0ehp7RfJ4zE.jpg" width="240" alt="Japanese text rendered right on a book cover"></a><br>
@@ -84,6 +93,17 @@ A 1960s Technicolor sitcom-style Christmas commercial made with Kling 4.5 Previe
 <a href="https://x.com/AlexMoonAi">@AlexMoonAi</a>
 <br><a href="https://x.com/AlexMoonAi/status/2134749776180555862">Post</a> · 2026-12-20
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-short-about-staking-everything-on-a-churu-but-forgetting-the-wallet-ma-37906559"></a>
+<a href="https://x.com/nyangpunch_x/status/2134815981637906559"><img src="https://pbs.twimg.com/amplify_video_thumb/2134815378597724160/img/5NMFidmn3CEfV5rl.jpg" width="240" alt="Short about staking everything on a Churu but forgetting the wallet, made with Kling 4.5 Preview"></a><br>
+<b><a href="https://x.com/nyangpunch_x/status/2134815981637906559">Short about staking everything on a Churu but forgetting the wallet, made with Kling 4.5 Preview</a></b><br>
+A short in which a cat bets everything on one Churu and then realizes the wallet was left behind. The author says it was made with Kling 4.5 Preview on Higgsfield and that the pos…<br>
+<sub>一只猫为了一根猫条豁出去，随后发现钱包没带。作者称在 Higgsfield 用 Kling 4.5 Preview 制作，并说明不是广告。画面包括猫条、购物车里的猫，以及结账时递出卡片的猫。</sub><br>
+<a href="https://x.com/nyangpunch_x">@nyangpunch_x</a>
+<br><a href="https://x.com/nyangpunch_x/status/2134815981637906559">Post</a> · 2026-12-21
+</td>
 <td width="33%" valign="top">
 <a id="x-hux-human-x-ai-made-with-happywan-and-kling-4-5-04850507"></a>
 <a href="https://x.com/beanstheredone/status/2134422115004850507"><img src="https://pbs.twimg.com/amplify_video_thumb/2134421897114992640/img/XxHf0aBprCoAgVaA.jpg" width="240" alt="HuX: Human X Ai, made with Happywan and Kling 4.5"></a><br>
@@ -93,8 +113,6 @@ The piece “HuX: Human X Ai,” credited to Happywan and Kling 4.5 and made in 
 <a href="https://x.com/beanstheredone">@beanstheredone</a>
 <br><a href="https://x.com/beanstheredone/status/2134422115004850507">Post</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-elemental-clash-image-to-video-test-on-kling-4-5-preview-01931273"></a>
 <a href="https://x.com/DityaZayn/status/2134519876001931273"><img src="https://pbs.twimg.com/amplify_video_thumb/2134519542147936256/img/uc8s58Al1YDzdSNe.jpg" width="240" alt="ELEMENTAL CLASH image-to-video test on Kling 4.5 Preview"></a><br>
@@ -104,7 +122,5 @@ An image-to-video test titled “ELEMENTAL CLASH.” The post says it was made w
 <a href="https://x.com/DityaZayn">@DityaZayn</a>
 <br><a href="https://x.com/DityaZayn/status/2134519876001931273">Post</a> · 2026-12-20
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

@@ -4,7 +4,7 @@
 
 评测、竞技场榜单，以及和其他视频模型的对比。
 
-共 33 条。本页 33 条。
+共 36 条。本页 36 条。
 
 <table>
 <tr>
@@ -114,6 +114,17 @@ Intelligence_ai 的文生视频竞技场里，4.5 Preview 排第五，比 4.0 �
 <br><a href="https://x.com/ComfyDevs/status/2134063427295588725">原帖</a> · 2026-12-18
 </td>
 <td width="33%" valign="top">
+<a id="x-same-storyboard-comparison-of-kling-4-5-preview-and-happywan-84378081"></a>
+<a href="https://x.com/SandbaseAI/status/2135023283284378081"><img src="https://pbs.twimg.com/amplify_video_thumb/2135022906258399232/img/34nFEE8B1G0gxEeV.jpg" width="240" alt="同一分镜对比：可灵 4.5 Preview 与 HappyWan"></a><br>
+<b><a href="https://x.com/SandbaseAI/status/2135023283284378081">同一分镜对比：可灵 4.5 Preview 与 HappyWan</a></b><br>
+同一分镜的对比，上方是可灵 4.5 Preview，下方是 HappyWan。帖文要求两边都做到子弹凝滞、镜头 360 度旋转，并保持细节一致。<br>
+<sub>A same-storyboard comparison with Kling 4.5 Preview on top and HappyWan below. The post asks both to freeze bullets, spin the camera 360 degrees, and keep details consistent.</sub><br>
+<a href="https://x.com/SandbaseAI">@SandbaseAI</a>
+<br><a href="https://x.com/SandbaseAI/status/2135023283284378081">原帖</a> · 2026-12-21
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-wuxia-finale-shootout-vs-happywan-seedance-and-muse-01519010"></a>
 <a href="https://x.com/ChrisGwinnLA/status/2134423616301519010"><img src="https://pbs.twimg.com/amplify_video_thumb/2134422736768471040/img/i50Pv7YIb_AxytWH.jpg" width="240" alt="武侠终场对比：可灵 4.5 预览版对阵 HappyWan、Seedance 2.6 与 Muse Video 2"></a><br>
 <b><a href="https://x.com/ChrisGwinnLA/status/2134423616301519010">武侠终场对比：可灵 4.5 预览版对阵 HappyWan、Seedance 2.6 与 Muse Video 2</a></b><br>
@@ -122,8 +133,6 @@ Intelligence_ai 的文生视频竞技场里，4.5 Preview 排第五，比 4.0 �
 <a href="https://x.com/ChrisGwinnLA">@ChrisGwinnLA</a>
 <br><a href="https://x.com/ChrisGwinnLA/status/2134423616301519010">原帖</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-sports-anime-kling-4-5-vs-seedance-2-5-42507842"></a>
 <a href="https://x.com/sunra_ai/status/2132795302742507842"><img src="https://pbs.twimg.com/amplify_video_thumb/2132734934410465280/img/lqSkX8qIoNtHoQiG.jpg" width="240" alt="运动番对比：可灵 4.5 和 Seedance 2.5"></a><br>
@@ -142,6 +151,8 @@ Ima Studio 用同一段动画冒险测试 Seedance 2.5、Kling 4.5 和 MiniMax H
 <a href="https://x.com/ImaStudio_ai">@ImaStudio_ai</a>
 <br><a href="https://x.com/ImaStudio_ai/status/2133753241091653687">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-seedance-2-5-vs-kling-4-5-side-by-side-18636388"></a>
 <a href="https://x.com/double_burger_2/status/2133093265918636388"><img src="https://pbs.twimg.com/amplify_video_thumb/2133078321152065536/img/8g2aGzKUO--g05oE.jpg" width="240" alt="Seedance 2.5 与可灵 4.5 并排对比"></a><br>
@@ -151,8 +162,15 @@ Ima Studio 用同一段动画冒险测试 Seedance 2.5、Kling 4.5 和 MiniMax H
 <a href="https://x.com/double_burger_2">@double_burger_2</a>
 <br><a href="https://x.com/double_burger_2/status/2133093265918636388">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="x-higgsfield-anime-studio-vs-kling-4-5-preview-on-the-same-anime-scene-11886236"></a>
+<a href="https://x.com/rainyrael/status/2134980019411886236"><img src="https://pbs.twimg.com/amplify_video_thumb/2134979538656301056/img/rkoM8s_p8ambXBtP.jpg" width="240" alt="同一段动画场景：Higgsfield Anime Studio 与可灵 4.5 Preview 对比"></a><br>
+<b><a href="https://x.com/rainyrael/status/2134980019411886236">同一段动画场景：Higgsfield Anime Studio 与可灵 4.5 Preview 对比</a></b><br>
+同一段动画场景分别用 Higgsfield Anime Studio 和可灵 4.5 Preview 生成，上方是 Anime Studio。作者仍选可灵 4.5，并认为 Anime Studio 模糊帧太多。<br>
+<sub>The same anime scene generated in Higgsfield Anime Studio and Kling 4.5 Preview, with Anime Studio on top. The author still picks Kling 4.5 and says Anime Studio blurs too many fr…</sub><br>
+<a href="https://x.com/rainyrael">@rainyrael</a>
+<br><a href="https://x.com/rainyrael/status/2134980019411886236">原帖</a> · 2026-12-21
+</td>
 <td width="33%" valign="top">
 <a id="x-same-prompt-comparison-capcut-seedance-2-6-vs-kling-4-5-preview-89292480"></a>
 <a href="https://x.com/tanabe_fragm/status/2134123185889292480"><img src="https://pbs.twimg.com/amplify_video_thumb/2134122425076125696/img/kcsC2OV0FNHYucL3.jpg" width="240" alt="同一提示词对比：CapCut 上的 Seedance 2.6 与可灵 4.5 预览版"></a><br>
@@ -162,6 +180,8 @@ Ima Studio 用同一段动画冒险测试 Seedance 2.5、Kling 4.5 和 MiniMax H
 <a href="https://x.com/tanabe_fragm">@tanabe_fragm</a>
 <br><a href="https://x.com/tanabe_fragm/status/2134123185889292480">原帖</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-previs-test-3d-happywan-vs-kling-4-5-ref-image-78143822"></a>
 <a href="https://x.com/ponzponz15/status/2133380135978143822"><img src="https://pbs.twimg.com/amplify_video_thumb/2133379525950197760/img/pKU3qVtRvlU1l39l.jpg" width="240" alt="动态预演对比：3D 预演 + HappyWan 对比可灵 4.5 单参考图"></a><br>
@@ -179,6 +199,15 @@ Ima Studio 用同一段动画冒险测试 Seedance 2.5、Kling 4.5 和 MiniMax H
 <sub>A same-prompt comparison of Seedance 2.5, Kling 4.5 Preview, HappyWan and Muse Video 2. The author says Muse Video 2 looked most realistic but is expensive.</sub><br>
 <a href="https://x.com/itsphotogptai">@itsphotogptai</a>
 <br><a href="https://x.com/itsphotogptai/status/2134208640857026791">原帖</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
+<a id="x-anime-studio-and-kling-4-5-preview-clips-compared-with-a-note-on-dialo-62446053"></a>
+<a href="https://x.com/akazomesirou/status/2134981592762446053"><img src="https://pbs.twimg.com/amplify_video_thumb/2134980669315141632/img/_kYk7FOvYIhKJITK.jpg" width="240" alt="Anime Studio 与可灵 4.5 Preview 对照，并提到对白不好做"></a><br>
+<b><a href="https://x.com/akazomesirou/status/2134981592762446053">Anime Studio 与可灵 4.5 Preview 对照，并提到对白不好做</a></b><br>
+第一段是 Anime Studio，第二段是 Kling 4.5 Preview。作者怀疑对白是弱项，并问「奴隷」若用汉字写进提示词是否更难。画面包括袋中的瓶盖，以及废墟里的公交站。<br>
+<sub>The first clip is Anime Studio and the second is Kling 4.5 Preview. The author wonders whether dialogue is a weak point, and whether writing the word for slave in kanji made the p…</sub><br>
+<a href="https://x.com/akazomesirou">@akazomesirou</a>
+<br><a href="https://x.com/akazomesirou/status/2134981592762446053">原帖</a> · 2026-12-21
 </td>
 </tr>
 <tr>
