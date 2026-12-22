@@ -4,7 +4,7 @@
 
 Music videos, singing and lip sync.
 
-7 works. This page shows 7.
+8 works. This page shows 8.
 
 <table>
 <tr>
@@ -27,6 +27,17 @@ Image from Midjourney V9, prompt from GPT-6.3 Astra, video from Kling 4.5 Previe
 <br><a href="https://x.com/miilesus/status/2131785424183996543">Post</a> · 2026-12-13
 </td>
 <td width="33%" valign="top">
+<a id="x-testing-a-muse-mv-prompt-in-kling-4-5-with-a-pseudo-reference-to-video-37440427"></a>
+<a href="https://x.com/Eris_Create_Lab/status/2134843343037440427"><img src="https://pbs.twimg.com/amplify_video_thumb/2134842324811407360/img/8Dsnu4tF43EgTAmP.jpg" width="240" alt="Testing a Muse MV prompt in Kling 4.5 with a pseudo reference-to-video workaround"></a><br>
+<b><a href="https://x.com/Eris_Create_Lab/status/2134843343037440427">Testing a Muse MV prompt in Kling 4.5 with a pseudo reference-to-video workaround</a></b><br>
+The author reused an MV prompt written for Muse and ran it in Kling 4.5 on arub.ai. They say Kling 4.5 has no reference-to-video, so they used a pseudo reference-to-video pass and…<br>
+<sub>作者把原先给 Muse 写的 MV 提示词拿到 arub.ai 的可灵 4.5 上试。作者称可灵 4.5 不支持参考生视频，于是用伪参考生视频生成，再在剪辑里切掉首帧。帖文带有推荐码。</sub><br>
+<a href="https://x.com/Eris_Create_Lab">@Eris_Create_Lab</a>
+<br><a href="https://x.com/Eris_Create_Lab/status/2134843343037440427">Post</a> · 2026-12-21
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-street-dance-music-video-68645842"></a>
 <a href="https://x.com/thetripathi58/status/2131753198268645842"><img src="https://pbs.twimg.com/amplify_video_thumb/2131753146464841728/img/t9inXBeJWIAnl-YW.jpg" width="240" alt="Street-dance music video"></a><br>
 <b><a href="https://x.com/thetripathi58/status/2131753198268645842">Street-dance music video</a></b><br>
@@ -35,8 +46,6 @@ Street-dance moves with rhythmic camera movement and smooth transitions.<br>
 <a href="https://x.com/thetripathi58">@thetripathi58</a>
 <br><a href="https://x.com/thetripathi58/status/2131753198268645842">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-lyrics-it-wrote-on-its-own-42965885"></a>
 <a href="https://x.com/azed_ai/status/2131881714242965885"><img src="https://pbs.twimg.com/amplify_video_thumb/2131881638544240640/img/AB9-TqioUgVSxB5x.jpg" width="240" alt="Lyrics it wrote on its own"></a><br>
@@ -55,6 +64,8 @@ Animated music video teaser pairing GPT-6.3 Astra, Kling 4.5 on Higgsfield, and 
 <a href="https://x.com/minima_ai">@minima_ai</a>
 <br><a href="https://x.com/minima_ai/status/2133215090103263668">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-30-second-clip-music-added-with-astra-and-yue-30103531"></a>
 <a href="https://x.com/opener_ai/status/2132013361030103531"><img src="https://pbs.twimg.com/amplify_video_thumb/2132012251892858880/img/TkNzjWEkxQpwCQQu.jpg" width="240" alt="30-second clip, music added with Astra and YuE"></a><br>
@@ -64,8 +75,6 @@ The author generates a 30-second clip from a prompt, then asks GPT-6.3 Astra for
 <a href="https://x.com/opener_ai">@opener_ai</a>
 <br><a href="https://x.com/opener_ai/status/2132013361030103531">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-chorus-music-video-for-jirai-funjatta-made-with-kling-4-5-preview-33203272"></a>
 <a href="https://x.com/daxwalkerp/status/2134619836433203272"><img src="https://pbs.twimg.com/amplify_video_thumb/2134552070233718784/img/eGd6NpRBPRa0lASG.jpg" width="240" alt="Chorus music video for Jirai Funjatta made with Kling 4.5 Preview"></a><br>
@@ -75,7 +84,6 @@ Chorus music video for a new song. The Muse video quota had run out, so the auth
 <a href="https://x.com/daxwalkerp">@daxwalkerp</a>
 <br><a href="https://x.com/daxwalkerp/status/2134619836433203272">Post</a> · 2026-12-20
 </td>
-<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

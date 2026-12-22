@@ -4,7 +4,7 @@
 
 文字渲染、Logo 动画、画风保持等创意用法。
 
-共 10 条。本页 10 条。
+共 12 条。本页 12 条。
 
 <table>
 <tr>
@@ -47,6 +47,15 @@ keshiAIart 用可灵 4.5 Preview 做的猫咪短片，配文「我们爱猫！�
 <br><a href="https://x.com/keshiAIart/status/2133171658609529057">原帖</a> · 2026-12-16
 </td>
 <td width="33%" valign="top">
+<a id="x-comical-kling-4-5-preview-video-timed-to-a-suno-song-with-timestamps-37433518"></a>
+<a href="https://x.com/Nokosu_kansoku/status/2134936942437433518"><img src="https://pbs.twimg.com/amplify_video_thumb/2134833871032348672/img/8JP2DkQrxzE4BC4u.jpg" width="240" alt="按 Suno 歌曲时间戳生成的可灵 4.5 Preview 滑稽动作短片"></a><br>
+<b><a href="https://x.com/Nokosu_kansoku/status/2134936942437433518">按 Suno 歌曲时间戳生成的可灵 4.5 Preview 滑稽动作短片</a></b><br>
+作者先用 Suno 做歌，再按节奏标时间戳，用 Kling 4.5 Preview 生成画面，并说这种滑稽动作也能做出来。画面包括黄色背景前的头盔角色、细长剪影，以及角色被拉长躺下。<br>
+<sub>The author made a song in Suno, marked timestamps to its rhythm, and generated the picture in Kling 4.5 Preview. They note that even comical motion works. Frames show a helmeted f…</sub><br>
+<a href="https://x.com/Nokosu_kansoku">@Nokosu_kansoku</a>
+<br><a href="https://x.com/Nokosu_kansoku/status/2134936942437433518">原帖</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
 <a id="x-title-logo-animation-05653812"></a>
 <a href="https://x.com/naoyuki_okada/status/2131310933905653812"><img src="https://pbs.twimg.com/amplify_video_thumb/2131310257708433408/img/8RaYK2HPu3zHEOzh.jpg" width="240" alt="标题 Logo 动画"></a><br>
 <b><a href="https://x.com/naoyuki_okada/status/2131310933905653812">标题 Logo 动画</a></b><br>
@@ -55,6 +64,8 @@ naoyuki_okada 做了一段标题 Logo 动画，说简单的分步指示都被准
 <a href="https://x.com/naoyuki_okada">@naoyuki_okada</a>
 <br><a href="https://x.com/naoyuki_okada/status/2131310933905653812">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-graphic-magnific-one-images-style-kept-53233129"></a>
 <a href="https://x.com/jerrod_lew/status/2132205597953233129"><img src="https://pbs.twimg.com/amplify_video_thumb/2132205178363559937/img/UvJqlOMtPt9zOZu0.jpg" width="240" alt="Magnific One 平面图，画风不走样"></a><br>
@@ -64,8 +75,6 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 <a href="https://x.com/jerrod_lew">@jerrod_lew</a>
 <br><a href="https://x.com/jerrod_lew/status/2132205597953233129">原帖</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-japanese-text-rendered-right-on-a-book-cover-14310771"></a>
 <a href="https://x.com/os_shim/status/2131281035514310771"><img src="https://pbs.twimg.com/amplify_video_thumb/2131278381740335105/img/yR5yU0ehp7RfJ4zE.jpg" width="240" alt="书名日文也能写对"></a><br>
@@ -84,6 +93,17 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 <a href="https://x.com/AlexMoonAi">@AlexMoonAi</a>
 <br><a href="https://x.com/AlexMoonAi/status/2134749776180555862">原帖</a> · 2026-12-20
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-short-about-staking-everything-on-a-churu-but-forgetting-the-wallet-ma-37906559"></a>
+<a href="https://x.com/nyangpunch_x/status/2134815981637906559"><img src="https://pbs.twimg.com/amplify_video_thumb/2134815378597724160/img/5NMFidmn3CEfV5rl.jpg" width="240" alt="为了一根猫条豁出去却忘了带钱包：用可灵 4.5 Preview 做的短片"></a><br>
+<b><a href="https://x.com/nyangpunch_x/status/2134815981637906559">为了一根猫条豁出去却忘了带钱包：用可灵 4.5 Preview 做的短片</a></b><br>
+一只猫为了一根猫条豁出去，随后发现钱包没带。作者称在 Higgsfield 用 Kling 4.5 Preview 制作，并说明不是广告。画面包括猫条、购物车里的猫，以及结账时递出卡片的猫。<br>
+<sub>A short in which a cat bets everything on one Churu and then realizes the wallet was left behind. The author says it was made with Kling 4.5 Preview on Higgsfield and that the pos…</sub><br>
+<a href="https://x.com/nyangpunch_x">@nyangpunch_x</a>
+<br><a href="https://x.com/nyangpunch_x/status/2134815981637906559">原帖</a> · 2026-12-21
+</td>
 <td width="33%" valign="top">
 <a id="x-hux-human-x-ai-made-with-happywan-and-kling-4-5-04850507"></a>
 <a href="https://x.com/beanstheredone/status/2134422115004850507"><img src="https://pbs.twimg.com/amplify_video_thumb/2134421897114992640/img/XxHf0aBprCoAgVaA.jpg" width="240" alt="用 Happywan 与 Kling 4.5 制作的《HuX: Human X Ai》"></a><br>
@@ -93,8 +113,6 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 <a href="https://x.com/beanstheredone">@beanstheredone</a>
 <br><a href="https://x.com/beanstheredone/status/2134422115004850507">原帖</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-elemental-clash-image-to-video-test-on-kling-4-5-preview-01931273"></a>
 <a href="https://x.com/DityaZayn/status/2134519876001931273"><img src="https://pbs.twimg.com/amplify_video_thumb/2134519542147936256/img/uc8s58Al1YDzdSNe.jpg" width="240" alt="《ELEMENTAL CLASH》：可灵 4.5 Preview 图生视频测试"></a><br>
@@ -104,7 +122,5 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 <a href="https://x.com/DityaZayn">@DityaZayn</a>
 <br><a href="https://x.com/DityaZayn/status/2134519876001931273">原帖</a> · 2026-12-20
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>
