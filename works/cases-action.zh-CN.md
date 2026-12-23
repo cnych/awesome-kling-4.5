@@ -4,7 +4,7 @@
 
 打斗、追逐、怪兽和战争等大动作场面。
 
-共 29 条。本页 29 条。
+共 31 条。本页 31 条。
 
 <table>
 <tr>
@@ -27,6 +27,17 @@
 <br><a href="https://x.com/Mirag_Azahar/status/2133708179284369602">原帖</a> · 2026-12-17
 </td>
 <td width="33%" valign="top">
+<a id="x-wolverine-vs-hulk-fight-in-a-mountain-valley-made-with-kling-4-5-previ-45622218"></a>
+<a href="https://x.com/JuanCarlos69388/status/2135157771045622218"><img src="https://pbs.twimg.com/amplify_video_thumb/2135157473627529217/img/s9ICvH-qR5oB95Od.jpg" width="240" alt="山谷里的金刚狼对战绿巨人，用 Kling 4.5 Preview 制作"></a><br>
+<b><a href="https://x.com/JuanCarlos69388/status/2135157771045622218">山谷里的金刚狼对战绿巨人，用 Kling 4.5 Preview 制作</a></b><br>
+一段画风偏厚涂的打斗，帖文写明 Wolverine Vs. Hulk，并标注 Kling 4.5 Preview。画面里金刚狼站在山间废墟营地，随后伸爪攀崖，绿巨人从坑里站起。<br>
+<sub>A painterly fight labeled Wolverine vs. Hulk and Kling 4.5 Preview. Frames show Wolverine standing in a ruined mountain camp, climbing a cliff with claws out, and Hulk rising from…</sub><br>
+<a href="https://x.com/JuanCarlos69388">@JuanCarlos69388</a>
+<br><a href="https://x.com/JuanCarlos69388/status/2135157771045622218">原帖</a> · 2026-12-21
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-anakin-vs-obi-wan-duel-04779446"></a>
 <a href="https://x.com/YapayZekaSerisi/status/2132858958704779446"><img src="https://pbs.twimg.com/amplify_video_thumb/2132858187745263616/img/wyQYBVGKCM8tfpE-.jpg" width="240" alt="安纳金对欧比旺：光剑对决"></a><br>
 <b><a href="https://x.com/YapayZekaSerisi/status/2132858958704779446">安纳金对欧比旺：光剑对决</a></b><br>
@@ -35,8 +46,6 @@
 <a href="https://x.com/YapayZekaSerisi">@YapayZekaSerisi</a>
 <br><a href="https://x.com/YapayZekaSerisi/status/2132858958704779446">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-football-close-up-into-a-wide-tracking-shot-41259105"></a>
 <a href="https://x.com/Professor_134/status/2131652339241259105"><img src="https://pbs.twimg.com/amplify_video_thumb/2131652261302714368/img/beDU1ZxRI9--M9KQ.jpg" width="240" alt="足球：从特写切到大范围跟拍"></a><br>
@@ -55,6 +64,8 @@
 <a href="https://x.com/hajimiFanTing">@hajimiFanTing</a>
 <br><a href="https://x.com/hajimiFanTing/status/2134299512256729456">原帖</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-vertical-action-cam-one-take-48523365"></a>
 <a href="https://x.com/seiiiiiiiiiiru/status/2131273255348523365"><img src="https://pbs.twimg.com/amplify_video_thumb/2131270604729044992/img/e4VjJZmuh_Fu89oK.jpg" width="240" alt="竖屏运动相机视角一镜到底"></a><br>
@@ -65,8 +76,6 @@
 <br><a href="https://x.com/seiiiiiiiiiiru/status/2131273255348523365">原帖</a> · 2026-12-11
 <details><summary>提示词</summary><p>One single continuous take, 45 seconds, absolutely no cuts, vertical 9:16. Everything happens at natural real-time 1x speed, brisk and energetic like action-camera footage. Absolutely no slow motion anywhere.<br>The same pool throughout: a rectangular rooftop pool about 25 meters long and 1.5 meters deep, white tiled floor with one dark blue lane line along the bottom, a near wall at the lounger end and a far wall at the other end, glass infinity edge along the side with the city skyline. The pool never changes shape or depth.<br>0-4s: Mika relaxes on the sun lounger under the parasol, takes a quick sip of her pink cocktail and smiles at the camera; the camera sweeps low around the foot of the lounger.<br>4-8s: She puts the glass on the side table, stands up quickly, lets the white satin robe slide off her shoulders behind her and drops it onto the lounger; the robe stays behind her body. The camera swings around her in a fast half orbit.<br>8-11s: She walks briskly to the near wall of the pool and immediately springs into a long, shallow racing dive along the length of the pool, body almost horizontal; the camera races after her at hip height.<br>11-13s: She enters the water hands first; without any cut the camera follows her straight down through the surface in one unbroken move, through a burst of bubbles; the sound turns muffled.<br>13-20s: Underwater she swims fast along the lane line toward the far wall, face down, body straight; the camera glides low beneath her from her feet, along her legs and torso, to her face, keeping pace with her.<br>20-23s: Deep in the middle of the water, well below the surface, she reaches the far wall and does a simple touch turn without flipping over: she touches the wall with both hands, pulls her knees to her chest, swings her body sideways to face the other way, plants both feet on the wall and pushes off with a strong kick, gliding back face down. She never turns upside down. The camera watches the turn from the side at a medium distance so her whole body stays clearly visible.<br>23-33s: She swims back along the lane line toward the near wall with quick strokes and dolphin kicks; the camera follows right behind her, slightly above, keeping her in the center. The near wall of the pool grows closer ahead of her.<br>33-36s: She reaches the near wall and comes up, her head breaking the surface right in front of the wall with her back to the camera; the camera rises through the surface just behind her in one continuous move. She sweeps her wet hair back with both hands.<br>36-40s: She places both palms on the stone edge, pushes herself up out of the water, twists around and sits on the edge, now facing the camera, her legs hanging down into the water. The lounger and the parasol are behind her on the deck. The camera stays low in the water in front of her at her eye level.<br>40-45s: She looks straight into the lens and, at the same moment, winks and makes a heart shape with both hands in front of her chest, smiling; the camera eases in slightly and holds, ending exactly on the last frame.<br>Same woman, same face, same black bikini with pink piping throughout. Realistic water physics, natural human motion, cinematic lighting.<br>Sound: soft lounge ambience, ice clinking in the glass, the robe swishing, footsteps on stone, splash, muffled underwater ambience, the thump of her feet pushing off the wall, surfacing splash, water dripping, her soft giggle.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-tifa-vs-chun-li-multi-location-fight-72384267"></a>
 <a href="https://x.com/dreamfightai/status/2133717345772384267"><img src="https://pbs.twimg.com/media/HZx8nXeXkAA0VFI.jpg" width="240" alt="蒂法对决春丽：多场景连续打斗"></a><br>
@@ -85,6 +94,8 @@ OrctonAI 的赛博朋克测试，1080p 共 45 秒，作者认为动作、一致�
 <a href="https://x.com/OrctonAI">@OrctonAI</a>
 <br><a href="https://x.com/OrctonAI/status/2131813447860191238">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-xqc-long-prompt-motorcycle-chase-vault-heist-42381016"></a>
 <a href="https://x.com/FellMentKE/status/2133612022642381016"><img src="https://pbs.twimg.com/amplify_video_thumb/2133611983006253056/img/tzQdS7jwmtbFY7pE.jpg" width="240" alt="长提示词实测：摩托追逐加金库劫案连续剧情"></a><br>
@@ -94,8 +105,6 @@ OrctonAI 的赛博朋克测试，1080p 共 45 秒，作者认为动作、一致�
 <a href="https://x.com/FellMentKE">@FellMentKE</a>
 <br><a href="https://x.com/FellMentKE/status/2133612022642381016">原帖</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-boxing-ring-fight-scene-40727722"></a>
 <a href="https://x.com/ojiji2025/status/2131707378940727722"><img src="https://pbs.twimg.com/amplify_video_thumb/2131707279070339072/img/cxUTbe-7c0eCQ2Ro.jpg" width="240" alt="拳台对打场景"></a><br>
@@ -114,6 +123,8 @@ OrctonAI 的赛博朋克测试，1080p 共 45 秒，作者认为动作、一致�
 <a href="https://x.com/renataro9">@renataro9</a>
 <br><a href="https://x.com/renataro9/status/2131296117749063837">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-korean-style-action-film-in-one-text-to-video-pass-86328885"></a>
 <a href="https://x.com/agi_aibusi/status/2131699087586328885"><img src="https://pbs.twimg.com/media/HZVSKEZaQAAMC7M.jpg" width="240" alt="一次文生视频出的韩式动作片"></a><br>
@@ -124,8 +135,6 @@ OrctonAI 的赛博朋克测试，1080p 共 45 秒，作者认为动作、一致�
 <br><a href="https://x.com/agi_aibusi/status/2131699087586328885">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>Create a 45-second cinematic action video in 1920×1080 in the style of a modern Korean action film: a slow, tense build-up followed by a sudden explosion of fast, readable action, with strong contrast between slow motion and real speed. Soft overcast daylight, muted cool color grade, fine film grain. Realistic sound, no music.<br>The small story:<br> is sitting alone at an outdoor café terrace. A rude man sits down next to her uninvited and keeps harassing her step by step: he talks at her, snatches her phone, laughs at her, pours her iced coffee over her, and finally swings his hand to slap her face. Through all of this she does nothing: she does not touch him, does not move her hands toward him, and only looks at him coldly. Only when his slap comes does she defend herself. His two friends then rush her, and she takes down all three.<br>The woman:<br>, a Japanese woman in her mid-20s. Keep her face exactly as defined by the reference subject: straight shoulder-length black hair with see-through bangs, dark brown eyes, soft pink lips. Outfit: a tight white cropped T-shirt that shows her midriff, black high-waisted slim straight-leg trousers, and white low-top sneakers. Keep her face, hair, outfit and proportions identical in every shot. She is a trained fighter: calm, precise, never screaming.<br>The men:<br>The leader: tall, early 30s, styled short brown hair, loud floral open-collar shirt, gold chain, sunglasses on his head.<br>Friend A: stocky, black hoodie and black cap.<br>Friend B: lean, white T-shirt and light blue denim jacket.<br>Each man keeps his own clothes in every shot.<br>The place:<br>An outdoor café terrace on a paved plaza in a modern Japanese city: small round white metal tables, white folding chairs, large cream parasols, terracotta pots with olive trees, and the café's tall glass storefront behind. A few other customers at distant tables. Soft overcast afternoon light.<br>Rules (very important):<br>- Until 0:10 she never touches the man and never reaches toward him. Her hands stay on her phone or resting in her lap. Only the man acts.<br>- In every fight shot, the attacker and  are both fully visible in the same frame at the moment of contact, filmed from the side.<br>- Every flying body is preceded on screen by the strike that causes it and flies in the direction of the force.<br>- Only simple, clear moves: wrist catch, palm strike, front kick, roundhouse kick. No throws, no grappling, no weapons.<br>- No shot of her turning around or looking back over her shoulder. No shots of her walking.<br>- Camera at chest height or above; her head is always in frame.<br>- Objects are solid and break only once.<br>Pacing:<br>0:00–0:10 is slow and tense (long takes, slow push-ins, quiet). 0:10–0:20 is fast and explosive (short shots, real speed), with slow motion ONLY at the exact moments of impact, then a hard snap back to real speed as bodies fly. 0:20–0:25 is completely still.<br>Shot list (follow the timing closely):<br>0:00–0:03 — Wide, static, eye level.<br>She sits alone at a table on the right, looking at her phone, an iced coffee in front of her. At a table on the left, three men laugh and point at her. The leader drags a chair over and sits down right next to her, uninvited, putting his arm on the back of her chair.<br>0:03–0:06 — Medium two-shot from the front, both faces visible.<br>He leans in close and talks into her ear with a sleazy grin. She keeps looking at her phone and shifts slightly away from him. He snatches the phone out of her hands and holds it up high, laughing. She does not reach for it; she just turns her head and looks at him with a calm, cold face, her hands resting in her lap.<br>0:06–0:08 — Medium two-shot, same angle.<br>Still laughing, he picks up her iced coffee and slowly pours it over her shoulder and T-shirt. Coffee runs down her white T-shirt and drips onto the table. His friends howl with laughter in the background. She stays perfectly still.<br>0:08–0:10 — Close-up of her face, very slow push-in, total silence except a drip of coffee.<br>Her eyes slowly lift to him, cold and steady. Off-screen he shouts and we see his open hand swinging toward her face from the edge of the frame.<br>0:10–0:12 — SLOW MOTION (about 20% speed), medium two-shot in strict side profile, both fully visible.<br>His slap is a few centimeters from her face when her hand snaps up and catches his wrist. Without letting go, she stands and drives her other palm flat into the center of his chest. Hold on the moment of contact: his shirt ripples outward, his hair blows back, his eyes go wide.<br>0:12–0:13 — Real speed, wider side angle.<br>Snap to full speed: the leader is launched backward through the air, over a table, and crashes into a large parasol, which collapses on top of him.<br>0:13–0:15 — Real speed, medium-wide handheld from the side, both fully visible.<br>Friend A in the black hoodie charges from the left with a punch. She slips it and drives a straight front kick into his stomach; her foot clearly touches his hoodie. He is blasted backward through a white table, which collapses flat.<br>0:15–0:17 — Medium-wide from the side, both fully visible.<br>Friend B in the denim jacket runs at her from the right. She spins into a high roundhouse kick. SLOW MOTION at the instant her shin meets his shoulder, then snap to real speed: he flies sideways into a row of terracotta pots, which shatter in a burst of soil and dust.<br>0:17–0:20 — Wide two-shot in strict side profile, eye level; she is on the left facing right, the café glass storefront on the far right; both fully visible.<br>The leader bursts out from under the parasol and charges at her with a shout. She plants her feet and lifts a powerful front kick; her sole lands on his chest. SLOW MOTION at the contact as he lifts off the ground, then snap to real speed: he slams into the glass storefront, which cracks into one large spiderweb and stays in its frame, and he slides down to the ground.<br>0:20–0:23 — Wide, static, eye level. Stillness.<br>Dust drifts in the air. The three men lie groaning among broken tables, the fallen parasol and shattered pots. She stands in the center, coffee stain still on her T-shirt, and calmly picks her phone up from the ground. Distant customers stare, frozen.<br>0:23–0:25 — Close-up of her face, slow push-in.<br>Loose strands of hair across her eyes, a trace of coffee on her cheek. She looks straight into the camera with a cold, calm stare. Hold until the end.<br>Sound:<br>Café ambience, the men's mocking laughter, the leader's sleazy muttering, coffee splashing and dripping. Near silence during the close-up. His shout and the whoosh of the slap. In slow motion, a deep muffled rumble; at each snap to real speed, a sharp, heavy impact: chairs and tables crashing, the parasol collapsing, pots shattering, glass cracking, the men groaning. Then a quiet breeze and her calm breathing. No music, no voiceover. She may say quietly in Japanese, &quot;返して。&quot;, when he takes her phone.<br>Continuity:<br>Table layout, parasols, storefront, customers and light direction stay consistent. Fallen objects stay where they fell. The coffee stain stays on her T-shirt after it is poured. No blood and no visible injuries; the violence is stylized and clean.<br>Emotional direction:<br>The viewer must feel growing anger at the man's harassment and admiration for her restraint, so that her response feels completely justified. Then a sudden, deeply satisfying, easy-to-follow takedown, and finally quiet stillness. She is calm, untouchable and in command.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-wuxia-sword-fight-test-74166987"></a>
 <a href="https://x.com/WuxiaRocks/status/2131636748774166987"><img src="https://pbs.twimg.com/amplify_video_thumb/2131636492430925824/img/PqdiGcNMknIEkcHo.jpg" width="240" alt="武侠打斗测试"></a><br>
@@ -144,6 +153,8 @@ WuxiaRocks 在抢先体验期再做了一段武侠打斗，作者说模型对打
 <a href="https://x.com/shikoba_86">@shikoba_86</a>
 <br><a href="https://x.com/shikoba_86/status/2131401051873935706">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-short-titled-professional-demolition-crew-made-with-kling-4-5-36127397"></a>
 <a href="https://x.com/niulaibaola/status/2134859001536127397"><img src="https://pbs.twimg.com/amplify_video_thumb/2134843637943115776/img/CfSZ8yZ8oSvIrXVt.jpg" width="240" alt="《专业拆迁队》：用可灵 4.5 制作的短片"></a><br>
@@ -153,8 +164,6 @@ WuxiaRocks 在抢先体验期再做了一段武侠打斗，作者说模型对打
 <a href="https://x.com/niulaibaola">@niulaibaola</a>
 <br><a href="https://x.com/niulaibaola/status/2134859001536127397">原帖</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-skateboard-scene-from-a-one-shot-prompt-21140261"></a>
 <a href="https://x.com/mxvdxn/status/2131320303821140261"><img src="https://pbs.twimg.com/amplify_video_thumb/2131317746373947392/img/klNMvhP6NN2eSh6L.jpg" width="240" alt="一条提示词生成的滑板场景"></a><br>
@@ -173,6 +182,8 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <a href="https://x.com/Kuriyama890">@Kuriyama890</a>
 <br><a href="https://x.com/Kuriyama890/status/2133221652414775639">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-demon-samurai-red-moon-shrine-guard-75666701"></a>
 <a href="https://x.com/JulienAIArt/status/2133585122775666701"><img src="https://pbs.twimg.com/amplify_video_thumb/2133585066760777729/img/0nctKqZeWhZQ7n_x.jpg" width="240" alt="红月下的鬼面武士与神社守卫对决"></a><br>
@@ -182,8 +193,6 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <a href="https://x.com/JulienAIArt">@JulienAIArt</a>
 <br><a href="https://x.com/JulienAIArt/status/2133585122775666701">原帖</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-shatter-the-fate-feathers-vs-fire-kinovi-45289873"></a>
 <a href="https://x.com/bozzxyz/status/2133502443145289873"><img src="https://pbs.twimg.com/amplify_video_thumb/2133502142023671809/img/DXGRn5TAoLvU66kh.jpg" width="240" alt="《Shatter the Fate》：冰原羽焰对决与音乐踩点"></a><br>
@@ -202,6 +211,8 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <a href="https://x.com/aiehon_aya">@aiehon_aya</a>
 <br><a href="https://x.com/aiehon_aya/status/2134045995260678356">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-void-warrior-vs-abyssal-titan-storyboard-and-animation-99434920"></a>
 <a href="https://x.com/Deevid_AI/status/2133947897599434920"><img src="https://pbs.twimg.com/amplify_video_thumb/2133872907881422848/img/aaLv8ti58hyuWiTm.jpg" width="240" alt="虚空战士对战深渊泰坦：分镜与动画对照"></a><br>
@@ -211,8 +222,6 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <a href="https://x.com/Deevid_AI">@Deevid_AI</a>
 <br><a href="https://x.com/Deevid_AI/status/2133947897599434920">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-rooftop-kung-fu-battle-under-a-full-moon-83909656"></a>
 <a href="https://x.com/Ayu_AI_0912/status/2134548504483909656"><img src="https://pbs.twimg.com/amplify_video_thumb/2134547346902138880/img/IzL-BrdX3bsqC5w2.jpg" width="240" alt="满月下的天台功夫对战"></a><br>
@@ -231,6 +240,8 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <a href="https://x.com/StargreyIA">@StargreyIA</a>
 <br><a href="https://x.com/StargreyIA/status/2134063929684791463">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-water-dragon-vs-purple-lightning-duel-599841083"></a>
 <a href="https://x.com/Rokuhiro01/status/2133466100599841083"><img src="https://pbs.twimg.com/amplify_video_thumb/2133466074754805761/img/9ZCNXpxZHFVPWN4Z.jpg" width="240" alt="水龙对决紫电：三秒定生死特效动作片"></a><br>
@@ -240,8 +251,6 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <a href="https://x.com/Rokuhiro01">@Rokuhiro01</a>
 <br><a href="https://x.com/Rokuhiro01/status/2133466100599841083">原帖</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-racing-battle-made-with-kling-4-5-preview-08621714"></a>
 <a href="https://x.com/ZEN1TH_Hwang/status/2133702659408621714"><img src="https://pbs.twimg.com/amplify_video_thumb/2133702533906653184/img/k2Ko2An7BgGCbvfO.jpg" width="240" alt="用 Kling 4.5 Preview 制作的赛车对战"></a><br>
@@ -260,6 +269,8 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <a href="https://x.com/28inkya">@28inkya</a>
 <br><a href="https://x.com/28inkya/status/2134115130820702473">原帖</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-yellow-signal-rainy-dawn-chase-through-seoul-10082933"></a>
 <a href="https://x.com/ShinHyundong/status/2134145727010082933"><img src="https://pbs.twimg.com/amplify_video_thumb/2134145651860725760/img/ZOA4MHF6sFikT0qR.jpg" width="240" alt="《黄色信号》：雨中黎明穿越首尔追逐黄色纸飞机"></a><br>
@@ -269,8 +280,6 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <a href="https://x.com/ShinHyundong">@ShinHyundong</a>
 <br><a href="https://x.com/ShinHyundong/status/2134145727010082933">原帖</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-scripture-accurate-david-vs-goliath-made-with-kling-4-5-83107103"></a>
 <a href="https://x.com/sebasagh_/status/2134791597183107103"><img src="https://pbs.twimg.com/amplify_video_thumb/2134790397687664641/img/dgZ7kVzDVKPegem3.jpg" width="240" alt="按圣经描写制作的大卫对战歌利亚，用可灵 4.5 完成"></a><br>
@@ -289,6 +298,19 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <a href="https://x.com/tsmotion7">@tsmotion7</a>
 <br><a href="https://x.com/tsmotion7/status/2134966736269021673">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-crows-zero-style-corridor-fight-from-one-kling-4-5-preview-generation-38817924"></a>
+<a href="https://x.com/Alex_allinai/status/2135296033638817924"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135295978848579584/pu/img/ZMwAhk-Vjq2UZgee.jpg" width="240" alt="一次 Kling 4.5 Preview 生成的《乌鸦》风格走廊打斗"></a><br>
+<b><a href="https://x.com/Alex_allinai/status/2135296033638817924">一次 Kling 4.5 Preview 生成的《乌鸦》风格走廊打斗</a></b><br>
+作者用一张走廊画面，经一次连续的 Kling 4.5 Preview 生成，做出《乌鸦》风格一镜到底打斗的前 45 秒。作者称这条 480p 草稿从走廊混战和漫画冲击帧开始，随后跟出窗外并上楼梯。画面是涂鸦走廊里戴耳机的主角，以及透过破窗看到的打斗。作者在第一条回复里放出了完整提示词。帖文也链到 NeoSpark。<br>
+<sub>One corridor frame went into a single continuous Kling 4.5 Preview generation for the first 45 seconds of a Crows Zero-style one-take fight. The author says the 480p draft starts…</sub><br>
+<a href="https://x.com/Alex_allinai">@Alex_allinai</a>
+<br><a href="https://x.com/Alex_allinai/status/2135296033638817924">原帖</a> · 2026-12-22
+<details><summary>提示词</summary><p>Segment 1, 45s prompt (corridor → stairs → kick the door)<br>Start frame: Image 1, corridor | End frame: leave empty, do not upload | 45s | 16:9 | native audio on<br><br>[Overall setup]<br>Strictly use the provided image as the video's opening frame, and fully inherit everything in it: the tall, lean, handsome, fierce Japanese delinquent lead's face; messy black bangs and a short ponytail at the back of the head; an open black Japanese stand-collar school uniform; a white tied shirt and white undershirt; a thick silver chain; a silver ring on the right hand; a retro metal cassette player; sponge headphones; the graffiti wooden door on the left; the old large windows on the right and the dark mass of rival delinquents opposite; and the gritty dark teal-green 35mm cinematic film look.<br>Create a 45-second, 16:9 widescreen, 24fps Crows Zero–style one-take corridor and stairwell fight. No hard cuts at any point. Use top-tier long-take camera movement: sharp tracking inside the corridor → cleverly intercut dry, comic beats → pass out through the window and track close along the outside → come back in through a window into the corridor → charge into the stairwell, kick open the rooftop iron door, and burst into the glare. Blend the stuttering impact of punches and kicks, absurd hot-blooded schoolyard dry humor, and 2D black-and-white graffiti-comic impact effects at the moment of heavy hits. Absolutely no blood, bleeding, or open wounds anywhere. Damage shows only as sweat, dust, and disheveled clothes.<br><br>[Core action rhythm, camera shake, and comic effects]<br>Actions must be sharp, hard, and fierce, with Crows Zero–style exaggerated striking power: after a heavy punch or flying kick lands, the enemy is blasted off the ground by terrifying force, flips two or three times in the air, and is sent flying. Strictly use this punchy speed-ramp rhythm: rapid combo → a 0.15-second hit-stop at the moment of heavy contact and a sudden 0.4-second slowdown → the next instant snaps back to extreme speed and blasts them away. At the instant every heavy punch or flying kick lands hard, the camera must produce a strong, satisfying impact shake and high-frequency micro-vibration (Heavy Impact Camera Shake), amplifying the force of each blow! At key heavy-hit bursts, the image suddenly flashes 1 to 3 frames of high-impact anime effects: high-contrast black-and-white 2D graffiti-comic impact frames, rough hand-drawn radial speed lines, white and fluorescent-yellow street-graffiti explosion shockwaves, and shattered glass flying, then instantly returns to the realistic 35mm film look. Cold teal-green fluorescent tubes overhead in the corridor clearly light the characters. Keep the whole clip sharp and live-action in texture, never blurred or melted.<br><br>[45-second one-take] 0–4.5s | Opening from the first frame: press play on the cassette, break the silence in the narrow corridor<br>Start exactly from the first frame. The narrow, rundown graffiti corridor is dead silent, and the ceiling lights flicker slightly. The lead's right thumb clicks the cassette into the slot of the metal player at his chest and firmly presses PLAY! An extremely driving, wild, rebellious Japanese punk-rock electric guitar and explosive drums suddenly kick in! The lead curls a fierce cold smirk, stylishly pulls the retro headphones from around his neck, and casually tosses them, together with the player, onto the old wooden desk by the window on the right (from here on he fights empty-handed and no longer carries the player or headphones). More than twenty tattooed students in delinquent uniforms ahead in the narrow corridor falter and step back slightly. Half a second later, the bleached-blond, full-sleeve-tattooed delinquent at the front right roars and charges first, swinging a wooden stick! The lead's eyes turn cold; he drops his stance and accelerates straight down the corridor to meet him!<br><br>4.5–15s | Close-quarters burst down the narrow corridor + comic beat 1 (trash can over the head)<br>The camera stays inside the narrow corridor, about 2.5 meters wide, and pushes forward in a low, close handheld follow along the corridor's depth (never widen the corridor):<br>4.5–8.5s: The lead snaps his head aside to dodge the bleached-blond tattooed man's horizontal stick swing, twists his waist, and lands a thunderous right straight punch square on his chin! At the impact the camera shakes violently, the image triggers a hit-stop slowdown and bursts 2 frames of high-contrast black-and-white graffiti-comic speed-line effects, then snaps to extreme speed — the tattooed man flips backward twice in midair and crashes into three companions behind him!<br>8.5–11.5s: Two stick-wielding delinquents pinch him from the front using the narrow passage. The lead uses the tight space, stomps his left foot hard against the graffiti wooden door on the left to launch himself, and delivers an extremely stylish midair spinning kick off the side wall, kicking both of them away into the right window frame and the desks and chairs. The camera jolts hard with the hit, and waste paper flies everywhere!<br>11.5–15s (comic beat 1 · plastic trash can over the head): A burly delinquent with a big pompadour charges up swinging a wooden stick. Just as he reaches the lead, the lead looks contemptuous and doesn't even bother to punch. He casually and stylishly grabs a medium old plastic trash can from the corner of the narrow corridor and, with a clang, drops it precisely over the guy's head, completely blocking his sight! Wearing the trash can, that delinquent swings wildly in panic, spins in place twice in the narrow corridor, slams his own head hard into a nearby graffiti wall pillar, and slides down unconscious. The comic contrast is maxed out!<br><br>15–21.5s | Comic beat 2 (stuff him in a metal locker and kick it shut) + window-breaking heavy hit<br>15–18.5s (comic beat 2 · metal locker lockdown): The lead ignores this and keeps striding down the narrow corridor. Another arrogant delinquent charges over swinging a stick and shouting. Just as he reaches him, the lead turns sideways, cleanly grabs the back of his collar, and sends him forward, stuffing him bodily into an open, battered metal locker along the left wall of the narrow corridor, then kicks backward — clang! — slamming the metal locker door shut and sealing him inside! The locker shakes violently twice with a muffled bang. The lead calmly shakes out his hand and keeps accelerating forward!<br>18.5–21.5s: Three strong enforcers ahead raise sticks and block the narrow corridor. The lead steps on an old desk on the floor and leaps up, delivering a wide, savage midair heavy side kick square into the lead bruiser's chest! At the moment of impact the camera shakes violently, slows another 0.4 seconds, adds a black-and-white graffiti-comic shockwave, then instantly snaps to extreme speed — the bruiser is blasted sideways by terrifying force, smashes through the large glass window on the right, and flies out of the building!<br><br>21.5–27s | Very short close lateral track outside the windows (only 5.5 seconds, passing only 2 to 3 broken windows)<br>Without hesitation, the camera follows the flying shattered glass and slides smoothly out through the broken window into the air outside! Note: the camera must stay extremely close to the outside of the windows at a near-medium distance (never pull back to show the whole exterior wall; keep the image sharp cinematic film, never blurred or melted), and track quickly from left to right, briefly passing only 2 to 3 broken, open large windows:<br>Through the 1st broken window, clearly see the bruiser who was just kicked away tumbling through a rain of shattered glass as he falls out of the building. The lens then races past a short stretch of graffiti window pillar and quickly passes the 2nd to 3rd bright open windows — clearly seeing the lead inside the corridor drive a heavy, powerful punch, and the whole window instantly bursts into a stunning 2D black-and-white graffiti-comic lightning explosion frame, with the camera shaking violently, as glass shards and waste paper spray out of the window like a blizzard!<br><br>27–34.5s | Quickly slip back inside the narrow corridor: high-energy low-angle close cleanup<br>After passing the 3rd window, the camera wastes no time. It pushes forward extremely smoothly through the broken open window back into the narrow corridor and returns to the sharpest low, close, depth-wise handheld follow! The last five stick-wielding delinquents at the end of the corridor swarm forward with red eyes. The lead shows arrogant fighting spirit, and the rhythm suddenly enters the extreme fast → hit-stop slow → explosive fast: a slow-motion close-up of him coldly tilting his head to dodge an iron bar that grazes his face, then bursting into acceleration — a vicious shoulder throw slams one man down, he uses the momentum to drive both knees in midair into the two in front, then a sweeping whip kick sends the last blocker tumbling into the stairwell at the end of the corridor! Every heavy hit comes with a strong camera impact shake and a flash of black-and-white comic speed lines. Maximum impact!<br><br>34.5–41.5s | Charge into the graffiti narrow stairwell and fight all the way to the top<br>The camera stays close to the lead's back and side as it charges into the narrow concrete switchback stairwell, walls covered in graffiti and dust flying, and chases upward at high speed! Four guard students swing wooden sticks and charge down from above. The lead braces one hand hard on the metal handrail and leaps up, delivering an extremely stylish midair flying kick square into the leader's chest (camera shake), kicking him, stick and all, tumbling down the steps and knocking over the three behind him! The lead takes the last few steps to the top floor two or three at a time. In front of him is a thick, mottled, rusty rooftop iron door covered in graffiti.<br><br>41.5–45s | Hidden-cut ending: door kick shakes the frame → music stops → backlit white flash and standoff<br>Without stopping, the lead runs up and jumps, driving a thunderous flying kick hard into the rusty rooftop iron door — a deafening clang, with the camera shaking violently, and the iron door bursts inward and swings open! The camera stays close to the lead's back and rushes toward the doorway. At the instant he crosses the threshold, the dark left edge of the iron door frame sweeps quickly across the lens, then the glaring overcast-white high-altitude backlight of the outdoor rooftop suddenly flares and fills most of the frame (natural overexposure flash to white, forming a seamless hidden cut)! Then the exposure pulls down within 0.5 seconds and returns to normal, clear exposure: the lead steps forward and stops firmly on the wide, rundown rooftop under low, gloomy blue-gray clouds, the wind lifting the hem of his open black uniform. The camera slowly settles into a medium shot behind him on the right — around him are concrete parapets covered in black graffiti and rusty diamond chain-link fencing. About ten-plus meters ahead, in the center of the rooftop, stands the school's top boss: tall and powerfully built, buzz cut, an open long black coat, both arms covered in imposing tattoos, coldly watching the lead. The image ends clear and steady in the howling wind and the grim standoff.<br><br>[Picture and sound rules]<br>Keep one consistent gritty dark teal-green 35mm film look, natural realistic lighting, and hard hand-to-hand force throughout (only at heavy-hit moments do 1 to 3 frames of high-contrast black-and-white graffiti-comic effects burst out, with obvious camera impact shake). No blood or bleeding of any kind. Sound design: 0 to 2.5s is the corridor's dead-silent low noise and a faint fluorescent-tube hum; at 2.5s, the instant the cassette clicks in and the play button is pressed, a driving, tightly paced retro Japanese punk-rock electric guitar and fast drum kit explode, running through the corridor and stairwell fight, with crisp heavy thuds of punches and kicks, the hollow clang of the trash can over the head, the huge metal bang of the locker door being kicked shut, shattering glass, and a bass-drop blast on heavy-hit stops. Key turn: at 41.5s, the instant the lead's flying kick smashes open the rusty rooftop iron door and a deafening metal clang and chain rattle erupt, the entire corridor punk-rock track cuts off abruptly and stops completely! From 42 to 45s, while the lens rushes through the dark door frame and the backlight onto the rooftop and faces the distant black-coated boss, there is absolutely no background music or instruments at all — only the pure, open howl of high cold wind, the snapping flap of the open uniform hem in the gale, the echo of the iron door's aftershock, and the lead's restrained, heavy breathing. No dialogue, no subtitles, no watermark.</p></details>
+</td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

@@ -4,7 +4,7 @@
 
 目前能看到的局限、瑕疵和使用限制。
 
-共 5 条。本页 5 条。
+共 6 条。本页 6 条。
 
 <table>
 <tr>
@@ -38,6 +38,15 @@ nbykos 发现简单线条角色更好控制，以前好用的 2.5D 和 3D 风格
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-a-12-second-1080p-kling-4-5-preview-clip-that-cost-180-inspiration-cre-67655660"></a>
+<a href="https://x.com/niulaibaola/status/2135311647367655660"><img src="https://pbs.twimg.com/amplify_video_thumb/2135310100659351552/img/roQVt27DmGrx1Q2U.jpg" width="240" alt="一条 1080p、12 秒的可灵 4.5 Preview，花费 180 灵感值"></a><br>
+<b><a href="https://x.com/niulaibaola/status/2135311647367655660">一条 1080p、12 秒的可灵 4.5 Preview，花费 180 灵感值</a></b><br>
+作者记录这条可灵 4.5 Preview 为 1080p、12 秒，花费 180 灵感值，并说尾帧没选好，效果有点垮。画面是蓝发女仆端着米饭和木勺，随后切到微笑特写。<br>
+<sub>The author reports a 1080p, 12-second Kling 4.5 Preview clip cost 180 inspiration credits, and says a poorly chosen end frame made the result sag. Frames show a blue-haired maid h…</sub><br>
+<a href="https://x.com/niulaibaola">@niulaibaola</a>
+<br><a href="https://x.com/niulaibaola/status/2135311647367655660">原帖</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
 <a id="x-45-seconds-and-draft-but-no-omni-yet-75759151"></a>
 <a href="https://x.com/h64g_/status/2131305945875759151"><img src="https://pbs.twimg.com/amplify_video_thumb/2131305690409132032/img/UeAv47TJot688Hrt.jpg" width="240" alt="有 45 秒和草稿模式，但暂时没有 Omni"></a><br>
 <b><a href="https://x.com/h64g_/status/2131305945875759151">有 45 秒和草稿模式，但暂时没有 Omni</a></b><br>
@@ -55,6 +64,5 @@ h64g_ 记录了先 480p 预览再出 1080p 的流程，同时指出暂时用不�
 <a href="https://x.com/masterandli">@masterandli</a>
 <br><a href="https://x.com/masterandli/status/2134440177900613781">原帖</a> · 2026-12-20
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

@@ -4,7 +4,7 @@
 
 评测、竞技场榜单，以及和其他视频模型的对比。
 
-共 36 条。本页 36 条。
+共 42 条。本页 42 条。
 
 <table>
 <tr>
@@ -27,6 +27,17 @@ Higgsfield 公布：4.5 Preview 首次上榜即为动画类第一，得分 1174�
 <br><a href="https://x.com/lifeofc/status/2132939205324210240">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-kling-4-5-vs-seedance-2-6-face-detail-comparison-on-dreamina-80368798"></a>
+<a href="https://x.com/Tech_Apex0/status/2135206185280368798"><img src="https://pbs.twimg.com/amplify_video_thumb/2135206144981467136/img/w0nRIPfumZB9uZbs.jpg" width="240" alt="在 Dreamina 上对比 Kling 4.5 与 Seedance 2.6 的面部细节"></a><br>
+<b><a href="https://x.com/Tech_Apex0/status/2135206185280368798">在 Dreamina 上对比 Kling 4.5 与 Seedance 2.6 的面部细节</a></b><br>
+作者在 Dreamina 上把两段视频停在动作中途对比。作者称动作加快后 Kling 4.5 的面部细节丢失，Seedance 2.6 的面部和服装仍较清楚。画面上方是金色机械拳，下方是 Kling 4.5 的出拳，随后是两名角色对打的分屏。<br>
+<sub>A paused side-by-side test on Dreamina. The author says Kling 4.5 faces lost detail once the action sped up, while Seedance 2.6 kept faces and outfits clearer. Frames show a gold…</sub><br>
+<a href="https://x.com/Tech_Apex0">@Tech_Apex0</a>
+<br><a href="https://x.com/Tech_Apex0/status/2135206185280368798">原帖</a> · 2026-12-22
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-kling-4-5-preview-vs-happywan-78742485"></a>
 <a href="https://x.com/imvn_noir/status/2131397105478742485"><img src="https://pbs.twimg.com/amplify_video_thumb/2131396895226662912/img/x5dyCOHe58M3qaBF.jpg" width="240" alt="可灵 4.5 Preview 对比 HappyWan"></a><br>
 <b><a href="https://x.com/imvn_noir/status/2131397105478742485">可灵 4.5 Preview 对比 HappyWan</a></b><br>
@@ -35,8 +46,6 @@ Higgsfield 公布：4.5 Preview 首次上榜即为动画类第一，得分 1174�
 <a href="https://x.com/imvn_noir">@imvn_noir</a>
 <br><a href="https://x.com/imvn_noir/status/2131397105478742485">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-kling-4-5-vs-happywan-45-seconds-each-71043613"></a>
 <a href="https://x.com/JSFILMZ0412/status/2132591384771043613"><img src="https://pbs.twimg.com/amplify_video_thumb/2132590985309827072/img/b4CRy5Ag6h7473Uy.jpg" width="240" alt="可灵 4.5 对比 HappyWan：各 45 秒"></a><br>
@@ -55,6 +64,8 @@ JSFILMZ0412 在 Higgsfield 上对比两者：2.5D 动漫打斗、纯文生视频
 <a href="https://x.com/p_l_a_n_l_o_s">@p_l_a_n_l_o_s</a>
 <br><a href="https://x.com/p_l_a_n_l_o_s/status/2133566417136210427">原帖</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-what-3-buys-kling-4-5-vs-seedance-2-5-shots-38599006"></a>
 <a href="https://x.com/ClubAiworld/status/2133201464738599006"><img src="https://pbs.twimg.com/media/HZqna99aEAA_KB5.jpg" width="240" alt="3 美元能做几个镜头：可灵 4.5 对比 Seedance 2.5"></a><br>
@@ -64,8 +75,6 @@ JSFILMZ0412 在 Higgsfield 上对比两者：2.5D 动漫打斗、纯文生视频
 <a href="https://x.com/ClubAiworld">@ClubAiworld</a>
 <br><a href="https://x.com/ClubAiworld/status/2133201464738599006">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-5-in-a-text-to-video-arena-78866253"></a>
 <a href="https://x.com/Intelligence_ai/status/2132936231478866253"><img src="https://pbs.twimg.com/media/HZj7c-dWQAAhbbX.jpg" width="240" alt="文生视频竞技场第五"></a><br>
@@ -84,6 +93,8 @@ Intelligence_ai 的文生视频竞技场里，4.5 Preview 排第五，比 4.0 �
 <a href="https://x.com/GTOmindset">@GTOmindset</a>
 <br><a href="https://x.com/GTOmindset/status/2132743272867217845">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-same-prompt-kling-4-5-preview-compared-with-seedance-2-6-87436146"></a>
 <a href="https://x.com/kantakanta1233/status/2133933973487436146"><img src="https://pbs.twimg.com/amplify_video_thumb/2133933764703326208/img/fYJyJOtPvX9VK-5X.jpg" width="240" alt="同一提示词下的 Kling 4.5 Preview 与 Seedance 2.6 对比"></a><br>
@@ -93,8 +104,6 @@ Intelligence_ai 的文生视频竞技场里，4.5 Preview 排第五，比 4.0 �
 <a href="https://x.com/kantakanta1233">@kantakanta1233</a>
 <br><a href="https://x.com/kantakanta1233/status/2133933973487436146">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-solo-leveling-statue-boss-fight-kling-4-5-vs-seedance-2-5-57192957"></a>
 <a href="https://x.com/_exsay/status/2132893208057192957"><img src="https://pbs.twimg.com/amplify_video_thumb/2132890282844700672/img/PKkvPR0oqC9vXECT.jpg" width="240" alt="我独自升级石像 Boss 战：可灵 4.5 对比 Seedance 2.5"></a><br>
@@ -113,6 +122,8 @@ Intelligence_ai 的文生视频竞技场里，4.5 Preview 排第五，比 4.0 �
 <a href="https://x.com/ComfyDevs">@ComfyDevs</a>
 <br><a href="https://x.com/ComfyDevs/status/2134063427295588725">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-same-storyboard-comparison-of-kling-4-5-preview-and-happywan-84378081"></a>
 <a href="https://x.com/SandbaseAI/status/2135023283284378081"><img src="https://pbs.twimg.com/amplify_video_thumb/2135022906258399232/img/34nFEE8B1G0gxEeV.jpg" width="240" alt="同一分镜对比：可灵 4.5 Preview 与 HappyWan"></a><br>
@@ -122,8 +133,6 @@ Intelligence_ai 的文生视频竞技场里，4.5 Preview 排第五，比 4.0 �
 <a href="https://x.com/SandbaseAI">@SandbaseAI</a>
 <br><a href="https://x.com/SandbaseAI/status/2135023283284378081">原帖</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-wuxia-finale-shootout-vs-happywan-seedance-and-muse-01519010"></a>
 <a href="https://x.com/ChrisGwinnLA/status/2134423616301519010"><img src="https://pbs.twimg.com/amplify_video_thumb/2134422736768471040/img/i50Pv7YIb_AxytWH.jpg" width="240" alt="武侠终场对比：可灵 4.5 预览版对阵 HappyWan、Seedance 2.6 与 Muse Video 2"></a><br>
@@ -142,6 +151,8 @@ Sunra 用同一个运动番挥棒场景，分别跑可灵 4.5 和 Seedance 2.5 �
 <a href="https://x.com/sunra_ai">@sunra_ai</a>
 <br><a href="https://x.com/sunra_ai/status/2132795302742507842">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-same-story-cost-comparison-of-seedance-2-5-kling-4-5-and-minimax-h3-91653687"></a>
 <a href="https://x.com/ImaStudio_ai/status/2133753241091653687"><img src="https://pbs.twimg.com/amplify_video_thumb/2133752835292684288/img/dhv-781JagZRnlvM.jpg" width="240" alt="同一故事下 Seedance 2.5、Kling 4.5 与 MiniMax H3 的成本对比"></a><br>
@@ -151,8 +162,6 @@ Ima Studio 用同一段动画冒险测试 Seedance 2.5、Kling 4.5 和 MiniMax H
 <a href="https://x.com/ImaStudio_ai">@ImaStudio_ai</a>
 <br><a href="https://x.com/ImaStudio_ai/status/2133753241091653687">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-seedance-2-5-vs-kling-4-5-side-by-side-18636388"></a>
 <a href="https://x.com/double_burger_2/status/2133093265918636388"><img src="https://pbs.twimg.com/amplify_video_thumb/2133078321152065536/img/8g2aGzKUO--g05oE.jpg" width="240" alt="Seedance 2.5 与可灵 4.5 并排对比"></a><br>
@@ -171,6 +180,8 @@ Ima Studio 用同一段动画冒险测试 Seedance 2.5、Kling 4.5 和 MiniMax H
 <a href="https://x.com/rainyrael">@rainyrael</a>
 <br><a href="https://x.com/rainyrael/status/2134980019411886236">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-same-prompt-comparison-capcut-seedance-2-6-vs-kling-4-5-preview-89292480"></a>
 <a href="https://x.com/tanabe_fragm/status/2134123185889292480"><img src="https://pbs.twimg.com/amplify_video_thumb/2134122425076125696/img/kcsC2OV0FNHYucL3.jpg" width="240" alt="同一提示词对比：CapCut 上的 Seedance 2.6 与可灵 4.5 预览版"></a><br>
@@ -180,8 +191,15 @@ Ima Studio 用同一段动画冒险测试 Seedance 2.5、Kling 4.5 和 MiniMax H
 <a href="https://x.com/tanabe_fragm">@tanabe_fragm</a>
 <br><a href="https://x.com/tanabe_fragm/status/2134123185889292480">原帖</a> · 2026-12-19
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="x-anime-studio-vs-kling-4-5-preview-dialogue-comparison-in-a-ruined-wast-86379282"></a>
+<a href="https://x.com/akazomesirou/status/2135329771886379282"><img src="https://pbs.twimg.com/amplify_video_thumb/2135328384368660480/img/w7dSyZZCuBjjcdyo.jpg" width="240" alt="废土对白戏：Anime Studio 与 Kling 4.5 Preview 对比"></a><br>
+<b><a href="https://x.com/akazomesirou/status/2135329771886379282">废土对白戏：Anime Studio 与 Kling 4.5 Preview 对比</a></b><br>
+作者表示这次 Anime Studio 在对白上吃力，并标注第 1 段为 Anime Studio、第 2 段为 Kling 4.5 Preview。画面是废土里戴项圈的年轻女子和一名男子；可灵那段是更近的侧脸。这组视频与作者先前那条对白对照不是同一对片子。<br>
+<sub>The author says Anime Studio struggled with dialogue this time, labeling clip 1 as Anime Studio and clip 2 as Kling 4.5 Preview. Frames show a collared young woman and a man in a…</sub><br>
+<a href="https://x.com/akazomesirou">@akazomesirou</a>
+<br><a href="https://x.com/akazomesirou/status/2135329771886379282">原帖</a> · 2026-12-22
+</td>
 <td width="33%" valign="top">
 <a id="x-previs-test-3d-happywan-vs-kling-4-5-ref-image-78143822"></a>
 <a href="https://x.com/ponzponz15/status/2133380135978143822"><img src="https://pbs.twimg.com/amplify_video_thumb/2133379525950197760/img/pKU3qVtRvlU1l39l.jpg" width="240" alt="动态预演对比：3D 预演 + HappyWan 对比可灵 4.5 单参考图"></a><br>
@@ -191,6 +209,8 @@ Ima Studio 用同一段动画冒险测试 Seedance 2.5、Kling 4.5 和 MiniMax H
 <a href="https://x.com/ponzponz15">@ponzponz15</a>
 <br><a href="https://x.com/ponzponz15/status/2133380135978143822">原帖</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-same-prompt-seedance-2-5-kling-happywan-muse-57026791"></a>
 <a href="https://x.com/itsphotogptai/status/2134208640857026791"><img src="https://pbs.twimg.com/amplify_video_thumb/2134194257598783488/img/mFygvR02dv8m58d8.jpg" width="240" alt="同一提示词对比：Seedance 2.5、可灵 4.5 预览版、HappyWan 与 Muse Video 2"></a><br>
@@ -199,6 +219,15 @@ Ima Studio 用同一段动画冒险测试 Seedance 2.5、Kling 4.5 和 MiniMax H
 <sub>A same-prompt comparison of Seedance 2.5, Kling 4.5 Preview, HappyWan and Muse Video 2. The author says Muse Video 2 looked most realistic but is expensive.</sub><br>
 <a href="https://x.com/itsphotogptai">@itsphotogptai</a>
 <br><a href="https://x.com/itsphotogptai/status/2134208640857026791">原帖</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
+<a id="x-goat-high-priest-fight-kling-4-5-prompt-adherence-compared-with-seedan-98167877"></a>
+<a href="https://x.com/EXT_LQDOZB/status/2135358370098167877"><img src="https://pbs.twimg.com/media/HaJRDTNbAAAYtZb.jpg" width="240" alt="山羊大祭司打斗：可灵 4.5 的提示词遵循度对比 Seedance"></a><br>
+<b><a href="https://x.com/EXT_LQDOZB/status/2135358370098167877">山羊大祭司打斗：可灵 4.5 的提示词遵循度对比 Seedance</a></b><br>
+用可灵 4.5、按 GPT 6.3 给出的提示词制作的山羊大祭司三角色打斗。作者说明成片是 480p，首帧把多视图和场景放在一张图里导致发糊，并认为可灵 4.5 比 Seedance 更跟提示词、较少吞镜头。画面包括喷火的龙形巨兽，以及随后水边的人物场面。<br>
+<sub>A three-character fight with a goat high priest, made with Kling 4.5 from prompts written by GPT 6.3. The author notes 480p output and blur from a multi-view reference sheet, and…</sub><br>
+<a href="https://x.com/EXT_LQDOZB">@EXT_LQDOZB</a>
+<br><a href="https://x.com/EXT_LQDOZB/status/2135358370098167877">原帖</a> · 2026-12-22
 </td>
 <td width="33%" valign="top">
 <a id="x-anime-studio-and-kling-4-5-preview-clips-compared-with-a-note-on-dialo-62446053"></a>
@@ -230,6 +259,17 @@ Ima Studio 用同一段动画冒险测试 Seedance 2.5、Kling 4.5 和 MiniMax H
 <br><a href="https://x.com/akazomesirou/status/2134515981573853634">原帖</a> · 2026-12-20
 </td>
 <td width="33%" valign="top">
+<a id="x-presence-test-of-video-models-with-kling-4-5-preview-rated-best-60031853"></a>
+<a href="https://x.com/ZimaOrange/status/2135337275060031853"><img src="https://pbs.twimg.com/amplify_video_thumb/2135328743631777793/img/hmEB-rocr4U8GM8x.jpg" width="240" alt="多种视频模型的临场感测试，作者认为可灵 4.5 Preview 最好"></a><br>
+<b><a href="https://x.com/ZimaOrange/status/2135337275060031853">多种视频模型的临场感测试，作者认为可灵 4.5 Preview 最好</a></b><br>
+作者测试了多种视频模型的临场感，并表示可灵 4.5 Preview 表现最好。画面是人群隔窗看着巨兽和城市高楼间的女学生，随后街上扬起尘雾。<br>
+<sub>The author tested how various video models convey presence and says Kling 4.5 Preview performed best. Frames show a crowd looking through a window at a giant creature and a school…</sub><br>
+<a href="https://x.com/ZimaOrange">@ZimaOrange</a>
+<br><a href="https://x.com/ZimaOrange/status/2135337275060031853">原帖</a> · 2026-12-22
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-anime-studio-vs-kling-4-5-preview-on-impact-and-shot-continuity-36662845"></a>
 <a href="https://x.com/akazomesirou/status/2134607745936662845"><img src="https://pbs.twimg.com/amplify_video_thumb/2134606876704911360/img/OPO32ksZ8vl9gKGK.jpg" width="240" alt="Anime Studio 与 Kling 4.5 Preview：冲击力与画面衔接对比"></a><br>
 <b><a href="https://x.com/akazomesirou/status/2134607745936662845">Anime Studio 与 Kling 4.5 Preview：冲击力与画面衔接对比</a></b><br>
@@ -238,8 +278,6 @@ Ima Studio 用同一段动画冒险测试 Seedance 2.5、Kling 4.5 和 MiniMax H
 <a href="https://x.com/akazomesirou">@akazomesirou</a>
 <br><a href="https://x.com/akazomesirou/status/2134607745936662845">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-meta-muse-video-2-0-vs-kling-4-5-preview-on-a-thai-ink-wash-idea-26688768"></a>
 <a href="https://x.com/jaschua/status/2134622342726688768"><img src="https://pbs.twimg.com/amplify_video_thumb/2133757808751648768/img/uZ9j4SGm_bUTBqPE.jpg" width="240" alt="Meta Muse Video 2.0 与 Kling 4.5 Preview 的泰式水墨对比"></a><br>
@@ -258,6 +296,8 @@ Ima Studio 用同一段动画冒险测试 Seedance 2.5、Kling 4.5 和 MiniMax H
 <a href="https://x.com/tilna_atelier">@tilna_atelier</a>
 <br><a href="https://x.com/tilna_atelier/status/2133993199425425883">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-animation-test-kling-4-5-preview-vs-happywan-vs-magi-2-14325361"></a>
 <a href="https://x.com/hungryturbo/status/2132862951514325361"><img src="https://pbs.twimg.com/amplify_video_thumb/2132852987362238465/img/0rEdfBIbkPhe4O61.jpg" width="240" alt="动画横测：可灵 4.5 Preview、HappyWan、MAGI-2"></a><br>
@@ -266,6 +306,24 @@ Ima Studio 用同一段动画冒险测试 Seedance 2.5、Kling 4.5 和 MiniMax H
 <sub>Three-model animation comparison; the author points to Kling's output from the 30-second mark, where it handled something the prompt never spelled out.</sub><br>
 <a href="https://x.com/hungryturbo">@hungryturbo</a>
 <br><a href="https://x.com/hungryturbo/status/2132862951514325361">原帖</a> · 2026-12-15
+</td>
+<td width="33%" valign="top">
+<a id="x-multi-grid-workaround-comparing-kling-4-5-preview-and-muse-on-one-time-13897216"></a>
+<a href="https://x.com/micahailens/status/2135376166613897216"><img src="https://pbs.twimg.com/amplify_video_thumb/2135373742788497408/img/l2NFldYG6KEM7ELh.jpg" width="240" alt="用多宫格参考，对比 Kling 4.5 Preview 与 Muse 对同一条时间轴提示词的执行"></a><br>
+<b><a href="https://x.com/micahailens/status/2135376166613897216">用多宫格参考，对比 Kling 4.5 Preview 与 Muse 对同一条时间轴提示词的执行</a></b><br>
+作者指出 Kling 4.5 Preview 目前只有首尾帧、还没有 Omni-reference，于是把 6 个镜头放进一张多宫格，用同一条带时间戳的提示词分别生成 Kling 4.5 Preview 与 Muse。画面包括雨中机甲、六宫格参考图，以及穿云飞行的机甲。作者称 Kling 4.5 更贴近分镜要求，Muse 的 1080p 画面更锐。<br>
+<sub>Because Kling 4.5 Preview currently offers start and end frames and no Omni-reference, the author packed 6 shots into one multi-grid sheet and ran the same timestamped prompt thro…</sub><br>
+<a href="https://x.com/micahailens">@micahailens</a>
+<br><a href="https://x.com/micahailens/status/2135376166613897216">原帖</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
+<a id="x-same-prompt-comparison-of-happywan-and-kling-4-5-preview-part-2-of-3-43225763"></a>
+<a href="https://x.com/OvchiSM/status/2135391451043225763"><img src="https://pbs.twimg.com/amplify_video_thumb/2135390558591881217/img/egnG4yWWYcp7xSg4.jpg" width="240" alt="同一提示词下 HappyWan 与 Kling 4.5 Preview 的对比，第 2/3 部分"></a><br>
+<b><a href="https://x.com/OvchiSM/status/2135391451043225763">同一提示词下 HappyWan 与 Kling 4.5 Preview 的对比，第 2/3 部分</a></b><br>
+同一提示词对比的第 2/3 部分：上方 HappyWan，下方 Kling 4.5 Preview，作者询问哪只鸟更接近想象。画面先是湿路面，随后是羽毛或鳞片的近景。作者把音效标注为 Kling 4.5 Preview，并说明用 Higgsfield 制作。<br>
+<sub>Part 2 of 3 of a same-prompt comparison, HappyWan on top and Kling 4.5 Preview below, asking which bird is closer to what viewers pictured. Frames show wet pavement and later a cl…</sub><br>
+<a href="https://x.com/OvchiSM">@OvchiSM</a>
+<br><a href="https://x.com/OvchiSM/status/2135391451043225763">原帖</a> · 2026-12-22
 </td>
 </tr>
 <tr>
