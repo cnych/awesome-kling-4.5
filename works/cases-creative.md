@@ -4,7 +4,7 @@
 
 Text rendering, logo animation, style transfer and other creative uses.
 
-12 works. This page shows 12.
+13 works. This page shows 13.
 
 <table>
 <tr>
@@ -105,6 +105,15 @@ A short in which a cat bets everything on one Churu and then realizes the wallet
 <br><a href="https://x.com/nyangpunch_x/status/2134815981637906559">Post</a> · 2026-12-21
 </td>
 <td width="33%" valign="top">
+<a id="x-old-print-style-clip-made-with-kling-4-5-15382709"></a>
+<a href="https://x.com/Tojimarumarun/status/2135148322415382709"><img src="https://pbs.twimg.com/amplify_video_thumb/2135027843017138176/img/bD2ZQbdL3Xpe2HeM.jpg" width="240" alt="Old-print style clip made with Kling 4.5"></a><br>
+<b><a href="https://x.com/Tojimarumarun/status/2135148322415382709">Old-print style clip made with Kling 4.5</a></b><br>
+The author says the Kling 4.5 result has an old-print feel and looks cute. Frames show a green-and-yellow printed landscape with a flaming house, then a close screaming face in th…<br>
+<sub>作者表示这段 Kling 4.5 作品带有过去印刷品的感觉，看起来可爱。画面是绿黄套色的印刷风景和着火的小屋，随后是同样印刷质感的吼叫脸部特写。</sub><br>
+<a href="https://x.com/Tojimarumarun">@Tojimarumarun</a>
+<br><a href="https://x.com/Tojimarumarun/status/2135148322415382709">Post</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
 <a id="x-hux-human-x-ai-made-with-happywan-and-kling-4-5-04850507"></a>
 <a href="https://x.com/beanstheredone/status/2134422115004850507"><img src="https://pbs.twimg.com/amplify_video_thumb/2134421897114992640/img/XxHf0aBprCoAgVaA.jpg" width="240" alt="HuX: Human X Ai, made with Happywan and Kling 4.5"></a><br>
 <b><a href="https://x.com/beanstheredone/status/2134422115004850507">HuX: Human X Ai, made with Happywan and Kling 4.5</a></b><br>
@@ -113,6 +122,8 @@ The piece “HuX: Human X Ai,” credited to Happywan and Kling 4.5 and made in 
 <a href="https://x.com/beanstheredone">@beanstheredone</a>
 <br><a href="https://x.com/beanstheredone/status/2134422115004850507">Post</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-elemental-clash-image-to-video-test-on-kling-4-5-preview-01931273"></a>
 <a href="https://x.com/DityaZayn/status/2134519876001931273"><img src="https://pbs.twimg.com/amplify_video_thumb/2134519542147936256/img/uc8s58Al1YDzdSNe.jpg" width="240" alt="ELEMENTAL CLASH image-to-video test on Kling 4.5 Preview"></a><br>
@@ -122,5 +133,7 @@ An image-to-video test titled “ELEMENTAL CLASH.” The post says it was made w
 <a href="https://x.com/DityaZayn">@DityaZayn</a>
 <br><a href="https://x.com/DityaZayn/status/2134519876001931273">Post</a> · 2026-12-20
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

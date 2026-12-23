@@ -4,7 +4,7 @@
 
 MV、唱歌和口型同步。
 
-共 8 条。本页 8 条。
+共 9 条。本页 9 条。
 
 <table>
 <tr>
@@ -84,6 +84,14 @@ azed_ai 说片中的歌词并没有写在提示词里。<br>
 <a href="https://x.com/daxwalkerp">@daxwalkerp</a>
 <br><a href="https://x.com/daxwalkerp/status/2134619836433203272">原帖</a> · 2026-12-20
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="x-45-second-musical-about-unsaved-work-made-with-kling-4-5-preview-63034459"></a>
+<a href="https://x.com/HanaPetalAI/status/2135329502163034459"><img src="https://pbs.twimg.com/amplify_video_thumb/2134494253397192704/img/ADKq8wZ8oJrDnx5C.jpg" width="240" alt="发现文件没保存的 45 秒音乐剧，用 Kling 4.5 Preview 制作"></a><br>
+<b><a href="https://x.com/HanaPetalAI/status/2135329502163034459">发现文件没保存的 45 秒音乐剧，用 Kling 4.5 Preview 制作</a></b><br>
+把日常绝望做成音乐剧的系列第 2 弹：加班三小时后，她发现文件没有保存。作者称用 Kling 4.5 Preview 一次生成了包含歌唱、舞蹈和运镜的 45 秒影像。画面包括夜里办公室对着笔记本电脑、微笑特写，以及桌上纸张飞起。<br>
+<sub>The second short in a series that turns everyday despair into a musical: after three hours of overtime, she realizes the work was not saved. The author says the 45-second video, i…</sub><br>
+<a href="https://x.com/HanaPetalAI">@HanaPetalAI</a>
+<br><a href="https://x.com/HanaPetalAI/status/2135329502163034459">原帖</a> · 2026-12-22
+</td>
 </tr>
 </table>

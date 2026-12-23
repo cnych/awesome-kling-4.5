@@ -4,7 +4,7 @@
 
 文字渲染、Logo 动画、画风保持等创意用法。
 
-共 12 条。本页 12 条。
+共 13 条。本页 13 条。
 
 <table>
 <tr>
@@ -105,6 +105,15 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 <br><a href="https://x.com/nyangpunch_x/status/2134815981637906559">原帖</a> · 2026-12-21
 </td>
 <td width="33%" valign="top">
+<a id="x-old-print-style-clip-made-with-kling-4-5-15382709"></a>
+<a href="https://x.com/Tojimarumarun/status/2135148322415382709"><img src="https://pbs.twimg.com/amplify_video_thumb/2135027843017138176/img/bD2ZQbdL3Xpe2HeM.jpg" width="240" alt="用 Kling 4.5 做的旧印刷质感短片"></a><br>
+<b><a href="https://x.com/Tojimarumarun/status/2135148322415382709">用 Kling 4.5 做的旧印刷质感短片</a></b><br>
+作者表示这段 Kling 4.5 作品带有过去印刷品的感觉，看起来可爱。画面是绿黄套色的印刷风景和着火的小屋，随后是同样印刷质感的吼叫脸部特写。<br>
+<sub>The author says the Kling 4.5 result has an old-print feel and looks cute. Frames show a green-and-yellow printed landscape with a flaming house, then a close screaming face in th…</sub><br>
+<a href="https://x.com/Tojimarumarun">@Tojimarumarun</a>
+<br><a href="https://x.com/Tojimarumarun/status/2135148322415382709">原帖</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
 <a id="x-hux-human-x-ai-made-with-happywan-and-kling-4-5-04850507"></a>
 <a href="https://x.com/beanstheredone/status/2134422115004850507"><img src="https://pbs.twimg.com/amplify_video_thumb/2134421897114992640/img/XxHf0aBprCoAgVaA.jpg" width="240" alt="用 Happywan 与 Kling 4.5 制作的《HuX: Human X Ai》"></a><br>
 <b><a href="https://x.com/beanstheredone/status/2134422115004850507">用 Happywan 与 Kling 4.5 制作的《HuX: Human X Ai》</a></b><br>
@@ -113,6 +122,8 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 <a href="https://x.com/beanstheredone">@beanstheredone</a>
 <br><a href="https://x.com/beanstheredone/status/2134422115004850507">原帖</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-elemental-clash-image-to-video-test-on-kling-4-5-preview-01931273"></a>
 <a href="https://x.com/DityaZayn/status/2134519876001931273"><img src="https://pbs.twimg.com/amplify_video_thumb/2134519542147936256/img/uc8s58Al1YDzdSNe.jpg" width="240" alt="《ELEMENTAL CLASH》：可灵 4.5 Preview 图生视频测试"></a><br>
@@ -122,5 +133,7 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 <a href="https://x.com/DityaZayn">@DityaZayn</a>
 <br><a href="https://x.com/DityaZayn/status/2134519876001931273">原帖</a> · 2026-12-20
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
