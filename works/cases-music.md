@@ -4,7 +4,7 @@
 
 Music videos, singing and lip sync.
 
-9 works. This page shows 9.
+11 works. This page shows 11.
 
 <table>
 <tr>
@@ -76,6 +76,15 @@ The author generates a 30-second clip from a prompt, then asks GPT-6.3 Astra for
 <br><a href="https://x.com/opener_ai/status/2132013361030103531">Post</a> · 2026-12-13
 </td>
 <td width="33%" valign="top">
+<a id="x-music-video-remake-ring-pop-part-time-job-edition-using-kling-4-5-pre-75202770"></a>
+<a href="https://x.com/QgnVmh/status/2135692500975202770"><img src="https://pbs.twimg.com/amplify_video_thumb/2135692433329623040/img/izMCm28ijYaMxGnM.jpg" width="240" alt="Music video remake “Ring Pop” part-time job edition using Kling 4.5 Preview on Krea"></a><br>
+<b><a href="https://x.com/QgnVmh/status/2135692500975202770">Music video remake “Ring Pop” part-time job edition using Kling 4.5 Preview on Krea</a></b><br>
+A remake of the author's earlier music video after Kling 4.5 Preview arrived on Krea. Music is from Suno, images from Krea 2 and GPT Image 2, with Real-ESRGAN upscaling. The openi…<br>
+<sub>Krea 上线可灵 4.5 Preview 后，作者对旧 MV 做了重制。音乐来自 Suno，图像来自 Krea 2 与 GPT Image 2，并用 Real-ESRGAN 放大。开场是带晾衣绳和红色水箱的屋顶俯拍。</sub><br>
+<a href="https://x.com/QgnVmh">@QgnVmh</a>
+<br><a href="https://x.com/QgnVmh/status/2135692500975202770">Post</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
 <a id="x-chorus-music-video-for-jirai-funjatta-made-with-kling-4-5-preview-33203272"></a>
 <a href="https://x.com/daxwalkerp/status/2134619836433203272"><img src="https://pbs.twimg.com/amplify_video_thumb/2134552070233718784/img/eGd6NpRBPRa0lASG.jpg" width="240" alt="Chorus music video for Jirai Funjatta made with Kling 4.5 Preview"></a><br>
 <b><a href="https://x.com/daxwalkerp/status/2134619836433203272">Chorus music video for Jirai Funjatta made with Kling 4.5 Preview</a></b><br>
@@ -84,6 +93,8 @@ Chorus music video for a new song. The Muse video quota had run out, so the auth
 <a href="https://x.com/daxwalkerp">@daxwalkerp</a>
 <br><a href="https://x.com/daxwalkerp/status/2134619836433203272">Post</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-45-second-musical-about-unsaved-work-made-with-kling-4-5-preview-63034459"></a>
 <a href="https://x.com/HanaPetalAI/status/2135329502163034459"><img src="https://pbs.twimg.com/amplify_video_thumb/2134494253397192704/img/ADKq8wZ8oJrDnx5C.jpg" width="240" alt="45-second musical about unsaved work, made with Kling 4.5 Preview"></a><br>
@@ -93,5 +104,15 @@ The second short in a series that turns everyday despair into a musical: after t
 <a href="https://x.com/HanaPetalAI">@HanaPetalAI</a>
 <br><a href="https://x.com/HanaPetalAI/status/2135329502163034459">Post</a> · 2026-12-22
 </td>
+<td width="33%" valign="top">
+<a id="x-dance-clip-made-with-kling-4-5-preview-04753416"></a>
+<a href="https://x.com/Fish1ee_/status/2135604109604753416"><img src="https://pbs.twimg.com/amplify_video_thumb/2135603935553728512/img/q2m-p-eb566HI8NH.jpg" width="240" alt="Dance clip made with Kling 4.5 Preview"></a><br>
+<b><a href="https://x.com/Fish1ee_/status/2135604109604753416">Dance clip made with Kling 4.5 Preview</a></b><br>
+A short dance video posted as made with Kling 4.5 Preview. Frames show an anime schoolgirl first seated at a classroom desk, then dancing between empty desks by the windows.<br>
+<sub>一条标注为可灵 4.5 Preview 制作的舞蹈短视频。画面先是动画女学生坐在教室课桌前，随后在窗边空课桌之间跳舞。</sub><br>
+<a href="https://x.com/Fish1ee_">@Fish1ee_</a>
+<br><a href="https://x.com/Fish1ee_/status/2135604109604753416">Post</a> · 2026-12-23
+</td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

@@ -4,7 +4,7 @@
 
 Anime, 2D, stop-motion and stylized animation.
 
-88 works. This page shows 88.
+98 works. This page shows 98.
 
 <table>
 <tr>
@@ -202,6 +202,17 @@ An anime fight clip of Tanjiro, in the body of Yoriichi, facing the demons, made
 <br><a href="https://x.com/K1Motion1/status/2134086688200618209">Post</a> · 2026-12-19
 </td>
 <td width="33%" valign="top">
+<a id="x-five-glasses-wearing-characters-reunite-in-a-kling-4-5-preview-specia-51967809"></a>
+<a href="https://x.com/kuroneko3ai/status/2135510700151967809"><img src="https://pbs.twimg.com/amplify_video_thumb/2135484128321835008/img/WTbHxRlUeZZym7Jf.jpg" width="240" alt="Five glasses-wearing characters reunite in a Kling 4.5 Preview special"></a><br>
+<b><a href="https://x.com/kuroneko3ai/status/2135510700151967809">Five glasses-wearing characters reunite in a Kling 4.5 Preview special</a></b><br>
+A special animation gathering five previously featured glasses-wearing characters, made with Kling 4.5 Preview and ChatGPT. The opening frame shows the five standing in a row agai…<br>
+<sub>用可灵 4.5 Preview 与 ChatGPT 制作的特别动画，让此前登场的五位戴眼镜角色聚在一起。开场画面是五人并排站在浅蓝色背景前。</sub><br>
+<a href="https://x.com/kuroneko3ai">@kuroneko3ai</a>
+<br><a href="https://x.com/kuroneko3ai/status/2135510700151967809">Post</a> · 2026-12-22
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-saitama-vs-saitama-animation-battle-96091605"></a>
 <a href="https://x.com/xEmiliayy/status/2134738909196091605"><img src="https://pbs.twimg.com/media/HaAdEFkWMAAJTay.jpg" width="240" alt="Saitama vs. Saitama animation battle"></a><br>
 <b><a href="https://x.com/xEmiliayy/status/2134738909196091605">Saitama vs. Saitama animation battle</a></b><br>
@@ -210,8 +221,6 @@ An anime clip of two Saitama figures facing off against a red sky, one stretchin
 <a href="https://x.com/xEmiliayy">@xEmiliayy</a>
 <br><a href="https://x.com/xEmiliayy/status/2134738909196091605">Post</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-twilight-exorcist-kunoichi-45-seconds-of-anime-action-81310390"></a>
 <a href="https://x.com/towya_aillust/status/2131720079981310390"><img src="https://pbs.twimg.com/amplify_video_thumb/2131719539339730944/img/HVzn0UjOm_64WRqt.jpg" width="240" alt="Twilight Exorcist Kunoichi: 45 seconds of anime action"></a><br>
@@ -231,6 +240,8 @@ A two-clip anime short made with Kling 4.5 Preview on OiiOii about a lamp-keeper
 <a href="https://x.com/xIrissy">@xIrissy</a>
 <br><a href="https://x.com/xIrissy/status/2133972998332014690">Post</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-niji-8-frames-brought-to-life-14760045"></a>
 <a href="https://x.com/K293310/status/2132981530414760045"><img src="https://pbs.twimg.com/amplify_video_thumb/2132967556667539456/img/RXxApqaaX80sP5up.jpg" width="240" alt="niji 8 frames brought to life"></a><br>
@@ -240,8 +251,6 @@ An anime-style clip combining niji 8 imagery with Kling 4.5 Preview.<br>
 <a href="https://x.com/K293310">@K293310</a>
 <br><a href="https://x.com/K293310/status/2132981530414760045">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-atmospheric-art-from-text-alone-44479285"></a>
 <a href="https://x.com/studio_oneroom/status/2131910919844479285"><img src="https://pbs.twimg.com/amplify_video_thumb/2131910843386437632/img/hCcF9C1IZktE6KSZ.jpg" width="240" alt="Atmospheric art from text alone"></a><br>
@@ -260,6 +269,8 @@ The author notes that even with lots of overlapping motion, characters and objec
 <a href="https://x.com/nbykos">@nbykos</a>
 <br><a href="https://x.com/nbykos/status/2131302528436572496">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-a-paper-character-who-wants-a-third-dimension-97796275"></a>
 <a href="https://x.com/ozansihay/status/2132192164897796275"><img src="https://pbs.twimg.com/amplify_video_thumb/2132191654819880960/img/6M0EilzWHQnRQpEA.jpg" width="240" alt="A paper character who wants a third dimension"></a><br>
@@ -269,8 +280,6 @@ Turkish creator ozansihay tells the story of a 2D paper character reaching for 3
 <a href="https://x.com/ozansihay">@ozansihay</a>
 <br><a href="https://x.com/ozansihay/status/2132192164897796275">Post</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-one-minute-2d-anime-showdown-of-clefable-vs-dark-lugia-made-with-kling-11712714"></a>
 <a href="https://x.com/martindacol/status/2135031154411712714"><img src="https://pbs.twimg.com/amplify_video_thumb/2135031098107457536/img/A3d51GnS9i6Kss87.jpg" width="240" alt="One-minute 2D anime showdown of Clefable vs Dark Lugia, made with Kling 4.5"></a><br>
@@ -289,6 +298,8 @@ Stop-motion style test; the author says cartoon-style prompts work well.<br>
 <a href="https://x.com/nbykos">@nbykos</a>
 <br><a href="https://x.com/nbykos/status/2131301244316868647">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-while-youre-away-an-original-short-about-a-puppy-left-home-alone-46300872"></a>
 <a href="https://x.com/mad_dogdebt/status/2134079165146300872"><img src="https://pbs.twimg.com/amplify_video_thumb/2134079082589810688/img/sFKJ6ONxg5MKMWvp.jpg" width="240" alt="While You're Away, an original short about a puppy left home alone"></a><br>
@@ -298,8 +309,6 @@ An original AI short animation about what happens when a puppy is left home alon
 <a href="https://x.com/mad_dogdebt">@mad_dogdebt</a>
 <br><a href="https://x.com/mad_dogdebt/status/2134079165146300872">Post</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-denji-vs-reze-animation-made-with-kling-4-5-43571251"></a>
 <a href="https://x.com/tsmotion7/status/2134804764143571251"><img src="https://pbs.twimg.com/amplify_video_thumb/2134804736205295616/img/UbQGDe8rHLcnvBAq.jpg" width="240" alt="Denji vs Reze animation made with Kling 4.5"></a><br>
@@ -318,6 +327,8 @@ A Kling 4.5 rendition of the Yu Yu Hakusho episode in which a young tanuki repay
 <a href="https://x.com/ryo_animanga">@ryo_animanga</a>
 <br><a href="https://x.com/ryo_animanga/status/2133698768235368789">Post</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-illumination-girl-and-a-butterfly-drawn-to-her-glow-92238319"></a>
 <a href="https://x.com/SA31TK/status/2134238121592238319"><img src="https://pbs.twimg.com/amplify_video_thumb/2134238053778771968/img/07chBx1ZdjKKViHi.jpg" width="240" alt="Illumination Girl and a butterfly drawn to her glow"></a><br>
@@ -327,8 +338,6 @@ A short of a girl wrapped in light as a butterfly flutters closer, created with 
 <a href="https://x.com/SA31TK">@SA31TK</a>
 <br><a href="https://x.com/SA31TK/status/2134238121592238319">Post</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-zodiac-animals-race-short-anime-09936735"></a>
 <a href="https://x.com/CHIBIKURO_QnQ/status/2133883059409936735"><img src="https://pbs.twimg.com/amplify_video_thumb/2133882854191087616/img/MXwgjfj-JAOh2gpK.jpg" width="240" alt="Zodiac animals race short anime"></a><br>
@@ -347,6 +356,8 @@ A Year of the Goat greeting generated with Kling 4.5. The post wishes sweetness 
 <a href="https://x.com/ShiMengKitchen">@ShiMengKitchen</a>
 <br><a href="https://x.com/ShiMengKitchen/status/2135001944213381448">Post</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-one-midjourney-v9-reference-then-kling-s-own-look-49916152"></a>
 <a href="https://x.com/studio_oneroom/status/2131734090449916152"><img src="https://pbs.twimg.com/amplify_video_thumb/2131733320652513280/img/_AYTNKyEmqH7i4yb.jpg" width="240" alt="One Midjourney v9 reference, then Kling's own look"></a><br>
@@ -356,8 +367,6 @@ Starting from one Midjourney v9 image, the first ~11 seconds keep that look, the
 <a href="https://x.com/studio_oneroom">@studio_oneroom</a>
 <br><a href="https://x.com/studio_oneroom/status/2131734090449916152">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-ink-wash-swordsman-on-a-rainy-bridge-37188390"></a>
 <a href="https://x.com/sunra_ai/status/2132501655837188390"><img src="https://pbs.twimg.com/amplify_video_thumb/2132500852153917440/img/7u-212wtfcvxs1ST.jpg" width="240" alt="Ink-wash swordsman on a rainy bridge"></a><br>
@@ -377,6 +386,8 @@ A 45-second Havoc in Heaven clip generated directly with Kling 4.5. The author p
 <br><a href="https://x.com/TanLuAI/status/2134215963264659636">Post</a> · 2026-12-19
 <details><summary>Prompt</summary><p>严格以提供的图片作为视频第一帧，完整继承首帧中的暗黑东方神话写实电影CG质感、虚幻引擎5级电影特效精度、压抑厚重的灰黑风暴云海色调、角色造型比例与宏大巨物空间尺度。创作一段45秒、12个层层递进的史诗动作分镜、16:9宽银幕、24fps的《黑神话：悟空》级别暗黑写实神魔动作大片《大闹天宫》。真实35mm电影胶片颗粒、体积风暴雷云、战损金属甲胄反光与沉重物理重力破坏反馈。全程非2D动漫、非卡通渲染。<br><br>【角色与三阶敌方巨物锁定（文字版全能参考）】<br>主角（齐天大圣孙悟空）：精悍凶悍的东方写实神魔战神猴王，金褐色细腻写实兽毛与桀骜冷峻五官，双目燃起灼热暗金火眼金睛；头戴做旧凤翅紫金冠，冠顶两根超长鲜红雉鸡尾翎迎风狂舞；身披战损暗金锁子黄金甲，背后系巨幅破损深血红色长披风；手持沉重斑驳的乌黑玄铁如意金箍棒（两端浮雕暗金箍圈，碰撞迸发真实火星与暗红电弧，绝不无故软化变形）。<br>敌方三层量级递进阵营：<br>1. 第一层（凡兵蚁海）：密密麻麻如黑色钢铁潮水的十万黑甲天兵阵列；<br>2. 第二层（百米巨神）：四尊百米高暗金青铜重甲四大天王——首战单挑者双手挥舞百米青铜巨剑；随后合围的三尊分别怀抱百米玉琵琶、巨臂盘绕百米黑鳞赤角魔龙、高举遮天旋转暗金混元巨伞；<br>3. 第三层（万丈至高法相）：横跨整片苍穹天际线的万丈暗金如来巨佛巍峨上半身真容，以及五指如连绵山脉般朝下覆压盖顶的遮天金色佛掌（绝非孤立竖立的小手掌雕塑）。<br>光影与色盘弧线：0至18秒低饱和风暴灰黑与暗金冷光；18至26秒漫天万道赤金火棒点亮雷云，随即在27秒被巨佛遮天阴影彻底吞没压暗；36.5至41.5秒反杀破掌瞬间全屏炸裂为极高反差炽烈血红、纯黑与熔金冲击色块；41.5至45秒重归灰黑风暴云海，仅留铺满下半屏的巨幅深血红披风与漫天飘坠的金红余烬。全程保留云海平面与断裂白玉天桥作百倍巨物比例参照，严禁巨神与佛掌缩水。<br><br>【45秒五阶波浪递进电影分镜（12镜无缝推进，禁360°环绕，零发呆空镜）】<br>[00:00-00:03.0] 镜头01（第一阶·起势破阵）：严格承接首帧，大圣独立断裂白玉天桥直面十万黑甲天兵与云海后四尊百米天王巨影，血红披风狂舞；猛切大圣冷峻侧脸极近特写，暗金火眼金睛骤然暴亮，獠牙微露桀骜狂笑，右手金箍棒猛顿桥面踏碎石阶如雷霆暴射冲出！<br>[00:03.0-00:07.0] 镜头02（贴身冲杀接90度垂直上帝俯拍 · 一棒清场十万天兵）：贴身手持跟拍大圣冲入黑甲兵海狂暴横扫，沉重铁棒将前排重甲天兵连人带戟砸得甲碎飞溅；瞬间拉升至90度正上方垂直俯瞰兵海——大圣在黑压压人海中央极速旋棒，炸开一圈炽烈红金火焰气浪漩涡，将方圆百米数千天兵呈同心圆摧枯拉朽全部掀飞！（严禁切任何牌坊城门建筑镜头，直接接天王劈剑！）<br>[00:07.0-00:10.5] 镜头03（第二阶·单挑打透首王 · 硬架百米劈天巨剑）：兵海刚被掀开，正前方第一尊百米暗金巨神（增长天王）已从黑云中俯身怒斩，双手挥动山岳般的百米青铜巨剑撕裂云层迎头劈落！大圣双足犁裂石桥，双手横举乌铁金箍棒正面死死硬架百米剑锋——接触点炸开刺目火星球与环形激波，身后白玉栏杆寸寸粉碎！<br>[00:10.5-00:14.0] 镜头04（踏剑脊逆行冲天 · 贴脸一棒爆碎天王面甲）：大圣怒吼发力震偏巨剑，借力翻身跃上倾斜宽阔的百米金属剑脊，迎着狂风沿剑身一路极速狂奔直冲高空，高高跃至增长天王巨脸正前方双手抡起金箍棒当头全力重劈——直接将其暗金头盔与面甲砸得粉碎爆开金火，百米巨神仰面轰然坠入云渊！<br>[00:14.0-00:18.0] 镜头05（第三阶·三神绝杀合围封死退路）：同伴被秒激怒其余三尊百米天王同时出手！大广角全景展现左、右、上三面绝杀合围：左侧百米天王猛拨巨型玉琵琶轰出数道撕裂云海的金色音刃；右侧百米天王探出巨臂，原本盘绕在其手臂上的百米黑鳞赤角魔龙咆哮脱臂扑咬而来；头顶上方第四尊百米天王倒扣撑开遮天蔽日的旋转暗金混元巨伞当头罩落——三股毁灭力量从三面将半空中的大圣彻底封入黑暗死局！<br>[00:18.0-00:21.0] 镜头06（拔毫毛猛吹 · 一棒化万棒神通觉醒）：昏暗伞影压顶的半空中，切大圣正面中近景特写——面对三面绝杀他不退反笑，左手从脑后拔下一撮璀璨金毫凑到唇边猛然一吹！金风离口瞬间炸成漫天金星，他右手将金箍棒抛向高空——乌黑金箍棒在雷云中迎风极速分裂复制，一化十、十化百、百化万，眨眼间在苍穹列阵化作成千上万根燃烧着赤金烈焰的擎天巨棒风暴悬空铮鸣！<br>[00:21.0-00:26.0] 镜头07（第一高潮奇观 · 万棒归宗赤金暴雨一招团灭三神）：大圣悬立半空单手霸道挥落！极广史诗大远景：遮天蔽日的万道燃烧赤金巨棒化作三股狂暴的赤金流星暴雨洪流，向左右上三路同时逆冲横推——左路千棒齐发将百米玉琵琶连同天王正面贯穿轰爆；右路千棒如暴雨将扑来的百米黑鳞魔龙与右侧天王死死钉穿炸碎；上路千棒冲天逆袭将遮天混元巨伞连同上方天王从中心撕裂轰成漫天千米高的三团暗金火云！大圣孤身傲立于漫天飞旋铮鸣的万棒金光阵列中央，气焰狂妄至极点！<br>[00:26.0-00:31.0] 镜头08（第四阶·极盛转极衰 · 万丈巨佛真身翻掌凌空震碎万棒）：正当漫天万棒辉煌铮鸣之际，九天之上漆黑雷云突然被至高天威向两侧生生排开，显露出一尊横跨整片天际线、高达万丈的暗金如来巨佛巍峨上半身法相，低垂金色巨眸冷漠俯视！采用大圣身后的极低机位超广角仰拍：万丈巨佛缓缓翻手，将如整片大陆般庞大的五指金色巨掌掌心向下朝镜头正上方遮天蔽日覆压按落——巨掌尚未落下，仅凭降临的恐怖金色天威气浪，大圣周围悬空的漫天万道赤金分身巨棒竟在半空同时凝滞、寸寸龟裂，瞬间全部崩碎化作金色飞灰彻底消散清零！五根山脉般巨大的金指彻底遮黑整片天空！<br>[00:31.0-00:35.0] 镜头09（神通尽碎独棒死扛 · 铁棒压弯仙岛断裂下沉）：万丈金色佛掌掌纹清晰如山脉压顶，直接重重压在大圣双手横举的唯一一根本体乌铁金箍棒上！（直接切入极限死扛角力状态，绝不出现空手背棒发呆画面！）大圣在破碎白玉仙台上双膝跪穿岩层，锁子黄金甲片片崩裂、嘴角溢血、血红披风撕裂飞舞，坚硬的乌铁金箍棒在山岳巨掌重压下被硬生生压弯成极限满弓；切远景侧面，大圣脚下整座百米宽的悬浮汉白玉仙岛承受不住万丈佛掌天威，从中央轰然折断成数块巨岩向无底云渊崩塌下沉！<br>[00:35.0-00:36.5] 镜头10（1.5秒死寂极端特写 · 火眼燃起不屈焚天血焰）：镜头极速推至大圣布满尘灰血污的双目极近特写，时间骤慢近乎静止；悬停飞溅的碎石间，他紧咬獠牙，暗金瞳孔深处轰然炸开狂暴不屈的炽烈血红神焰，全身铠甲缝隙喷薄出黑红毁灭雷电！<br>[00:36.5-00:41.5] 镜头11（第五阶·终极高潮 · 孤勇人棒合一化血红彗星正面轰穿万丈佛掌）：无分身、无退路！大圣双足猛然蹬碎正在下沉的仙岛残岩，双手紧抱瞬间暴涨百米、缠绕狂暴黑红雷焰的擎天金箍棒，连人带棒化作一道撕裂漆黑苍穹的炽烈血红彗星，自下而上朝遮天金色佛掌逆天极速冲撞而去！高速仰拍追踪镜头紧贴冲锋轨迹：百米黑红巨棒顶端正面悍然撞入万丈金色佛掌正掌心——全屏瞬间爆成极高反差的黑红熔金冲击画面！清晰展现万丈金色佛掌从掌心爆开贯穿五根巨指的蛛网状刺目血红裂纹，下一瞬大圣人棒合一直接从巨掌掌背破穿冲出九天，整只万丈金色佛掌在苍穹轰然解体炸裂，化作横跨整片天际线的漫天金红流星火雨！（全程聚焦空中万丈巨掌粉碎解体，严禁切入任何地面宫殿房屋爆炸镜头！）<br>[00:41.5-00:45.0] 镜头12（最后3.5秒封神背影定格 · 巨幅血海红披风铺满宽银幕）：毁天灭地的轰鸣骤然归于苍凉寂静。大广角极低机位仰拍背影定格：翻滚的灰黑风暴云海之上，漫天粉碎的暗金佛掌残片与血红余烬如暴雪缓缓飘落；大圣孤身傲立于破云残岩最高处，右手单肩斜扛乌黑金箍棒，头顶两根超长鲜红雉鸡尾翎笔直刺向被捅穿的苍穹，身后巨幅深血红色破损长披风在罡风中猛然舒展鼓荡，如一片翻涌的暗红血海铺满整个宽银幕下半幅！最后半秒他微偏冷峻猴王侧脸，暗金火眼在黑影中凛冽一亮定格结束。<br><br>【摄影机调度与防暗坑约束】<br>IMAX电影级变形宽银幕调度：贴身手持肉搏跟拍、90度垂直上帝俯拍、踏剑逆行跟拍、极广史诗万棒全景、极低机位万丈巨佛覆掌压顶仰拍与血红彗星逆天冲撞追踪镜头无缝衔接；严禁任何360度连续环绕运镜（No 360-degree camera orbits），严禁切入无关的南天门牌坊或地面宫殿空镜，严禁角色背棒站立发呆，严禁激光柱站桩对射。<br><br>【声音设计（零对白 · 两次反差转折 + 1.5s死寂抽音真空 + 延迟0.35s裂天音爆）】<br>全程严禁任何人物对白、旁白或人声唱词！<br>- 00:00-00:14：高空罡风披风抽打声、顿碎石桥闷响，炸入紧凑狂暴的中国巨型战鼓与低音铜管交响，咬合兵海旋风轰鸣、百米巨剑金铁擦火脆响与砸碎天王面甲重音；<br>- 00:14-00:26（万棒第一高潮）：琵琶裂空弦音与魔龙咆哮压迫而下，第18秒一声轻灵清脆的吹气金风声后，万道赤金巨棒在空中发出震天动地的金属蜂鸣共鸣，随即三路齐发引爆连环雷霆轰炸巨响；<br>- 00:26-00:35（天威清零压抑）：万棒铮鸣被一声沉重如天塌的超低频梵音铜号瞬间掐断，伴随万道金棒如琉璃碎裂成灰的凄厉脆响、大地仙岛崩裂隆隆巨响与本体乌铁棒被压弯的刺耳金属呻吟；<br>- 00:35.0-00:36.5（死寂抽音真空）：全部战鼓、梵音与风雷杂音瞬间骤降30dB归于绝对死寂真空，仅留一声沉重如闷雷的心跳搏动与血焰点燃爆裂声；<br>- 00:36.5-00:41.5（延迟终极爆破）：血红巨棒撞入佛掌掌心瞬间先给一声极脆极亮的近距金石崩裂脆响，延迟0.35秒后轰然砸出震撼天地的超低频裂天音爆与全频段战鼓唢呐最高潮；<br>- 00:41.5-00:45.0：一切配乐与轰鸣戛然而止，只剩苍凉高空狂风、金红余烬飘落细响、巨幅红披风猎猎鼓荡声，以及收尾一锤低沉巨鼓余音。<br><br>【画质与负面约束】<br>纯写实暗黑东方神话电影级3D CG质感，真实兽毛、战损铸铁与体积云雾；严禁2D动漫平涂线条、严禁廉价手游高亮荧光塑料感、严禁孤立竖直手掌雕塑构图（必须展现万丈巨佛上半身自上而下翻掌覆压）、严禁出现任何文字、字幕、Logo或水印。No 2D anime style, no cel shading, no 360-degree orbits, no dialogue, no readable text, no subtitles, no watermarks.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-a-boy-s-acting-and-effects-70831324"></a>
 <a href="https://x.com/_3912657840/status/2131313050170831324"><img src="https://pbs.twimg.com/amplify_video_thumb/2131309605062078464/img/74t8VFspZo1fWE2p.jpg" width="240" alt="A boy's acting and effects"></a><br>
@@ -386,8 +397,6 @@ The author highlights the boy's facial acting, stronger direction and sharper ef
 <a href="https://x.com/_3912657840">@_3912657840</a>
 <br><a href="https://x.com/_3912657840/status/2131313050170831324">Post</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-45-seconds-from-a-single-storyboard-keyframe-58825869"></a>
 <a href="https://x.com/towya_aillust/status/2131318867758825869"><img src="https://pbs.twimg.com/amplify_video_thumb/2131318484185538560/img/_esEl8hePe6BbNUh.jpg" width="240" alt="45 seconds from a single storyboard keyframe"></a><br>
@@ -406,6 +415,8 @@ An anime clip made with Kling 4.5 and GPT-6.3 Astra; the author rates Kling 4.5 
 <a href="https://x.com/david_onchain_">@david_onchain_</a>
 <br><a href="https://x.com/david_onchain_/status/2132252286147875214">Post</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-fast-paced-anime-made-with-gpt-6-3-astra-and-kling-4-5-12468047"></a>
 <a href="https://x.com/caesarscales/status/2132531580912468047"><img src="https://pbs.twimg.com/amplify_video_thumb/2132531416110080001/img/zSnZs_BB-AYb-FLS.jpg" width="240" alt="Fast-paced anime made with GPT-6.3 Astra and Kling 4.5"></a><br>
@@ -415,8 +426,6 @@ The author says faces and characters don't morph even with fast camera pacing.<b
 <a href="https://x.com/caesarscales">@caesarscales</a>
 <br><a href="https://x.com/caesarscales/status/2132531580912468047">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-jesus-vs-naruto-77383499"></a>
 <a href="https://x.com/JuanCarlos69388/status/2134753810677383499"><img src="https://pbs.twimg.com/amplify_video_thumb/2134753569521713152/img/0pHDijQAhCJ_wm4L.jpg" width="240" alt="Jesús vs. Naruto"></a><br>
@@ -435,6 +444,8 @@ The author argues 4.5 Preview is the best current model for animated films, poin
 <a href="https://x.com/steftranquillin">@steftranquillin</a>
 <br><a href="https://x.com/steftranquillin/status/2132457444760498502">Post</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-the-weakest-summoner-45s-one-shot-anime-70373632"></a>
 <a href="https://x.com/manibuildsAI/status/2133186672070373632"><img src="https://pbs.twimg.com/amplify_video_thumb/2133186574951292928/img/qDgCwXJlDXQTUyWU.jpg" width="240" alt="The Weakest Summoner: 45s one-shot anime with Japanese dialogue"></a><br>
@@ -444,8 +455,6 @@ A 45-second single-generation anime short with expressive character acting and n
 <a href="https://x.com/manibuildsAI">@manibuildsAI</a>
 <br><a href="https://x.com/manibuildsAI/status/2133186672070373632">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-90s-ova-style-45s-33-cuts-single-still-59806952"></a>
 <a href="https://x.com/MANISH1027512/status/2133193521259806952"><img src="https://pbs.twimg.com/amplify_video_thumb/2133192689806127104/img/XD5WL4URTc0lMYG4.jpg" width="240" alt="90s OVA-style 45s animation across 33 cuts from one still"></a><br>
@@ -464,6 +473,8 @@ The author made a Raka vs. Akaza piece on Flovaai with GPT 6.3 Astra and Kling 4
 <a href="https://x.com/Cupang1997">@Cupang1997</a>
 <br><a href="https://x.com/Cupang1997/status/2135306889517035687">Post</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-akatsuki-collecting-a-one-trillion-yen-bounty-on-majin-buu-made-with-k-57122175"></a>
 <a href="https://x.com/YouArtStudio/status/2135045318857122175"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135045283436232704/pu/img/lWMTrI4vwCzNEOBM.jpg" width="240" alt="Akatsuki collecting a one-trillion-yen bounty on Majin Buu, made with Kling 4.5 Preview"></a><br>
@@ -473,8 +484,6 @@ A crossover in which the Akatsuki arrive to collect a one-trillion-yen bounty on
 <a href="https://x.com/YouArtStudio">@YouArtStudio</a>
 <br><a href="https://x.com/YouArtStudio/status/2135045318857122175">Post</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-rooftop-fire-vs-silver-energy-anime-battle-38195313"></a>
 <a href="https://x.com/harboriis/status/2133498355238195313"><img src="https://pbs.twimg.com/amplify_video_thumb/2133497405995954176/img/d7J4QqUhN7HzIBUm.jpg" width="240" alt="Rooftop anime battle: fire vs silver energy"></a><br>
@@ -493,6 +502,8 @@ An anime fight the author made with Kling 4.5 in GlbGPT, asking whether the mode
 <a href="https://x.com/Cupang1997">@Cupang1997</a>
 <br><a href="https://x.com/Cupang1997/status/2134308634318590189">Post</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-anime-scene-of-a-script-read-then-a-salon-haircut-40650985"></a>
 <a href="https://x.com/Buzzcut_seiyuu/status/2134634365640650985"><img src="https://pbs.twimg.com/amplify_video_thumb/2134634333734592512/img/-f07CD-L4v_pUj2c.jpg" width="240" alt="Anime scene of a script read, then a salon haircut"></a><br>
@@ -502,8 +513,15 @@ The author says this clip was made with Kling 4.5 Preview. The video shows an an
 <a href="https://x.com/Buzzcut_seiyuu">@Buzzcut_seiyuu</a>
 <br><a href="https://x.com/Buzzcut_seiyuu/status/2134634365640650985">Post</a> · 2026-12-20
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="x-image-plus-prompt-animation-demo-made-with-kling-4-5-73507648"></a>
+<a href="https://x.com/akaikigoahead/status/2135518966273507648"><img src="https://pbs.twimg.com/amplify_video_thumb/2135518818084560896/img/7Ma-QI-iAEj-wQ49.jpg" width="240" alt="Image-plus-prompt animation demo made with Kling 4.5"></a><br>
+<b><a href="https://x.com/akaikigoahead/status/2135518966273507648">Image-plus-prompt animation demo made with Kling 4.5</a></b><br>
+A demonstration of animating an image with a prompt in Kling 4.5. The author says the later two versions cost about 50 yuan in total. Frames show a bald figure in a black suit hol…<br>
+<sub>演示用可灵 4.5 以图片加提示词生成动画。作者说明后面两版合计花费约 50 元。画面包括电梯里穿黑西装、手持手枪的光头人物，以及办公走廊里与两人对打。片段带有可灵 AI 4.5 Preview 标记。</sub><br>
+<a href="https://x.com/akaikigoahead">@akaikigoahead</a>
+<br><a href="https://x.com/akaikigoahead/status/2135518966273507648">Post</a> · 2026-12-22
+</td>
 <td width="33%" valign="top">
 <a id="x-fixing-berserk-2016-with-text-only-kling-4-5-92955699"></a>
 <a href="https://x.com/BibonV/status/2134667594992955699"><img src="https://pbs.twimg.com/amplify_video_thumb/2134664247921586177/img/1wyKtjQ7mZ7QhZ04.jpg" width="240" alt="Fixing Berserk (2016) with text-only Kling 4.5"></a><br>
@@ -513,6 +531,8 @@ A side-by-side remake of Berserk: left is a text-prompt-only Kling 4.5 Preview g
 <a href="https://x.com/BibonV">@BibonV</a>
 <br><a href="https://x.com/BibonV/status/2134667594992955699">Post</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-ten-popular-kling-4-5-preview-animation-styles-with-matching-prompts-31565131"></a>
 <a href="https://x.com/zhouluobo/status/2134247273131565131"><img src="https://pbs.twimg.com/media/HZ5d3sDWAAAv990.jpg" width="240" alt="Ten popular Kling 4.5 Preview animation styles with matching prompts"></a><br>
@@ -531,8 +551,6 @@ A chibi-style short about an inn keeper whose bedtime is interrupted by guests, 
 <a href="https://x.com/tsukuyomi2021">@tsukuyomi2021</a>
 <br><a href="https://x.com/tsukuyomi2021/status/2133170273335886108">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-chinese-myth-showdown-from-two-frames-01847127"></a>
 <a href="https://x.com/MANISH1027512/status/2132774632201847127"><img src="https://pbs.twimg.com/amplify_video_thumb/2132771828351606784/img/XGddpgxNXLBtjwzE.jpg" width="240" alt="Chinese myth showdown from two frames"></a><br>
@@ -543,6 +561,8 @@ A 45-second vertical myth battle generated from a first and last frame; the auth
 <br><a href="https://x.com/MANISH1027512/status/2132774632201847127">Post</a> · 2026-12-15
 <details><summary>Prompt</summary><p>45秒，9:16竖屏，顶级中国神话动画电影的终极高燃决战段落。请严格按下面时间码直接剪出完整、极速、凌厉的多机位动作戏，第一帧零前戏即刻炸开开打。极高速、凶猛、精准、干净利落，全程高能无拖沓。<br><br>四位角色与神兽身份从头到尾严格固定，绝不互相变形或融合：<br>- 姜子牙（首帧左下白须老仙师）：白发银须、青玉莲冠、象牙白仙鹤纹道袍（胸腰挂八卦太极铜镜、孔雀翎青玉流苏），右手金色打神鞭、左手金色封神榜古卷，施展金色古篆符文与青金神雷。<br>- 玄袍仙尊（首帧右上黑发冷峻仙尊）：黑长发高冠、黑金龙纹玄甲仙袍、飘扬半透明金纱，头顶巨型金色太极星辰八卦大阵、掌托黄金星轨法球，施展旋转太极金轮、星辰雷矛与重力星阵。<br>- 四不相（尾帧下方神兽）：青玉鹿角、金焰狂鬃、青瞳、翠绿龙鳞护胸麒麟神驹，四蹄踏青绿灵火与金雷。<br>- 应龙（尾帧上方巨兽）：双翼遮天、苍青龙鳞、白金长鬃、黄金巨翼闪耀电弧的远古神龙，双爪紧攥狂暴炽金雷球、口吐苍青雷息、龙尾卷起百米苍白罡风龙卷。<br><br>视觉质感与动作风格：完整保留首尾原画极高精度的三维神话电影CG、金属反光、飘动绸缎、厚重雷云与飞瀑悬崖；同时将全部运动规律、镜头语言和打击特效注入顶级剧场版日系动漫 sakuga 核心——《鬼灭之刃》飞碟桌式3D极速穿梭跟拍与铺满全屏的发光元素粒子流、《咒术回战》式瞬间领域展开与高速空间折返、以及中村丰式几何方块碎石崩裂。每次高速冲刺与瞬闪必带短促锐利的手绘涂抹帧（smear frames）与青金/赤金残影拖尾；最重的硬碰硬瞬间才瞬切1至3帧极高反差黑白粗墨线配青翠或炽金色块的二维冲击帧（impact frames），并立刻切回精细三维CG。大量运用动作接动作匹配硬切与延迟物理爆破（人与神兽已极速掠过，身后的云墙、石柱和山脊才迟半拍整片崩裂爆开）。全片只在39.2至40.0秒终极对冲前骤静悬停一次（约0.8秒），其余全程疾速狂飙。严禁慢动作展示、摆拍、长时间蓄力、站桩对波、人物变形融合、无意义乱抖、频繁白屏。右上角尽量留出干净云空，画面无文字、无字幕、无标志。<br><br>00–03s 承接首帧中央雷电交锋点，0.3秒内轰然炸出刺目金光气浪。低机位超广角，姜子牙眼神骤厉，右手打神鞭猛然一抽拉出锐利涂抹残影，左手封神榜轰然抖开，数百道耀眼金色古篆符文如追踪光刃破云直刺苍穹。镜头如穿云箭般紧贴金色符文洪流超高速仰角穿梭飙升。<br>03–07s 金色古篆光轨匹配硬切至玄袍仙尊冷峻双眸极近特写，他单掌骤然捏爆黄金星轨法球。头顶巨型太极星辰八卦大阵0.5秒内极速旋转扩爆、遮天蔽日笼罩整片天穹，数十道高速旋转的太极金轮与星辰雷矛暴雨般俯冲压下，与冲天古篆洪流半空惨烈硬撞，瞬切2帧高反差黑白粗墨线配青金色块二维冲击帧，立刻切回精细三维，头顶整层雷云轰然炸出百米深邃圆洞。<br>07–11s 35mm贴身平行高速跟拍，零站桩空战。姜子牙化作青白流光在暴雨般的星辰光矛间连续折线瞬闪，白袍孔雀翎拉出残影，打神鞭极速连劈斩断三根星矛，顺势甩出铺满竖屏的金色八卦雷网。玄袍仙尊瞬间闪现绕至侧上方，金纱掠满镜头遮幅硬切肩后反打，双指一划召唤数面高速旋转太极金盾硬生生顶爆雷网，电弧与火星填满画面。<br>11–15s 超低机位贴着浮空断裂的通天黑石柱极速横掠。两道黑金与青白身影在石柱群间擦身闪现交锋三次，人已瞬移至数里之外，身后三座百米通天黑石柱才迟半拍齐根错开、轰然崩碎成漫天中村丰式几何方块碎石冲天飞散。<br>15–19s 玄袍仙尊催动太极阵重力轰然下压，姜子牙凌空急刹、双指并剑猛拍金色封神榜，脚下云海轰然撕裂出璀璨翠金古篆传送巨阵。耀眼青绿雷光炸开，青玉鹿角、金焰狂鬃、翠绿龙鳞胸甲的四不相麒麟伴随雷鸣破界腾跃而出，四蹄踏火拉出翡翠青金闪电残影，凌空折线极速突刺，一蹄踩爆迎面劈下的巨型星辰雷矛。<br>19–23s 16mm超广角紧贴四不相鹿角后方高速俯冲推进。四不相如青金闪电般在密集落下的星轨光柱间高频S形折返瞬移，每踏虚空一步便炸开一圈青绿金焰音爆环，崩飞碎石与火浪从镜头两侧疯狂擦过，直扑高空玄袍仙尊面门。<br>23–27s 四不相一双发光青瞳极近特写，匹配硬切至玄袍仙尊冷酷结印。头顶巨型太极星阵中心骤然塌缩成漆黑雷暴漩涡，一双遮天蔽日的苍青黄金巨翼猛然撕破黑云张开，远古应龙仰天震怒龙吟，白金长鬃狂舞、双爪紧攥两团狂暴炽金雷球悍然俯冲而下。龙尾顺势一扫卷起百米苍白罡风龙卷，将下方飞瀑峭壁整片绞碎崩塌、水汽电离炸裂。<br>27–31s 高速长焦跟拍双神兽首次硬撼。应龙携雷暴飓风俯冲扑杀，四不相踏浮空方块碎石连续两次瞬闪擦过龙翼高速跃起，燃着翡翠金雷的铁蹄迎面狠蹬应龙紧攥雷球的巨爪。爪蹄硬撼瞬间爆出3帧高反差黑白手绘粗墨线配青金冲击帧，立刻切回三维大广角，恐怖气浪将四周云墙与瀑布水幕瞬间掀飞倒卷。<br>31–35s 四方高速立体混战穿插飙速。姜子牙甩出打神鞭携金色古篆锁链掠过应龙巨翼贴身突袭，玄袍仙尊踏旋转太极金轮瞬移拦截，双掌推爆星辰雷浪硬撼打神鞭。同屏背景中四不相与应龙在破碎雷云与峭壁间高速翻滚撕咬对拼，金雷、青焰、龙鳞与漫天火星粒子塞满9:16竖屏，极速切掠龙鳞火花特写与高速环绕全景。<br>35–39s 一片飞溅的青金龙鳞遮幅硬切正面极速后撤大广角。姜子牙瞬身稳跃骑上四不相之背，白须白袍狂舞，四不相仰天踏火冲刺，打神鞭与封神榜融汇万丈金色古篆神雷。上方苍穹，玄袍仙尊瞬移凌立于应龙之首正上方，背后巨型太极星辰八卦大阵彻底倾覆暴涨，应龙双翼遮天、双爪金雷炽烈膨胀、龙口汇聚毁天灭地的苍青雷息。<br>39–40.5s 全片唯一一次极短骤停休止。39.2至40.0秒声音瞬间抽空归于绝对静默，高空漫天碎石、火星、青金电弧与瀑布飞沫全部凝固一瞬。极速双切极近特写：姜子牙怒目挥鞭前指、玄袍仙尊冷眸下压太极，随即一声清脆锐利的雷火引爆脆响撕碎静默。<br>40.5–45s 画面与声浪同步轰然引爆。下方姜子牙御四不相踏火逆冲苍穹、打神鞭轰出刻满金色古篆的通天金色雷柱；上方玄袍仙尊御应龙倾覆太极星阵、应龙张口喷吐毁灭苍青雷息与双爪金雷悍然砸下。两道绝杀洪流在画面正中央轰然死磕对撞，连续闪切3帧高频黑白粗墨线与青金炽焰手绘冲击帧，极速拉回精准对齐尾帧的9:16史诗大广角：青翠与炽金巨型环形冲击波撕裂天地云海、漫天几何碎石向四周激射，在最强爆发巅峰凌厉收束。<br><br>声音只保留极具爆发力和空间感的现场非音乐音效：鞭梢破音障锐响、古篆法阵高频电鸣、太极星阵低频重压轰鸣、高速瞬移切风、通天石柱与瀑布山脊延迟崩裂、麒麟清越长啸、远古应龙震天咆哮、39.2至40.0秒绝对真空静默与一声脆响、终极雷火对撞惊天爆响。全程零背景音乐、无人声对白。Diegetic sound effects only. No background music, no soundtrack, no dialogue.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-2d-swordswoman-animation-on-a-bamboo-bridge-made-with-kling-4-5-previe-80027153"></a>
 <a href="https://x.com/liyue_ai/status/2135152081980027153"><img src="https://pbs.twimg.com/amplify_video_thumb/2135085580203782144/img/dQ-bzezb7DB0ZhYx.jpg" width="240" alt="2D swordswoman animation on a bamboo bridge, made with Kling 4.5 Preview"></a><br>
@@ -562,8 +582,6 @@ A clip captioned as figures in a New Year painting getting hungry, generated wit
 <a href="https://x.com/ShiMengKitchen">@ShiMengKitchen</a>
 <br><a href="https://x.com/ShiMengKitchen/status/2135189783555244210">Post</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-initial-d-style-mountain-drift-from-one-prompt-62798271"></a>
 <a href="https://x.com/xueyu1125/status/2133094786462798271"><img src="https://pbs.twimg.com/amplify_video_thumb/2133082408954347520/img/7lwtl-XNAIvNJbZA.jpg" width="240" alt="Initial D-style mountain drift from one prompt"></a><br>
@@ -572,6 +590,26 @@ An Initial D-style AE86 mountain drift scene generated in one go from a single p
 <sub>在 Renoise 上用可灵 4.5 Preview，一条提示词一次生成《头文字D》风格的 AE86 山道漂移。</sub><br>
 <a href="https://x.com/xueyu1125">@xueyu1125</a>
 <br><a href="https://x.com/xueyu1125/status/2133094786462798271">Post</a> · 2026-12-16
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-pickleball-showdown-animation-made-with-kling-4-5-73790977"></a>
+<a href="https://x.com/yutinghsueh/status/2135732882773790977"><img src="https://pbs.twimg.com/amplify_video_thumb/2135732749378158592/img/7xzz1G6ZdoaJLL1z.jpg" width="240" alt="Pickleball showdown animation made with Kling 4.5"></a><br>
+<b><a href="https://x.com/yutinghsueh/status/2135732882773790977">Pickleball showdown animation made with Kling 4.5</a></b><br>
+An AI pickleball animation made with Kling 4.5. The author says the prompt was adapted by Claude Opus 5.6 from a ping-pong animation by @akuai33, and that the characters were used…<br>
+<sub>用可灵 4.5 制作的 AI 匹克球动画。作者称提示词由 Claude Opus 5.6 根据 @akuai33 的乒乓球动画改编，角色经授权使用。开场画面是戴眼镜的年长男子在室内球场上扑向黄球。</sub><br>
+<a href="https://x.com/yutinghsueh">@yutinghsueh</a>
+<br><a href="https://x.com/yutinghsueh/status/2135732882773790977">Post</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
+<a id="x-gon-and-killua-versus-deku-and-bakugo-made-with-kling-4-5-preview-17425687"></a>
+<a href="https://x.com/callmeBeckley/status/2135892862017425687"><img src="https://pbs.twimg.com/amplify_video_thumb/2135891888003526656/img/Zxnk9d7wfDRhIcUH.jpg" width="240" alt="Gon and Killua versus Deku and Bakugo, made with Kling 4.5 Preview"></a><br>
+<b><a href="https://x.com/callmeBeckley/status/2135892862017425687">Gon and Killua versus Deku and Bakugo, made with Kling 4.5 Preview</a></b><br>
+A crossover clip pairing Gon and Killua with Deku and Bakugo, labeled as made with Kling 4.5 Preview. The opening frame shows Killua facing Bakugo on rocky ground.<br>
+<sub>小杰、奇犽与绿谷、爆豪的跨作品片段，标注为可灵 4.5 Preview 制作。开场画面是奇犽与爆豪在碎石地上对峙。</sub><br>
+<a href="https://x.com/callmeBeckley">@callmeBeckley</a>
+<br><a href="https://x.com/callmeBeckley/status/2135892862017425687">Post</a> · 2026-12-24
 </td>
 <td width="33%" valign="top">
 <a id="x-sentai-giant-robot-fireworks-45s-59091531"></a>
@@ -582,6 +620,8 @@ A 45-second tokusatsu-inspired anime clip packing a five-color sentai squad, gia
 <a href="https://x.com/pochire_ai5">@pochire_ai5</a>
 <br><a href="https://x.com/pochire_ai5/status/2133244325459091531">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-original-anime-action-to-stop-a-runaway-light-04241268"></a>
 <a href="https://x.com/zasuko_michiksa/status/2133698770504241268"><img src="https://pbs.twimg.com/amplify_video_thumb/2133596311681449985/img/W7od4qYdyM4jdYwM.jpg" width="240" alt="Original anime action to stop a runaway light"></a><br>
@@ -591,8 +631,6 @@ An original anime action scene made with Kling 4.5 in which Banakuma, later join
 <a href="https://x.com/zasuko_michiksa">@zasuko_michiksa</a>
 <br><a href="https://x.com/zasuko_michiksa/status/2133698770504241268">Post</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-testing-kling-4-5-text-to-video-with-a-12-000-character-prompt-07117618"></a>
 <a href="https://x.com/VoxcatAI/status/2134637323707117618"><img src="https://pbs.twimg.com/amplify_video_thumb/2134636468526321665/img/PCW8BRLYCvldMrxU.jpg" width="240" alt="Testing Kling 4.5 text-to-video with a 12,000-character prompt"></a><br>
@@ -611,6 +649,8 @@ A Chinese creator shares their first hands-on attempt combining GPT-6.3 Astra wi
 <a href="https://x.com/Rainandust">@Rainandust</a>
 <br><a href="https://x.com/Rainandust/status/2133344421127331935">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-retro-pixel-art-fighting-game-animation-18743383"></a>
 <a href="https://x.com/oden_ai_ai/status/2133186632018743383"><img src="https://pbs.twimg.com/amplify_video_thumb/2133164331001090048/img/_7hdL7I119Tu26S2.jpg" width="240" alt="Retro pixel-art fighting game animation"></a><br>
@@ -620,8 +660,6 @@ Nostalgic pixel-art fighting game clip created with GPT-6.3 Astra and Kling 4.5 
 <a href="https://x.com/oden_ai_ai">@oden_ai_ai</a>
 <br><a href="https://x.com/oden_ai_ai/status/2133186632018743383">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-hikari-and-fuku-find-a-star-in-a-puddle-made-with-kling-4-5-preview-15977820"></a>
 <a href="https://x.com/ronbox17/status/2134826096415977820"><img src="https://pbs.twimg.com/amplify_video_thumb/2134824826590404608/img/pPkbPgej8uIoI1i1.jpg" width="240" alt="Hikari and Fuku find a star in a puddle, made with Kling 4.5 Preview"></a><br>
@@ -631,6 +669,17 @@ Hikari and the owl Fuku look into a puddle and find a small star beside a yellow
 <a href="https://x.com/ronbox17">@ronbox17</a>
 <br><a href="https://x.com/ronbox17/status/2134826096415977820">Post</a> · 2026-12-21
 </td>
+<td width="33%" valign="top">
+<a id="x-kling-4-5-used-to-preview-game-skill-effects-and-color-mood-05288055"></a>
+<a href="https://x.com/caravfxaigc/status/2135631657705288055"><img src="https://pbs.twimg.com/amplify_video_thumb/2135630781699739650/img/Y0nZj0PsCuFZyNC-.jpg" width="240" alt="Kling 4.5 used to preview game skill effects and color mood"></a><br>
+<b><a href="https://x.com/caravfxaigc/status/2135631657705288055">Kling 4.5 used to preview game skill effects and color mood</a></b><br>
+The author says Kling 4.5 suits early game work for checking character skill effects and overall color mood. The post quotes the author's earlier game-PV test and is labeled Made…<br>
+<sub>作者认为可灵 4.5 适合在游戏前期验证角色技能特效和整体色调氛围。帖文引用了作者此前的游戏 PV 测试，并标注 Made with Kling 4.5 Preview。开场是粉发动画角色闭眼特写，胸前有发光的蓝色坠饰。</sub><br>
+<a href="https://x.com/caravfxaigc">@caravfxaigc</a>
+<br><a href="https://x.com/caravfxaigc/status/2135631657705288055">Post</a> · 2026-12-23
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-30-second-nightclub-one-against-five-fight-made-with-kling-4-5-from-pr-99505223"></a>
 <a href="https://x.com/cgnot996/status/2135149817399505223"><img src="https://pbs.twimg.com/amplify_video_thumb/2135042162236739584/img/W51RjwqUuhV5rFq8.jpg" width="240" alt="30-second nightclub one-against-five fight made with Kling 4.5 from prompts only"></a><br>
@@ -649,8 +698,6 @@ A Dragon Ball-style fight between a shirtless, powered-up Santa and the Grinch o
 <a href="https://x.com/YouArtStudio">@YouArtStudio</a>
 <br><a href="https://x.com/YouArtStudio/status/2135090019538759808">Post</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-anime-fight-the-author-says-switches-from-sakuga-to-chibi-comedy-made-63791969"></a>
 <a href="https://x.com/Danene6075/status/2135516201463791969"><img src="https://pbs.twimg.com/amplify_video_thumb/2135516046857523200/img/_PkULt66rczEQgIR.jpg" width="240" alt="Anime fight the author says switches from sakuga to chibi comedy, made with Kling 4.5"></a><br>
@@ -660,6 +707,8 @@ The author tried to make Kling 4.5 switch from serious anime sakuga into chibi c
 <a href="https://x.com/Danene6075">@Danene6075</a>
 <br><a href="https://x.com/Danene6075/status/2135516201463791969">Post</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-boruto-vs-gojo-anime-crossover-fight-49994971"></a>
 <a href="https://x.com/disneyhexed/status/2133494008449994971"><img src="https://pbs.twimg.com/amplify_video_thumb/2133493990523592704/img/OczfRCoiJawcYuhD.jpg" width="240" alt="Boruto vs Gojo anime crossover fight"></a><br>
@@ -678,8 +727,6 @@ An animation practice clip made with Kling 4.5 on SJinn.<br>
 <a href="https://x.com/oktadl">@oktadl</a>
 <br><a href="https://x.com/oktadl/status/2133802000907387206">Post</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-animation-made-with-kling-4-5-preview-on-pollo-ai-71485447"></a>
 <a href="https://x.com/Waywardinkco/status/2134377388171485447"><img src="https://pbs.twimg.com/media/HZ7Un_GWAAIcw_r.jpg" width="240" alt="Animation made with Kling 4.5 Preview on Pollo AI"></a><br>
@@ -689,6 +736,8 @@ An animation made with Kling 4.5 preview on Pollo AI; the author says it is the 
 <a href="https://x.com/Waywardinkco">@Waywardinkco</a>
 <br><a href="https://x.com/Waywardinkco/status/2134377388171485447">Post</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-animated-short-about-a-repair-shop-in-the-sky-made-with-kling-4-5-prev-65694105"></a>
 <a href="https://x.com/nyangpunch_x/status/2135148952865694105"><img src="https://pbs.twimg.com/amplify_video_thumb/2135147851210797056/img/OHtA5P1peoLQ7Jl8.jpg" width="240" alt="Animated short about a repair shop in the sky, made with Kling 4.5 Preview"></a><br>
@@ -707,8 +756,6 @@ The author tests how far Kling 4.5 Preview can go and wonders if the scene was o
 <a href="https://x.com/akazomesirou">@akazomesirou</a>
 <br><a href="https://x.com/akazomesirou/status/2134489951479943462">Post</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-kling-4-5-preview-clip-titled-obliterate-87373349"></a>
 <a href="https://x.com/aziz4ai/status/2135228005987373349"><img src="https://pbs.twimg.com/amplify_video_thumb/2135227858121375744/img/qkXxHp3xObzIIc4o.jpg" width="240" alt="Kling 4.5 Preview clip titled OBLITERATE"></a><br>
@@ -718,6 +765,8 @@ A video posted as “Kling 4.5 preview: OBLITERATE.” Frames show a mage with a
 <a href="https://x.com/aziz4ai">@aziz4ai</a>
 <br><a href="https://x.com/aziz4ai/status/2135228005987373349">Post</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-one-by-one-a-mad-of-nonexistent-anime-scenes-88216076"></a>
 <a href="https://x.com/tumayouzi2776/status/2133962607988216076"><img src="https://pbs.twimg.com/media/HZ1brKraQAAUsol.jpg" width="240" alt="“One by One,” a MAD of nonexistent anime scenes"></a><br>
@@ -736,8 +785,6 @@ A clip of Bai Suzhen versus Fahai, credited by the author as made with Kling 4.5
 <a href="https://x.com/Mengkebao11">@Mengkebao11</a>
 <br><a href="https://x.com/Mengkebao11/status/2134324854723883207">Post</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-yellow-light-a-run-time-sakuga-short-42672607"></a>
 <a href="https://x.com/mankiiz/status/2134423420842672607"><img src="https://pbs.twimg.com/amplify_video_thumb/2134423343541411840/img/_6szx32hVGqkM-Zp.jpg" width="240" alt="YELLOW LIGHT, a RUN:TIME Sakuga short"></a><br>
@@ -747,6 +794,8 @@ The author's short “YELLOW LIGHT” for RUN:TIME Sakuga, with the line “Are 
 <a href="https://x.com/mankiiz">@mankiiz</a>
 <br><a href="https://x.com/mankiiz/status/2134423420842672607">Post</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-blue-archive-train-battle-with-hoshino-and-hina-made-with-kling-4-5-an-73809669"></a>
 <a href="https://x.com/jjx1091392/status/2135033201873809669"><img src="https://pbs.twimg.com/amplify_video_thumb/2135033121057964033/img/A2al2QANDIYMcUX7.jpg" width="240" alt="Blue Archive train battle with Hoshino and Hina, made with Kling 4.5 and Gemini Neon"></a><br>
@@ -764,6 +813,15 @@ A Kling 4.5 clip the author says still needs Dratini fixed. The frames show a sa
 <sub>一段可灵 4.5 片段，作者说迷你龙还得尽快修好。画面是狩猎区海报式场景：骑车的女孩、飞鸟，前景有水花；画面上有 KlingAI 4.5 Preview 标记。</sub><br>
 <a href="https://x.com/NickyScanz">@NickyScanz</a>
 <br><a href="https://x.com/NickyScanz/status/2134810027768852921">Post</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
+<a id="x-greninja-versus-greymon-a-pokemon-and-digimon-crossover-generated-wit-35175699"></a>
+<a href="https://x.com/Fun63880905/status/2135711576435175699"><img src="https://pbs.twimg.com/amplify_video_thumb/2135711332607635456/img/cpzhQG8ohsyXviBE.jpg" width="240" alt="Greninja versus Greymon, a Pokémon and Digimon crossover generated with Kling 4.5"></a><br>
+<b><a href="https://x.com/Fun63880905/status/2135711576435175699">Greninja versus Greymon, a Pokémon and Digimon crossover generated with Kling 4.5</a></b><br>
+A crossover fight between Greninja and Greymon, labeled as generated with Kling AI 4.5 Preview. The opening frame shows an orange-and-blue dinosaur-like creature roaring in the ra…<br>
+<sub>甲贺忍蛙与暴龙兽的跨作品对决，标注由可灵 AI 4.5 Preview 生成。开场画面是雨中一只橙蓝相间的恐龙型生物在吼叫，并带有可灵 AI 4.5 Preview 和 AI 生成标记。</sub><br>
+<a href="https://x.com/Fun63880905">@Fun63880905</a>
+<br><a href="https://x.com/Fun63880905/status/2135711576435175699">Post</a> · 2026-12-23
 </td>
 </tr>
 <tr>
@@ -863,7 +921,44 @@ An AI animation “The Last Hero of Humanity,” made with Renoise and Kling 4.5
 <a href="https://x.com/AAAAAAAJtoy">@AAAAAAAJtoy</a>
 <br><a href="https://x.com/AAAAAAAJtoy/status/2134006303861440532">Post</a> · 2026-12-18
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="x-naruto-and-one-piece-deuteragonists-clash-made-with-kling-4-5-86341534"></a>
+<a href="https://x.com/11yuemu111/status/2135572380286341534"><img src="https://pbs.twimg.com/amplify_video_thumb/2135572245187825664/img/6STt6gnaZWX7viL6.jpg" width="240" alt="Naruto and One Piece deuteragonists clash, made with Kling 4.5"></a><br>
+<b><a href="https://x.com/11yuemu111/status/2135572380286341534">Naruto and One Piece deuteragonists clash, made with Kling 4.5</a></b><br>
+A crossover imagining a clash between the second male leads of Naruto and One Piece, with Sasuke and Zoro named in the post and labeled as made with Kling 4.5. The opening frame i…<br>
+<sub>设想火影忍者与海贼王男二交锋的跨作品片段，帖中点名佐助和索隆，并标注用可灵 4.5 制作。开场是索隆咬住刀柄的特写。</sub><br>
+<a href="https://x.com/11yuemu111">@11yuemu111</a>
+<br><a href="https://x.com/11yuemu111/status/2135572380286341534">Post</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
+<a id="x-mew-versus-alakazam-made-with-kling-4-5-preview-53248487"></a>
+<a href="https://x.com/deuceala/status/2135898588853248487"><img src="https://pbs.twimg.com/media/HaQ8cchaQAACsif.jpg" width="240" alt="Mew versus Alakazam made with Kling 4.5 Preview"></a><br>
+<b><a href="https://x.com/deuceala/status/2135898588853248487">Mew versus Alakazam made with Kling 4.5 Preview</a></b><br>
+A Pokémon battle clip of Mew versus Alakazam, labeled as made with Kling 4.5 Preview. The opening frame is a close-up of Mew's face between rocks, with a KlingAI 4.5 Preview mark.<br>
+<sub>梦幻对决胡地的宝可梦战斗片段，标注为可灵 4.5 Preview 制作。开场是岩石缝隙中梦幻的脸部特写，并带有 KlingAI 4.5 Preview 标记。</sub><br>
+<a href="https://x.com/deuceala">@deuceala</a>
+<br><a href="https://x.com/deuceala/status/2135898588853248487">Post</a> · 2026-12-24
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-six-minute-ai-anime-short-made-with-higgsfield-and-kling-4-5-50546557"></a>
+<a href="https://x.com/dvnnyblvnco/status/2135514117750546557"><img src="https://pbs.twimg.com/amplify_video_thumb/2135513928893628416/img/6FrQFUynUJEcIoqV.jpg" width="240" alt="Six-minute AI anime short made with Higgsfield and Kling 4.5"></a><br>
+<b><a href="https://x.com/dvnnyblvnco/status/2135514117750546557">Six-minute AI anime short made with Higgsfield and Kling 4.5</a></b><br>
+A six-minute AI-generated anime piece asking whether such animation can make viewers cry, made with Higgsfield AI and Kling 4.5. The opening frame shows a close-up of a tearful fa…<br>
+<sub>一段六分钟的 AI 动画，提出 AI 生成的动画能否让人落泪，用 Higgsfield AI 与可灵 4.5 制作。开场是雪地上一张含泪的脸部特写，下方是缠柄的刀。</sub><br>
+<a href="https://x.com/dvnnyblvnco">@dvnnyblvnco</a>
+<br><a href="https://x.com/dvnnyblvnco/status/2135514117750546557">Post</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
+<a id="x-45-seconds-of-anime-in-one-kling-4-5-generation-on-higgsfield-66385915"></a>
+<a href="https://x.com/babyshark0101/status/2135548981866385915"><img src="https://pbs.twimg.com/amplify_video_thumb/2135548712206176256/img/vZ1t2qHtN1WXJEju.jpg" width="240" alt="45 seconds of anime in one Kling 4.5 generation on Higgsfield"></a><br>
+<b><a href="https://x.com/babyshark0101/status/2135548981866385915">45 seconds of anime in one Kling 4.5 generation on Higgsfield</a></b><br>
+A 45-second anime clip generated in one pass with Kling 4.5 on Higgsfield. The author used 10 reference images and split the prompt by time to direct blows and camera changes, the…<br>
+<sub>在 Higgsfield 上用可灵 4.5 一次生成 45 秒动画。作者使用 10 张参考图，并按时间拆分提示词来指导招式和镜头变化，再从 480p 用 Anime4K 升到 4K。开场画面是一名男子双手分别托着蓝色能量球和火焰漩涡。</sub><br>
+<a href="https://x.com/babyshark0101">@babyshark0101</a>
+<br><a href="https://x.com/babyshark0101/status/2135548981866385915">Post</a> · 2026-12-23
+</td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
