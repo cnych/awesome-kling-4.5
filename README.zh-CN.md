@@ -61,7 +61,7 @@ Kling 4.5 Preview 是可灵 AI 下一代视频模型（即将推出的 Kling 4.5
 
 ### 热门案例：动作与大场面
 
-打斗、追逐、怪兽和战争等大动作场面。 这里先列 9 条，共 31 条。
+打斗、追逐、怪兽和战争等大动作场面。 这里先列 9 条，共 35 条。
 
 <table>
 <tr>
@@ -96,7 +96,7 @@ Kling 4.5 Preview 是可灵 AI 下一代视频模型（即将推出的 Kling 4.5
 <tr>
 <td width="33%" valign="top">
 <a id="x-anakin-vs-obi-wan-duel-04779446"></a>
-<a href="https://x.com/YapayZekaSerisi/status/2132858958704779446"><img src="https://pbs.twimg.com/amplify_video_thumb/2132858187745263616/img/wyQYBVGKCM8tfpE-.jpg" width="240" alt="安纳金对欧比旺：光剑对决"></a><br>
+<a href="https://x.com/YapayZekaSerisi/status/2132858958704779446"><img src="assets/previews/x-anakin-vs-obi-wan-duel-04779446.gif" width="240" alt="安纳金对欧比旺：光剑对决"></a><br>
 <b><a href="https://x.com/YapayZekaSerisi/status/2132858958704779446">安纳金对欧比旺：光剑对决</a></b><br>
 用可灵 4.5 Preview 做的安纳金与欧比旺对决，作者重点称赞角色一致性、动作自然和电影感运镜。<br>
 <sub>A Star Wars-style Anakin vs Obi-Wan duel made with Kling 4.5 Preview; the author highlights character consistency, natural movement and cinematic camera work.</sub><br>
@@ -154,13 +154,13 @@ OrctonAI 的赛博朋克测试，1080p 共 45 秒，作者认为动作、一致�
 </tr>
 </table>
 
-[全部 31 条](works/cases-action.zh-CN.md)
+[全部 35 条](works/cases-action.zh-CN.md)
 
 <a id="cases-animation"></a>
 
 ### 热门案例：动漫与动画
 
-动漫、2D、定格和风格化动画。 这里先列 9 条，共 88 条。
+动漫、2D、定格和风格化动画。 这里先列 9 条，共 98 条。
 
 <table>
 <tr>
@@ -175,7 +175,7 @@ nbykos 的片段里，简洁线稿风格始终没走样，角色表情一点点�
 </td>
 <td width="33%" valign="top">
 <a id="x-one-punch-man-s3-garou-slide-redone-from-a-text-prompt-26292538"></a>
-<a href="https://x.com/Ezjie2/status/2132835691126292538"><img src="https://pbs.twimg.com/amplify_video_thumb/2132835458669285376/img/8D6HT6EXIp1EHVEq.jpg" width="240" alt="一拳超人第三季饿狼名场面：纯文字提示词重做"></a><br>
+<a href="https://x.com/Ezjie2/status/2132835691126292538"><img src="assets/previews/x-one-punch-man-s3-garou-slide-redone-from-a-text-prompt-26292538.gif" width="240" alt="一拳超人第三季饿狼名场面：纯文字提示词重做"></a><br>
 <b><a href="https://x.com/Ezjie2/status/2132835691126292538">一拳超人第三季饿狼名场面：纯文字提示词重做</a></b><br>
 把一拳超人第三季饿狼那段动画和可灵 4.5 重做版左右对比；只用文字提示词，不传参考图，一次生成 45 秒。<br>
 <sub>Side-by-side of the anime's Garou slide scene and a Kling 4.5 remake made from a text prompt only, with no reference images, in one 45-second generation.</sub><br>
@@ -225,7 +225,7 @@ nbykos 的片段里，简洁线稿风格始终没走样，角色表情一点点�
 <tr>
 <td width="33%" valign="top">
 <a id="x-saitama-vs-orochi-remade-in-one-45s-generation-51755053"></a>
-<a href="https://x.com/Ezjie2/status/2132918914451755053"><img src="https://pbs.twimg.com/amplify_video_thumb/2132918766673494016/img/8u4Ld_kUk4USJvjG.jpg" width="240" alt="琦玉大战大蛇：一次 45 秒生成的重制版"></a><br>
+<a href="https://x.com/Ezjie2/status/2132918914451755053"><img src="assets/previews/x-saitama-vs-orochi-remade-in-one-45s-generation-51755053.gif" width="240" alt="琦玉大战大蛇：一次 45 秒生成的重制版"></a><br>
 <b><a href="https://x.com/Ezjie2/status/2132918914451755053">琦玉大战大蛇：一次 45 秒生成的重制版</a></b><br>
 一拳超人第三季结局琦玉对大蛇的粉丝重制版，与原片并排对比。只用文字提示词，没有上传帧或片段，一次生成 45 秒。<br>
 <sub>Fan remake of the One Punch Man S3 finale fight, Saitama vs Orochi, shown next to the original. Text prompt only, no frames or clips uploaded, one 45-second generation.</sub><br>
@@ -243,7 +243,7 @@ nbykos 的片段里，简洁线稿风格始终没走样，角色表情一点点�
 </td>
 <td width="33%" valign="top">
 <a id="x-maki-vs-naoya-jujutsu-kaisen-fight-remake-74610926"></a>
-<a href="https://x.com/Ezjie2/status/2132957036174610926"><img src="https://pbs.twimg.com/amplify_video_thumb/2132955437435666432/img/QpCkNG2tD6R1LU4P.jpg" width="240" alt="咒术回战真希对直哉：打斗重制"></a><br>
+<a href="https://x.com/Ezjie2/status/2132957036174610926"><img src="assets/previews/x-maki-vs-naoya-jujutsu-kaisen-fight-remake-74610926.gif" width="240" alt="咒术回战真希对直哉：打斗重制"></a><br>
 <b><a href="https://x.com/Ezjie2/status/2132957036174610926">咒术回战真希对直哉：打斗重制</a></b><br>
 咒术回战真希对直哉的高潮段落，上方是可灵 4.5 重制、下方是原片。只用文字提示词，一次生成 45 秒。<br>
 <sub>Jujutsu Kaisen's Maki vs Naoya payoff scene remade with Kling 4.5 (top) against the original (bottom). Text prompt only, one 45-second generation.</sub><br>
@@ -253,13 +253,13 @@ nbykos 的片段里，简洁线稿风格始终没走样，角色表情一点点�
 </tr>
 </table>
 
-[全部 88 条](works/cases-animation.zh-CN.md)
+[全部 98 条](works/cases-animation.zh-CN.md)
 
 <a id="cases-cinematic"></a>
 
 ### 热门案例：电影感叙事
 
-短片、对白戏、预告片和一镜到底的叙事。 这里先列 9 条，共 43 条。
+短片、对白戏、预告片和一镜到底的叙事。 这里先列 9 条，共 45 条。
 
 <table>
 <tr>
@@ -333,6 +333,15 @@ MayorKingAI 的第一支 4.5 Preview 作品，他看重画质、对提示词的�
 <br><a href="works/prompts.zh-CN.md#x-a-child-pruning-scissors-and-a-giant-shadow-tree-62549182">提示词全文</a>
 </td>
 <td width="33%" valign="top">
+<a id="x-anime-given-a-live-action-remake-with-claude-opus-5-6-and-higgsfield-83990396"></a>
+<a href="https://x.com/madmadhere/status/2135849802583990396"><img src="assets/previews/x-anime-given-a-live-action-remake-with-claude-opus-5-6-and-higgsfield-83990396.gif" width="240" alt="用 Claude Opus 5.6 与 Higgsfield 上的可灵 4.5 Preview 把动画改成真人版"></a><br>
+<b><a href="https://x.com/madmadhere/status/2135849802583990396">用 Claude Opus 5.6 与 Higgsfield 上的可灵 4.5 Preview 把动画改成真人版</a></b><br>
+把作者此前的动画打斗改成真人版：Claude Opus 5.6 连接 Higgsfield API，再用可灵 4.5 Preview 生成。作者要求尽量保留角色设计、机位和光线，并按原片节奏对齐。画面是雨中高层室内，上方为真人镜头、下方为动画原片，并带有 Higgsfield Kling 4.5 标记。作者称整条流程约 20 分钟，1080p 生成花费不到…<br>
+<sub>A live-action adaptation of the author's earlier anime fight, directed through Claude Opus 5.6 connected to the Higgsfield API and generated with Kling 4.5 Preview. The author ask…</sub><br>
+<a href="https://x.com/madmadhere">@madmadhere</a>
+<br><a href="https://x.com/madmadhere/status/2135849802583990396">原帖</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
 <a id="x-original-cinematic-action-film-for-the-kling-4-5-preview-competition-72780342"></a>
 <a href="https://x.com/Diplomeme/status/2134215586372780342"><img src="assets/previews/x-original-cinematic-action-film-for-the-kling-4-5-preview-competition-72780342.gif" width="240" alt="为可灵 4.5 预览版动作片比赛制作的原创电影感动作短片"></a><br>
 <b><a href="https://x.com/Diplomeme/status/2134215586372780342">为可灵 4.5 预览版动作片比赛制作的原创电影感动作短片</a></b><br>
@@ -341,25 +350,16 @@ MayorKingAI 的第一支 4.5 Preview 作品，他看重画质、对提示词的�
 <a href="https://x.com/Diplomeme">@Diplomeme</a>
 <br><a href="https://x.com/Diplomeme/status/2134215586372780342">原帖</a> · 2026-12-19
 </td>
-<td width="33%" valign="top">
-<a id="x-multi-shot-sequence-from-one-prompt-no-edits-77855826"></a>
-<a href="https://x.com/ozansihay/status/2131336400477855826"><img src="assets/previews/x-multi-shot-sequence-from-one-prompt-no-edits-77855826.gif" width="240" alt="一条提示词生成多镜头，不剪辑"></a><br>
-<b><a href="https://x.com/ozansihay/status/2131336400477855826">一条提示词生成多镜头，不剪辑</a></b><br>
-ozansihay 展示的是一次生成、未剪辑的成片，里面有多个镜头和机位。<br>
-<sub>ozansihay shows a single run with several shots and camera angles, unedited.</sub><br>
-<a href="https://x.com/ozansihay">@ozansihay</a>
-<br><a href="https://x.com/ozansihay/status/2131336400477855826">原帖</a> · 2026-12-11
-</td>
 </tr>
 </table>
 
-[全部 43 条](works/cases-cinematic.zh-CN.md)
+[全部 45 条](works/cases-cinematic.zh-CN.md)
 
 <a id="cases-music"></a>
 
 ### 热门案例：音乐与口型
 
-MV、唱歌和口型同步。 这里先列 9 条，共 9 条。
+MV、唱歌和口型同步。 这里先列 9 条，共 11 条。
 
 <table>
 <tr>
@@ -431,6 +431,15 @@ azed_ai 说片中的歌词并没有写在提示词里。<br>
 <br><a href="https://x.com/opener_ai/status/2132013361030103531">原帖</a> · 2026-12-13
 </td>
 <td width="33%" valign="top">
+<a id="x-music-video-remake-ring-pop-part-time-job-edition-using-kling-4-5-pre-75202770"></a>
+<a href="https://x.com/QgnVmh/status/2135692500975202770"><img src="assets/previews/x-music-video-remake-ring-pop-part-time-job-edition-using-kling-4-5-pre-75202770.gif" width="240" alt="在 Krea 上用可灵 4.5 Preview 重制的 MV《Ring Pop》打工篇"></a><br>
+<b><a href="https://x.com/QgnVmh/status/2135692500975202770">在 Krea 上用可灵 4.5 Preview 重制的 MV《Ring Pop》打工篇</a></b><br>
+Krea 上线可灵 4.5 Preview 后，作者对旧 MV 做了重制。音乐来自 Suno，图像来自 Krea 2 与 GPT Image 2，并用 Real-ESRGAN 放大。开场是带晾衣绳和红色水箱的屋顶俯拍。<br>
+<sub>A remake of the author's earlier music video after Kling 4.5 Preview arrived on Krea. Music is from Suno, images from Krea 2 and GPT Image 2, with Real-ESRGAN upscaling. The openi…</sub><br>
+<a href="https://x.com/QgnVmh">@QgnVmh</a>
+<br><a href="https://x.com/QgnVmh/status/2135692500975202770">原帖</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
 <a id="x-chorus-music-video-for-jirai-funjatta-made-with-kling-4-5-preview-33203272"></a>
 <a href="https://x.com/daxwalkerp/status/2134619836433203272"><img src="assets/previews/x-chorus-music-video-for-jirai-funjatta-made-with-kling-4-5-preview-33203272.gif" width="240" alt="用 Kling 4.5 Preview 制作的新曲《地雷、踏んじゃった？》副歌 MV"></a><br>
 <b><a href="https://x.com/daxwalkerp/status/2134619836433203272">用 Kling 4.5 Preview 制作的新曲《地雷、踏んじゃった？》副歌 MV</a></b><br>
@@ -439,19 +448,10 @@ azed_ai 说片中的歌词并没有写在提示词里。<br>
 <a href="https://x.com/daxwalkerp">@daxwalkerp</a>
 <br><a href="https://x.com/daxwalkerp/status/2134619836433203272">原帖</a> · 2026-12-20
 </td>
-<td width="33%" valign="top">
-<a id="x-45-second-musical-about-unsaved-work-made-with-kling-4-5-preview-63034459"></a>
-<a href="https://x.com/HanaPetalAI/status/2135329502163034459"><img src="assets/previews/x-45-second-musical-about-unsaved-work-made-with-kling-4-5-preview-63034459.gif" width="240" alt="发现文件没保存的 45 秒音乐剧，用 Kling 4.5 Preview 制作"></a><br>
-<b><a href="https://x.com/HanaPetalAI/status/2135329502163034459">发现文件没保存的 45 秒音乐剧，用 Kling 4.5 Preview 制作</a></b><br>
-把日常绝望做成音乐剧的系列第 2 弹：加班三小时后，她发现文件没有保存。作者称用 Kling 4.5 Preview 一次生成了包含歌唱、舞蹈和运镜的 45 秒影像。画面包括夜里办公室对着笔记本电脑、微笑特写，以及桌上纸张飞起。<br>
-<sub>The second short in a series that turns everyday despair into a musical: after three hours of overtime, she realizes the work was not saved. The author says the 45-second video, i…</sub><br>
-<a href="https://x.com/HanaPetalAI">@HanaPetalAI</a>
-<br><a href="https://x.com/HanaPetalAI/status/2135329502163034459">原帖</a> · 2026-12-22
-</td>
 </tr>
 </table>
 
-[全部 9 条](works/cases-music.zh-CN.md)
+[全部 11 条](works/cases-music.zh-CN.md)
 
 <a id="cases-creative"></a>
 
@@ -463,7 +463,7 @@ azed_ai 说片中的歌词并没有写在提示词里。<br>
 <tr>
 <td width="33%" valign="top">
 <a id="x-two-giant-cats-with-superpowers-64971240"></a>
-<a href="https://x.com/visualsbyAyra/status/2132981841564971240"><img src="https://pbs.twimg.com/amplify_video_thumb/2132981185492168704/img/J0-DLmUS1qaYgNeY.jpg" width="240" alt="两只巨型猫的超能力对决"></a><br>
+<a href="https://x.com/visualsbyAyra/status/2132981841564971240"><img src="assets/previews/x-two-giant-cats-with-superpowers-64971240.gif" width="240" alt="两只巨型猫的超能力对决"></a><br>
 <b><a href="https://x.com/visualsbyAyra/status/2132981841564971240">两只巨型猫的超能力对决</a></b><br>
 两只拥有不同超能力的巨型猫咪对决短片，在 Renoise 上用可灵 4.5 Preview 制作。<br>
 <sub>A short battle between two gigantic cats with different powers, made with Kling 4.5 Preview on Renoise.</sub><br>
@@ -678,7 +678,7 @@ techhalla 的串：在 Magnific 里使用，一条提示词，先 480p 草稿再
 </td>
 <td width="33%" valign="top">
 <a id="x-comfyui-workflow-lora-frames-astra-prompt-draft-then-upscale-40524821"></a>
-<a href="https://x.com/hellorob/status/2132975032540524821"><img src="https://pbs.twimg.com/amplify_video_thumb/2132974159432994816/img/RHZEwKgTVrUioIb8.jpg" width="240" alt="ComfyUI 工作流：LoRA 首尾帧 + Astra 写提示词 + 样片再放大"></a><br>
+<a href="https://x.com/hellorob/status/2132975032540524821"><img src="assets/previews/x-comfyui-workflow-lora-frames-astra-prompt-draft-then-upscale-40524821.gif" width="240" alt="ComfyUI 工作流：LoRA 首尾帧 + Astra 写提示词 + 样片再放大"></a><br>
 <b><a href="https://x.com/hellorob/status/2132975032540524821">ComfyUI 工作流：LoRA 首尾帧 + Astra 写提示词 + 样片再放大</a></b><br>
 ComfyUI 流程：用 MiniMax H3 图像 LoRA 生成首尾帧，GPT-6.3 Astra 写提示词，再用可灵 4.5 Preview 跑 480p 样片并放大到 1080p。<br>
 <sub>A ComfyUI pipeline: MiniMax H3 image LoRA for the first and last frames, GPT-6.3 Astra for the prompt, then a Kling 4.5 Preview 480p draft upscaled to 1080p.</sub><br>
@@ -900,7 +900,7 @@ h64g_ 记录了先 480p 预览再出 1080p 的流程，同时指出暂时用不�
 
 ## 评测、榜单与对比
 
-评测、竞技场榜单，以及和其他视频模型的对比。 这里先列 9 条，共 42 条。
+评测、竞技场榜单，以及和其他视频模型的对比。 这里先列 9 条，共 46 条。
 
 <table>
 <tr>
@@ -915,7 +915,7 @@ Higgsfield 公布：4.5 Preview 首次上榜即为动画类第一，得分 1174�
 </td>
 <td width="33%" valign="top">
 <a id="x-reproducing-a-shared-workflow-plus-a-four-model-bake-off-24210240"></a>
-<a href="https://x.com/lifeofc/status/2132939205324210240"><img src="https://pbs.twimg.com/amplify_video_thumb/2132926440715022336/img/oQ8WNZPCkuuI48vO.jpg" width="240" alt="复现公开工作流，再做四模型同题对比"></a><br>
+<a href="https://x.com/lifeofc/status/2132939205324210240"><img src="assets/previews/x-reproducing-a-shared-workflow-plus-a-four-model-bake-off-24210240.gif" width="240" alt="复现公开工作流，再做四模型同题对比"></a><br>
 <b><a href="https://x.com/lifeofc/status/2132939205324210240">复现公开工作流，再做四模型同题对比</a></b><br>
 作者用新角色复现了 @mdmadeit 的工作流，再用同一提示词对比可灵 4.5、可灵 4、Seedance 2.5 和 HappyWan。结论：4.5 的优势是 45 秒、每秒更便宜和样片模式，暂时没有 4K 和参考图生视频。<br>
 <sub>Reproduces @mdmadeit's workflow with a new character, then runs the same prompt on Kling 4.5, Kling 4, Seedance 2.5 and HappyWan. Takeaways: 45 seconds, lower price per second and…</sub><br>
@@ -992,7 +992,7 @@ Intelligence_ai 的文生视频竞技场里，4.5 Preview 排第五，比 4.0 �
 </tr>
 </table>
 
-[全部 42 条](works/reviews-comparisons.zh-CN.md)
+[全部 46 条](works/reviews-comparisons.zh-CN.md)
 
 <a id="tools-platforms"></a>
 

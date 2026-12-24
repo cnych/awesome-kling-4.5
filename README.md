@@ -61,7 +61,7 @@ Kling 4.5 works you can open and watch. Each shelf shows a short list and links 
 
 ### Cases: Action & Spectacle
 
-Fights, chases, monsters and battle-scale action. Showing 9 of 31.
+Fights, chases, monsters and battle-scale action. Showing 9 of 35.
 
 <table>
 <tr>
@@ -96,7 +96,7 @@ A painterly fight labeled Wolverine vs. Hulk and Kling 4.5 Preview. Frames show 
 <tr>
 <td width="33%" valign="top">
 <a id="x-anakin-vs-obi-wan-duel-04779446"></a>
-<a href="https://x.com/YapayZekaSerisi/status/2132858958704779446"><img src="https://pbs.twimg.com/amplify_video_thumb/2132858187745263616/img/wyQYBVGKCM8tfpE-.jpg" width="240" alt="Anakin vs Obi-Wan duel"></a><br>
+<a href="https://x.com/YapayZekaSerisi/status/2132858958704779446"><img src="assets/previews/x-anakin-vs-obi-wan-duel-04779446.gif" width="240" alt="Anakin vs Obi-Wan duel"></a><br>
 <b><a href="https://x.com/YapayZekaSerisi/status/2132858958704779446">Anakin vs Obi-Wan duel</a></b><br>
 A Star Wars-style Anakin vs Obi-Wan duel made with Kling 4.5 Preview; the author highlights character consistency, natural movement and cinematic camera work.<br>
 <sub>用可灵 4.5 Preview 做的安纳金与欧比旺对决，作者重点称赞角色一致性、动作自然和电影感运镜。</sub><br>
@@ -154,13 +154,13 @@ OrctonAI's cyberpunk test, 45 seconds at 1080p, noting better action, consistenc
 </tr>
 </table>
 
-[All 31](works/cases-action.md)
+[All 35](works/cases-action.md)
 
 <a id="cases-animation"></a>
 
 ### Cases: Anime & Animation
 
-Anime, 2D, stop-motion and stylized animation. Showing 9 of 88.
+Anime, 2D, stop-motion and stylized animation. Showing 9 of 98.
 
 <table>
 <tr>
@@ -175,7 +175,7 @@ nbykos's clip keeps a simple line-art style intact while the character's express
 </td>
 <td width="33%" valign="top">
 <a id="x-one-punch-man-s3-garou-slide-redone-from-a-text-prompt-26292538"></a>
-<a href="https://x.com/Ezjie2/status/2132835691126292538"><img src="https://pbs.twimg.com/amplify_video_thumb/2132835458669285376/img/8D6HT6EXIp1EHVEq.jpg" width="240" alt="One Punch Man S3 Garou slide, redone from a text prompt"></a><br>
+<a href="https://x.com/Ezjie2/status/2132835691126292538"><img src="assets/previews/x-one-punch-man-s3-garou-slide-redone-from-a-text-prompt-26292538.gif" width="240" alt="One Punch Man S3 Garou slide, redone from a text prompt"></a><br>
 <b><a href="https://x.com/Ezjie2/status/2132835691126292538">One Punch Man S3 Garou slide, redone from a text prompt</a></b><br>
 Side-by-side of the anime's Garou slide scene and a Kling 4.5 remake made from a text prompt only, with no reference images, in one 45-second generation.<br>
 <sub>把一拳超人第三季饿狼那段动画和可灵 4.5 重做版左右对比；只用文字提示词，不传参考图，一次生成 45 秒。</sub><br>
@@ -225,7 +225,7 @@ An ink-style anime take on Tolkien's duel: 45 seconds and 39 cuts from one gener
 <tr>
 <td width="33%" valign="top">
 <a id="x-saitama-vs-orochi-remade-in-one-45s-generation-51755053"></a>
-<a href="https://x.com/Ezjie2/status/2132918914451755053"><img src="https://pbs.twimg.com/amplify_video_thumb/2132918766673494016/img/8u4Ld_kUk4USJvjG.jpg" width="240" alt="Saitama vs Orochi remade in one 45s generation"></a><br>
+<a href="https://x.com/Ezjie2/status/2132918914451755053"><img src="assets/previews/x-saitama-vs-orochi-remade-in-one-45s-generation-51755053.gif" width="240" alt="Saitama vs Orochi remade in one 45s generation"></a><br>
 <b><a href="https://x.com/Ezjie2/status/2132918914451755053">Saitama vs Orochi remade in one 45s generation</a></b><br>
 Fan remake of the One Punch Man S3 finale fight, Saitama vs Orochi, shown next to the original. Text prompt only, no frames or clips uploaded, one 45-second generation.<br>
 <sub>一拳超人第三季结局琦玉对大蛇的粉丝重制版，与原片并排对比。只用文字提示词，没有上传帧或片段，一次生成 45 秒。</sub><br>
@@ -243,7 +243,7 @@ A roughly three-minute Jujutsu Kaisen animation of Toji Fushiguro against Jogo, 
 </td>
 <td width="33%" valign="top">
 <a id="x-maki-vs-naoya-jujutsu-kaisen-fight-remake-74610926"></a>
-<a href="https://x.com/Ezjie2/status/2132957036174610926"><img src="https://pbs.twimg.com/amplify_video_thumb/2132955437435666432/img/QpCkNG2tD6R1LU4P.jpg" width="240" alt="Maki vs Naoya, Jujutsu Kaisen fight remake"></a><br>
+<a href="https://x.com/Ezjie2/status/2132957036174610926"><img src="assets/previews/x-maki-vs-naoya-jujutsu-kaisen-fight-remake-74610926.gif" width="240" alt="Maki vs Naoya, Jujutsu Kaisen fight remake"></a><br>
 <b><a href="https://x.com/Ezjie2/status/2132957036174610926">Maki vs Naoya, Jujutsu Kaisen fight remake</a></b><br>
 Jujutsu Kaisen's Maki vs Naoya payoff scene remade with Kling 4.5 (top) against the original (bottom). Text prompt only, one 45-second generation.<br>
 <sub>咒术回战真希对直哉的高潮段落，上方是可灵 4.5 重制、下方是原片。只用文字提示词，一次生成 45 秒。</sub><br>
@@ -253,13 +253,13 @@ Jujutsu Kaisen's Maki vs Naoya payoff scene remade with Kling 4.5 (top) against 
 </tr>
 </table>
 
-[All 88](works/cases-animation.md)
+[All 98](works/cases-animation.md)
 
 <a id="cases-cinematic"></a>
 
 ### Cases: Cinematic Stories
 
-Short films, dialogue scenes, trailers and one-take storytelling. Showing 9 of 43.
+Short films, dialogue scenes, trailers and one-take storytelling. Showing 9 of 45.
 
 <table>
 <tr>
@@ -333,6 +333,15 @@ A 15-second poetic experiment: cutting a sapling's branch makes its huge shadow 
 <br><a href="works/prompts.md#x-a-child-pruning-scissors-and-a-giant-shadow-tree-62549182">Full prompt</a>
 </td>
 <td width="33%" valign="top">
+<a id="x-anime-given-a-live-action-remake-with-claude-opus-5-6-and-higgsfield-83990396"></a>
+<a href="https://x.com/madmadhere/status/2135849802583990396"><img src="assets/previews/x-anime-given-a-live-action-remake-with-claude-opus-5-6-and-higgsfield-83990396.gif" width="240" alt="Anime given a live-action remake with Claude Opus 5.6 and Higgsfield Kling 4.5 Preview"></a><br>
+<b><a href="https://x.com/madmadhere/status/2135849802583990396">Anime given a live-action remake with Claude Opus 5.6 and Higgsfield Kling 4.5 Preview</a></b><br>
+A live-action adaptation of the author's earlier anime fight, directed through Claude Opus 5.6 connected to the Higgsfield API and generated with Kling 4.5 Preview. The author ask…<br>
+<sub>把作者此前的动画打斗改成真人版：Claude Opus 5.6 连接 Higgsfield API，再用可灵 4.5 Preview 生成。作者要求尽量保留角色设计、机位和光线，并按原片节奏对齐。画面是雨中高层室内，上方为真人镜头、下方为动画原片，并带有 Higgsfield Kling 4.5 标记。作者称整条流程约 20 分钟，1080p 生成花费不到…</sub><br>
+<a href="https://x.com/madmadhere">@madmadhere</a>
+<br><a href="https://x.com/madmadhere/status/2135849802583990396">Post</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
 <a id="x-original-cinematic-action-film-for-the-kling-4-5-preview-competition-72780342"></a>
 <a href="https://x.com/Diplomeme/status/2134215586372780342"><img src="assets/previews/x-original-cinematic-action-film-for-the-kling-4-5-preview-competition-72780342.gif" width="240" alt="Original cinematic action film for the Kling 4.5 Preview competition"></a><br>
 <b><a href="https://x.com/Diplomeme/status/2134215586372780342">Original cinematic action film for the Kling 4.5 Preview competition</a></b><br>
@@ -341,25 +350,16 @@ An original cinematic action film entered in the Kling 4.5 Preview action film c
 <a href="https://x.com/Diplomeme">@Diplomeme</a>
 <br><a href="https://x.com/Diplomeme/status/2134215586372780342">Post</a> · 2026-12-19
 </td>
-<td width="33%" valign="top">
-<a id="x-multi-shot-sequence-from-one-prompt-no-edits-77855826"></a>
-<a href="https://x.com/ozansihay/status/2131336400477855826"><img src="assets/previews/x-multi-shot-sequence-from-one-prompt-no-edits-77855826.gif" width="240" alt="Multi-shot sequence from one prompt, no edits"></a><br>
-<b><a href="https://x.com/ozansihay/status/2131336400477855826">Multi-shot sequence from one prompt, no edits</a></b><br>
-ozansihay shows a single run with several shots and camera angles, unedited.<br>
-<sub>ozansihay 展示的是一次生成、未剪辑的成片，里面有多个镜头和机位。</sub><br>
-<a href="https://x.com/ozansihay">@ozansihay</a>
-<br><a href="https://x.com/ozansihay/status/2131336400477855826">Post</a> · 2026-12-11
-</td>
 </tr>
 </table>
 
-[All 43](works/cases-cinematic.md)
+[All 45](works/cases-cinematic.md)
 
 <a id="cases-music"></a>
 
 ### Cases: Music & Lip-sync
 
-Music videos, singing and lip sync. Showing 9 of 9.
+Music videos, singing and lip sync. Showing 9 of 11.
 
 <table>
 <tr>
@@ -431,6 +431,15 @@ The author generates a 30-second clip from a prompt, then asks GPT-6.3 Astra for
 <br><a href="https://x.com/opener_ai/status/2132013361030103531">Post</a> · 2026-12-13
 </td>
 <td width="33%" valign="top">
+<a id="x-music-video-remake-ring-pop-part-time-job-edition-using-kling-4-5-pre-75202770"></a>
+<a href="https://x.com/QgnVmh/status/2135692500975202770"><img src="assets/previews/x-music-video-remake-ring-pop-part-time-job-edition-using-kling-4-5-pre-75202770.gif" width="240" alt="Music video remake “Ring Pop” part-time job edition using Kling 4.5 Preview on Krea"></a><br>
+<b><a href="https://x.com/QgnVmh/status/2135692500975202770">Music video remake “Ring Pop” part-time job edition using Kling 4.5 Preview on Krea</a></b><br>
+A remake of the author's earlier music video after Kling 4.5 Preview arrived on Krea. Music is from Suno, images from Krea 2 and GPT Image 2, with Real-ESRGAN upscaling. The openi…<br>
+<sub>Krea 上线可灵 4.5 Preview 后，作者对旧 MV 做了重制。音乐来自 Suno，图像来自 Krea 2 与 GPT Image 2，并用 Real-ESRGAN 放大。开场是带晾衣绳和红色水箱的屋顶俯拍。</sub><br>
+<a href="https://x.com/QgnVmh">@QgnVmh</a>
+<br><a href="https://x.com/QgnVmh/status/2135692500975202770">Post</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
 <a id="x-chorus-music-video-for-jirai-funjatta-made-with-kling-4-5-preview-33203272"></a>
 <a href="https://x.com/daxwalkerp/status/2134619836433203272"><img src="assets/previews/x-chorus-music-video-for-jirai-funjatta-made-with-kling-4-5-preview-33203272.gif" width="240" alt="Chorus music video for Jirai Funjatta made with Kling 4.5 Preview"></a><br>
 <b><a href="https://x.com/daxwalkerp/status/2134619836433203272">Chorus music video for Jirai Funjatta made with Kling 4.5 Preview</a></b><br>
@@ -439,19 +448,10 @@ Chorus music video for a new song. The Muse video quota had run out, so the auth
 <a href="https://x.com/daxwalkerp">@daxwalkerp</a>
 <br><a href="https://x.com/daxwalkerp/status/2134619836433203272">Post</a> · 2026-12-20
 </td>
-<td width="33%" valign="top">
-<a id="x-45-second-musical-about-unsaved-work-made-with-kling-4-5-preview-63034459"></a>
-<a href="https://x.com/HanaPetalAI/status/2135329502163034459"><img src="assets/previews/x-45-second-musical-about-unsaved-work-made-with-kling-4-5-preview-63034459.gif" width="240" alt="45-second musical about unsaved work, made with Kling 4.5 Preview"></a><br>
-<b><a href="https://x.com/HanaPetalAI/status/2135329502163034459">45-second musical about unsaved work, made with Kling 4.5 Preview</a></b><br>
-The second short in a series that turns everyday despair into a musical: after three hours of overtime, she realizes the work was not saved. The author says the 45-second video, i…<br>
-<sub>把日常绝望做成音乐剧的系列第 2 弹：加班三小时后，她发现文件没有保存。作者称用 Kling 4.5 Preview 一次生成了包含歌唱、舞蹈和运镜的 45 秒影像。画面包括夜里办公室对着笔记本电脑、微笑特写，以及桌上纸张飞起。</sub><br>
-<a href="https://x.com/HanaPetalAI">@HanaPetalAI</a>
-<br><a href="https://x.com/HanaPetalAI/status/2135329502163034459">Post</a> · 2026-12-22
-</td>
 </tr>
 </table>
 
-[All 9](works/cases-music.md)
+[All 11](works/cases-music.md)
 
 <a id="cases-creative"></a>
 
@@ -463,7 +463,7 @@ Text rendering, logo animation, style transfer and other creative uses. Showing 
 <tr>
 <td width="33%" valign="top">
 <a id="x-two-giant-cats-with-superpowers-64971240"></a>
-<a href="https://x.com/visualsbyAyra/status/2132981841564971240"><img src="https://pbs.twimg.com/amplify_video_thumb/2132981185492168704/img/J0-DLmUS1qaYgNeY.jpg" width="240" alt="Two giant cats with superpowers"></a><br>
+<a href="https://x.com/visualsbyAyra/status/2132981841564971240"><img src="assets/previews/x-two-giant-cats-with-superpowers-64971240.gif" width="240" alt="Two giant cats with superpowers"></a><br>
 <b><a href="https://x.com/visualsbyAyra/status/2132981841564971240">Two giant cats with superpowers</a></b><br>
 A short battle between two gigantic cats with different powers, made with Kling 4.5 Preview on Renoise.<br>
 <sub>两只拥有不同超能力的巨型猫咪对决短片，在 Renoise 上用可灵 4.5 Preview 制作。</sub><br>
@@ -678,7 +678,7 @@ techhalla's thread on using the model in Magnific: one prompt, 480p draft then 1
 </td>
 <td width="33%" valign="top">
 <a id="x-comfyui-workflow-lora-frames-astra-prompt-draft-then-upscale-40524821"></a>
-<a href="https://x.com/hellorob/status/2132975032540524821"><img src="https://pbs.twimg.com/amplify_video_thumb/2132974159432994816/img/RHZEwKgTVrUioIb8.jpg" width="240" alt="ComfyUI workflow: LoRA frames, Astra prompt, draft then upscale"></a><br>
+<a href="https://x.com/hellorob/status/2132975032540524821"><img src="assets/previews/x-comfyui-workflow-lora-frames-astra-prompt-draft-then-upscale-40524821.gif" width="240" alt="ComfyUI workflow: LoRA frames, Astra prompt, draft then upscale"></a><br>
 <b><a href="https://x.com/hellorob/status/2132975032540524821">ComfyUI workflow: LoRA frames, Astra prompt, draft then upscale</a></b><br>
 A ComfyUI pipeline: MiniMax H3 image LoRA for the first and last frames, GPT-6.3 Astra for the prompt, then a Kling 4.5 Preview 480p draft upscaled to 1080p.<br>
 <sub>ComfyUI 流程：用 MiniMax H3 图像 LoRA 生成首尾帧，GPT-6.3 Astra 写提示词，再用可灵 4.5 Preview 跑 480p 样片并放大到 1080p。</sub><br>
@@ -900,7 +900,7 @@ A first one-shot generation with Kling 4.5. The author says the opening heavenly
 
 ## Reviews, Leaderboards & Comparisons
 
-Reviews, arena leaderboards and comparisons with other video models. Showing 9 of 42.
+Reviews, arena leaderboards and comparisons with other video models. Showing 9 of 46.
 
 <table>
 <tr>
@@ -915,7 +915,7 @@ Higgsfield reports Kling 4.5 Preview debuting at #1 in Animation: score 1174, 72
 </td>
 <td width="33%" valign="top">
 <a id="x-reproducing-a-shared-workflow-plus-a-four-model-bake-off-24210240"></a>
-<a href="https://x.com/lifeofc/status/2132939205324210240"><img src="https://pbs.twimg.com/amplify_video_thumb/2132926440715022336/img/oQ8WNZPCkuuI48vO.jpg" width="240" alt="Reproducing a shared workflow, plus a four-model bake-off"></a><br>
+<a href="https://x.com/lifeofc/status/2132939205324210240"><img src="assets/previews/x-reproducing-a-shared-workflow-plus-a-four-model-bake-off-24210240.gif" width="240" alt="Reproducing a shared workflow, plus a four-model bake-off"></a><br>
 <b><a href="https://x.com/lifeofc/status/2132939205324210240">Reproducing a shared workflow, plus a four-model bake-off</a></b><br>
 Reproduces @mdmadeit's workflow with a new character, then runs the same prompt on Kling 4.5, Kling 4, Seedance 2.5 and HappyWan. Takeaways: 45 seconds, lower price per second and…<br>
 <sub>作者用新角色复现了 @mdmadeit 的工作流，再用同一提示词对比可灵 4.5、可灵 4、Seedance 2.5 和 HappyWan。结论：4.5 的优势是 45 秒、每秒更便宜和样片模式，暂时没有 4K 和参考图生视频。</sub><br>
@@ -992,7 +992,7 @@ The author reports $28.69 on Seedance 2.0 vs $8.27 on Kling 4.5 for the same fig
 </tr>
 </table>
 
-[All 42](works/reviews-comparisons.md)
+[All 46](works/reviews-comparisons.md)
 
 <a id="tools-platforms"></a>
 
