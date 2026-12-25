@@ -61,7 +61,7 @@ Kling 4.5 Preview 是可灵 AI 下一代视频模型（即将推出的 Kling 4.5
 
 ### 热门案例：动作与大场面
 
-打斗、追逐、怪兽和战争等大动作场面。 这里先列 9 条，共 35 条。
+打斗、追逐、怪兽和战争等大动作场面。 这里先列 9 条，共 39 条。
 
 <table>
 <tr>
@@ -104,6 +104,15 @@ Kling 4.5 Preview 是可灵 AI 下一代视频模型（即将推出的 Kling 4.5
 <br><a href="https://x.com/YapayZekaSerisi/status/2132858958704779446">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-rogue-versus-blackheart-fight-71278569"></a>
+<a href="https://x.com/Juanpixel71988/status/2135881861071278569"><img src="assets/previews/x-rogue-versus-blackheart-fight-71278569.gif" width="240" alt="罗刹女对战黑心魔"></a><br>
+<b><a href="https://x.com/Juanpixel71988/status/2135881861071278569">罗刹女对战黑心魔</a></b><br>
+作者称在 CapCut 里用 Kling 4.5 做的罗刹女对黑心魔粉丝向打斗。开场是罗刹女的侧面特写。<br>
+<sub>A fan-made Rogue versus Blackheart fight the author says was made with Kling 4.5 in CapCut. The opening frame is a close profile of Rogue.</sub><br>
+<a href="https://x.com/Juanpixel71988">@Juanpixel71988</a>
+<br><a href="https://x.com/Juanpixel71988/status/2135881861071278569">原帖</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
 <a id="x-football-close-up-into-a-wide-tracking-shot-41259105"></a>
 <a href="https://x.com/Professor_134/status/2131652339241259105"><img src="assets/previews/x-football-close-up-into-a-wide-tracking-shot-41259105.gif" width="240" alt="足球：从特写切到大范围跟拍"></a><br>
 <b><a href="https://x.com/Professor_134/status/2131652339241259105">足球：从特写切到大范围跟拍</a></b><br>
@@ -112,6 +121,8 @@ Kling 4.5 Preview 是可灵 AI 下一代视频模型（即将推出的 Kling 4.5
 <a href="https://x.com/Professor_134">@Professor_134</a>
 <br><a href="https://x.com/Professor_134/status/2131652339241259105">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-god-of-war-vs-jormungandr-made-with-kling-4-5-56729456"></a>
 <a href="https://x.com/hajimiFanTing/status/2134299512256729456"><img src="assets/previews/x-god-of-war-vs-jormungandr-made-with-kling-4-5-56729456.gif" width="240" alt="战神对战耶梦加得，由可灵 4.5 制作"></a><br>
@@ -121,8 +132,6 @@ Kling 4.5 Preview 是可灵 AI 下一代视频模型（即将推出的 Kling 4.5
 <a href="https://x.com/hajimiFanTing">@hajimiFanTing</a>
 <br><a href="https://x.com/hajimiFanTing/status/2134299512256729456">原帖</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-vertical-action-cam-one-take-48523365"></a>
 <a href="https://x.com/seiiiiiiiiiiru/status/2131273255348523365"><img src="assets/previews/x-vertical-action-cam-one-take-48523365.gif" width="240" alt="竖屏运动相机视角一镜到底"></a><br>
@@ -142,25 +151,16 @@ Kling 4.5 Preview 是可灵 AI 下一代视频模型（即将推出的 Kling 4.5
 <a href="https://x.com/dreamfightai">@dreamfightai</a>
 <br><a href="https://x.com/dreamfightai/status/2133717345772384267">原帖</a> · 2026-12-18
 </td>
-<td width="33%" valign="top">
-<a id="x-cyberpunk-test-at-45-seconds-1080p-60191238"></a>
-<a href="https://x.com/OrctonAI/status/2131813447860191238"><img src="assets/previews/x-cyberpunk-test-at-45-seconds-1080p-60191238.gif" width="240" alt="赛博朋克测试：45 秒 1080p"></a><br>
-<b><a href="https://x.com/OrctonAI/status/2131813447860191238">赛博朋克测试：45 秒 1080p</a></b><br>
-OrctonAI 的赛博朋克测试，1080p 共 45 秒，作者认为动作、一致性和声音都比旧版本强。<br>
-<sub>OrctonAI's cyberpunk test, 45 seconds at 1080p, noting better action, consistency and sound than earlier versions.</sub><br>
-<a href="https://x.com/OrctonAI">@OrctonAI</a>
-<br><a href="https://x.com/OrctonAI/status/2131813447860191238">原帖</a> · 2026-12-13
-</td>
 </tr>
 </table>
 
-[全部 35 条](works/cases-action.zh-CN.md)
+[全部 39 条](works/cases-action.zh-CN.md)
 
 <a id="cases-animation"></a>
 
 ### 热门案例：动漫与动画
 
-动漫、2D、定格和风格化动画。 这里先列 9 条，共 98 条。
+动漫、2D、定格和风格化动画。 这里先列 9 条，共 109 条。
 
 <table>
 <tr>
@@ -233,6 +233,15 @@ nbykos 的片段里，简洁线稿风格始终没走样，角色表情一点点�
 <br><a href="https://x.com/Ezjie2/status/2132918914451755053">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-ryu-versus-yujiro-hanma-23756662"></a>
+<a href="https://x.com/JuanCarlos69388/status/2135914667423756662"><img src="assets/previews/x-ryu-versus-yujiro-hanma-23756662.gif" width="240" alt="隆对战范马勇次郎"></a><br>
+<b><a href="https://x.com/JuanCarlos69388/status/2135914667423756662">隆对战范马勇次郎</a></b><br>
+《街头霸王》的隆在竞技场对上范马勇次郎的动画打斗，帖文标注 Kling 4.5 Preview。开场两人在开裂的石地上对峙。<br>
+<sub>An anime fight of Ryu from Street Fighter against Yujiro Hanma in a stadium arena, labeled Kling 4.5 Preview. The opening frame shows the two facing off on cracked stone.</sub><br>
+<a href="https://x.com/JuanCarlos69388">@JuanCarlos69388</a>
+<br><a href="https://x.com/JuanCarlos69388/status/2135914667423756662">原帖</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
 <a id="x-toji-fushiguro-vs-jogo-a-jujutsu-kaisen-animation-made-with-kling-4-5-39821708"></a>
 <a href="https://x.com/YaseenK7212/status/2134789415939821708"><img src="assets/previews/x-toji-fushiguro-vs-jogo-a-jujutsu-kaisen-animation-made-with-kling-4-5-39821708.gif" width="240" alt="伏黑甚尔对战漏瑚：《咒术回战》动画，用可灵 4.5 Preview 制作"></a><br>
 <b><a href="https://x.com/YaseenK7212/status/2134789415939821708">伏黑甚尔对战漏瑚：《咒术回战》动画，用可灵 4.5 Preview 制作</a></b><br>
@@ -241,25 +250,16 @@ nbykos 的片段里，简洁线稿风格始终没走样，角色表情一点点�
 <a href="https://x.com/YaseenK7212">@YaseenK7212</a>
 <br><a href="https://x.com/YaseenK7212/status/2134789415939821708">原帖</a> · 2026-12-20
 </td>
-<td width="33%" valign="top">
-<a id="x-maki-vs-naoya-jujutsu-kaisen-fight-remake-74610926"></a>
-<a href="https://x.com/Ezjie2/status/2132957036174610926"><img src="assets/previews/x-maki-vs-naoya-jujutsu-kaisen-fight-remake-74610926.gif" width="240" alt="咒术回战真希对直哉：打斗重制"></a><br>
-<b><a href="https://x.com/Ezjie2/status/2132957036174610926">咒术回战真希对直哉：打斗重制</a></b><br>
-咒术回战真希对直哉的高潮段落，上方是可灵 4.5 重制、下方是原片。只用文字提示词，一次生成 45 秒。<br>
-<sub>Jujutsu Kaisen's Maki vs Naoya payoff scene remade with Kling 4.5 (top) against the original (bottom). Text prompt only, one 45-second generation.</sub><br>
-<a href="https://x.com/Ezjie2">@Ezjie2</a>
-<br><a href="https://x.com/Ezjie2/status/2132957036174610926">原帖</a> · 2026-12-15
-</td>
 </tr>
 </table>
 
-[全部 98 条](works/cases-animation.zh-CN.md)
+[全部 109 条](works/cases-animation.zh-CN.md)
 
 <a id="cases-cinematic"></a>
 
 ### 热门案例：电影感叙事
 
-短片、对白戏、预告片和一镜到底的叙事。 这里先列 9 条，共 45 条。
+短片、对白戏、预告片和一镜到底的叙事。 这里先列 9 条，共 46 条。
 
 <table>
 <tr>
@@ -273,6 +273,15 @@ nbykos 的片段里，简洁线稿风格始终没走样，角色表情一点点�
 <br><a href="https://x.com/niulaibaola/status/2132334738216296730">原帖</a> · 2026-12-14
 </td>
 <td width="33%" valign="top">
+<a id="x-static-shock-live-action-one-take-bank-robbery-12022541"></a>
+<a href="https://x.com/IssaCheckmate/status/2136152340512022541"><img src="assets/previews/x-static-shock-live-action-one-take-bank-robbery-12022541.gif" width="240" alt="静电侠真人风格一镜到底银行抢劫"></a><br>
+<b><a href="https://x.com/IssaCheckmate/status/2136152340512022541">静电侠真人风格一镜到底银行抢劫</a></b><br>
+作者称自己做了一段静电侠真人风格场景：一镜到底，无人机从屋顶跟到银行抢劫现场，使用 Kling 4.5 Preview 制作。<br>
+<sub>A live-action-style Static Shock scene the author says they made as one take, with a drone following him from the rooftops into a bank robbery, made with Kling 4.5 Preview.</sub><br>
+<a href="https://x.com/IssaCheckmate">@IssaCheckmate</a>
+<br><a href="https://x.com/IssaCheckmate/status/2136152340512022541">原帖</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
 <a id="x-never-lose-your-color-07255190"></a>
 <a href="https://x.com/koldo2k/status/2133701770807255190"><img src="assets/previews/x-never-lose-your-color-07255190.gif" width="240" alt="短片《Never lose your color》"></a><br>
 <b><a href="https://x.com/koldo2k/status/2133701770807255190">短片《Never lose your color》</a></b><br>
@@ -281,6 +290,8 @@ nbykos 的片段里，简洁线稿风格始终没走样，角色表情一点点�
 <a href="https://x.com/koldo2k">@koldo2k</a>
 <br><a href="https://x.com/koldo2k/status/2133701770807255190">原帖</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-astronaut-before-a-vast-alien-organism-54768841"></a>
 <a href="https://x.com/Alin_Reaper05/status/2131407100454768841"><img src="assets/previews/x-astronaut-before-a-vast-alien-organism-54768841.gif" width="240" alt="宇航员面对巨大的外星生物"></a><br>
@@ -291,8 +302,6 @@ nbykos 的片段里，简洁线稿风格始终没走样，角色表情一点点�
 <br><a href="https://x.com/Alin_Reaper05/status/2131407100454768841">原帖</a> · 2026-12-11
 <br><a href="works/prompts.zh-CN.md#x-astronaut-before-a-vast-alien-organism-54768841">提示词全文</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-the-little-cat-who-saved-a-baby-42449289"></a>
 <a href="https://x.com/HeyZoyaKhan/status/2131389333542449289"><img src="assets/previews/x-the-little-cat-who-saved-a-baby-42449289.gif" width="240" alt="小猫救婴儿"></a><br>
@@ -311,6 +320,8 @@ nbykos 的片段里，简洁线稿风格始终没走样，角色表情一点点�
 <a href="https://x.com/dvorahfr">@dvorahfr</a>
 <br><a href="https://x.com/dvorahfr/status/2132812120828092674">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-first-video-image-quality-and-emotion-32658042"></a>
 <a href="https://x.com/MayorKingAI/status/2132224524632658042"><img src="assets/previews/x-first-video-image-quality-and-emotion-32658042.gif" width="240" alt="第一支作品：画质和情绪表达"></a><br>
@@ -320,8 +331,6 @@ MayorKingAI 的第一支 4.5 Preview 作品，他看重画质、对提示词的�
 <a href="https://x.com/MayorKingAI">@MayorKingAI</a>
 <br><a href="https://x.com/MayorKingAI/status/2132224524632658042">原帖</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-a-child-pruning-scissors-and-a-giant-shadow-tree-62549182"></a>
 <a href="https://x.com/umesh_ai/status/2131292990962549182"><img src="assets/previews/x-a-child-pruning-scissors-and-a-giant-shadow-tree-62549182.gif" width="240" alt="孩子、修枝剪和巨大的树影"></a><br>
@@ -341,25 +350,16 @@ MayorKingAI 的第一支 4.5 Preview 作品，他看重画质、对提示词的�
 <a href="https://x.com/madmadhere">@madmadhere</a>
 <br><a href="https://x.com/madmadhere/status/2135849802583990396">原帖</a> · 2026-12-23
 </td>
-<td width="33%" valign="top">
-<a id="x-original-cinematic-action-film-for-the-kling-4-5-preview-competition-72780342"></a>
-<a href="https://x.com/Diplomeme/status/2134215586372780342"><img src="assets/previews/x-original-cinematic-action-film-for-the-kling-4-5-preview-competition-72780342.gif" width="240" alt="为可灵 4.5 预览版动作片比赛制作的原创电影感动作短片"></a><br>
-<b><a href="https://x.com/Diplomeme/status/2134215586372780342">为可灵 4.5 预览版动作片比赛制作的原创电影感动作短片</a></b><br>
-参加可灵 4.5 预览版动作片比赛的原创电影感动作短片，作者称在可灵官网用可灵 4.5 预览版生成。<br>
-<sub>An original cinematic action film entered in the Kling 4.5 Preview action film competition, generated with Kling 4.5 preview on Kling AI.</sub><br>
-<a href="https://x.com/Diplomeme">@Diplomeme</a>
-<br><a href="https://x.com/Diplomeme/status/2134215586372780342">原帖</a> · 2026-12-19
-</td>
 </tr>
 </table>
 
-[全部 45 条](works/cases-cinematic.zh-CN.md)
+[全部 46 条](works/cases-cinematic.zh-CN.md)
 
 <a id="cases-music"></a>
 
 ### 热门案例：音乐与口型
 
-MV、唱歌和口型同步。 这里先列 9 条，共 11 条。
+MV、唱歌和口型同步。 这里先列 9 条，共 12 条。
 
 <table>
 <tr>
@@ -451,16 +451,34 @@ Krea 上线可灵 4.5 Preview 后，作者对旧 MV 做了重制。音乐来自 
 </tr>
 </table>
 
-[全部 11 条](works/cases-music.zh-CN.md)
+[全部 12 条](works/cases-music.zh-CN.md)
 
 <a id="cases-creative"></a>
 
 ### 热门案例：文字、风格与创意
 
-文字渲染、Logo 动画、画风保持等创意用法。 这里先列 9 条，共 13 条。
+文字渲染、Logo 动画、画风保持等创意用法。 这里先列 9 条，共 18 条。
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="x-magic-on-wheels-skateboard-piece-16082452"></a>
+<a href="https://x.com/keshiAIart/status/2135933607416082452"><img src="assets/previews/x-magic-on-wheels-skateboard-piece-16082452.gif" width="240" alt="《轮上魔法》滑板短片"></a><br>
+<b><a href="https://x.com/keshiAIart/status/2135933607416082452">《轮上魔法》滑板短片</a></b><br>
+题为 Magic on Wheels 的创意短片：女孩踩着滑板穿过洒满阳光的小巷，一只猫走在前面，帖文标注 Kling 4.5 Preview。<br>
+<sub>A creative clip titled Magic on Wheels: a girl rides a skateboard down a sunlit alley while a cat walks ahead, labeled Kling 4.5 Preview.</sub><br>
+<a href="https://x.com/keshiAIart">@keshiAIart</a>
+<br><a href="https://x.com/keshiAIart/status/2135933607416082452">原帖</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="x-breakfast-by-an-underground-lake-57549858"></a>
+<a href="https://x.com/sarischerika/status/2135879774157549858"><img src="assets/previews/x-breakfast-by-an-underground-lake-57549858.gif" width="240" alt="地底湖边的早餐"></a><br>
+<b><a href="https://x.com/sarischerika/status/2135879774157549858">地底湖边的早餐</a></b><br>
+题为地底湖早餐的短片，通过 Higgsfield 使用 Kling 4.5 Preview 制作。开场是洞穴湖边石岸上睡着的人，湖水呈青绿色。<br>
+<sub>A clip titled breakfast by an underground lake, made with Higgsfield using Kling 4.5 Preview. The opening frame shows a sleeper on a stone shore beside a turquoise cave lake.</sub><br>
+<a href="https://x.com/sarischerika">@sarischerika</a>
+<br><a href="https://x.com/sarischerika/status/2135879774157549858">原帖</a> · 2026-12-23
+</td>
 <td width="33%" valign="top">
 <a id="x-two-giant-cats-with-superpowers-64971240"></a>
 <a href="https://x.com/visualsbyAyra/status/2132981841564971240"><img src="assets/previews/x-two-giant-cats-with-superpowers-64971240.gif" width="240" alt="两只巨型猫的超能力对决"></a><br>
@@ -470,6 +488,8 @@ Krea 上线可灵 4.5 Preview 后，作者对旧 MV 做了重制。音乐来自 
 <a href="https://x.com/visualsbyAyra">@visualsbyAyra</a>
 <br><a href="https://x.com/visualsbyAyra/status/2132981841564971240">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-live-news-report-takes-a-wild-turn-08839422"></a>
 <a href="https://x.com/AvaSmith771/status/2133228019208839422"><img src="assets/previews/x-live-news-report-takes-a-wild-turn-08839422.gif" width="240" alt="常规新闻直播突发离奇反转"></a><br>
@@ -488,8 +508,6 @@ Krea 上线可灵 4.5 Preview 后，作者对旧 MV 做了重制。音乐来自 
 <a href="https://x.com/jessicaonweb">@jessicaonweb</a>
 <br><a href="https://x.com/jessicaonweb/status/2132563790793212287">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-we-love-cats-09529057"></a>
 <a href="https://x.com/keshiAIart/status/2133171658609529057"><img src="assets/previews/x-we-love-cats-09529057.gif" width="240" alt="我们爱猫"></a><br>
@@ -499,6 +517,8 @@ keshiAIart 用可灵 4.5 Preview 做的猫咪短片，配文「我们爱猫！�
 <a href="https://x.com/keshiAIart">@keshiAIart</a>
 <br><a href="https://x.com/keshiAIart/status/2133171658609529057">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-comical-kling-4-5-preview-video-timed-to-a-suno-song-with-timestamps-37433518"></a>
 <a href="https://x.com/Nokosu_kansoku/status/2134936942437433518"><img src="assets/previews/x-comical-kling-4-5-preview-video-timed-to-a-suno-song-with-timestamps-37433518.gif" width="240" alt="按 Suno 歌曲时间戳生成的可灵 4.5 Preview 滑稽动作短片"></a><br>
@@ -517,8 +537,6 @@ naoyuki_okada 做了一段标题 Logo 动画，说简单的分步指示都被准
 <a href="https://x.com/naoyuki_okada">@naoyuki_okada</a>
 <br><a href="https://x.com/naoyuki_okada/status/2131310933905653812">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-graphic-magnific-one-images-style-kept-53233129"></a>
 <a href="https://x.com/jerrod_lew/status/2132205597953233129"><img src="assets/previews/x-graphic-magnific-one-images-style-kept-53233129.gif" width="240" alt="Magnific One 平面图，画风不走样"></a><br>
@@ -528,28 +546,10 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 <a href="https://x.com/jerrod_lew">@jerrod_lew</a>
 <br><a href="https://x.com/jerrod_lew/status/2132205597953233129">原帖</a> · 2026-12-14
 </td>
-<td width="33%" valign="top">
-<a id="x-japanese-text-rendered-right-on-a-book-cover-14310771"></a>
-<a href="https://x.com/os_shim/status/2131281035514310771"><img src="assets/previews/x-japanese-text-rendered-right-on-a-book-cover-14310771.gif" width="240" alt="书名日文也能写对"></a><br>
-<b><a href="https://x.com/os_shim/status/2131281035514310771">书名日文也能写对</a></b><br>
-未剪辑的 45 秒文生视频，作者说日语理解明显变好，没有参考图也把书名文字写对了。<br>
-<sub>Unedited 45-second text-to-video; the author notes better Japanese understanding and an accurate book title without a reference image.</sub><br>
-<a href="https://x.com/os_shim">@os_shim</a>
-<br><a href="https://x.com/os_shim/status/2131281035514310771">原帖</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="x-the-holiday-smile-3000-christmas-commercial-80555862"></a>
-<a href="https://x.com/AlexMoonAi/status/2134749776180555862"><img src="assets/previews/x-the-holiday-smile-3000-christmas-commercial-80555862.gif" width="240" alt="《The Holiday Smile 3000》圣诞广告短片"></a><br>
-<b><a href="https://x.com/AlexMoonAi/status/2134749776180555862">《The Holiday Smile 3000》圣诞广告短片</a></b><br>
-用 Kling 4.5 Preview 制作的 1960 年代特艺彩色情景喜剧风格圣诞广告：强行的节日欢乐演变成餐桌混乱、食物乱飞，还有一只比满屋人都清醒的猫。<br>
-<sub>A 1960s Technicolor sitcom-style Christmas commercial made with Kling 4.5 Preview, where forced holiday cheer turns into dinner-table chaos, flying food, and a cat with better jud…</sub><br>
-<a href="https://x.com/AlexMoonAi">@AlexMoonAi</a>
-<br><a href="https://x.com/AlexMoonAi/status/2134749776180555862">原帖</a> · 2026-12-20
-</td>
 </tr>
 </table>
 
-[全部 13 条](works/cases-creative.zh-CN.md)
+[全部 18 条](works/cases-creative.zh-CN.md)
 
 <a id="official"></a>
 
@@ -724,7 +724,7 @@ ComfyUI 流程：用 MiniMax H3 图像 LoRA 生成首尾帧，GPT-6.3 Astra 写�
 
 ## 提示词
 
-作者公开了提示词原文的作品。点开「提示词」可看全文。 这里先列 9 条，共 29 条。
+作者公开了提示词原文的作品。点开「提示词」可看全文。 这里先列 9 条，共 30 条。
 
 <table>
 <tr>
@@ -825,7 +825,7 @@ techhalla 的串：在 Magnific 里使用，一条提示词，先 480p 草稿再
 </tr>
 </table>
 
-[全部 29 条](works/prompts.zh-CN.md)
+[全部 30 条](works/prompts.zh-CN.md)
 
 <a id="limits"></a>
 

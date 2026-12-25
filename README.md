@@ -61,7 +61,7 @@ Kling 4.5 works you can open and watch. Each shelf shows a short list and links 
 
 ### Cases: Action & Spectacle
 
-Fights, chases, monsters and battle-scale action. Showing 9 of 35.
+Fights, chases, monsters and battle-scale action. Showing 9 of 39.
 
 <table>
 <tr>
@@ -104,6 +104,15 @@ A Star Wars-style Anakin vs Obi-Wan duel made with Kling 4.5 Preview; the author
 <br><a href="https://x.com/YapayZekaSerisi/status/2132858958704779446">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-rogue-versus-blackheart-fight-71278569"></a>
+<a href="https://x.com/Juanpixel71988/status/2135881861071278569"><img src="assets/previews/x-rogue-versus-blackheart-fight-71278569.gif" width="240" alt="Rogue versus Blackheart fight"></a><br>
+<b><a href="https://x.com/Juanpixel71988/status/2135881861071278569">Rogue versus Blackheart fight</a></b><br>
+A fan-made Rogue versus Blackheart fight the author says was made with Kling 4.5 in CapCut. The opening frame is a close profile of Rogue.<br>
+<sub>作者称在 CapCut 里用 Kling 4.5 做的罗刹女对黑心魔粉丝向打斗。开场是罗刹女的侧面特写。</sub><br>
+<a href="https://x.com/Juanpixel71988">@Juanpixel71988</a>
+<br><a href="https://x.com/Juanpixel71988/status/2135881861071278569">Post</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
 <a id="x-football-close-up-into-a-wide-tracking-shot-41259105"></a>
 <a href="https://x.com/Professor_134/status/2131652339241259105"><img src="assets/previews/x-football-close-up-into-a-wide-tracking-shot-41259105.gif" width="240" alt="Football close-up into a wide tracking shot"></a><br>
 <b><a href="https://x.com/Professor_134/status/2131652339241259105">Football close-up into a wide tracking shot</a></b><br>
@@ -112,6 +121,8 @@ The clip goes from a tight close-up into a fast wide tracking shot down the pitc
 <a href="https://x.com/Professor_134">@Professor_134</a>
 <br><a href="https://x.com/Professor_134/status/2131652339241259105">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-god-of-war-vs-jormungandr-made-with-kling-4-5-56729456"></a>
 <a href="https://x.com/hajimiFanTing/status/2134299512256729456"><img src="assets/previews/x-god-of-war-vs-jormungandr-made-with-kling-4-5-56729456.gif" width="240" alt="God of War vs Jörmungandr, made with Kling 4.5"></a><br>
@@ -121,8 +132,6 @@ A fight between the God of War and Jörmungandr, credited by the author as made 
 <a href="https://x.com/hajimiFanTing">@hajimiFanTing</a>
 <br><a href="https://x.com/hajimiFanTing/status/2134299512256729456">Post</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-vertical-action-cam-one-take-48523365"></a>
 <a href="https://x.com/seiiiiiiiiiiru/status/2131273255348523365"><img src="assets/previews/x-vertical-action-cam-one-take-48523365.gif" width="240" alt="Vertical action-cam one-take"></a><br>
@@ -142,25 +151,16 @@ Action sequence pitting Tifa against Chun-Li across a luxury hotel ballroom, hot
 <a href="https://x.com/dreamfightai">@dreamfightai</a>
 <br><a href="https://x.com/dreamfightai/status/2133717345772384267">Post</a> · 2026-12-18
 </td>
-<td width="33%" valign="top">
-<a id="x-cyberpunk-test-at-45-seconds-1080p-60191238"></a>
-<a href="https://x.com/OrctonAI/status/2131813447860191238"><img src="assets/previews/x-cyberpunk-test-at-45-seconds-1080p-60191238.gif" width="240" alt="Cyberpunk test at 45 seconds, 1080p"></a><br>
-<b><a href="https://x.com/OrctonAI/status/2131813447860191238">Cyberpunk test at 45 seconds, 1080p</a></b><br>
-OrctonAI's cyberpunk test, 45 seconds at 1080p, noting better action, consistency and sound than earlier versions.<br>
-<sub>OrctonAI 的赛博朋克测试，1080p 共 45 秒，作者认为动作、一致性和声音都比旧版本强。</sub><br>
-<a href="https://x.com/OrctonAI">@OrctonAI</a>
-<br><a href="https://x.com/OrctonAI/status/2131813447860191238">Post</a> · 2026-12-13
-</td>
 </tr>
 </table>
 
-[All 35](works/cases-action.md)
+[All 39](works/cases-action.md)
 
 <a id="cases-animation"></a>
 
 ### Cases: Anime & Animation
 
-Anime, 2D, stop-motion and stylized animation. Showing 9 of 98.
+Anime, 2D, stop-motion and stylized animation. Showing 9 of 109.
 
 <table>
 <tr>
@@ -233,6 +233,15 @@ Fan remake of the One Punch Man S3 finale fight, Saitama vs Orochi, shown next t
 <br><a href="https://x.com/Ezjie2/status/2132918914451755053">Post</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-ryu-versus-yujiro-hanma-23756662"></a>
+<a href="https://x.com/JuanCarlos69388/status/2135914667423756662"><img src="assets/previews/x-ryu-versus-yujiro-hanma-23756662.gif" width="240" alt="Ryu versus Yujiro Hanma"></a><br>
+<b><a href="https://x.com/JuanCarlos69388/status/2135914667423756662">Ryu versus Yujiro Hanma</a></b><br>
+An anime fight of Ryu from Street Fighter against Yujiro Hanma in a stadium arena, labeled Kling 4.5 Preview. The opening frame shows the two facing off on cracked stone.<br>
+<sub>《街头霸王》的隆在竞技场对上范马勇次郎的动画打斗，帖文标注 Kling 4.5 Preview。开场两人在开裂的石地上对峙。</sub><br>
+<a href="https://x.com/JuanCarlos69388">@JuanCarlos69388</a>
+<br><a href="https://x.com/JuanCarlos69388/status/2135914667423756662">Post</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
 <a id="x-toji-fushiguro-vs-jogo-a-jujutsu-kaisen-animation-made-with-kling-4-5-39821708"></a>
 <a href="https://x.com/YaseenK7212/status/2134789415939821708"><img src="assets/previews/x-toji-fushiguro-vs-jogo-a-jujutsu-kaisen-animation-made-with-kling-4-5-39821708.gif" width="240" alt="Toji Fushiguro vs Jogo, a Jujutsu Kaisen animation made with Kling 4.5 Preview"></a><br>
 <b><a href="https://x.com/YaseenK7212/status/2134789415939821708">Toji Fushiguro vs Jogo, a Jujutsu Kaisen animation made with Kling 4.5 Preview</a></b><br>
@@ -241,25 +250,16 @@ A roughly three-minute Jujutsu Kaisen animation of Toji Fushiguro against Jogo, 
 <a href="https://x.com/YaseenK7212">@YaseenK7212</a>
 <br><a href="https://x.com/YaseenK7212/status/2134789415939821708">Post</a> · 2026-12-20
 </td>
-<td width="33%" valign="top">
-<a id="x-maki-vs-naoya-jujutsu-kaisen-fight-remake-74610926"></a>
-<a href="https://x.com/Ezjie2/status/2132957036174610926"><img src="assets/previews/x-maki-vs-naoya-jujutsu-kaisen-fight-remake-74610926.gif" width="240" alt="Maki vs Naoya, Jujutsu Kaisen fight remake"></a><br>
-<b><a href="https://x.com/Ezjie2/status/2132957036174610926">Maki vs Naoya, Jujutsu Kaisen fight remake</a></b><br>
-Jujutsu Kaisen's Maki vs Naoya payoff scene remade with Kling 4.5 (top) against the original (bottom). Text prompt only, one 45-second generation.<br>
-<sub>咒术回战真希对直哉的高潮段落，上方是可灵 4.5 重制、下方是原片。只用文字提示词，一次生成 45 秒。</sub><br>
-<a href="https://x.com/Ezjie2">@Ezjie2</a>
-<br><a href="https://x.com/Ezjie2/status/2132957036174610926">Post</a> · 2026-12-15
-</td>
 </tr>
 </table>
 
-[All 98](works/cases-animation.md)
+[All 109](works/cases-animation.md)
 
 <a id="cases-cinematic"></a>
 
 ### Cases: Cinematic Stories
 
-Short films, dialogue scenes, trailers and one-take storytelling. Showing 9 of 45.
+Short films, dialogue scenes, trailers and one-take storytelling. Showing 9 of 46.
 
 <table>
 <tr>
@@ -273,6 +273,15 @@ The author says 4.5 Preview not only follows the prompt but adds its own ideas i
 <br><a href="https://x.com/niulaibaola/status/2132334738216296730">Post</a> · 2026-12-14
 </td>
 <td width="33%" valign="top">
+<a id="x-static-shock-live-action-one-take-bank-robbery-12022541"></a>
+<a href="https://x.com/IssaCheckmate/status/2136152340512022541"><img src="assets/previews/x-static-shock-live-action-one-take-bank-robbery-12022541.gif" width="240" alt="Static Shock live-action one-take bank robbery"></a><br>
+<b><a href="https://x.com/IssaCheckmate/status/2136152340512022541">Static Shock live-action one-take bank robbery</a></b><br>
+A live-action-style Static Shock scene the author says they made as one take, with a drone following him from the rooftops into a bank robbery, made with Kling 4.5 Preview.<br>
+<sub>作者称自己做了一段静电侠真人风格场景：一镜到底，无人机从屋顶跟到银行抢劫现场，使用 Kling 4.5 Preview 制作。</sub><br>
+<a href="https://x.com/IssaCheckmate">@IssaCheckmate</a>
+<br><a href="https://x.com/IssaCheckmate/status/2136152340512022541">Post</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
 <a id="x-never-lose-your-color-07255190"></a>
 <a href="https://x.com/koldo2k/status/2133701770807255190"><img src="assets/previews/x-never-lose-your-color-07255190.gif" width="240" alt="Never lose your color"></a><br>
 <b><a href="https://x.com/koldo2k/status/2133701770807255190">Never lose your color</a></b><br>
@@ -281,6 +290,8 @@ A short made with Midjourney V9 and Kling 4.5 Preview about fighting to keep you
 <a href="https://x.com/koldo2k">@koldo2k</a>
 <br><a href="https://x.com/koldo2k/status/2133701770807255190">Post</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-astronaut-before-a-vast-alien-organism-54768841"></a>
 <a href="https://x.com/Alin_Reaper05/status/2131407100454768841"><img src="assets/previews/x-astronaut-before-a-vast-alien-organism-54768841.gif" width="240" alt="Astronaut before a vast alien organism"></a><br>
@@ -291,8 +302,6 @@ A sci-fi scene of a lone astronaut in a subterranean chamber; the author posts t
 <br><a href="https://x.com/Alin_Reaper05/status/2131407100454768841">Post</a> · 2026-12-11
 <br><a href="works/prompts.md#x-astronaut-before-a-vast-alien-organism-54768841">Full prompt</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-the-little-cat-who-saved-a-baby-42449289"></a>
 <a href="https://x.com/HeyZoyaKhan/status/2131389333542449289"><img src="assets/previews/x-the-little-cat-who-saved-a-baby-42449289.gif" width="240" alt="The little cat who saved a baby"></a><br>
@@ -311,6 +320,8 @@ A short story about a cat rescuing a baby, made during early access, showing cha
 <a href="https://x.com/dvorahfr">@dvorahfr</a>
 <br><a href="https://x.com/dvorahfr/status/2132812120828092674">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-first-video-image-quality-and-emotion-32658042"></a>
 <a href="https://x.com/MayorKingAI/status/2132224524632658042"><img src="assets/previews/x-first-video-image-quality-and-emotion-32658042.gif" width="240" alt="First video: image quality and emotion"></a><br>
@@ -320,8 +331,6 @@ MayorKingAI's first 4.5 Preview video; he points to image quality, prompt adhere
 <a href="https://x.com/MayorKingAI">@MayorKingAI</a>
 <br><a href="https://x.com/MayorKingAI/status/2132224524632658042">Post</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-a-child-pruning-scissors-and-a-giant-shadow-tree-62549182"></a>
 <a href="https://x.com/umesh_ai/status/2131292990962549182"><img src="assets/previews/x-a-child-pruning-scissors-and-a-giant-shadow-tree-62549182.gif" width="240" alt="A child, pruning scissors and a giant shadow tree"></a><br>
@@ -341,25 +350,16 @@ A live-action adaptation of the author's earlier anime fight, directed through C
 <a href="https://x.com/madmadhere">@madmadhere</a>
 <br><a href="https://x.com/madmadhere/status/2135849802583990396">Post</a> · 2026-12-23
 </td>
-<td width="33%" valign="top">
-<a id="x-original-cinematic-action-film-for-the-kling-4-5-preview-competition-72780342"></a>
-<a href="https://x.com/Diplomeme/status/2134215586372780342"><img src="assets/previews/x-original-cinematic-action-film-for-the-kling-4-5-preview-competition-72780342.gif" width="240" alt="Original cinematic action film for the Kling 4.5 Preview competition"></a><br>
-<b><a href="https://x.com/Diplomeme/status/2134215586372780342">Original cinematic action film for the Kling 4.5 Preview competition</a></b><br>
-An original cinematic action film entered in the Kling 4.5 Preview action film competition, generated with Kling 4.5 preview on Kling AI.<br>
-<sub>参加可灵 4.5 预览版动作片比赛的原创电影感动作短片，作者称在可灵官网用可灵 4.5 预览版生成。</sub><br>
-<a href="https://x.com/Diplomeme">@Diplomeme</a>
-<br><a href="https://x.com/Diplomeme/status/2134215586372780342">Post</a> · 2026-12-19
-</td>
 </tr>
 </table>
 
-[All 45](works/cases-cinematic.md)
+[All 46](works/cases-cinematic.md)
 
 <a id="cases-music"></a>
 
 ### Cases: Music & Lip-sync
 
-Music videos, singing and lip sync. Showing 9 of 11.
+Music videos, singing and lip sync. Showing 9 of 12.
 
 <table>
 <tr>
@@ -451,16 +451,34 @@ Chorus music video for a new song. The Muse video quota had run out, so the auth
 </tr>
 </table>
 
-[All 11](works/cases-music.md)
+[All 12](works/cases-music.md)
 
 <a id="cases-creative"></a>
 
 ### Cases: Text, Style & Creative
 
-Text rendering, logo animation, style transfer and other creative uses. Showing 9 of 13.
+Text rendering, logo animation, style transfer and other creative uses. Showing 9 of 18.
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="x-magic-on-wheels-skateboard-piece-16082452"></a>
+<a href="https://x.com/keshiAIart/status/2135933607416082452"><img src="assets/previews/x-magic-on-wheels-skateboard-piece-16082452.gif" width="240" alt="Magic on Wheels skateboard piece"></a><br>
+<b><a href="https://x.com/keshiAIart/status/2135933607416082452">Magic on Wheels skateboard piece</a></b><br>
+A creative clip titled Magic on Wheels: a girl rides a skateboard down a sunlit alley while a cat walks ahead, labeled Kling 4.5 Preview.<br>
+<sub>题为 Magic on Wheels 的创意短片：女孩踩着滑板穿过洒满阳光的小巷，一只猫走在前面，帖文标注 Kling 4.5 Preview。</sub><br>
+<a href="https://x.com/keshiAIart">@keshiAIart</a>
+<br><a href="https://x.com/keshiAIart/status/2135933607416082452">Post</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="x-breakfast-by-an-underground-lake-57549858"></a>
+<a href="https://x.com/sarischerika/status/2135879774157549858"><img src="assets/previews/x-breakfast-by-an-underground-lake-57549858.gif" width="240" alt="Breakfast by an underground lake"></a><br>
+<b><a href="https://x.com/sarischerika/status/2135879774157549858">Breakfast by an underground lake</a></b><br>
+A clip titled breakfast by an underground lake, made with Higgsfield using Kling 4.5 Preview. The opening frame shows a sleeper on a stone shore beside a turquoise cave lake.<br>
+<sub>题为地底湖早餐的短片，通过 Higgsfield 使用 Kling 4.5 Preview 制作。开场是洞穴湖边石岸上睡着的人，湖水呈青绿色。</sub><br>
+<a href="https://x.com/sarischerika">@sarischerika</a>
+<br><a href="https://x.com/sarischerika/status/2135879774157549858">Post</a> · 2026-12-23
+</td>
 <td width="33%" valign="top">
 <a id="x-two-giant-cats-with-superpowers-64971240"></a>
 <a href="https://x.com/visualsbyAyra/status/2132981841564971240"><img src="assets/previews/x-two-giant-cats-with-superpowers-64971240.gif" width="240" alt="Two giant cats with superpowers"></a><br>
@@ -470,6 +488,8 @@ A short battle between two gigantic cats with different powers, made with Kling 
 <a href="https://x.com/visualsbyAyra">@visualsbyAyra</a>
 <br><a href="https://x.com/visualsbyAyra/status/2132981841564971240">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-live-news-report-takes-a-wild-turn-08839422"></a>
 <a href="https://x.com/AvaSmith771/status/2133228019208839422"><img src="assets/previews/x-live-news-report-takes-a-wild-turn-08839422.gif" width="240" alt="Live news report takes a wild turn"></a><br>
@@ -488,8 +508,6 @@ A test on Higgsfield: paw contact with the ground, fur movement and overall anim
 <a href="https://x.com/jessicaonweb">@jessicaonweb</a>
 <br><a href="https://x.com/jessicaonweb/status/2132563790793212287">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-we-love-cats-09529057"></a>
 <a href="https://x.com/keshiAIart/status/2133171658609529057"><img src="assets/previews/x-we-love-cats-09529057.gif" width="240" alt="We love cats"></a><br>
@@ -499,6 +517,8 @@ keshiAIart's cat clip made with Kling 4.5 Preview, captioned &quot;We love cats!
 <a href="https://x.com/keshiAIart">@keshiAIart</a>
 <br><a href="https://x.com/keshiAIart/status/2133171658609529057">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-comical-kling-4-5-preview-video-timed-to-a-suno-song-with-timestamps-37433518"></a>
 <a href="https://x.com/Nokosu_kansoku/status/2134936942437433518"><img src="assets/previews/x-comical-kling-4-5-preview-video-timed-to-a-suno-song-with-timestamps-37433518.gif" width="240" alt="Comical Kling 4.5 Preview video timed to a Suno song with timestamps"></a><br>
@@ -517,8 +537,6 @@ naoyuki_okada makes a title logo animation and says simple staging instructions 
 <a href="https://x.com/naoyuki_okada">@naoyuki_okada</a>
 <br><a href="https://x.com/naoyuki_okada/status/2131310933905653812">Post</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-graphic-magnific-one-images-style-kept-53233129"></a>
 <a href="https://x.com/jerrod_lew/status/2132205597953233129"><img src="assets/previews/x-graphic-magnific-one-images-style-kept-53233129.gif" width="240" alt="Graphic Magnific One images, style kept"></a><br>
@@ -528,28 +546,10 @@ jerrod_lew feeds graphic images from Magnific One and says the style holds with 
 <a href="https://x.com/jerrod_lew">@jerrod_lew</a>
 <br><a href="https://x.com/jerrod_lew/status/2132205597953233129">Post</a> · 2026-12-14
 </td>
-<td width="33%" valign="top">
-<a id="x-japanese-text-rendered-right-on-a-book-cover-14310771"></a>
-<a href="https://x.com/os_shim/status/2131281035514310771"><img src="assets/previews/x-japanese-text-rendered-right-on-a-book-cover-14310771.gif" width="240" alt="Japanese text rendered right on a book cover"></a><br>
-<b><a href="https://x.com/os_shim/status/2131281035514310771">Japanese text rendered right on a book cover</a></b><br>
-Unedited 45-second text-to-video; the author notes better Japanese understanding and an accurate book title without a reference image.<br>
-<sub>未剪辑的 45 秒文生视频，作者说日语理解明显变好，没有参考图也把书名文字写对了。</sub><br>
-<a href="https://x.com/os_shim">@os_shim</a>
-<br><a href="https://x.com/os_shim/status/2131281035514310771">Post</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="x-the-holiday-smile-3000-christmas-commercial-80555862"></a>
-<a href="https://x.com/AlexMoonAi/status/2134749776180555862"><img src="assets/previews/x-the-holiday-smile-3000-christmas-commercial-80555862.gif" width="240" alt="The Holiday Smile 3000 Christmas commercial"></a><br>
-<b><a href="https://x.com/AlexMoonAi/status/2134749776180555862">The Holiday Smile 3000 Christmas commercial</a></b><br>
-A 1960s Technicolor sitcom-style Christmas commercial made with Kling 4.5 Preview, where forced holiday cheer turns into dinner-table chaos, flying food, and a cat with better jud…<br>
-<sub>用 Kling 4.5 Preview 制作的 1960 年代特艺彩色情景喜剧风格圣诞广告：强行的节日欢乐演变成餐桌混乱、食物乱飞，还有一只比满屋人都清醒的猫。</sub><br>
-<a href="https://x.com/AlexMoonAi">@AlexMoonAi</a>
-<br><a href="https://x.com/AlexMoonAi/status/2134749776180555862">Post</a> · 2026-12-20
-</td>
 </tr>
 </table>
 
-[All 13](works/cases-creative.md)
+[All 18](works/cases-creative.md)
 
 <a id="official"></a>
 
@@ -724,7 +724,7 @@ Ten Kling 4.5 Preview transition and effect cards, from a one-take flythrough an
 
 ## Prompts
 
-Works whose authors published the full prompt. Open "Prompt" to read it. Showing 9 of 29.
+Works whose authors published the full prompt. Open "Prompt" to read it. Showing 9 of 30.
 
 <table>
 <tr>
@@ -825,7 +825,7 @@ A brickfilm made with Kling 4.5 Preview in Nadou Pro. The author published the f
 </tr>
 </table>
 
-[All 29](works/prompts.md)
+[All 30](works/prompts.md)
 
 <a id="limits"></a>
 
