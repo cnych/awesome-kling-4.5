@@ -4,7 +4,7 @@
 
 打斗、追逐、怪兽和战争等大动作场面。
 
-共 35 条。本页 35 条。
+共 39 条。本页 39 条。
 
 <table>
 <tr>
@@ -47,6 +47,15 @@
 <br><a href="https://x.com/YapayZekaSerisi/status/2132858958704779446">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-rogue-versus-blackheart-fight-71278569"></a>
+<a href="https://x.com/Juanpixel71988/status/2135881861071278569"><img src="https://pbs.twimg.com/amplify_video_thumb/2135881695127580672/img/beywgkGOficYL5SJ.jpg" width="240" alt="罗刹女对战黑心魔"></a><br>
+<b><a href="https://x.com/Juanpixel71988/status/2135881861071278569">罗刹女对战黑心魔</a></b><br>
+作者称在 CapCut 里用 Kling 4.5 做的罗刹女对黑心魔粉丝向打斗。开场是罗刹女的侧面特写。<br>
+<sub>A fan-made Rogue versus Blackheart fight the author says was made with Kling 4.5 in CapCut. The opening frame is a close profile of Rogue.</sub><br>
+<a href="https://x.com/Juanpixel71988">@Juanpixel71988</a>
+<br><a href="https://x.com/Juanpixel71988/status/2135881861071278569">原帖</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
 <a id="x-football-close-up-into-a-wide-tracking-shot-41259105"></a>
 <a href="https://x.com/Professor_134/status/2131652339241259105"><img src="https://pbs.twimg.com/amplify_video_thumb/2131652261302714368/img/beDU1ZxRI9--M9KQ.jpg" width="240" alt="足球：从特写切到大范围跟拍"></a><br>
 <b><a href="https://x.com/Professor_134/status/2131652339241259105">足球：从特写切到大范围跟拍</a></b><br>
@@ -55,6 +64,8 @@
 <a href="https://x.com/Professor_134">@Professor_134</a>
 <br><a href="https://x.com/Professor_134/status/2131652339241259105">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-god-of-war-vs-jormungandr-made-with-kling-4-5-56729456"></a>
 <a href="https://x.com/hajimiFanTing/status/2134299512256729456"><img src="https://pbs.twimg.com/amplify_video_thumb/2134298505896509441/img/CGpWzN7WzwW4103X.jpg" width="240" alt="战神对战耶梦加得，由可灵 4.5 制作"></a><br>
@@ -64,8 +75,6 @@
 <a href="https://x.com/hajimiFanTing">@hajimiFanTing</a>
 <br><a href="https://x.com/hajimiFanTing/status/2134299512256729456">原帖</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-vertical-action-cam-one-take-48523365"></a>
 <a href="https://x.com/seiiiiiiiiiiru/status/2131273255348523365"><img src="https://pbs.twimg.com/amplify_video_thumb/2131270604729044992/img/e4VjJZmuh_Fu89oK.jpg" width="240" alt="竖屏运动相机视角一镜到底"></a><br>
@@ -85,6 +94,8 @@
 <a href="https://x.com/dreamfightai">@dreamfightai</a>
 <br><a href="https://x.com/dreamfightai/status/2133717345772384267">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-cyberpunk-test-at-45-seconds-1080p-60191238"></a>
 <a href="https://x.com/OrctonAI/status/2131813447860191238"><img src="https://pbs.twimg.com/amplify_video_thumb/2131812650052943872/img/anMyPqsfvulPmzbd.jpg" width="240" alt="赛博朋克测试：45 秒 1080p"></a><br>
@@ -94,8 +105,6 @@ OrctonAI 的赛博朋克测试，1080p 共 45 秒，作者认为动作、一致�
 <a href="https://x.com/OrctonAI">@OrctonAI</a>
 <br><a href="https://x.com/OrctonAI/status/2131813447860191238">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-xqc-long-prompt-motorcycle-chase-vault-heist-42381016"></a>
 <a href="https://x.com/FellMentKE/status/2133612022642381016"><img src="https://pbs.twimg.com/amplify_video_thumb/2133611983006253056/img/tzQdS7jwmtbFY7pE.jpg" width="240" alt="长提示词实测：摩托追逐加金库劫案连续剧情"></a><br>
@@ -114,6 +123,8 @@ OrctonAI 的赛博朋克测试，1080p 共 45 秒，作者认为动作、一致�
 <a href="https://x.com/ojiji2025">@ojiji2025</a>
 <br><a href="https://x.com/ojiji2025/status/2131707378940727722">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-two-dragons-battle-in-light-and-darkness-49063837"></a>
 <a href="https://x.com/renataro9/status/2131296117749063837"><img src="https://pbs.twimg.com/amplify_video_thumb/2131294804344717312/img/GOtKegdW_rXrWpRc.jpg" width="240" alt="光与暗的双龙大战"></a><br>
@@ -123,8 +134,6 @@ OrctonAI 的赛博朋克测试，1080p 共 45 秒，作者认为动作、一致�
 <a href="https://x.com/renataro9">@renataro9</a>
 <br><a href="https://x.com/renataro9/status/2131296117749063837">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-korean-style-action-film-in-one-text-to-video-pass-86328885"></a>
 <a href="https://x.com/agi_aibusi/status/2131699087586328885"><img src="https://pbs.twimg.com/media/HZVSKEZaQAAMC7M.jpg" width="240" alt="一次文生视频出的韩式动作片"></a><br>
@@ -144,6 +153,17 @@ OrctonAI 的赛博朋克测试，1080p 共 45 秒，作者认为动作、一致�
 <a href="https://x.com/yourPlugAI">@yourPlugAI</a>
 <br><a href="https://x.com/yourPlugAI/status/2135664980624068851">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-22-second-one-take-action-clip-from-one-image-96120836"></a>
+<a href="https://x.com/VibeEverything/status/2136003088096120836"><img src="https://pbs.twimg.com/amplify_video_thumb/2136002851268972544/img/vUcMcOGEs0TJ4SmM.jpg" width="240" alt="用一张图做的 22 秒一镜到底动作片"></a><br>
+<b><a href="https://x.com/VibeEverything/status/2136003088096120836">用一张图做的 22 秒一镜到底动作片</a></b><br>
+韩文帖介绍在 Venice Studio 用 Kling 4.5 Preview、凭一张图和提示词做的 22 秒一镜到底。开场是穿轮滑鞋的女孩俯瞰雾气弥漫的工业峡谷。<br>
+<sub>A Korean post about a 22-second one-take made in Venice Studio with Kling 4.5 Preview from one image and a prompt. The opening frame shows a girl on roller skates overlooking a fo…</sub><br>
+<a href="https://x.com/VibeEverything">@VibeEverything</a>
+<br><a href="https://x.com/VibeEverything/status/2136003088096120836">原帖</a> · 2026-12-24
+</td>
 <td width="33%" valign="top">
 <a id="x-wuxia-sword-fight-test-74166987"></a>
 <a href="https://x.com/WuxiaRocks/status/2131636748774166987"><img src="https://pbs.twimg.com/amplify_video_thumb/2131636492430925824/img/PqdiGcNMknIEkcHo.jpg" width="240" alt="武侠打斗测试"></a><br>
@@ -153,8 +173,6 @@ WuxiaRocks 在抢先体验期再做了一段武侠打斗，作者说模型对打
 <a href="https://x.com/WuxiaRocks">@WuxiaRocks</a>
 <br><a href="https://x.com/WuxiaRocks/status/2131636748774166987">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-two-level-market-chase-compared-with-kling-4-and-seedance-73935706"></a>
 <a href="https://x.com/shikoba_86/status/2131401051873935706"><img src="https://pbs.twimg.com/amplify_video_thumb/2131400881190866945/img/Ry1xyW-iFMNykVv-.jpg" width="240" alt="双层市场追逐戏，对比可灵 4 和 Seedance"></a><br>
@@ -164,6 +182,8 @@ WuxiaRocks 在抢先体验期再做了一段武侠打斗，作者说模型对打
 <a href="https://x.com/shikoba_86">@shikoba_86</a>
 <br><a href="https://x.com/shikoba_86/status/2131401051873935706">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-short-titled-professional-demolition-crew-made-with-kling-4-5-36127397"></a>
 <a href="https://x.com/niulaibaola/status/2134859001536127397"><img src="https://pbs.twimg.com/amplify_video_thumb/2134843637943115776/img/CfSZ8yZ8oSvIrXVt.jpg" width="240" alt="《专业拆迁队》：用可灵 4.5 制作的短片"></a><br>
@@ -182,8 +202,6 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <a href="https://x.com/mxvdxn">@mxvdxn</a>
 <br><a href="https://x.com/mxvdxn/status/2131320303821140261">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-two-vs-one-45s-rooftop-to-moving-train-14775639"></a>
 <a href="https://x.com/Kuriyama890/status/2133221652414775639"><img src="https://pbs.twimg.com/amplify_video_thumb/2133220322522652672/img/9ET7DGNlpBiDPXyZ.jpg" width="240" alt="二打一 45 秒单镜：从黄昏天台战至疾驰列车"></a><br>
@@ -193,6 +211,8 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <a href="https://x.com/Kuriyama890">@Kuriyama890</a>
 <br><a href="https://x.com/Kuriyama890/status/2133221652414775639">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-demon-samurai-red-moon-shrine-guard-75666701"></a>
 <a href="https://x.com/JulienAIArt/status/2133585122775666701"><img src="https://pbs.twimg.com/amplify_video_thumb/2133585066760777729/img/0nctKqZeWhZQ7n_x.jpg" width="240" alt="红月下的鬼面武士与神社守卫对决"></a><br>
@@ -211,8 +231,6 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <a href="https://x.com/sly_d_s3c0nd">@sly_d_s3c0nd</a>
 <br><a href="https://x.com/sly_d_s3c0nd/status/2135856755284345023">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-shatter-the-fate-feathers-vs-fire-kinovi-45289873"></a>
 <a href="https://x.com/bozzxyz/status/2133502443145289873"><img src="https://pbs.twimg.com/amplify_video_thumb/2133502142023671809/img/DXGRn5TAoLvU66kh.jpg" width="240" alt="《Shatter the Fate》：冰原羽焰对决与音乐踩点"></a><br>
@@ -221,6 +239,17 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <sub>Feathers-versus-fire combat choreography on frozen ground with hits synced to the soundtrack's drop and climax, made with Kinovi AI and Kling 4.5.</sub><br>
 <a href="https://x.com/bozzxyz">@bozzxyz</a>
 <br><a href="https://x.com/bozzxyz/status/2133502443145289873">原帖</a> · 2026-12-17
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-in-my-eyes-characters-made-to-fight-31104160"></a>
+<a href="https://x.com/lepusnette/status/2135928032431104160"><img src="https://pbs.twimg.com/amplify_video_thumb/2135928005851774976/img/cM1pHAvx3dPnK1tf.jpg" width="240" alt="让 In My Eyes 角色对打"></a><br>
+<b><a href="https://x.com/lepusnette/status/2135928032431104160">让 In My Eyes 角色对打</a></b><br>
+韩文帖展示让 In My Eyes 角色互相打斗，标注 Kling 4.5 preview。开场是雨中一只粉色生物面对一个小机器人。<br>
+<sub>A Korean post showing In My Eyes characters made to fight, labeled Kling 4.5 preview. The opening frame shows a pink creature facing a small robot in the rain.</sub><br>
+<a href="https://x.com/lepusnette">@lepusnette</a>
+<br><a href="https://x.com/lepusnette/status/2135928032431104160">原帖</a> · 2026-12-24
 </td>
 <td width="33%" valign="top">
 <a id="x-ribbon-drill-live-action-mixed-with-hand-drawn-2d-60678356"></a>
@@ -232,6 +261,17 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <br><a href="https://x.com/aiehon_aya/status/2134045995260678356">原帖</a> · 2026-12-18
 </td>
 <td width="33%" valign="top">
+<a id="x-night-highway-speed-clip-68394302"></a>
+<a href="https://x.com/aziz4ai/status/2136096042068394302"><img src="https://pbs.twimg.com/amplify_video_thumb/2136095966008659969/img/FuA38FRBng_Z3DFP.jpg" width="240" alt="夜间公路速度片段"></a><br>
+<b><a href="https://x.com/aziz4ai/status/2136096042068394302">夜间公路速度片段</a></b><br>
+题为 Kling 4.5 Preview: Speed 的生成片段。画面先是湿滑夜路上飞转的车轮，随后两辆车在灯火城市中疾驰，并带有 KlingAI 4.5 Preview 标记。<br>
+<sub>A generated speed clip titled Kling 4.5 Preview: Speed. Frames show a spinning wheel on a wet night road, then two cars racing through a lit city, with a KlingAI 4.5 Preview mark.</sub><br>
+<a href="https://x.com/aziz4ai">@aziz4ai</a>
+<br><a href="https://x.com/aziz4ai/status/2136096042068394302">原帖</a> · 2026-12-24
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-void-warrior-vs-abyssal-titan-storyboard-and-animation-99434920"></a>
 <a href="https://x.com/Deevid_AI/status/2133947897599434920"><img src="https://pbs.twimg.com/amplify_video_thumb/2133872907881422848/img/aaLv8ti58hyuWiTm.jpg" width="240" alt="虚空战士对战深渊泰坦：分镜与动画对照"></a><br>
 <b><a href="https://x.com/Deevid_AI/status/2133947897599434920">虚空战士对战深渊泰坦：分镜与动画对照</a></b><br>
@@ -240,8 +280,6 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <a href="https://x.com/Deevid_AI">@Deevid_AI</a>
 <br><a href="https://x.com/Deevid_AI/status/2133947897599434920">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-rooftop-kung-fu-battle-under-a-full-moon-83909656"></a>
 <a href="https://x.com/Ayu_AI_0912/status/2134548504483909656"><img src="https://pbs.twimg.com/amplify_video_thumb/2134547346902138880/img/IzL-BrdX3bsqC5w2.jpg" width="240" alt="满月下的天台功夫对战"></a><br>
@@ -260,6 +298,8 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <a href="https://x.com/StargreyIA">@StargreyIA</a>
 <br><a href="https://x.com/StargreyIA/status/2134063929684791463">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-water-dragon-vs-purple-lightning-duel-599841083"></a>
 <a href="https://x.com/Rokuhiro01/status/2133466100599841083"><img src="https://pbs.twimg.com/amplify_video_thumb/2133466074754805761/img/9ZCNXpxZHFVPWN4Z.jpg" width="240" alt="水龙对决紫电：三秒定生死特效动作片"></a><br>
@@ -269,8 +309,6 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <a href="https://x.com/Rokuhiro01">@Rokuhiro01</a>
 <br><a href="https://x.com/Rokuhiro01/status/2133466100599841083">原帖</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-racing-battle-made-with-kling-4-5-preview-08621714"></a>
 <a href="https://x.com/ZEN1TH_Hwang/status/2133702659408621714"><img src="https://pbs.twimg.com/amplify_video_thumb/2133702533906653184/img/k2Ko2An7BgGCbvfO.jpg" width="240" alt="用 Kling 4.5 Preview 制作的赛车对战"></a><br>
@@ -289,6 +327,8 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <a href="https://x.com/28inkya">@28inkya</a>
 <br><a href="https://x.com/28inkya/status/2134115130820702473">原帖</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-yellow-signal-rainy-dawn-chase-through-seoul-10082933"></a>
 <a href="https://x.com/ShinHyundong/status/2134145727010082933"><img src="https://pbs.twimg.com/amplify_video_thumb/2134145651860725760/img/ZOA4MHF6sFikT0qR.jpg" width="240" alt="《黄色信号》：雨中黎明穿越首尔追逐黄色纸飞机"></a><br>
@@ -298,8 +338,6 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <a href="https://x.com/ShinHyundong">@ShinHyundong</a>
 <br><a href="https://x.com/ShinHyundong/status/2134145727010082933">原帖</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-scripture-accurate-david-vs-goliath-made-with-kling-4-5-83107103"></a>
 <a href="https://x.com/sebasagh_/status/2134791597183107103"><img src="https://pbs.twimg.com/amplify_video_thumb/2134790397687664641/img/dgZ7kVzDVKPegem3.jpg" width="240" alt="按圣经描写制作的大卫对战歌利亚，用可灵 4.5 完成"></a><br>
@@ -318,6 +356,8 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <a href="https://x.com/tsmotion7">@tsmotion7</a>
 <br><a href="https://x.com/tsmotion7/status/2134966736269021673">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-80-second-one-take-school-fight-homage-made-directly-with-kling-4-5-41669613"></a>
 <a href="https://x.com/Ethanviann/status/2135608844541669613"><img src="https://pbs.twimg.com/amplify_video_thumb/2135585826092584960/img/AoyGkJV3M5YiKDdI.jpg" width="240" alt="用可灵 4.5 直出的 80 秒一镜到底校园打斗致敬短片"></a><br>
@@ -327,8 +367,6 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <a href="https://x.com/Ethanviann">@Ethanviann</a>
 <br><a href="https://x.com/Ethanviann/status/2135608844541669613">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-crimson-phoenix-mecha-versus-a-black-demon-on-a-burning-bridge-testin-50154267"></a>
 <a href="https://x.com/koodpll/status/2135678957450154267"><img src="https://pbs.twimg.com/amplify_video_thumb/2135678784603090944/img/B5xSf2t7KC0Ixbi8.jpg" width="240" alt="测试可灵 4.5：燃烧桥梁上的赤红凤凰机甲对决黑鬼"></a><br>
@@ -348,6 +386,5 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <br><a href="https://x.com/Alex_allinai/status/2135296033638817924">原帖</a> · 2026-12-22
 <details><summary>提示词</summary><p>Segment 1, 45s prompt (corridor → stairs → kick the door)<br>Start frame: Image 1, corridor | End frame: leave empty, do not upload | 45s | 16:9 | native audio on<br><br>[Overall setup]<br>Strictly use the provided image as the video's opening frame, and fully inherit everything in it: the tall, lean, handsome, fierce Japanese delinquent lead's face; messy black bangs and a short ponytail at the back of the head; an open black Japanese stand-collar school uniform; a white tied shirt and white undershirt; a thick silver chain; a silver ring on the right hand; a retro metal cassette player; sponge headphones; the graffiti wooden door on the left; the old large windows on the right and the dark mass of rival delinquents opposite; and the gritty dark teal-green 35mm cinematic film look.<br>Create a 45-second, 16:9 widescreen, 24fps Crows Zero–style one-take corridor and stairwell fight. No hard cuts at any point. Use top-tier long-take camera movement: sharp tracking inside the corridor → cleverly intercut dry, comic beats → pass out through the window and track close along the outside → come back in through a window into the corridor → charge into the stairwell, kick open the rooftop iron door, and burst into the glare. Blend the stuttering impact of punches and kicks, absurd hot-blooded schoolyard dry humor, and 2D black-and-white graffiti-comic impact effects at the moment of heavy hits. Absolutely no blood, bleeding, or open wounds anywhere. Damage shows only as sweat, dust, and disheveled clothes.<br><br>[Core action rhythm, camera shake, and comic effects]<br>Actions must be sharp, hard, and fierce, with Crows Zero–style exaggerated striking power: after a heavy punch or flying kick lands, the enemy is blasted off the ground by terrifying force, flips two or three times in the air, and is sent flying. Strictly use this punchy speed-ramp rhythm: rapid combo → a 0.15-second hit-stop at the moment of heavy contact and a sudden 0.4-second slowdown → the next instant snaps back to extreme speed and blasts them away. At the instant every heavy punch or flying kick lands hard, the camera must produce a strong, satisfying impact shake and high-frequency micro-vibration (Heavy Impact Camera Shake), amplifying the force of each blow! At key heavy-hit bursts, the image suddenly flashes 1 to 3 frames of high-impact anime effects: high-contrast black-and-white 2D graffiti-comic impact frames, rough hand-drawn radial speed lines, white and fluorescent-yellow street-graffiti explosion shockwaves, and shattered glass flying, then instantly returns to the realistic 35mm film look. Cold teal-green fluorescent tubes overhead in the corridor clearly light the characters. Keep the whole clip sharp and live-action in texture, never blurred or melted.<br><br>[45-second one-take] 0–4.5s | Opening from the first frame: press play on the cassette, break the silence in the narrow corridor<br>Start exactly from the first frame. The narrow, rundown graffiti corridor is dead silent, and the ceiling lights flicker slightly. The lead's right thumb clicks the cassette into the slot of the metal player at his chest and firmly presses PLAY! An extremely driving, wild, rebellious Japanese punk-rock electric guitar and explosive drums suddenly kick in! The lead curls a fierce cold smirk, stylishly pulls the retro headphones from around his neck, and casually tosses them, together with the player, onto the old wooden desk by the window on the right (from here on he fights empty-handed and no longer carries the player or headphones). More than twenty tattooed students in delinquent uniforms ahead in the narrow corridor falter and step back slightly. Half a second later, the bleached-blond, full-sleeve-tattooed delinquent at the front right roars and charges first, swinging a wooden stick! The lead's eyes turn cold; he drops his stance and accelerates straight down the corridor to meet him!<br><br>4.5–15s | Close-quarters burst down the narrow corridor + comic beat 1 (trash can over the head)<br>The camera stays inside the narrow corridor, about 2.5 meters wide, and pushes forward in a low, close handheld follow along the corridor's depth (never widen the corridor):<br>4.5–8.5s: The lead snaps his head aside to dodge the bleached-blond tattooed man's horizontal stick swing, twists his waist, and lands a thunderous right straight punch square on his chin! At the impact the camera shakes violently, the image triggers a hit-stop slowdown and bursts 2 frames of high-contrast black-and-white graffiti-comic speed-line effects, then snaps to extreme speed — the tattooed man flips backward twice in midair and crashes into three companions behind him!<br>8.5–11.5s: Two stick-wielding delinquents pinch him from the front using the narrow passage. The lead uses the tight space, stomps his left foot hard against the graffiti wooden door on the left to launch himself, and delivers an extremely stylish midair spinning kick off the side wall, kicking both of them away into the right window frame and the desks and chairs. The camera jolts hard with the hit, and waste paper flies everywhere!<br>11.5–15s (comic beat 1 · plastic trash can over the head): A burly delinquent with a big pompadour charges up swinging a wooden stick. Just as he reaches the lead, the lead looks contemptuous and doesn't even bother to punch. He casually and stylishly grabs a medium old plastic trash can from the corner of the narrow corridor and, with a clang, drops it precisely over the guy's head, completely blocking his sight! Wearing the trash can, that delinquent swings wildly in panic, spins in place twice in the narrow corridor, slams his own head hard into a nearby graffiti wall pillar, and slides down unconscious. The comic contrast is maxed out!<br><br>15–21.5s | Comic beat 2 (stuff him in a metal locker and kick it shut) + window-breaking heavy hit<br>15–18.5s (comic beat 2 · metal locker lockdown): The lead ignores this and keeps striding down the narrow corridor. Another arrogant delinquent charges over swinging a stick and shouting. Just as he reaches him, the lead turns sideways, cleanly grabs the back of his collar, and sends him forward, stuffing him bodily into an open, battered metal locker along the left wall of the narrow corridor, then kicks backward — clang! — slamming the metal locker door shut and sealing him inside! The locker shakes violently twice with a muffled bang. The lead calmly shakes out his hand and keeps accelerating forward!<br>18.5–21.5s: Three strong enforcers ahead raise sticks and block the narrow corridor. The lead steps on an old desk on the floor and leaps up, delivering a wide, savage midair heavy side kick square into the lead bruiser's chest! At the moment of impact the camera shakes violently, slows another 0.4 seconds, adds a black-and-white graffiti-comic shockwave, then instantly snaps to extreme speed — the bruiser is blasted sideways by terrifying force, smashes through the large glass window on the right, and flies out of the building!<br><br>21.5–27s | Very short close lateral track outside the windows (only 5.5 seconds, passing only 2 to 3 broken windows)<br>Without hesitation, the camera follows the flying shattered glass and slides smoothly out through the broken window into the air outside! Note: the camera must stay extremely close to the outside of the windows at a near-medium distance (never pull back to show the whole exterior wall; keep the image sharp cinematic film, never blurred or melted), and track quickly from left to right, briefly passing only 2 to 3 broken, open large windows:<br>Through the 1st broken window, clearly see the bruiser who was just kicked away tumbling through a rain of shattered glass as he falls out of the building. The lens then races past a short stretch of graffiti window pillar and quickly passes the 2nd to 3rd bright open windows — clearly seeing the lead inside the corridor drive a heavy, powerful punch, and the whole window instantly bursts into a stunning 2D black-and-white graffiti-comic lightning explosion frame, with the camera shaking violently, as glass shards and waste paper spray out of the window like a blizzard!<br><br>27–34.5s | Quickly slip back inside the narrow corridor: high-energy low-angle close cleanup<br>After passing the 3rd window, the camera wastes no time. It pushes forward extremely smoothly through the broken open window back into the narrow corridor and returns to the sharpest low, close, depth-wise handheld follow! The last five stick-wielding delinquents at the end of the corridor swarm forward with red eyes. The lead shows arrogant fighting spirit, and the rhythm suddenly enters the extreme fast → hit-stop slow → explosive fast: a slow-motion close-up of him coldly tilting his head to dodge an iron bar that grazes his face, then bursting into acceleration — a vicious shoulder throw slams one man down, he uses the momentum to drive both knees in midair into the two in front, then a sweeping whip kick sends the last blocker tumbling into the stairwell at the end of the corridor! Every heavy hit comes with a strong camera impact shake and a flash of black-and-white comic speed lines. Maximum impact!<br><br>34.5–41.5s | Charge into the graffiti narrow stairwell and fight all the way to the top<br>The camera stays close to the lead's back and side as it charges into the narrow concrete switchback stairwell, walls covered in graffiti and dust flying, and chases upward at high speed! Four guard students swing wooden sticks and charge down from above. The lead braces one hand hard on the metal handrail and leaps up, delivering an extremely stylish midair flying kick square into the leader's chest (camera shake), kicking him, stick and all, tumbling down the steps and knocking over the three behind him! The lead takes the last few steps to the top floor two or three at a time. In front of him is a thick, mottled, rusty rooftop iron door covered in graffiti.<br><br>41.5–45s | Hidden-cut ending: door kick shakes the frame → music stops → backlit white flash and standoff<br>Without stopping, the lead runs up and jumps, driving a thunderous flying kick hard into the rusty rooftop iron door — a deafening clang, with the camera shaking violently, and the iron door bursts inward and swings open! The camera stays close to the lead's back and rushes toward the doorway. At the instant he crosses the threshold, the dark left edge of the iron door frame sweeps quickly across the lens, then the glaring overcast-white high-altitude backlight of the outdoor rooftop suddenly flares and fills most of the frame (natural overexposure flash to white, forming a seamless hidden cut)! Then the exposure pulls down within 0.5 seconds and returns to normal, clear exposure: the lead steps forward and stops firmly on the wide, rundown rooftop under low, gloomy blue-gray clouds, the wind lifting the hem of his open black uniform. The camera slowly settles into a medium shot behind him on the right — around him are concrete parapets covered in black graffiti and rusty diamond chain-link fencing. About ten-plus meters ahead, in the center of the rooftop, stands the school's top boss: tall and powerfully built, buzz cut, an open long black coat, both arms covered in imposing tattoos, coldly watching the lead. The image ends clear and steady in the howling wind and the grim standoff.<br><br>[Picture and sound rules]<br>Keep one consistent gritty dark teal-green 35mm film look, natural realistic lighting, and hard hand-to-hand force throughout (only at heavy-hit moments do 1 to 3 frames of high-contrast black-and-white graffiti-comic effects burst out, with obvious camera impact shake). No blood or bleeding of any kind. Sound design: 0 to 2.5s is the corridor's dead-silent low noise and a faint fluorescent-tube hum; at 2.5s, the instant the cassette clicks in and the play button is pressed, a driving, tightly paced retro Japanese punk-rock electric guitar and fast drum kit explode, running through the corridor and stairwell fight, with crisp heavy thuds of punches and kicks, the hollow clang of the trash can over the head, the huge metal bang of the locker door being kicked shut, shattering glass, and a bass-drop blast on heavy-hit stops. Key turn: at 41.5s, the instant the lead's flying kick smashes open the rusty rooftop iron door and a deafening metal clang and chain rattle erupt, the entire corridor punk-rock track cuts off abruptly and stops completely! From 42 to 45s, while the lens rushes through the dark door frame and the backlight onto the rooftop and faces the distant black-coated boss, there is absolutely no background music or instruments at all — only the pure, open howl of high cold wind, the snapping flap of the open uniform hem in the gale, the echo of the iron door's aftershock, and the lead's restrained, heavy breathing. No dialogue, no subtitles, no watermark.</p></details>
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

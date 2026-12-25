@@ -4,7 +4,7 @@
 
 MV、唱歌和口型同步。
 
-共 11 条。本页 11 条。
+共 12 条。本页 12 条。
 
 <table>
 <tr>
@@ -105,6 +105,15 @@ Krea 上线可灵 4.5 Preview 后，作者对旧 MV 做了重制。音乐来自 
 <br><a href="https://x.com/HanaPetalAI/status/2135329502163034459">原帖</a> · 2026-12-22
 </td>
 <td width="33%" valign="top">
+<a id="x-the-long-green-music-video-13001060"></a>
+<a href="https://x.com/lucataco/status/2135879900813001060"><img src="https://pbs.twimg.com/amplify_video_thumb/2135879638077378560/img/1MO9mtGs9359QecU.jpg" width="240" alt="音乐视频《The Long Green》"></a><br>
+<b><a href="https://x.com/lucataco/status/2135879900813001060">音乐视频《The Long Green》</a></b><br>
+为歌曲 The End Of The World 制作的音乐视频《The Long Green》，使用 Kling 4.5 Preview。开场是穿白外套的女子漂浮在绿色星空中。<br>
+<sub>A music video titled The Long Green for the song The End Of The World, made with Kling 4.5 Preview. The opening frame shows a woman in a white coat floating in a green star field.</sub><br>
+<a href="https://x.com/lucataco">@lucataco</a>
+<br><a href="https://x.com/lucataco/status/2135879900813001060">原帖</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
 <a id="x-dance-clip-made-with-kling-4-5-preview-04753416"></a>
 <a href="https://x.com/Fish1ee_/status/2135604109604753416"><img src="https://pbs.twimg.com/amplify_video_thumb/2135603935553728512/img/q2m-p-eb566HI8NH.jpg" width="240" alt="用可灵 4.5 Preview 制作的舞蹈片段"></a><br>
 <b><a href="https://x.com/Fish1ee_/status/2135604109604753416">用可灵 4.5 Preview 制作的舞蹈片段</a></b><br>
@@ -113,6 +122,5 @@ Krea 上线可灵 4.5 Preview 后，作者对旧 MV 做了重制。音乐来自 
 <a href="https://x.com/Fish1ee_">@Fish1ee_</a>
 <br><a href="https://x.com/Fish1ee_/status/2135604109604753416">原帖</a> · 2026-12-23
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

@@ -4,10 +4,28 @@
 
 文字渲染、Logo 动画、画风保持等创意用法。
 
-共 13 条。本页 13 条。
+共 18 条。本页 18 条。
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="x-magic-on-wheels-skateboard-piece-16082452"></a>
+<a href="https://x.com/keshiAIart/status/2135933607416082452"><img src="https://pbs.twimg.com/amplify_video_thumb/2135736964464979968/img/4gmr6RGFalSx22o5.jpg" width="240" alt="《轮上魔法》滑板短片"></a><br>
+<b><a href="https://x.com/keshiAIart/status/2135933607416082452">《轮上魔法》滑板短片</a></b><br>
+题为 Magic on Wheels 的创意短片：女孩踩着滑板穿过洒满阳光的小巷，一只猫走在前面，帖文标注 Kling 4.5 Preview。<br>
+<sub>A creative clip titled Magic on Wheels: a girl rides a skateboard down a sunlit alley while a cat walks ahead, labeled Kling 4.5 Preview.</sub><br>
+<a href="https://x.com/keshiAIart">@keshiAIart</a>
+<br><a href="https://x.com/keshiAIart/status/2135933607416082452">原帖</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="x-breakfast-by-an-underground-lake-57549858"></a>
+<a href="https://x.com/sarischerika/status/2135879774157549858"><img src="https://pbs.twimg.com/amplify_video_thumb/2135879518288318464/img/6MPl6kMjuopiGMXf.jpg" width="240" alt="地底湖边的早餐"></a><br>
+<b><a href="https://x.com/sarischerika/status/2135879774157549858">地底湖边的早餐</a></b><br>
+题为地底湖早餐的短片，通过 Higgsfield 使用 Kling 4.5 Preview 制作。开场是洞穴湖边石岸上睡着的人，湖水呈青绿色。<br>
+<sub>A clip titled breakfast by an underground lake, made with Higgsfield using Kling 4.5 Preview. The opening frame shows a sleeper on a stone shore beside a turquoise cave lake.</sub><br>
+<a href="https://x.com/sarischerika">@sarischerika</a>
+<br><a href="https://x.com/sarischerika/status/2135879774157549858">原帖</a> · 2026-12-23
+</td>
 <td width="33%" valign="top">
 <a id="x-two-giant-cats-with-superpowers-64971240"></a>
 <a href="https://x.com/visualsbyAyra/status/2132981841564971240"><img src="https://pbs.twimg.com/amplify_video_thumb/2132981185492168704/img/J0-DLmUS1qaYgNeY.jpg" width="240" alt="两只巨型猫的超能力对决"></a><br>
@@ -17,6 +35,8 @@
 <a href="https://x.com/visualsbyAyra">@visualsbyAyra</a>
 <br><a href="https://x.com/visualsbyAyra/status/2132981841564971240">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-live-news-report-takes-a-wild-turn-08839422"></a>
 <a href="https://x.com/AvaSmith771/status/2133228019208839422"><img src="https://pbs.twimg.com/amplify_video_thumb/2133213909012156417/img/1fLGfH-kA8ofcxp8.jpg" width="240" alt="常规新闻直播突发离奇反转"></a><br>
@@ -35,8 +55,6 @@
 <a href="https://x.com/jessicaonweb">@jessicaonweb</a>
 <br><a href="https://x.com/jessicaonweb/status/2132563790793212287">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-we-love-cats-09529057"></a>
 <a href="https://x.com/keshiAIart/status/2133171658609529057"><img src="https://pbs.twimg.com/amplify_video_thumb/2132873782541115398/img/sF2Xvx7w4EdFLvUo.jpg" width="240" alt="我们爱猫"></a><br>
@@ -46,6 +64,8 @@ keshiAIart 用可灵 4.5 Preview 做的猫咪短片，配文「我们爱猫！�
 <a href="https://x.com/keshiAIart">@keshiAIart</a>
 <br><a href="https://x.com/keshiAIart/status/2133171658609529057">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-comical-kling-4-5-preview-video-timed-to-a-suno-song-with-timestamps-37433518"></a>
 <a href="https://x.com/Nokosu_kansoku/status/2134936942437433518"><img src="https://pbs.twimg.com/amplify_video_thumb/2134833871032348672/img/8JP2DkQrxzE4BC4u.jpg" width="240" alt="按 Suno 歌曲时间戳生成的可灵 4.5 Preview 滑稽动作短片"></a><br>
@@ -64,8 +84,6 @@ naoyuki_okada 做了一段标题 Logo 动画，说简单的分步指示都被准
 <a href="https://x.com/naoyuki_okada">@naoyuki_okada</a>
 <br><a href="https://x.com/naoyuki_okada/status/2131310933905653812">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-graphic-magnific-one-images-style-kept-53233129"></a>
 <a href="https://x.com/jerrod_lew/status/2132205597953233129"><img src="https://pbs.twimg.com/amplify_video_thumb/2132205178363559937/img/UvJqlOMtPt9zOZu0.jpg" width="240" alt="Magnific One 平面图，画风不走样"></a><br>
@@ -74,6 +92,17 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 <sub>jerrod_lew feeds graphic images from Magnific One and says the style holds with very little text guidance.</sub><br>
 <a href="https://x.com/jerrod_lew">@jerrod_lew</a>
 <br><a href="https://x.com/jerrod_lew/status/2132205597953233129">原帖</a> · 2026-12-14
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-one-scoop-ice-cream-under-a-falling-meteor-23724706"></a>
+<a href="https://x.com/karyabangjumawa/status/2135881427023724706"><img src="https://pbs.twimg.com/amplify_video_thumb/2135881288158724096/img/8V4yuJ32bldd8xTg.jpg" width="240" alt="《One Scoop》：陨石落下时的冰淇淋"></a><br>
+<b><a href="https://x.com/karyabangjumawa/status/2135881427023724706">《One Scoop》：陨石落下时的冰淇淋</a></b><br>
+在 AZ8 上用 Kling 4.5 做的 45 秒镜头：陨石即将毁灭世界，男人本来不在意，直到陨石碰到他的冰淇淋。<br>
+<sub>A 45-second take made with Kling 4.5 on AZ8: a meteor is about to end the world, and the man stays calm until it touches his ice cream.</sub><br>
+<a href="https://x.com/karyabangjumawa">@karyabangjumawa</a>
+<br><a href="https://x.com/karyabangjumawa/status/2135881427023724706">原帖</a> · 2026-12-23
 </td>
 <td width="33%" valign="top">
 <a id="x-japanese-text-rendered-right-on-a-book-cover-14310771"></a>
@@ -96,6 +125,15 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-drone-inspection-of-millennium-falcon-damage-74785505"></a>
+<a href="https://x.com/rubio_josea/status/2135876916674785505"><img src="https://pbs.twimg.com/amplify_video_thumb/2135876312153620480/img/5PfUoX6orHz1pFNs.jpg" width="240" alt="无人机检查千年隼的损伤"></a><br>
+<b><a href="https://x.com/rubio_josea/status/2135876916674785505">无人机检查千年隼的损伤</a></b><br>
+西班牙文帖结合飞无人机的经验，用 Astra 6.3 与 Kling 4.5 做出检查千年隼损伤的场景。飞船残骸停在岩石荒漠里。<br>
+<sub>A Spanish post combining drone-flying experience with Astra 6.3 and Kling 4.5 to make a scene inspecting damage on the Millennium Falcon, which sits wrecked in a rocky desert.</sub><br>
+<a href="https://x.com/rubio_josea">@rubio_josea</a>
+<br><a href="https://x.com/rubio_josea/status/2135876916674785505">原帖</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
 <a id="x-short-about-staking-everything-on-a-churu-but-forgetting-the-wallet-ma-37906559"></a>
 <a href="https://x.com/nyangpunch_x/status/2134815981637906559"><img src="https://pbs.twimg.com/amplify_video_thumb/2134815378597724160/img/5NMFidmn3CEfV5rl.jpg" width="240" alt="为了一根猫条豁出去却忘了带钱包：用可灵 4.5 Preview 做的短片"></a><br>
 <b><a href="https://x.com/nyangpunch_x/status/2134815981637906559">为了一根猫条豁出去却忘了带钱包：用可灵 4.5 Preview 做的短片</a></b><br>
@@ -113,6 +151,17 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 <a href="https://x.com/Tojimarumarun">@Tojimarumarun</a>
 <br><a href="https://x.com/Tojimarumarun/status/2135148322415382709">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-cat-clip-captioned-that-s-my-spot-96060195"></a>
+<a href="https://x.com/if1ndretard/status/2136065679896060195"><img src="https://pbs.twimg.com/amplify_video_thumb/2136062842902310912/img/Gh3lFX5dbf-zOUYJ.jpg" width="240" alt="配文为“这是我的位置”的猫咪短片"></a><br>
+<b><a href="https://x.com/if1ndretard/status/2136065679896060195">配文为“这是我的位置”的猫咪短片</a></b><br>
+配文为 That's MY spot、标注 Kling 4.5 Preview 的短片。画面先是女孩坐在洒满阳光的窗边，身旁卧着橘猫，随后女孩躺在地板上，橘猫从旁边走过。<br>
+<sub>A clip captioned That's MY spot and labeled Kling 4.5 Preview. Frames show a girl sitting by a sunny window beside an orange cat, then the girl lying on the sunlit floor while the…</sub><br>
+<a href="https://x.com/if1ndretard">@if1ndretard</a>
+<br><a href="https://x.com/if1ndretard/status/2136065679896060195">原帖</a> · 2026-12-24
+</td>
 <td width="33%" valign="top">
 <a id="x-hux-human-x-ai-made-with-happywan-and-kling-4-5-04850507"></a>
 <a href="https://x.com/beanstheredone/status/2134422115004850507"><img src="https://pbs.twimg.com/amplify_video_thumb/2134421897114992640/img/XxHf0aBprCoAgVaA.jpg" width="240" alt="用 Happywan 与 Kling 4.5 制作的《HuX: Human X Ai》"></a><br>
@@ -122,8 +171,6 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 <a href="https://x.com/beanstheredone">@beanstheredone</a>
 <br><a href="https://x.com/beanstheredone/status/2134422115004850507">原帖</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-elemental-clash-image-to-video-test-on-kling-4-5-preview-01931273"></a>
 <a href="https://x.com/DityaZayn/status/2134519876001931273"><img src="https://pbs.twimg.com/amplify_video_thumb/2134519542147936256/img/uc8s58Al1YDzdSNe.jpg" width="240" alt="《ELEMENTAL CLASH》：可灵 4.5 Preview 图生视频测试"></a><br>
@@ -133,7 +180,5 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 <a href="https://x.com/DityaZayn">@DityaZayn</a>
 <br><a href="https://x.com/DityaZayn/status/2134519876001931273">原帖</a> · 2026-12-20
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>
