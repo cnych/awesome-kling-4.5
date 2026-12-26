@@ -4,7 +4,7 @@
 
 评测、竞技场榜单，以及和其他视频模型的对比。
 
-共 46 条。本页 46 条。
+共 49 条。本页 49 条。
 
 <table>
 <tr>
@@ -328,6 +328,25 @@ Ima Studio 用同一段动画冒险测试 Seedance 2.5、Kling 4.5 和 MiniMax H
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-christmas-sleigh-kling-2-6-versus-kling-4-5-preview-28937408"></a>
+<a href="https://x.com/UnscaledAI/status/2136424254828937408"><img src="https://pbs.twimg.com/amplify_video_thumb/2136424229923119104/img/Y_kv4cKNfBEAwFu-.jpg" width="240" alt="圣诞雪橇：Kling 2.6 对 Kling 4.5 Preview"></a><br>
+<b><a href="https://x.com/UnscaledAI/status/2136424254828937408">圣诞雪橇：Kling 2.6 对 Kling 4.5 Preview</a></b><br>
+Kling 2.6 和 Kling 4.5 Preview 拿到几乎相同的提示词：圣诞老人驾雪橇飞过下雪的圣诞村庄。帖文把 2.6 的结果写成有小屋灯光、满月和驯鹿的冬景，把 4.5 Preview 的结果写成雪橇越过树梢、穿过月亮的短片。<br>
+<sub>Kling 2.6 and Kling 4.5 Preview were given nearly the same prompt of Santa flying a sleigh through a snowy Christmas village. The post calls the 2.6 result a winter scene with cab…</sub><br>
+<a href="https://x.com/UnscaledAI">@UnscaledAI</a>
+<br><a href="https://x.com/UnscaledAI/status/2136424254828937408">原帖</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
+<a id="x-snow-globe-kling-4-5-preview-versus-seedance-2-6-16789501"></a>
+<a href="https://x.com/MasonMosen/status/2136280125016789501"><img src="https://pbs.twimg.com/amplify_video_thumb/2136280065264820224/img/wsxbUj5iyN3M1wOp.jpg" width="240" alt="雪景球提示词：Kling 4.5 Preview 对 Seedance 2.6"></a><br>
+<b><a href="https://x.com/MasonMosen/status/2136280125016789501">雪景球提示词：Kling 4.5 Preview 对 Seedance 2.6</a></b><br>
+同一条 12 秒雪景球提示词被逐字用于 Kling 4.5 Preview 和 Seedance 2.6。只有 Kling 4.5 Preview 在球里做出了积雪小屋。Seedance 2.6 先变乳白，后来雪沉到底部，没有房子。作者在回复里贴出了提示词。<br>
+<sub>The same 12-second snow-globe prompt was run word for word in Kling 4.5 Preview and Seedance 2.6. Only Kling 4.5 Preview put a snow-covered house inside the globe. Seedance 2.6 tu…</sub><br>
+<a href="https://x.com/MasonMosen">@MasonMosen</a>
+<br><a href="https://x.com/MasonMosen/status/2136280125016789501">原帖</a> · 2026-12-25
+<details><summary>提示词</summary><p>One continuous 12-second shot, 16:9, photorealistic, no cuts. A small fictional night market stall selling handmade glass ornaments, lit by warm string lights, light rain falling. A fictional elderly craftsman with a grey beard, round wire glasses and a dark green knitted cardigan stands behind the stall. He picks up a clear glass snow globe from the wooden counter with his right hand, shakes it twice, and holds it up at eye level. Glitter swirls inside the globe and slowly settles. The camera starts on a medium shot and slowly pushes in to a close-up of the globe in his hand. Shallow depth of field, soft reflections on the wet counter, background lanterns gently out of focus. Ambient rain and distant market chatter only, no dialogue, no music. No text, no logos, no watermarks.</p></details>
+</td>
+<td width="33%" valign="top">
 <a id="x-animation-test-kling-4-5-preview-vs-happywan-vs-magi-2-14325361"></a>
 <a href="https://x.com/hungryturbo/status/2132862951514325361"><img src="https://pbs.twimg.com/amplify_video_thumb/2132852987362238465/img/0rEdfBIbkPhe4O61.jpg" width="240" alt="动画横测：可灵 4.5 Preview、HappyWan、MAGI-2"></a><br>
 <b><a href="https://x.com/hungryturbo/status/2132862951514325361">动画横测：可灵 4.5 Preview、HappyWan、MAGI-2</a></b><br>
@@ -336,6 +355,8 @@ Ima Studio 用同一段动画冒险测试 Seedance 2.5、Kling 4.5 和 MiniMax H
 <a href="https://x.com/hungryturbo">@hungryturbo</a>
 <br><a href="https://x.com/hungryturbo/status/2132862951514325361">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-multi-grid-workaround-comparing-kling-4-5-preview-and-muse-on-one-time-13897216"></a>
 <a href="https://x.com/micahailens/status/2135376166613897216"><img src="https://pbs.twimg.com/amplify_video_thumb/2135373742788497408/img/l2NFldYG6KEM7ELh.jpg" width="240" alt="用多宫格参考，对比 Kling 4.5 Preview 与 Muse 对同一条时间轴提示词的执行"></a><br>
@@ -354,8 +375,6 @@ Ima Studio 用同一段动画冒险测试 Seedance 2.5、Kling 4.5 和 MiniMax H
 <a href="https://x.com/OvchiSM">@OvchiSM</a>
 <br><a href="https://x.com/OvchiSM/status/2135391451043225763">原帖</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="web-kling-4-5-preview-vs-4-0-with-identical-prompts-4-tasks-1080"></a>
 <a href="https://note.com/akiyoshisanbass/n/nc1e3b8ca2f47"><img src="https://assets.st-note.com/production/uploads/images/348136036/rectangle_large_type_2_bd96b683f0ae1931891173daaa66c361.jpeg?fit=bounds&amp;quality=85&amp;width=1280" width="240" alt="同一提示词对比可灵 4.5 Preview 和 4.0（4 个任务，1080p）"></a><br>
@@ -365,6 +384,8 @@ Ima Studio 用同一段动画冒险测试 Seedance 2.5、Kling 4.5 和 MiniMax H
 <a href="https://note.com/akiyoshisanbass">@秋吉雅史</a>
 <br><a href="https://note.com/akiyoshisanbass/n/nc1e3b8ca2f47">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="web-kling-4-5-preview-a-45-second-test-with-sound-flixly"></a>
 <a href="https://www.flixly.ai/blog/kling-4-5-45-second-ai-video"><img src="https://quaint-okapi-881.convex.cloud/api/storage/64ff4969-217c-4379-ad61-4ccd850b71fc" width="240" alt="可灵 4.5 Preview：45 秒带声音实测（Flixly）"></a><br>
@@ -383,8 +404,6 @@ Ima Studio 用同一段动画冒险测试 Seedance 2.5、Kling 4.5 和 MiniMax H
 <a href="https://www.orcarouter.ai">@OrcaRouter (Rowan Sterling)</a>
 <br><a href="https://www.orcarouter.ai/blog/kling-4-5-preview-vs-google-veo-3-1">原帖</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="web-kling-4-5-what-the-first-30-clips-show"></a>
 <a href="https://genativity.com/studies/kling-4-5-preview-first-30-clips"><img src="https://genativity.com/assets/articles/kling-4-5-45-second-takes.png" width="240" alt="可灵 4.5：前 30 个片段说明了什么"></a><br>
@@ -394,6 +413,8 @@ Ima Studio 用同一段动画冒险测试 Seedance 2.5、Kling 4.5 和 MiniMax H
 <a href="https://genativity.com">@Genativity</a>
 <br><a href="https://genativity.com/studies/kling-4-5-preview-first-30-clips">原帖</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="web-kling-4-5-preview-review-45-second-video-3-24-final-draft-catch"></a>
 <p><em>无静帧预览</em></p>
@@ -412,8 +433,6 @@ Clicky 在发布第二天早上做了一支 4 个镜头、20 秒的追逐短片�
 <a href="https://www.clicky.co.uk">@Clicky</a>
 <br><a href="https://www.clicky.co.uk/blog/kling-4-5-test-ai-chase-film">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-2d-animation-test-kling-4-5-vs-happywan-vs-seedance-2-5-99501660"></a>
 <a href="https://x.com/atlas_cloud_ai/status/2132843895499501660"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132843652687020032/pu/img/daIASqp6EXNVD3W4.jpg" width="240" alt="2D 动画横测：可灵 4.5、HappyWan、Seedance 2.5"></a><br>
@@ -423,6 +442,8 @@ Clicky 在发布第二天早上做了一支 4 个镜头、20 秒的追逐短片�
 <a href="https://x.com/atlas_cloud_ai">@atlas_cloud_ai</a>
 <br><a href="https://x.com/atlas_cloud_ai/status/2132843895499501660">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-same-prompt-one-take-test-vs-seedance-2-5-pro-and-happywan-84707755"></a>
 <a href="https://x.com/sands321_/status/2133093133684707755"><img src="https://pbs.twimg.com/amplify_video_thumb/2133092909264293888/img/rgiQ07Xwvdcyxg2x.jpg" width="240" alt="同提示词一镜到底：对比 Seedance 2.5 Pro 和 HappyWan"></a><br>
@@ -441,8 +462,6 @@ Clicky 在发布第二天早上做了一支 4 个镜头、20 秒的追逐短片�
 <a href="https://x.com/vastxie">@vastxie</a>
 <br><a href="https://x.com/vastxie/status/2134066177240662315">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-kling-4-5-preview-leads-artificial-analysis-image-to-video-by-60-elo-13102963"></a>
 <a href="https://x.com/naumowf/status/2135868851313102963"><img src="https://pbs.twimg.com/media/HaQhYksXAAA5X-N.png" width="240" alt="可灵 4.5 Preview 在 Artificial Analysis 图生视频榜领先 60 Elo"></a><br>
@@ -451,6 +470,17 @@ Clicky 在发布第二天早上做了一支 4 个镜头、20 秒的追逐短片�
 <sub>A leaderboard note dated 23 December 2026: Kling 4.5 Preview leads Artificial Analysis image-to-video at 1,246 Elo, 60 points ahead of PixVerse V7. In text-to-video it ranks first…</sub><br>
 <a href="https://x.com/naumowf">@naumowf</a>
 <br><a href="https://x.com/naumowf/status/2135868851313102963">原帖</a> · 2026-12-23
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-text-to-video-seedance-2-6-versus-kling-4-5-tie-16277849"></a>
+<a href="https://x.com/pixelstormmedia/status/2136530945616277849"><img src="https://pbs.twimg.com/amplify_video_thumb/2136530822668664832/img/EcxwKe2KxHn0A-mx.jpg" width="240" alt="纯文生视频平局：Seedance 2.6 对 Kling 4.5"></a><br>
+<b><a href="https://x.com/pixelstormmedia/status/2136530945616277849">纯文生视频平局：Seedance 2.6 对 Kling 4.5</a></b><br>
+相同提示词，只做文生视频。作者判定 Seedance 2.6 与 Kling 4.5 平局，认为 Seedance 构图更干净、Kling 4.5 尘土更好，并说明各只生成一次。对照画面是摩托车驶过浅色平地。<br>
+<sub>Same prompt, text-to-video only. The author calls Seedance 2.6 versus Kling 4.5 a tie, giving Seedance the cleaner framing and Kling 4.5 the better dust, and notes there was only…</sub><br>
+<a href="https://x.com/pixelstormmedia">@pixelstormmedia</a>
+<br><a href="https://x.com/pixelstormmedia/status/2136530945616277849">原帖</a> · 2026-12-25
 </td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>

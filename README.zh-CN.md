@@ -61,7 +61,7 @@ Kling 4.5 Preview 是可灵 AI 下一代视频模型（即将推出的 Kling 4.5
 
 ### 热门案例：动作与大场面
 
-打斗、追逐、怪兽和战争等大动作场面。 这里先列 9 条，共 39 条。
+打斗、追逐、怪兽和战争等大动作场面。 这里先列 9 条，共 40 条。
 
 <table>
 <tr>
@@ -143,24 +143,24 @@ Kling 4.5 Preview 是可灵 AI 下一代视频模型（即将推出的 Kling 4.5
 <br><a href="works/prompts.zh-CN.md#x-vertical-action-cam-one-take-48523365">提示词全文</a>
 </td>
 <td width="33%" valign="top">
-<a id="x-tifa-vs-chun-li-multi-location-fight-72384267"></a>
-<a href="https://x.com/dreamfightai/status/2133717345772384267"><img src="assets/previews/x-tifa-vs-chun-li-multi-location-fight-72384267.gif" width="240" alt="蒂法对决春丽：多场景连续打斗"></a><br>
-<b><a href="https://x.com/dreamfightai/status/2133717345772384267">蒂法对决春丽：多场景连续打斗</a></b><br>
-蒂法与春丽的跨场景连续格斗短片，场景从豪华宴会厅、温泉一路打到夜景高空、水下碎玻璃与瀑布。<br>
-<sub>Action sequence pitting Tifa against Chun-Li across a luxury hotel ballroom, hot spring, night skyline, underwater glass, and a waterfall.</sub><br>
-<a href="https://x.com/dreamfightai">@dreamfightai</a>
-<br><a href="https://x.com/dreamfightai/status/2133717345772384267">原帖</a> · 2026-12-18
+<a id="x-first-person-extreme-mountain-bike-descent-09126125"></a>
+<a href="https://x.com/EianLu/status/2136450244909126125"><img src="assets/previews/x-first-person-extreme-mountain-bike-descent-09126125.gif" width="240" alt="第一人称极限山地速降"></a><br>
+<b><a href="https://x.com/EianLu/status/2136450244909126125">第一人称极限山地速降</a></b><br>
+可灵骑行挑战的第二条：第一人称极限山地速降。作者用 Midjourney 出图、Kling 4.5 出视频、Suno 配乐。<br>
+<sub>The second Kling riding challenge: a first-person extreme mountain descent. The author used Midjourney for the image, Kling 4.5 for the video, and Suno for the music.</sub><br>
+<a href="https://x.com/EianLu">@EianLu</a>
+<br><a href="https://x.com/EianLu/status/2136450244909126125">原帖</a> · 2026-12-25
 </td>
 </tr>
 </table>
 
-[全部 39 条](works/cases-action.zh-CN.md)
+[全部 40 条](works/cases-action.zh-CN.md)
 
 <a id="cases-animation"></a>
 
 ### 热门案例：动漫与动画
 
-动漫、2D、定格和风格化动画。 这里先列 9 条，共 109 条。
+动漫、2D、定格和风格化动画。 这里先列 9 条，共 119 条。
 
 <table>
 <tr>
@@ -253,13 +253,13 @@ nbykos 的片段里，简洁线稿风格始终没走样，角色表情一点点�
 </tr>
 </table>
 
-[全部 109 条](works/cases-animation.zh-CN.md)
+[全部 119 条](works/cases-animation.zh-CN.md)
 
 <a id="cases-cinematic"></a>
 
 ### 热门案例：电影感叙事
 
-短片、对白戏、预告片和一镜到底的叙事。 这里先列 9 条，共 46 条。
+短片、对白戏、预告片和一镜到底的叙事。 这里先列 9 条，共 48 条。
 
 <table>
 <tr>
@@ -293,6 +293,15 @@ nbykos 的片段里，简洁线稿风格始终没走样，角色表情一点点�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-fifty-second-sci-fi-horror-with-claude-and-kling-95869476"></a>
+<a href="https://x.com/adilinthewild/status/2136590317595869476"><img src="assets/previews/x-fifty-second-sci-fi-horror-with-claude-and-kling-95869476.gif" width="240" alt="用 Claude 与 Higgsfield 上的 Kling 4.5 Preview 做的 50 秒科幻恐怖片"></a><br>
+<b><a href="https://x.com/adilinthewild/status/2136590317595869476">用 Claude 与 Higgsfield 上的 Kling 4.5 Preview 做的 50 秒科幻恐怖片</a></b><br>
+作者用 Claude Opus 5.6 和 Higgsfield 上的 Kling 4.5 Preview 做了一段 50 秒超写实科幻恐怖片，并列出 Higgsfield MCP、Higgsfield Soul Cinema，以及用 Claude 做镜头规划和提示词。<br>
+<sub>The author made a 50-second ultra-realistic sci-fi horror clip with Claude Opus 5.6 and Higgsfield Kling 4.5 Preview, and lists Higgsfield MCP, Higgsfield Soul Cinema, and Claude…</sub><br>
+<a href="https://x.com/adilinthewild">@adilinthewild</a>
+<br><a href="https://x.com/adilinthewild/status/2136590317595869476">原帖</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
 <a id="x-astronaut-before-a-vast-alien-organism-54768841"></a>
 <a href="https://x.com/Alin_Reaper05/status/2131407100454768841"><img src="assets/previews/x-astronaut-before-a-vast-alien-organism-54768841.gif" width="240" alt="宇航员面对巨大的外星生物"></a><br>
 <b><a href="https://x.com/Alin_Reaper05/status/2131407100454768841">宇航员面对巨大的外星生物</a></b><br>
@@ -311,6 +320,8 @@ nbykos 的片段里，简洁线稿风格始终没走样，角色表情一点点�
 <a href="https://x.com/HeyZoyaKhan">@HeyZoyaKhan</a>
 <br><a href="https://x.com/HeyZoyaKhan/status/2131389333542449289">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-welcome-to-steampunk-city-28092674"></a>
 <a href="https://x.com/dvorahfr/status/2132812120828092674"><img src="assets/previews/x-welcome-to-steampunk-city-28092674.gif" width="240" alt="欢迎来到蒸汽朋克之城"></a><br>
@@ -320,8 +331,6 @@ nbykos 的片段里，简洁线稿风格始终没走样，角色表情一点点�
 <a href="https://x.com/dvorahfr">@dvorahfr</a>
 <br><a href="https://x.com/dvorahfr/status/2132812120828092674">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-first-video-image-quality-and-emotion-32658042"></a>
 <a href="https://x.com/MayorKingAI/status/2132224524632658042"><img src="assets/previews/x-first-video-image-quality-and-emotion-32658042.gif" width="240" alt="第一支作品：画质和情绪表达"></a><br>
@@ -341,19 +350,10 @@ MayorKingAI 的第一支 4.5 Preview 作品，他看重画质、对提示词的�
 <br><a href="https://x.com/umesh_ai/status/2131292990962549182">原帖</a> · 2026-12-11
 <br><a href="works/prompts.zh-CN.md#x-a-child-pruning-scissors-and-a-giant-shadow-tree-62549182">提示词全文</a>
 </td>
-<td width="33%" valign="top">
-<a id="x-anime-given-a-live-action-remake-with-claude-opus-5-6-and-higgsfield-83990396"></a>
-<a href="https://x.com/madmadhere/status/2135849802583990396"><img src="assets/previews/x-anime-given-a-live-action-remake-with-claude-opus-5-6-and-higgsfield-83990396.gif" width="240" alt="用 Claude Opus 5.6 与 Higgsfield 上的可灵 4.5 Preview 把动画改成真人版"></a><br>
-<b><a href="https://x.com/madmadhere/status/2135849802583990396">用 Claude Opus 5.6 与 Higgsfield 上的可灵 4.5 Preview 把动画改成真人版</a></b><br>
-把作者此前的动画打斗改成真人版：Claude Opus 5.6 连接 Higgsfield API，再用可灵 4.5 Preview 生成。作者要求尽量保留角色设计、机位和光线，并按原片节奏对齐。画面是雨中高层室内，上方为真人镜头、下方为动画原片，并带有 Higgsfield Kling 4.5 标记。作者称整条流程约 20 分钟，1080p 生成花费不到…<br>
-<sub>A live-action adaptation of the author's earlier anime fight, directed through Claude Opus 5.6 connected to the Higgsfield API and generated with Kling 4.5 Preview. The author ask…</sub><br>
-<a href="https://x.com/madmadhere">@madmadhere</a>
-<br><a href="https://x.com/madmadhere/status/2135849802583990396">原帖</a> · 2026-12-23
-</td>
 </tr>
 </table>
 
-[全部 46 条](works/cases-cinematic.zh-CN.md)
+[全部 48 条](works/cases-cinematic.zh-CN.md)
 
 <a id="cases-music"></a>
 
@@ -457,10 +457,19 @@ Krea 上线可灵 4.5 Preview 后，作者对旧 MV 做了重制。音乐来自 
 
 ### 热门案例：文字、风格与创意
 
-文字渲染、Logo 动画、画风保持等创意用法。 这里先列 9 条，共 18 条。
+文字渲染、Logo 动画、画风保持等创意用法。 这里先列 9 条，共 20 条。
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="x-little-santa-cat-26386985"></a>
+<a href="https://x.com/keshiAIart/status/2136298089426386985"><img src="assets/previews/x-little-santa-cat-26386985.gif" width="240" alt="小圣诞猫"></a><br>
+<b><a href="https://x.com/keshiAIart/status/2136298089426386985">小圣诞猫</a></b><br>
+一只扮成圣诞老人的小猫短片，使用 Kling 4.5 Preview 制作。<br>
+<sub>A short of a little cat dressed as Santa, made with Kling 4.5 Preview.</sub><br>
+<a href="https://x.com/keshiAIart">@keshiAIart</a>
+<br><a href="https://x.com/keshiAIart/status/2136298089426386985">原帖</a> · 2026-12-25
+</td>
 <td width="33%" valign="top">
 <a id="x-magic-on-wheels-skateboard-piece-16082452"></a>
 <a href="https://x.com/keshiAIart/status/2135933607416082452"><img src="assets/previews/x-magic-on-wheels-skateboard-piece-16082452.gif" width="240" alt="《轮上魔法》滑板短片"></a><br>
@@ -479,6 +488,8 @@ Krea 上线可灵 4.5 Preview 后，作者对旧 MV 做了重制。音乐来自 
 <a href="https://x.com/sarischerika">@sarischerika</a>
 <br><a href="https://x.com/sarischerika/status/2135879774157549858">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-two-giant-cats-with-superpowers-64971240"></a>
 <a href="https://x.com/visualsbyAyra/status/2132981841564971240"><img src="assets/previews/x-two-giant-cats-with-superpowers-64971240.gif" width="240" alt="两只巨型猫的超能力对决"></a><br>
@@ -488,8 +499,15 @@ Krea 上线可灵 4.5 Preview 后，作者对旧 MV 做了重制。音乐来自 
 <a href="https://x.com/visualsbyAyra">@visualsbyAyra</a>
 <br><a href="https://x.com/visualsbyAyra/status/2132981841564971240">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="x-falling-asleep-in-a-planetarium-60822270"></a>
+<a href="https://x.com/sarischerika/status/2136308478360822270"><img src="assets/previews/x-falling-asleep-in-a-planetarium-60822270.gif" width="240" alt="在天文馆里睡着了"></a><br>
+<b><a href="https://x.com/sarischerika/status/2136308478360822270">在天文馆里睡着了</a></b><br>
+关于在天文馆睡着的短片，通过 CapCut 使用 Kling 4.5 Preview 制作。<br>
+<sub>A clip about falling asleep in a planetarium, made with CapCut using Kling 4.5 Preview.</sub><br>
+<a href="https://x.com/sarischerika">@sarischerika</a>
+<br><a href="https://x.com/sarischerika/status/2136308478360822270">原帖</a> · 2026-12-25
+</td>
 <td width="33%" valign="top">
 <a id="x-live-news-report-takes-a-wild-turn-08839422"></a>
 <a href="https://x.com/AvaSmith771/status/2133228019208839422"><img src="assets/previews/x-live-news-report-takes-a-wild-turn-08839422.gif" width="240" alt="常规新闻直播突发离奇反转"></a><br>
@@ -499,6 +517,8 @@ Krea 上线可灵 4.5 Preview 后，作者对旧 MV 做了重制。音乐来自 
 <a href="https://x.com/AvaSmith771">@AvaSmith771</a>
 <br><a href="https://x.com/AvaSmith771/status/2133228019208839422">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-realistic-paws-and-fur-in-motion-93212287"></a>
 <a href="https://x.com/jessicaonweb/status/2132563790793212287"><img src="assets/previews/x-realistic-paws-and-fur-in-motion-93212287.gif" width="240" alt="爪子落地和毛发运动很真实"></a><br>
@@ -517,8 +537,6 @@ keshiAIart 用可灵 4.5 Preview 做的猫咪短片，配文「我们爱猫！�
 <a href="https://x.com/keshiAIart">@keshiAIart</a>
 <br><a href="https://x.com/keshiAIart/status/2133171658609529057">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-comical-kling-4-5-preview-video-timed-to-a-suno-song-with-timestamps-37433518"></a>
 <a href="https://x.com/Nokosu_kansoku/status/2134936942437433518"><img src="assets/previews/x-comical-kling-4-5-preview-video-timed-to-a-suno-song-with-timestamps-37433518.gif" width="240" alt="按 Suno 歌曲时间戳生成的可灵 4.5 Preview 滑稽动作短片"></a><br>
@@ -528,28 +546,10 @@ keshiAIart 用可灵 4.5 Preview 做的猫咪短片，配文「我们爱猫！�
 <a href="https://x.com/Nokosu_kansoku">@Nokosu_kansoku</a>
 <br><a href="https://x.com/Nokosu_kansoku/status/2134936942437433518">原帖</a> · 2026-12-21
 </td>
-<td width="33%" valign="top">
-<a id="x-title-logo-animation-05653812"></a>
-<a href="https://x.com/naoyuki_okada/status/2131310933905653812"><img src="assets/previews/x-title-logo-animation-05653812.gif" width="240" alt="标题 Logo 动画"></a><br>
-<b><a href="https://x.com/naoyuki_okada/status/2131310933905653812">标题 Logo 动画</a></b><br>
-naoyuki_okada 做了一段标题 Logo 动画，说简单的分步指示都被准确执行。<br>
-<sub>naoyuki_okada makes a title logo animation and says simple staging instructions were followed exactly.</sub><br>
-<a href="https://x.com/naoyuki_okada">@naoyuki_okada</a>
-<br><a href="https://x.com/naoyuki_okada/status/2131310933905653812">原帖</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="x-graphic-magnific-one-images-style-kept-53233129"></a>
-<a href="https://x.com/jerrod_lew/status/2132205597953233129"><img src="assets/previews/x-graphic-magnific-one-images-style-kept-53233129.gif" width="240" alt="Magnific One 平面图，画风不走样"></a><br>
-<b><a href="https://x.com/jerrod_lew/status/2132205597953233129">Magnific One 平面图，画风不走样</a></b><br>
-jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文字也能保持原画风。<br>
-<sub>jerrod_lew feeds graphic images from Magnific One and says the style holds with very little text guidance.</sub><br>
-<a href="https://x.com/jerrod_lew">@jerrod_lew</a>
-<br><a href="https://x.com/jerrod_lew/status/2132205597953233129">原帖</a> · 2026-12-14
-</td>
 </tr>
 </table>
 
-[全部 18 条](works/cases-creative.zh-CN.md)
+[全部 20 条](works/cases-creative.zh-CN.md)
 
 <a id="official"></a>
 
@@ -724,7 +724,7 @@ ComfyUI 流程：用 MiniMax H3 图像 LoRA 生成首尾帧，GPT-6.3 Astra 写�
 
 ## 提示词
 
-作者公开了提示词原文的作品。点开「提示词」可看全文。 这里先列 9 条，共 30 条。
+作者公开了提示词原文的作品。点开「提示词」可看全文。 这里先列 9 条，共 31 条。
 
 <table>
 <tr>
@@ -825,7 +825,7 @@ techhalla 的串：在 Magnific 里使用，一条提示词，先 480p 草稿再
 </tr>
 </table>
 
-[全部 30 条](works/prompts.zh-CN.md)
+[全部 31 条](works/prompts.zh-CN.md)
 
 <a id="limits"></a>
 
@@ -900,7 +900,7 @@ h64g_ 记录了先 480p 预览再出 1080p 的流程，同时指出暂时用不�
 
 ## 评测、榜单与对比
 
-评测、竞技场榜单，以及和其他视频模型的对比。 这里先列 9 条，共 46 条。
+评测、竞技场榜单，以及和其他视频模型的对比。 这里先列 9 条，共 49 条。
 
 <table>
 <tr>
@@ -992,7 +992,7 @@ Intelligence_ai 的文生视频竞技场里，4.5 Preview 排第五，比 4.0 �
 </tr>
 </table>
 
-[全部 46 条](works/reviews-comparisons.zh-CN.md)
+[全部 49 条](works/reviews-comparisons.zh-CN.md)
 
 <a id="tools-platforms"></a>
 

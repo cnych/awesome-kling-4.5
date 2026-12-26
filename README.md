@@ -61,7 +61,7 @@ Kling 4.5 works you can open and watch. Each shelf shows a short list and links 
 
 ### Cases: Action & Spectacle
 
-Fights, chases, monsters and battle-scale action. Showing 9 of 39.
+Fights, chases, monsters and battle-scale action. Showing 9 of 40.
 
 <table>
 <tr>
@@ -143,24 +143,24 @@ A 45-second 9:16 continuous take at real-time speed. The author posts the full p
 <br><a href="works/prompts.md#x-vertical-action-cam-one-take-48523365">Full prompt</a>
 </td>
 <td width="33%" valign="top">
-<a id="x-tifa-vs-chun-li-multi-location-fight-72384267"></a>
-<a href="https://x.com/dreamfightai/status/2133717345772384267"><img src="assets/previews/x-tifa-vs-chun-li-multi-location-fight-72384267.gif" width="240" alt="Tifa vs Chun-Li multi-location fight"></a><br>
-<b><a href="https://x.com/dreamfightai/status/2133717345772384267">Tifa vs Chun-Li multi-location fight</a></b><br>
-Action sequence pitting Tifa against Chun-Li across a luxury hotel ballroom, hot spring, night skyline, underwater glass, and a waterfall.<br>
-<sub>蒂法与春丽的跨场景连续格斗短片，场景从豪华宴会厅、温泉一路打到夜景高空、水下碎玻璃与瀑布。</sub><br>
-<a href="https://x.com/dreamfightai">@dreamfightai</a>
-<br><a href="https://x.com/dreamfightai/status/2133717345772384267">Post</a> · 2026-12-18
+<a id="x-first-person-extreme-mountain-bike-descent-09126125"></a>
+<a href="https://x.com/EianLu/status/2136450244909126125"><img src="assets/previews/x-first-person-extreme-mountain-bike-descent-09126125.gif" width="240" alt="First-person extreme mountain-bike descent"></a><br>
+<b><a href="https://x.com/EianLu/status/2136450244909126125">First-person extreme mountain-bike descent</a></b><br>
+The second Kling riding challenge: a first-person extreme mountain descent. The author used Midjourney for the image, Kling 4.5 for the video, and Suno for the music.<br>
+<sub>可灵骑行挑战的第二条：第一人称极限山地速降。作者用 Midjourney 出图、Kling 4.5 出视频、Suno 配乐。</sub><br>
+<a href="https://x.com/EianLu">@EianLu</a>
+<br><a href="https://x.com/EianLu/status/2136450244909126125">Post</a> · 2026-12-25
 </td>
 </tr>
 </table>
 
-[All 39](works/cases-action.md)
+[All 40](works/cases-action.md)
 
 <a id="cases-animation"></a>
 
 ### Cases: Anime & Animation
 
-Anime, 2D, stop-motion and stylized animation. Showing 9 of 109.
+Anime, 2D, stop-motion and stylized animation. Showing 9 of 119.
 
 <table>
 <tr>
@@ -253,13 +253,13 @@ A roughly three-minute Jujutsu Kaisen animation of Toji Fushiguro against Jogo, 
 </tr>
 </table>
 
-[All 109](works/cases-animation.md)
+[All 119](works/cases-animation.md)
 
 <a id="cases-cinematic"></a>
 
 ### Cases: Cinematic Stories
 
-Short films, dialogue scenes, trailers and one-take storytelling. Showing 9 of 46.
+Short films, dialogue scenes, trailers and one-take storytelling. Showing 9 of 48.
 
 <table>
 <tr>
@@ -293,6 +293,15 @@ A short made with Midjourney V9 and Kling 4.5 Preview about fighting to keep you
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-fifty-second-sci-fi-horror-with-claude-and-kling-95869476"></a>
+<a href="https://x.com/adilinthewild/status/2136590317595869476"><img src="assets/previews/x-fifty-second-sci-fi-horror-with-claude-and-kling-95869476.gif" width="240" alt="50-second sci-fi horror with Claude and Higgsfield Kling 4.5 Preview"></a><br>
+<b><a href="https://x.com/adilinthewild/status/2136590317595869476">50-second sci-fi horror with Claude and Higgsfield Kling 4.5 Preview</a></b><br>
+The author made a 50-second ultra-realistic sci-fi horror clip with Claude Opus 5.6 and Higgsfield Kling 4.5 Preview, and lists Higgsfield MCP, Higgsfield Soul Cinema, and Claude…<br>
+<sub>作者用 Claude Opus 5.6 和 Higgsfield 上的 Kling 4.5 Preview 做了一段 50 秒超写实科幻恐怖片，并列出 Higgsfield MCP、Higgsfield Soul Cinema，以及用 Claude 做镜头规划和提示词。</sub><br>
+<a href="https://x.com/adilinthewild">@adilinthewild</a>
+<br><a href="https://x.com/adilinthewild/status/2136590317595869476">Post</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
 <a id="x-astronaut-before-a-vast-alien-organism-54768841"></a>
 <a href="https://x.com/Alin_Reaper05/status/2131407100454768841"><img src="assets/previews/x-astronaut-before-a-vast-alien-organism-54768841.gif" width="240" alt="Astronaut before a vast alien organism"></a><br>
 <b><a href="https://x.com/Alin_Reaper05/status/2131407100454768841">Astronaut before a vast alien organism</a></b><br>
@@ -311,6 +320,8 @@ A short story about a cat rescuing a baby, made during early access, showing cha
 <a href="https://x.com/HeyZoyaKhan">@HeyZoyaKhan</a>
 <br><a href="https://x.com/HeyZoyaKhan/status/2131389333542449289">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-welcome-to-steampunk-city-28092674"></a>
 <a href="https://x.com/dvorahfr/status/2132812120828092674"><img src="assets/previews/x-welcome-to-steampunk-city-28092674.gif" width="240" alt="Welcome to steampunk city"></a><br>
@@ -320,8 +331,6 @@ A short story about a cat rescuing a baby, made during early access, showing cha
 <a href="https://x.com/dvorahfr">@dvorahfr</a>
 <br><a href="https://x.com/dvorahfr/status/2132812120828092674">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-first-video-image-quality-and-emotion-32658042"></a>
 <a href="https://x.com/MayorKingAI/status/2132224524632658042"><img src="assets/previews/x-first-video-image-quality-and-emotion-32658042.gif" width="240" alt="First video: image quality and emotion"></a><br>
@@ -341,19 +350,10 @@ A 15-second poetic experiment: cutting a sapling's branch makes its huge shadow 
 <br><a href="https://x.com/umesh_ai/status/2131292990962549182">Post</a> · 2026-12-11
 <br><a href="works/prompts.md#x-a-child-pruning-scissors-and-a-giant-shadow-tree-62549182">Full prompt</a>
 </td>
-<td width="33%" valign="top">
-<a id="x-anime-given-a-live-action-remake-with-claude-opus-5-6-and-higgsfield-83990396"></a>
-<a href="https://x.com/madmadhere/status/2135849802583990396"><img src="assets/previews/x-anime-given-a-live-action-remake-with-claude-opus-5-6-and-higgsfield-83990396.gif" width="240" alt="Anime given a live-action remake with Claude Opus 5.6 and Higgsfield Kling 4.5 Preview"></a><br>
-<b><a href="https://x.com/madmadhere/status/2135849802583990396">Anime given a live-action remake with Claude Opus 5.6 and Higgsfield Kling 4.5 Preview</a></b><br>
-A live-action adaptation of the author's earlier anime fight, directed through Claude Opus 5.6 connected to the Higgsfield API and generated with Kling 4.5 Preview. The author ask…<br>
-<sub>把作者此前的动画打斗改成真人版：Claude Opus 5.6 连接 Higgsfield API，再用可灵 4.5 Preview 生成。作者要求尽量保留角色设计、机位和光线，并按原片节奏对齐。画面是雨中高层室内，上方为真人镜头、下方为动画原片，并带有 Higgsfield Kling 4.5 标记。作者称整条流程约 20 分钟，1080p 生成花费不到…</sub><br>
-<a href="https://x.com/madmadhere">@madmadhere</a>
-<br><a href="https://x.com/madmadhere/status/2135849802583990396">Post</a> · 2026-12-23
-</td>
 </tr>
 </table>
 
-[All 46](works/cases-cinematic.md)
+[All 48](works/cases-cinematic.md)
 
 <a id="cases-music"></a>
 
@@ -457,10 +457,19 @@ Chorus music video for a new song. The Muse video quota had run out, so the auth
 
 ### Cases: Text, Style & Creative
 
-Text rendering, logo animation, style transfer and other creative uses. Showing 9 of 18.
+Text rendering, logo animation, style transfer and other creative uses. Showing 9 of 20.
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="x-little-santa-cat-26386985"></a>
+<a href="https://x.com/keshiAIart/status/2136298089426386985"><img src="assets/previews/x-little-santa-cat-26386985.gif" width="240" alt="Little Santa cat"></a><br>
+<b><a href="https://x.com/keshiAIart/status/2136298089426386985">Little Santa cat</a></b><br>
+A short of a little cat dressed as Santa, made with Kling 4.5 Preview.<br>
+<sub>一只扮成圣诞老人的小猫短片，使用 Kling 4.5 Preview 制作。</sub><br>
+<a href="https://x.com/keshiAIart">@keshiAIart</a>
+<br><a href="https://x.com/keshiAIart/status/2136298089426386985">Post</a> · 2026-12-25
+</td>
 <td width="33%" valign="top">
 <a id="x-magic-on-wheels-skateboard-piece-16082452"></a>
 <a href="https://x.com/keshiAIart/status/2135933607416082452"><img src="assets/previews/x-magic-on-wheels-skateboard-piece-16082452.gif" width="240" alt="Magic on Wheels skateboard piece"></a><br>
@@ -479,6 +488,8 @@ A clip titled breakfast by an underground lake, made with Higgsfield using Kling
 <a href="https://x.com/sarischerika">@sarischerika</a>
 <br><a href="https://x.com/sarischerika/status/2135879774157549858">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-two-giant-cats-with-superpowers-64971240"></a>
 <a href="https://x.com/visualsbyAyra/status/2132981841564971240"><img src="assets/previews/x-two-giant-cats-with-superpowers-64971240.gif" width="240" alt="Two giant cats with superpowers"></a><br>
@@ -488,8 +499,15 @@ A short battle between two gigantic cats with different powers, made with Kling 
 <a href="https://x.com/visualsbyAyra">@visualsbyAyra</a>
 <br><a href="https://x.com/visualsbyAyra/status/2132981841564971240">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="x-falling-asleep-in-a-planetarium-60822270"></a>
+<a href="https://x.com/sarischerika/status/2136308478360822270"><img src="assets/previews/x-falling-asleep-in-a-planetarium-60822270.gif" width="240" alt="Falling asleep in a planetarium"></a><br>
+<b><a href="https://x.com/sarischerika/status/2136308478360822270">Falling asleep in a planetarium</a></b><br>
+A clip about falling asleep in a planetarium, made with CapCut using Kling 4.5 Preview.<br>
+<sub>关于在天文馆睡着的短片，通过 CapCut 使用 Kling 4.5 Preview 制作。</sub><br>
+<a href="https://x.com/sarischerika">@sarischerika</a>
+<br><a href="https://x.com/sarischerika/status/2136308478360822270">Post</a> · 2026-12-25
+</td>
 <td width="33%" valign="top">
 <a id="x-live-news-report-takes-a-wild-turn-08839422"></a>
 <a href="https://x.com/AvaSmith771/status/2133228019208839422"><img src="assets/previews/x-live-news-report-takes-a-wild-turn-08839422.gif" width="240" alt="Live news report takes a wild turn"></a><br>
@@ -499,6 +517,8 @@ A routine live news broadcast escalates into an unexpected twist, created with K
 <a href="https://x.com/AvaSmith771">@AvaSmith771</a>
 <br><a href="https://x.com/AvaSmith771/status/2133228019208839422">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-realistic-paws-and-fur-in-motion-93212287"></a>
 <a href="https://x.com/jessicaonweb/status/2132563790793212287"><img src="assets/previews/x-realistic-paws-and-fur-in-motion-93212287.gif" width="240" alt="Realistic paws and fur in motion"></a><br>
@@ -517,8 +537,6 @@ keshiAIart's cat clip made with Kling 4.5 Preview, captioned &quot;We love cats!
 <a href="https://x.com/keshiAIart">@keshiAIart</a>
 <br><a href="https://x.com/keshiAIart/status/2133171658609529057">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-comical-kling-4-5-preview-video-timed-to-a-suno-song-with-timestamps-37433518"></a>
 <a href="https://x.com/Nokosu_kansoku/status/2134936942437433518"><img src="assets/previews/x-comical-kling-4-5-preview-video-timed-to-a-suno-song-with-timestamps-37433518.gif" width="240" alt="Comical Kling 4.5 Preview video timed to a Suno song with timestamps"></a><br>
@@ -528,28 +546,10 @@ The author made a song in Suno, marked timestamps to its rhythm, and generated t
 <a href="https://x.com/Nokosu_kansoku">@Nokosu_kansoku</a>
 <br><a href="https://x.com/Nokosu_kansoku/status/2134936942437433518">Post</a> · 2026-12-21
 </td>
-<td width="33%" valign="top">
-<a id="x-title-logo-animation-05653812"></a>
-<a href="https://x.com/naoyuki_okada/status/2131310933905653812"><img src="assets/previews/x-title-logo-animation-05653812.gif" width="240" alt="Title logo animation"></a><br>
-<b><a href="https://x.com/naoyuki_okada/status/2131310933905653812">Title logo animation</a></b><br>
-naoyuki_okada makes a title logo animation and says simple staging instructions were followed exactly.<br>
-<sub>naoyuki_okada 做了一段标题 Logo 动画，说简单的分步指示都被准确执行。</sub><br>
-<a href="https://x.com/naoyuki_okada">@naoyuki_okada</a>
-<br><a href="https://x.com/naoyuki_okada/status/2131310933905653812">Post</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="x-graphic-magnific-one-images-style-kept-53233129"></a>
-<a href="https://x.com/jerrod_lew/status/2132205597953233129"><img src="assets/previews/x-graphic-magnific-one-images-style-kept-53233129.gif" width="240" alt="Graphic Magnific One images, style kept"></a><br>
-<b><a href="https://x.com/jerrod_lew/status/2132205597953233129">Graphic Magnific One images, style kept</a></b><br>
-jerrod_lew feeds graphic images from Magnific One and says the style holds with very little text guidance.<br>
-<sub>jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文字也能保持原画风。</sub><br>
-<a href="https://x.com/jerrod_lew">@jerrod_lew</a>
-<br><a href="https://x.com/jerrod_lew/status/2132205597953233129">Post</a> · 2026-12-14
-</td>
 </tr>
 </table>
 
-[All 18](works/cases-creative.md)
+[All 20](works/cases-creative.md)
 
 <a id="official"></a>
 
@@ -724,7 +724,7 @@ Ten Kling 4.5 Preview transition and effect cards, from a one-take flythrough an
 
 ## Prompts
 
-Works whose authors published the full prompt. Open "Prompt" to read it. Showing 9 of 30.
+Works whose authors published the full prompt. Open "Prompt" to read it. Showing 9 of 31.
 
 <table>
 <tr>
@@ -825,7 +825,7 @@ A brickfilm made with Kling 4.5 Preview in Nadou Pro. The author published the f
 </tr>
 </table>
 
-[All 30](works/prompts.md)
+[All 31](works/prompts.md)
 
 <a id="limits"></a>
 
@@ -900,7 +900,7 @@ A first one-shot generation with Kling 4.5. The author says the opening heavenly
 
 ## Reviews, Leaderboards & Comparisons
 
-Reviews, arena leaderboards and comparisons with other video models. Showing 9 of 46.
+Reviews, arena leaderboards and comparisons with other video models. Showing 9 of 49.
 
 <table>
 <tr>
@@ -992,7 +992,7 @@ The author reports $28.69 on Seedance 2.0 vs $8.27 on Kling 4.5 for the same fig
 </tr>
 </table>
 
-[All 46](works/reviews-comparisons.md)
+[All 49](works/reviews-comparisons.md)
 
 <a id="tools-platforms"></a>
 
