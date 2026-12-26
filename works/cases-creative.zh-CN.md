@@ -4,10 +4,19 @@
 
 文字渲染、Logo 动画、画风保持等创意用法。
 
-共 18 条。本页 18 条。
+共 20 条。本页 20 条。
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="x-little-santa-cat-26386985"></a>
+<a href="https://x.com/keshiAIart/status/2136298089426386985"><img src="https://pbs.twimg.com/amplify_video_thumb/2136290611171086336/img/FDjUhYPZ4VZBMzGQ.jpg" width="240" alt="小圣诞猫"></a><br>
+<b><a href="https://x.com/keshiAIart/status/2136298089426386985">小圣诞猫</a></b><br>
+一只扮成圣诞老人的小猫短片，使用 Kling 4.5 Preview 制作。<br>
+<sub>A short of a little cat dressed as Santa, made with Kling 4.5 Preview.</sub><br>
+<a href="https://x.com/keshiAIart">@keshiAIart</a>
+<br><a href="https://x.com/keshiAIart/status/2136298089426386985">原帖</a> · 2026-12-25
+</td>
 <td width="33%" valign="top">
 <a id="x-magic-on-wheels-skateboard-piece-16082452"></a>
 <a href="https://x.com/keshiAIart/status/2135933607416082452"><img src="https://pbs.twimg.com/amplify_video_thumb/2135736964464979968/img/4gmr6RGFalSx22o5.jpg" width="240" alt="《轮上魔法》滑板短片"></a><br>
@@ -26,6 +35,8 @@
 <a href="https://x.com/sarischerika">@sarischerika</a>
 <br><a href="https://x.com/sarischerika/status/2135879774157549858">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-two-giant-cats-with-superpowers-64971240"></a>
 <a href="https://x.com/visualsbyAyra/status/2132981841564971240"><img src="https://pbs.twimg.com/amplify_video_thumb/2132981185492168704/img/J0-DLmUS1qaYgNeY.jpg" width="240" alt="两只巨型猫的超能力对决"></a><br>
@@ -35,8 +46,15 @@
 <a href="https://x.com/visualsbyAyra">@visualsbyAyra</a>
 <br><a href="https://x.com/visualsbyAyra/status/2132981841564971240">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="x-falling-asleep-in-a-planetarium-60822270"></a>
+<a href="https://x.com/sarischerika/status/2136308478360822270"><img src="https://pbs.twimg.com/amplify_video_thumb/2136308153746968576/img/0Z3Zi2_dYANRnxDw.jpg" width="240" alt="在天文馆里睡着了"></a><br>
+<b><a href="https://x.com/sarischerika/status/2136308478360822270">在天文馆里睡着了</a></b><br>
+关于在天文馆睡着的短片，通过 CapCut 使用 Kling 4.5 Preview 制作。<br>
+<sub>A clip about falling asleep in a planetarium, made with CapCut using Kling 4.5 Preview.</sub><br>
+<a href="https://x.com/sarischerika">@sarischerika</a>
+<br><a href="https://x.com/sarischerika/status/2136308478360822270">原帖</a> · 2026-12-25
+</td>
 <td width="33%" valign="top">
 <a id="x-live-news-report-takes-a-wild-turn-08839422"></a>
 <a href="https://x.com/AvaSmith771/status/2133228019208839422"><img src="https://pbs.twimg.com/amplify_video_thumb/2133213909012156417/img/1fLGfH-kA8ofcxp8.jpg" width="240" alt="常规新闻直播突发离奇反转"></a><br>
@@ -46,6 +64,8 @@
 <a href="https://x.com/AvaSmith771">@AvaSmith771</a>
 <br><a href="https://x.com/AvaSmith771/status/2133228019208839422">原帖</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-realistic-paws-and-fur-in-motion-93212287"></a>
 <a href="https://x.com/jessicaonweb/status/2132563790793212287"><img src="https://pbs.twimg.com/amplify_video_thumb/2132563713748086785/img/K3oa-g_hFu2LfDpM.jpg" width="240" alt="爪子落地和毛发运动很真实"></a><br>
@@ -64,8 +84,6 @@ keshiAIart 用可灵 4.5 Preview 做的猫咪短片，配文「我们爱猫！�
 <a href="https://x.com/keshiAIart">@keshiAIart</a>
 <br><a href="https://x.com/keshiAIart/status/2133171658609529057">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-comical-kling-4-5-preview-video-timed-to-a-suno-song-with-timestamps-37433518"></a>
 <a href="https://x.com/Nokosu_kansoku/status/2134936942437433518"><img src="https://pbs.twimg.com/amplify_video_thumb/2134833871032348672/img/8JP2DkQrxzE4BC4u.jpg" width="240" alt="按 Suno 歌曲时间戳生成的可灵 4.5 Preview 滑稽动作短片"></a><br>
@@ -75,6 +93,8 @@ keshiAIart 用可灵 4.5 Preview 做的猫咪短片，配文「我们爱猫！�
 <a href="https://x.com/Nokosu_kansoku">@Nokosu_kansoku</a>
 <br><a href="https://x.com/Nokosu_kansoku/status/2134936942437433518">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-title-logo-animation-05653812"></a>
 <a href="https://x.com/naoyuki_okada/status/2131310933905653812"><img src="https://pbs.twimg.com/amplify_video_thumb/2131310257708433408/img/8RaYK2HPu3zHEOzh.jpg" width="240" alt="标题 Logo 动画"></a><br>
@@ -93,8 +113,6 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 <a href="https://x.com/jerrod_lew">@jerrod_lew</a>
 <br><a href="https://x.com/jerrod_lew/status/2132205597953233129">原帖</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-one-scoop-ice-cream-under-a-falling-meteor-23724706"></a>
 <a href="https://x.com/karyabangjumawa/status/2135881427023724706"><img src="https://pbs.twimg.com/amplify_video_thumb/2135881288158724096/img/8V4yuJ32bldd8xTg.jpg" width="240" alt="《One Scoop》：陨石落下时的冰淇淋"></a><br>
@@ -104,6 +122,8 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 <a href="https://x.com/karyabangjumawa">@karyabangjumawa</a>
 <br><a href="https://x.com/karyabangjumawa/status/2135881427023724706">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-japanese-text-rendered-right-on-a-book-cover-14310771"></a>
 <a href="https://x.com/os_shim/status/2131281035514310771"><img src="https://pbs.twimg.com/amplify_video_thumb/2131278381740335105/img/yR5yU0ehp7RfJ4zE.jpg" width="240" alt="书名日文也能写对"></a><br>
@@ -122,8 +142,6 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 <a href="https://x.com/AlexMoonAi">@AlexMoonAi</a>
 <br><a href="https://x.com/AlexMoonAi/status/2134749776180555862">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-drone-inspection-of-millennium-falcon-damage-74785505"></a>
 <a href="https://x.com/rubio_josea/status/2135876916674785505"><img src="https://pbs.twimg.com/amplify_video_thumb/2135876312153620480/img/5PfUoX6orHz1pFNs.jpg" width="240" alt="无人机检查千年隼的损伤"></a><br>
@@ -133,6 +151,8 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 <a href="https://x.com/rubio_josea">@rubio_josea</a>
 <br><a href="https://x.com/rubio_josea/status/2135876916674785505">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-short-about-staking-everything-on-a-churu-but-forgetting-the-wallet-ma-37906559"></a>
 <a href="https://x.com/nyangpunch_x/status/2134815981637906559"><img src="https://pbs.twimg.com/amplify_video_thumb/2134815378597724160/img/5NMFidmn3CEfV5rl.jpg" width="240" alt="为了一根猫条豁出去却忘了带钱包：用可灵 4.5 Preview 做的短片"></a><br>
@@ -151,8 +171,6 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 <a href="https://x.com/Tojimarumarun">@Tojimarumarun</a>
 <br><a href="https://x.com/Tojimarumarun/status/2135148322415382709">原帖</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-cat-clip-captioned-that-s-my-spot-96060195"></a>
 <a href="https://x.com/if1ndretard/status/2136065679896060195"><img src="https://pbs.twimg.com/amplify_video_thumb/2136062842902310912/img/Gh3lFX5dbf-zOUYJ.jpg" width="240" alt="配文为“这是我的位置”的猫咪短片"></a><br>
@@ -162,6 +180,8 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 <a href="https://x.com/if1ndretard">@if1ndretard</a>
 <br><a href="https://x.com/if1ndretard/status/2136065679896060195">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-hux-human-x-ai-made-with-happywan-and-kling-4-5-04850507"></a>
 <a href="https://x.com/beanstheredone/status/2134422115004850507"><img src="https://pbs.twimg.com/amplify_video_thumb/2134421897114992640/img/XxHf0aBprCoAgVaA.jpg" width="240" alt="用 Happywan 与 Kling 4.5 制作的《HuX: Human X Ai》"></a><br>
@@ -180,5 +200,6 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 <a href="https://x.com/DityaZayn">@DityaZayn</a>
 <br><a href="https://x.com/DityaZayn/status/2134519876001931273">原帖</a> · 2026-12-20
 </td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

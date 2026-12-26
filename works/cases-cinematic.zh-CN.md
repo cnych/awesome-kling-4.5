@@ -4,7 +4,7 @@
 
 短片、对白戏、预告片和一镜到底的叙事。
 
-共 46 条。本页 46 条。
+共 48 条。本页 48 条。
 
 <table>
 <tr>
@@ -38,6 +38,15 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-fifty-second-sci-fi-horror-with-claude-and-kling-95869476"></a>
+<a href="https://x.com/adilinthewild/status/2136590317595869476"><img src="https://pbs.twimg.com/amplify_video_thumb/2136589932369936385/img/KV0a5UYTqDrjGK6v.jpg" width="240" alt="用 Claude 与 Higgsfield 上的 Kling 4.5 Preview 做的 50 秒科幻恐怖片"></a><br>
+<b><a href="https://x.com/adilinthewild/status/2136590317595869476">用 Claude 与 Higgsfield 上的 Kling 4.5 Preview 做的 50 秒科幻恐怖片</a></b><br>
+作者用 Claude Opus 5.6 和 Higgsfield 上的 Kling 4.5 Preview 做了一段 50 秒超写实科幻恐怖片，并列出 Higgsfield MCP、Higgsfield Soul Cinema，以及用 Claude 做镜头规划和提示词。<br>
+<sub>The author made a 50-second ultra-realistic sci-fi horror clip with Claude Opus 5.6 and Higgsfield Kling 4.5 Preview, and lists Higgsfield MCP, Higgsfield Soul Cinema, and Claude…</sub><br>
+<a href="https://x.com/adilinthewild">@adilinthewild</a>
+<br><a href="https://x.com/adilinthewild/status/2136590317595869476">原帖</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
 <a id="x-astronaut-before-a-vast-alien-organism-54768841"></a>
 <a href="https://x.com/Alin_Reaper05/status/2131407100454768841"><img src="https://pbs.twimg.com/amplify_video_thumb/2131406498903310337/img/0RQB_aux0mHxQa3T.jpg" width="240" alt="宇航员面对巨大的外星生物"></a><br>
 <b><a href="https://x.com/Alin_Reaper05/status/2131407100454768841">宇航员面对巨大的外星生物</a></b><br>
@@ -56,6 +65,8 @@
 <a href="https://x.com/HeyZoyaKhan">@HeyZoyaKhan</a>
 <br><a href="https://x.com/HeyZoyaKhan/status/2131389333542449289">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-welcome-to-steampunk-city-28092674"></a>
 <a href="https://x.com/dvorahfr/status/2132812120828092674"><img src="https://pbs.twimg.com/amplify_video_thumb/2132811649761386496/img/pyfeYyfZbF4CaEYI.jpg" width="240" alt="欢迎来到蒸汽朋克之城"></a><br>
@@ -65,8 +76,6 @@
 <a href="https://x.com/dvorahfr">@dvorahfr</a>
 <br><a href="https://x.com/dvorahfr/status/2132812120828092674">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-first-video-image-quality-and-emotion-32658042"></a>
 <a href="https://x.com/MayorKingAI/status/2132224524632658042"><img src="https://pbs.twimg.com/amplify_video_thumb/2132224253122453504/img/iZS1D6smzfww3Qtq.jpg" width="240" alt="第一支作品：画质和情绪表达"></a><br>
@@ -86,6 +95,8 @@ MayorKingAI 的第一支 4.5 Preview 作品，他看重画质、对提示词的�
 <br><a href="https://x.com/umesh_ai/status/2131292990962549182">原帖</a> · 2026-12-11
 <details><summary>提示词</summary><p>15-second poetic experiment in a bare courtyard. A child approaches a tiny sapling with pruning scissors. Its shadow is impossibly large: a mature tree filled with moving bird silhouettes.  0–5s: The child raises the scissors toward one small branch. 5–10s: Before the blades close, the corresponding shadow branch falls away. Its birds scatter across the wall. The child freezes. 10–15s: The child lowers the scissors and waters the sapling. The missing shadow branch grows back. One bird lifts off the wall as a real bird and lands on the tiny tree.  Locked composition, clear sunlight, precise shadow animation. No text</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-anime-given-a-live-action-remake-with-claude-opus-5-6-and-higgsfield-83990396"></a>
 <a href="https://x.com/madmadhere/status/2135849802583990396"><img src="https://pbs.twimg.com/amplify_video_thumb/2135840826614030336/img/7znMk-VgTEndFz7_.jpg" width="240" alt="用 Claude Opus 5.6 与 Higgsfield 上的可灵 4.5 Preview 把动画改成真人版"></a><br>
@@ -95,8 +106,6 @@ MayorKingAI 的第一支 4.5 Preview 作品，他看重画质、对提示词的�
 <a href="https://x.com/madmadhere">@madmadhere</a>
 <br><a href="https://x.com/madmadhere/status/2135849802583990396">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-original-cinematic-action-film-for-the-kling-4-5-preview-competition-72780342"></a>
 <a href="https://x.com/Diplomeme/status/2134215586372780342"><img src="https://pbs.twimg.com/amplify_video_thumb/2134214583577616384/img/M_Fh9HLr-NDM4AQi.jpg" width="240" alt="为可灵 4.5 预览版动作片比赛制作的原创电影感动作短片"></a><br>
@@ -115,6 +124,8 @@ ozansihay 展示的是一次生成、未剪辑的成片，里面有多个镜头�
 <a href="https://x.com/ozansihay">@ozansihay</a>
 <br><a href="https://x.com/ozansihay/status/2131336400477855826">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-early-test-a-step-up-from-4-0-with-draft-mode-56852950"></a>
 <a href="https://x.com/AI__TSUBAKI/status/2131282292756852950"><img src="https://pbs.twimg.com/amplify_video_thumb/2131281123074596865/img/PV_uZwrfHoBNH2du.jpg" width="240" alt="早期测试：比 4.0 明显进步，附草稿模式"></a><br>
@@ -124,8 +135,6 @@ AI__TSUBAKI 认为画质比 4.0 明显提升，并介绍了先出 480p 草稿再
 <a href="https://x.com/AI__TSUBAKI">@AI__TSUBAKI</a>
 <br><a href="https://x.com/AI__TSUBAKI/status/2131282292756852950">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-santa-black-returns-for-the-holidays-50770532"></a>
 <a href="https://x.com/Diesol/status/2131569913550770532"><img src="https://pbs.twimg.com/amplify_video_thumb/2131569809397800960/img/whxWDRHfmTrMfARV.jpg" width="240" alt="黑人圣诞老人回来了"></a><br>
@@ -145,6 +154,8 @@ Diesol 用一次 45 秒生成，延续他每年节日都做的黑人圣诞老人
 <br><a href="https://x.com/techhalla/status/2132687098834829537">原帖</a> · 2026-12-15
 <details><summary>提示词</summary><p>Genre: Cinematic dark fantasy, cosmic horror<br>Visual language: Photorealistic dark fantasy with monumental scale, grounded physicality and atmospheric storytelling. Shot on ARRI Alexa 65 with vintage anamorphic lenses, subtle film grain, organic lens breathing, restrained halation and deep, textured shadows.<br><br>The entire sequence maintains the visual identity of the reference image. Desaturated sage-green skies, weathered ivory bones, charcoal-black fabrics, pale golden sunlight and supernatural emerald luminescence. Every magical phenomenon interacts physically with the environment, affecting light, gravity, dust, fabric and living matter.<br><br>No dialogue. No narration. The story is told entirely through imagery, performance, sound design and scale.<br><br>[00:00 - 00:05] - The Eclipse<br><br>Camera: 35mm anamorphic, slow forward dolly, slightly below shoulder height.<br><br>Begin with the exact composition of the reference image.<br><br>The hooded necromancer stands motionless in the middle of a devastated settlement, facing the impossibly large black sphere hanging above the horizon. His enormous crescent-shaped staff remains firmly held in his skeletal right hand.<br><br>The camera begins an almost imperceptible forward movement.<br><br>Strong lateral winds drag the long, deteriorated strips of his black cloak toward the left side of the frame. Individual threads flutter independently. Torn banners snap violently against their wooden poles.<br><br>Behind the sphere, two colossal spiraling columns of dust slowly rotate against the pale green sky.<br><br>The incandescent circumference of the eclipse produces a delicate warm rim light around the necromancer's hood and shoulders. Tiny particles of ash drift across the lens, becoming briefly incandescent as they pass in front of the corona.<br><br>The emerald stones embedded along his exposed ornamental spine begin illuminating sequentially, from the bottom upward.<br><br>Sound design: Violent wind, distant collapsing structures, wooden beams creaking under pressure and an almost subliminal low-frequency vibration.<br><br>[00:05 - 00:09] - The Awakening<br><br>Camera: Hard cut to an extreme close-up, 100mm macro lens.<br><br>The necromancer's skeletal fingers tighten around the dark, weathered shaft of his staff.<br><br>Fine cracks run through the ancient bones of his hand. Small fragments of dried skin cling to the joints. Tarnished metal rings are engraved with almost imperceptible symbols.<br><br>A thin stream of emerald energy travels beneath the surface of his bones, illuminating them from within.<br><br>The camera slides vertically along the staff, following the ascending energy until reaching the suspended human skull inside its enormous metallic crescent.<br><br>Rack focus from the engraved metal in the foreground to the skull.<br><br>The skull slowly rotates toward the necromancer, despite being untouched.<br><br>Its lower jaw opens a few centimeters.<br><br>A faint green flame ignites deep inside one empty eye socket, followed by the other.<br><br>The wind abruptly stops.<br><br>Every hanging thread beneath the crescent falls vertically.<br><br>Sound design: Dry bone articulation, a delicate metallic resonance and a sharp supernatural inhalation followed by absolute environmental silence.<br><br>[00:09 - 00:14] - The Ritual<br><br>Camera: 50mm lens, low-angle lateral tracking shot transitioning into a controlled 90-degree orbit.<br><br>Cut to the necromancer's right side.<br><br>The camera moves around him, gradually revealing his profile beneath the hood. Most of his face remains concealed in darkness, although the faintest outline of an ancient skeletal jaw becomes visible.<br><br>He slowly raises his staff above his head using both hands.<br><br>His movements are heavy, deliberate and ceremonial. The enormous weight of the staff is evident in the displacement of his shoulders and the tension of his arms.<br><br>As the staff rises, scattered fragments of bone, small stones and loose pieces of debris begin lifting from the ground around him.<br><br>The camera continues its orbit, keeping the glowing skull aligned with the eclipse in the background.<br><br>For a brief instant, the skull perfectly eclipses the black sphere from the camera's perspective.<br><br>The necromancer tilts his head upward.<br><br>Inside the enormous sphere, the scattered points of light suddenly begin moving toward its center.<br><br>Lighting: The golden corona gradually loses intensity as emerald reflections spread across the necromancer's robes. His silhouette becomes increasingly defined against the darkening sky.<br><br>Sound design: A deeply pitched, reversed orchestral choir slowly emerges, accompanied by the sound of hundreds of distant voices whispering in unison.<br><br>[00:14 - 00:17] - The Impact<br><br>Camera: Extreme low-angle close-up, 24mm lens, positioned just above the ground.<br><br>The necromancer violently drives the base of his staff into the earth.<br><br>The impact happens with tremendous physical force.<br><br>The ground compresses beneath the staff before fracturing outward. A circular shockwave violently displaces dust, bones and broken fragments of stone.<br><br>The camera experiences a brief, physically motivated vibration.<br><br>Brilliant emerald light erupts through the newly formed cracks, traveling rapidly in every direction like an expanding network of veins beneath the settlement.<br><br>A nearby skull rolls across the foreground, stopping directly in front of the lens.<br><br>For half a second, everything becomes still.<br><br>Then the skull turns by itself.<br><br>Its empty eye sockets ignite.<br><br>Sound design: A massive, bass-heavy impact followed by cracking rock, rattling bones and a sudden high-frequency ringing that temporarily muffles the surrounding world.<br><br>[00:17 - 00:23] - Rise of the Forgotten<br><br>Camera: Continuous ground-level tracking shot, 28mm wide-angle lens, rapidly accelerating backward.<br><br>Follow the emerald energy as it races beneath the ruined settlement.<br><br>The camera travels inches above the ground, passing beneath collapsed wooden structures and between abandoned market stalls.<br><br>As the luminous fractures reach the scattered remains of the dead, the bones begin responding.<br><br>A skeletal hand violently emerges from beneath the dirt and grips the ground.<br><br>A second hand appears farther away.<br><br>Detached vertebrae lift into the air and assemble into a spinal column. Ribs rotate into their anatomical positions. A skull snaps into place as an ancient skeleton pulls itself upright, shedding centuries of accumulated soil.<br><br>The camera narrowly passes between its legs as it rises.<br><br>More bodies begin emerging in the background.<br><br>Dozens.<br><br>Then hundreds.<br><br>Some retain fragments of deteriorated clothing, others wear remnants of ancient ceremonial garments and oxidized armor. Each rises with a different rhythm, creating an unsettling sense of individuality within the growing crowd.<br><br>As the camera accelerates backward, the entire street fills with towering silhouettes emerging through dense clouds of dust.<br><br>Lighting: Emerald light shines upward through the dust, creating volumetric shafts beneath the skeletal figures. The warm eclipse remains visible through the gaps between their bodies.<br><br>Sound design: An overwhelming cascade of bones locking into place, soil breaking apart, dragging metal and the collective first breath of thousands of dead souls.<br><br>[00:23 - 00:28] - The Army<br><br>Camera: Seamless crane movement transitioning from ground level into a monumental aerial establishing shot, 18mm lens.<br><br>The camera suddenly rises above the resurrected crowd.<br><br>It continues ascending at increasing speed, revealing the true scale of the devastation.<br><br>Entire districts of the ruined city are awakening simultaneously.<br><br>Thousands upon thousands of skeletal figures emerge from the earth, from collapsed buildings, from beneath ancient roads and from the surrounding desert.<br><br>The emerald fractures form an enormous circular pattern across the city, with the necromancer standing at its precise center.<br><br>From this altitude, the pattern resembles an ancient summoning sigil several kilometers wide.<br><br>The camera reaches its highest point and begins a slow downward tilt toward the horizon.<br><br>The black sphere dominates the sky.<br><br>Every resurrected figure simultaneously turns toward the necromancer.<br><br>Then, in perfect synchronization, they fall to one knee.<br><br>A colossal wave of displaced dust spreads outward across the city.<br><br>Sound design: The enormous synchronized impact of thousands of knees against the ground, followed by a deep orchestral brass note that sustains beneath the scene.<br><br>[00:28 - 00:33] - Something Is Wrong<br><br>Camera: Hard cut to an intimate frontal close-up, 85mm anamorphic lens, shallow depth of field.<br><br>For the first time, we see the necromancer from the front.<br><br>His ancient skeletal face is partially illuminated beneath the heavy black hood. Fragments of desiccated flesh stretch across his cheekbones. Two small emerald flames burn inside the darkness of his eye sockets.<br><br>Behind him, the kneeling army disappears into soft, atmospheric bokeh.<br><br>He slowly raises his chin with an expression of quiet satisfaction.<br><br>Then something changes.<br><br>The green flames inside his eyes flicker.<br><br>His head tilts slightly.<br><br>A single skeletal figure in the blurred background slowly stands up.<br><br>Rack focus toward the figure.<br><br>Another stands.<br><br>Then hundreds more.<br><br>The necromancer remains completely still as the entire army begins rising behind him without his command.<br><br>Every skeleton turns its back on him and looks toward the eclipse.<br><br>The camera slowly pushes closer to his face as he realizes he has lost control.<br><br>Lighting: The emerald illumination begins fading from his face. A much stronger, warmer light gradually spills across the edge of his hood.<br><br>Sound design: The orchestral score cuts out. The audience hears the necromancer's strained breathing and an immense, distant sound resembling stone sliding across stone.<br><br>[00:33 - 00:38] - The Eye<br><br>Camera: Cut back to the original rear composition, 35mm lens, with a much wider field of view.<br><br>The necromancer stands surrounded by his resurrected army.<br><br>Every figure is staring upward.<br><br>The two colossal spiraling columns of dust suddenly reverse their direction of rotation.<br><br>The atmosphere begins flowing toward the black sphere. Loose fabric, ash and debris are pulled upward. Entire wooden structures groan under the changing pressure.<br><br>The incandescent corona contracts.<br><br>Deep within the black sphere, an enormous vertical fissure appears.<br><br>It slowly widens.<br><br>As it opens, intricate radial structures become visible beneath the darkness. Thousands of organic fibers expand and contract around an immense vertical pupil.<br><br>The audience finally understands what they have been looking at.<br><br>The eclipse is an eye.<br><br>A living eye of impossible dimensions.<br><br>The pupil contracts sharply as it focuses directly on the necromancer.<br><br>A powerful wave of pale golden illumination washes across the entire landscape, projecting impossibly long shadows behind every standing skeleton.<br><br>Sound design: An immense, organic, subterranean rumble accompanied by a wet, fibrous stretching sound. The sheer scale makes it feel as though the sky itself is moving.<br><br>[00:38 - 00:42] - The True Master<br><br>Camera: Rapid dolly backward, 24mm lens, maintaining the necromancer at the center of the frame.<br><br>The eye blinks for the first time.<br><br>For a fraction of a second, the world is plunged into complete darkness.<br><br>When the eye opens again, every emerald flame across the settlement has turned pale gold.<br><br>The resurrected army immediately kneels toward the colossal entity in the sky.<br><br>The necromancer is the only figure left standing.<br><br>He looks down at his staff.<br><br>The suspended skull has turned to face him.<br><br>Its golden eyes burn intensely.<br><br>A thin fracture spreads across the metallic crescent. The ancient ornament breaks apart under its own weight, falling in slow, heavy fragments.<br><br>The emerald stones along the necromancer's back extinguish one after another.<br><br>His shoulders collapse slightly.<br><br>The enormous black cloak that once moved with supernatural authority now hangs lifelessly from his fragile skeletal frame.<br><br>Sound design: Cracking metal, the isolated sound of the skull striking the ground and a single, impossibly deep heartbeat.<br><br>[00:42 - 00:45] - The Last Summoning<br><br>Camera: Extreme wide shot, 18mm anamorphic lens, perfectly symmetrical and completely static.<br><br>The necromancer stands alone among millions of kneeling dead.<br><br>Above him, the colossal golden eye occupies almost the entire sky.<br><br>Through the atmospheric haze surrounding it, the faint contours of an unimaginably large face begin to emerge. Mountain-sized folds of ancient skin become visible beyond the clouds.<br><br>The eye was only a tiny part of something much larger.<br><br>The necromancer releases what remains of his staff.<br><br>It falls beside him.<br><br>After a brief hesitation, he slowly drops to his knees.<br><br>The instant his knees touch the ground, the colossal pupil contracts.<br><br>CUT TO BLACK.<br><br>One final, deafening heartbeat continues over black.<br><br>Silence.<br><br>Underlying narrative: A necromancer performs an ancient ritual believing he is summoning an army powerful enough to conquer death itself. In reality, the dead were never his to command. His ritual has merely awakened their true master.<br><br>The entire sequence is built around a progressive transfer of power. The necromancer begins as the most imposing figure in the frame and ends as the smallest, most insignificant creature in existence.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-water-texture-piece-when-water-blooms-made-with-kling-4-5-preview-93913512"></a>
 <a href="https://x.com/glitter_11924/status/2134968499193913512"><img src="https://pbs.twimg.com/amplify_video_thumb/2134968032804134912/img/VT1-W11ySCgVhXBu.jpg" width="240" alt="《When Water Blooms》：用可灵 4.5 Preview 表现水的质感"></a><br>
@@ -154,8 +165,6 @@ Diesol 用一次 45 秒生成，延续他每年节日都做的黑人圣诞老人
 <a href="https://x.com/glitter_11924">@glitter_11924</a>
 <br><a href="https://x.com/glitter_11924/status/2134968499193913512">原帖</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-every-door-opens-onto-a-different-place-91142508"></a>
 <a href="https://x.com/eattheethos/status/2133014676091142508"><img src="https://pbs.twimg.com/amplify_video_thumb/2133013491309260800/img/H8ArhQZ5DzcYU1sE.jpg" width="240" alt="每扇门后都是另一个地方"></a><br>
@@ -175,6 +184,8 @@ Diesol 用一次 45 秒生成，延续他每年节日都做的黑人圣诞老人
 <a href="https://x.com/LudovicCreator">@LudovicCreator</a>
 <br><a href="https://x.com/LudovicCreator/status/2131362085292638380">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-a-10-beat-dark-fantasy-trailer-from-text-only-92832686"></a>
 <a href="https://x.com/Israa_Ali2077/status/2132606158292832686"><img src="https://pbs.twimg.com/amplify_video_thumb/2132605921532469248/img/I7rivPddqDaCJMHm.jpg" width="240" alt="纯文字生成的 10 段式黑暗奇幻预告片"></a><br>
@@ -184,8 +195,6 @@ Diesol 用一次 45 秒生成，延续他每年节日都做的黑人圣诞老人
 <a href="https://x.com/Israa_Ali2077">@Israa_Ali2077</a>
 <br><a href="https://x.com/Israa_Ali2077/status/2132606158292832686">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-lifeboat-crew-in-a-winter-gale-no-cuts-42258103"></a>
 <a href="https://x.com/HBCoop_/status/2132219829042258103"><img src="https://pbs.twimg.com/amplify_video_thumb/2132219762658914304/img/WurKx7ECQTBO2568.jpg" width="240" alt="冬季大风中的救生艇队员，一刀不剪"></a><br>
@@ -205,6 +214,8 @@ Diesol 用一次 45 秒生成，延续他每年节日都做的黑人圣诞老人
 <a href="https://x.com/lucas_ben_ai">@lucas_ben_ai</a>
 <br><a href="https://x.com/lucas_ben_ai/status/2131726525808685127">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-grandma-knows-how-to-do-everything-93120853"></a>
 <a href="https://x.com/azed_ai/status/2132837631193120853"><img src="https://pbs.twimg.com/amplify_video_thumb/2132837586242859008/img/4MBe-bSjCuC9x4aa.jpg" width="240" alt="奶奶什么都会"></a><br>
@@ -214,8 +225,6 @@ azed_ai 的短片，配文是「奶奶什么都会！」。<br>
 <a href="https://x.com/azed_ai">@azed_ai</a>
 <br><a href="https://x.com/azed_ai/status/2132837631193120853">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-acting-and-camera-control-in-one-take-70556329"></a>
 <a href="https://x.com/Nokosu_kansoku/status/2131901925570556329"><img src="https://pbs.twimg.com/amplify_video_thumb/2131845831884185600/img/6BqfdCyie70ulgIo.jpg" width="240" alt="一次生成里的表演和运镜"></a><br>
@@ -235,6 +244,8 @@ azed_ai 的短片，配文是「奶奶什么都会！」。<br>
 <br><a href="https://x.com/LudovicCreator/status/2132188893336183266">原帖</a> · 2026-12-14
 <details><summary>提示词</summary><p>[Global Setting] 45-second dramatic dialogue scene, 16:9, 4K, photoreal, cinematic family drama. A warm, cozy family dining room on a rainy evening: a long wooden table, a white tablecloth, a roast chicken, vegetables and a bottle of red wine, two lit candles, a low warm pendant lamp above the table, rain streaming down a dark window in the background, family photos on the wall. Warm amber light on the faces, deep soft shadows. Multiple shots with hard cuts. Clear lip sync. No music, no text on screen, no subtitles.<br><br>[Characters]<br>MARTIN, THE FATHER: a man around sixty, short grey hair, a neat grey beard, reading glasses on a cord around his neck, wearing a dark green knitted sweater over a collared shirt. Quiet, restrained, hiding his pain. He sits at the LEFT end of the table.<br>RUTH, THE MOTHER: a woman in her late fifties, shoulder-length silver-blonde hair, small pearl earrings, wearing a soft burgundy cardigan. Calm, determined, sad but sure. She sits at the RIGHT end of the table, facing Martin.<br>LEO, THE SON: a man around thirty, short brown hair, light stubble, wearing a light blue shirt with rolled-up sleeves. Warm, relaxed at first, then lost. He sits in the middle of the long side of the table, facing the camera, between his parents.<br><br>[Spatial layout, fixed] The table is long and horizontal in the frame. Martin at the left end, looking frame right. Ruth at the right end, looking frame left. Leo in the middle, behind the table, facing the camera, turning his head left to his father and right to his mother. The window with the rain is behind Leo. The camera always stays on the front side of the table. Nobody changes seats. Exactly three people in the room.<br><br>[0–5s] Wide shot, slightly high: the three of them at dinner, warm candlelight, rain on the window. Martin and Leo eat; cutlery clinks softly. Ruth has not touched her plate; she turns her wine glass slowly.<br><br>[5–9s] Medium close-up of Leo, 85mm. He notices his mother's plate and says lightly, with a small smile, in English: &quot;Mom, you've barely touched your food.&quot;<br><br>[9–14s] Medium close-up of Ruth, 85mm. She puts down her glass, takes a breath, looks at Leo, then at Martin, and says, in English: &quot;Leo… your father and I have something to tell you.&quot;<br><br>[14–18s] Medium close-up of Martin, 85mm. He slowly puts down his fork, without looking up, and says quietly, in English: &quot;Ruth. Not tonight.&quot;<br><br>[18–24s] Close-up of Ruth. She looks straight at Martin and says calmly, in English: &quot;If not tonight, then never.&quot; A long beat. She turns to her son: &quot;I'm leaving.&quot;<br><br>[24–28s] Close-up of Leo. His smile fades. He looks from one parent to the other, confused, and says, in English: &quot;Leaving… what? Leaving where?&quot;<br><br>[28–33s] Close-up of Ruth. Her eyes fill with tears, but her voice stays soft, in English: &quot;Leaving him, sweetheart.&quot;<br><br>[33–37s] Close-up of Leo. He slowly turns his head toward his father and says, almost pleading, in English: &quot;Dad? Say something.&quot;<br><br>[37–43s] Close-up of Martin. He finally looks up, his eyes wet behind a tired smile, and says very quietly, in English: &quot;I've known for a year. I just hoped she'd change her mind.&quot;<br><br>[43–45s] Wide shot, same as the opening but from a slightly lower angle: the three of them sit in total silence, Leo between his parents, frozen. A candle flame trembles. Rain on the window. Hold.<br><br>[Camera] Intimate, restrained family drama coverage: a wide establishing shot, then medium close-ups and close-ups with an 85mm lens, each character always filmed from the front side of the table, slight slow push-ins on the emotional lines, shallow depth of field with soft candle bokeh. A new angle for each shot. Eyelines always consistent: Martin looks right, Ruth looks left, Leo turns between them.<br><br>[Audio] Soft rain against the window, the gentle clink of cutlery and plates, a wine glass turning on the tablecloth, a fork placed down on a plate, a chair creaking, quiet breathing, a clock ticking in the silence. Natural, close, intimate voices: Martin low and tired, Ruth soft and steady, Leo warm, then shaken. No music.<br><br>[Consistency] Same three characters, same clothes, same seats in every shot. Only the speaking character moves their lips; the others stay silent. These are the only lines of dialogue, exactly as written. Clean anatomy, five fingers on each hand. No other people.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-a-crocodile-gentleman-and-a-cup-of-tea-00920036"></a>
 <a href="https://x.com/kraqvoid/status/2131290559100920036"><img src="https://pbs.twimg.com/media/HZPnDKGaQAA0082.jpg" width="240" alt="鳄鱼绅士和一杯茶"></a><br>
@@ -244,8 +255,6 @@ azed_ai 的短片，配文是「奶奶什么都会！」。<br>
 <a href="https://x.com/kraqvoid">@kraqvoid</a>
 <br><a href="https://x.com/kraqvoid/status/2131290559100920036">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-first-look-cinematic-texture-and-camera-motion-21995440"></a>
 <a href="https://x.com/davincisdigital/status/2131379976221995440"><img src="https://pbs.twimg.com/amplify_video_thumb/2131379568116174848/img/3DSuDQh0ezb3PsZF.jpg" width="240" alt="初体验：电影质感和运镜"></a><br>
@@ -264,6 +273,8 @@ davincisdigital 的抢先体验，重点看画面质感和运镜。<br>
 <a href="https://x.com/mad_mask">@mad_mask</a>
 <br><a href="https://x.com/mad_mask/status/2131275781242225044">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-an-older-prompt-now-with-45-seconds-to-breathe-46818825"></a>
 <a href="https://x.com/katamaris4ever/status/2131454735546818825"><img src="https://pbs.twimg.com/amplify_video_thumb/2131453565000388608/img/G4KIKnE51pNnF4kC.jpg" width="240" alt="老提示词在 45 秒里有了更多空间"></a><br>
@@ -273,8 +284,6 @@ davincisdigital 的抢先体验，重点看画面质感和运镜。<br>
 <a href="https://x.com/katamaris4ever">@katamaris4ever</a>
 <br><a href="https://x.com/katamaris4ever/status/2131454735546818825">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-the-shot-another-tool-couldn-t-get-51404052"></a>
 <a href="https://x.com/FlyoverBase/status/2131532760351404052"><img src="https://pbs.twimg.com/amplify_video_thumb/2131531736479670272/img/2jWzo16gHrMBxQC2.jpg" width="240" alt="在别的工具上做不出来的镜头"></a><br>
@@ -293,6 +302,8 @@ davincisdigital 的抢先体验，重点看画面质感和运镜。<br>
 <a href="https://x.com/Dheepanratnam">@Dheepanratnam</a>
 <br><a href="https://x.com/Dheepanratnam/status/2131477066520359100">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-three-bible-story-videos-made-with-kling-4-5-preview-47842798"></a>
 <a href="https://x.com/TheGospelStory1/status/2135029809247842798"><img src="https://pbs.twimg.com/amplify_video_thumb/2135029776540680192/img/i5-jAU3G3G4-VC4T.jpg" width="240" alt="用可灵 4.5 Preview 做的三段圣经故事视频"></a><br>
@@ -302,8 +313,6 @@ davincisdigital 的抢先体验，重点看画面质感和运镜。<br>
 <a href="https://x.com/TheGospelStory1">@TheGospelStory1</a>
 <br><a href="https://x.com/TheGospelStory1/status/2135029809247842798">原帖</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-infinite-improbability-drive-test-with-a-seedance-comparison-01355572"></a>
 <a href="https://x.com/plasm0/status/2131894892901355572"><img src="https://pbs.twimg.com/amplify_video_thumb/2131894608053362688/img/pZvK-oi5hkmVAybJ.jpg" width="240" alt="「无限非概率驱动」测试，附 Seedance 对比"></a><br>
@@ -323,6 +332,8 @@ davincisdigital 的抢先体验，重点看画面质感和运镜。<br>
 <a href="https://x.com/SniperAryanX">@SniperAryanX</a>
 <br><a href="https://x.com/SniperAryanX/status/2135653982446268788">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-two-cars-drifting-at-night-in-one-45-second-generation-57970351"></a>
 <a href="https://x.com/janmexico/status/2133729041957970351"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2133728987385876480/pu/img/D0HQYdQBlQksA6Il.jpg" width="240" alt="两辆车夜间漂移的 45 秒单次生成"></a><br>
@@ -332,8 +343,6 @@ davincisdigital 的抢先体验，重点看画面质感和运镜。<br>
 <a href="https://x.com/janmexico">@janmexico</a>
 <br><a href="https://x.com/janmexico/status/2133729041957970351">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-a-kling-4-5-preview-test-about-a-world-still-at-war-06917551"></a>
 <a href="https://x.com/DavidFBarruz/status/2133886782806917551"><img src="https://pbs.twimg.com/amplify_video_thumb/2133886697427361792/img/OLoQu9dRFUx5MgvW.jpg" width="240" alt="关于世界仍在战争中的 Kling 4.5 Preview 测试"></a><br>
@@ -352,6 +361,8 @@ davincisdigital 的抢先体验，重点看画面质感和运镜。<br>
 <a href="https://x.com/akazomesirou">@akazomesirou</a>
 <br><a href="https://x.com/akazomesirou/status/2134529690702692667">原帖</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-bad-granny-made-with-kling-4-5-preview-and-seedream-93180316"></a>
 <a href="https://x.com/iamBounce/status/2134422606493180316"><img src="https://pbs.twimg.com/amplify_video_thumb/2134422314586411009/img/lIcLpLdZ0WDyeecL.jpg" width="240" alt="用 Kling 4.5 Preview 与 Seedream 制作的《BAD GRANNY》"></a><br>
@@ -361,8 +372,6 @@ davincisdigital 的抢先体验，重点看画面质感和运镜。<br>
 <a href="https://x.com/iamBounce">@iamBounce</a>
 <br><a href="https://x.com/iamBounce/status/2134422606493180316">原帖</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-stray-pixel-made-with-kling-4-5-preview-and-seedream-5-5-23427483"></a>
 <a href="https://x.com/NOMVDIC99/status/2134087463123427483"><img src="https://pbs.twimg.com/amplify_video_thumb/2134086036284149760/img/al0rEXXSgK7N4FFw.jpg" width="240" alt="《流浪像素》，用可灵 4.5 预览版与 Seedream 5.5 制作"></a><br>
@@ -381,6 +390,8 @@ davincisdigital 的抢先体验，重点看画面质感和运镜。<br>
 <a href="https://x.com/lingqing_m38299">@lingqing_m38299</a>
 <br><a href="https://x.com/lingqing_m38299/status/2134152074434838868">原帖</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-45-seconds-of-kling-4-5-from-a-single-prompt-no-sheet-or-start-frame-04491831"></a>
 <a href="https://x.com/fatitihlara/status/2134645703104491831"><img src="https://pbs.twimg.com/amplify_video_thumb/2134645549962043392/img/riWkQgVhwD2NMcw8.jpg" width="240" alt="不用设定图和起始帧、仅用一条提示词生成的 45 秒可灵 4.5 视频"></a><br>
@@ -390,8 +401,6 @@ davincisdigital 的抢先体验，重点看画面质感和运镜。<br>
 <a href="https://x.com/fatitihlara">@fatitihlara</a>
 <br><a href="https://x.com/fatitihlara/status/2134645703104491831">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-everyday-human-drama-kling-vs-happy-wan-pixverse-33239256"></a>
 <a href="https://x.com/old_pgmrs_will/status/2134305944033239256"><img src="https://pbs.twimg.com/amplify_video_thumb/2134305102710403072/img/LhZnPPOARYumnFPy.jpg" width="240" alt="用可灵 4.5 预览版表现日常人情剧，并与 Happy Wan、PixVerse V7 比较"></a><br>
@@ -410,6 +419,8 @@ davincisdigital 的抢先体验，重点看画面质感和运镜。<br>
 <a href="https://x.com/echonovastudio">@echonovastudio</a>
 <br><a href="https://x.com/echonovastudio/status/2134422146977821169">原帖</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-el-ultimo-sello-made-with-kling-4-5-44201963"></a>
 <a href="https://x.com/MartinV95225385/status/2134422353044201963"><img src="https://pbs.twimg.com/amplify_video_thumb/2134422041361035264/img/TtnvGIpGVRTKX0v_.jpg" width="240" alt="用 Kling 4.5 制作的《el ultimo sello》"></a><br>
@@ -419,8 +430,6 @@ davincisdigital 的抢先体验，重点看画面质感和运镜。<br>
 <a href="https://x.com/MartinV95225385">@MartinV95225385</a>
 <br><a href="https://x.com/MartinV95225385/status/2134422353044201963">原帖</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-last-light-made-with-kling-4-5-44801267"></a>
 <a href="https://x.com/LaDontePrince/status/2134422174844801267"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2134422092263174144/pu/img/03hs7zCDWGKRS_dL.jpg" width="240" alt="用 Kling 4.5 制作的《LAST LIGHT》"></a><br>
@@ -439,6 +448,17 @@ davincisdigital 的抢先体验，重点看画面质感和运镜。<br>
 <a href="https://x.com/Corail_Creation">@Corail_Creation</a>
 <br><a href="https://x.com/Corail_Creation/status/2134422105840030002">原帖</a> · 2026-12-19
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-city-then-snowy-street-generated-with-kling-4-5-58003833"></a>
+<a href="https://x.com/4vtb93/status/2136302540858003833"><img src="https://pbs.twimg.com/amplify_video_thumb/2136302492858363904/img/UGuMgr5azEhXGHSe.jpg" width="240" alt="先是城市天际线，再是雪街"></a><br>
+<b><a href="https://x.com/4vtb93/status/2136302540858003833">先是城市天际线，再是雪街</a></b><br>
+作者说明这段用 Kling 4.5 Preview 生成。画面先是水边亮灯的未来城市，随后一名黑发、穿黑外套的人走在雪街和积雪公园小路上。<br>
+<sub>The author says the clip was generated with Kling 4.5 Preview. Frames open on a lit futuristic city by the water, then follow a dark-haired figure in a black coat along a snowy st…</sub><br>
+<a href="https://x.com/4vtb93">@4vtb93</a>
+<br><a href="https://x.com/4vtb93/status/2136302540858003833">原帖</a> · 2026-12-25
+</td>
 <td width="33%" valign="top">
 <a id="x-one-man-14-emotions-14-places-in-one-take-36383917"></a>
 <a href="https://x.com/janmexico/status/2133366746136383917"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2133366705040613376/pu/img/Brz-3nH-A4dilZZb.jpg" width="240" alt="一个人、14 种情绪、14 个地点，一条直出"></a><br>
@@ -449,8 +469,6 @@ davincisdigital 的抢先体验，重点看画面质感和运镜。<br>
 <br><a href="https://x.com/janmexico/status/2133366746136383917">原帖</a> · 2026-12-17
 <details><summary>提示词</summary><p>Arricam LT, Cooke S4/i primes, 35mm Kodak Vision3 500T, 1.85:1 spherical, T2.8, shallow depth of field, halation on highlights, fine organic grain, lifted milky blacks, low contrast, no sharpening, no HDR.<br><br>Living Skin grade: natural skin as the hero tone, each location's own light as the field, true-to-life midtones as the base, soft warm shadows that never reach black, real atmosphere in every place (snow, heat haze, sea spray, rain). Handheld with micro-drift, never locked off. Naturalistic performance, real dialogue sync, no music.<br><br>The same man in every shot: early 30s, dark wavy hair, short stubble, brown eyes, white t-shirt. Hyper-real skin with visible pores, fine hair, freckles and natural imperfections, no retouching. Every shot ends with him snapping his fingers in close-up and a hard cut to the next location on the snap.<br><br>[00:00-00:03] Shot 1: Extreme close-up of his eyes in a dark room, calm and neutral, a single tear forming. Macro, slow push in. He snaps.<br>[00:03-00:06] Shot 2: Sunny beach at noon: he bursts into joyful laughter, eyes crinkling, sea breeze in his hair. Close-up, low angle, slow orbit. He snaps.<br>[00:06-00:09] Shot 3: Snowstorm at night: he shivers, frightened, breath fogging, snowflakes landing on his eyelashes. Extreme close-up. He snaps.<br>[00:09-00:12] Shot 4: Desert at sunset in heat haze: sweat runs down his temple, jaw clenched in anger, nostrils flaring. Macro on the skin, crash zoom. He snaps.<br>[00:12-00:15] Shot 5: Rainy neon city street: he looks up in wonder, mouth open, rain on his face. Close-up, worm's eye view. He snaps.<br>[00:15-00:18] Shot 6: Autumn forest with golden leaves floating in zero gravity around him: serene smile, eyes closed. Close-up, slow 360 orbit. He snaps.<br>[00:18-00:21] Shot 7: Hospital corridor under cold light: devastating grief, face crumpling, tears streaming. Extreme close-up, near-still handheld. He snaps.<br>[00:21-00:24] Shot 8: Rooftop party with fireworks: ecstatic shout of triumph, fist raised, colourful light on his face. Low angle, crash zoom. He snaps.<br>[00:24-00:27] Shot 9: Foggy pier at dawn: suspicious glance over his shoulder, eyes narrowing. Close-up, slow push in. He snaps.<br>[00:27-00:30] Shot 10: Tropical waterfall: shocked surprise, eyebrows up, water droplets frozen mid-air. Macro, bullet-time orbit. He snaps.<br>[00:30-00:33] Shot 11: Burning building at night with embers drifting: pure rage, screaming, veins in his neck. Low angle, deep slow motion. He snaps.<br>[00:33-00:37] Shot 12: Quiet kitchen in morning light: tender, loving smile at someone off-camera, eyes glistening. Close-up, gentle push in. He snaps.<br>[00:37-00:41] Shot 13: Extreme close-up of his iris reflecting each previous location flashing by. Macro, crash zoom into the pupil. He snaps.<br>[00:41-00:45] Shot 14: Final beat: back in the dark room, a slow knowing smile, one tear rolling down his cheek, light slowly rising across his face. Close-up, slow orbit, decelerating.<br>Audio: Natural diegetic sound only — crisp finger snaps on every cut, waves, wind, snowstorm, rain, crackling fire, waterfall, fireworks, laughter, sobbing breath, shout of triumph. High-quality sound effects and full sound design throughout. No music, no score.<br><br>NO BGM — no background music of any kind. No score, no soundtrack, no instrumental,<br>no underscore, no ambient musical pad, no drone, no tone bed, no swell, no sting,<br>no humming, no singing, no whistling, no lyrics. Diegetic sound effects and room<br>tone only. Nothing musical anywhere at any point.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-cinematic-visual-storytelling-experiment-15096959"></a>
 <a href="https://x.com/DaggupatiC/status/2133978363715096959"><img src="https://pbs.twimg.com/amplify_video_thumb/2133976977115947008/img/XxYGgmPlEdyi9Izf.jpg" width="240" alt="电影感视觉叙事实验"></a><br>
@@ -460,7 +478,5 @@ davincisdigital 的抢先体验，重点看画面质感和运镜。<br>
 <a href="https://x.com/DaggupatiC">@DaggupatiC</a>
 <br><a href="https://x.com/DaggupatiC/status/2133978363715096959">原帖</a> · 2026-12-18
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>
