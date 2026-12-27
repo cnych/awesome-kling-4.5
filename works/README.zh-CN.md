@@ -3,7 +3,7 @@
 [README](../README.zh-CN.md)
 
 - [官方资源](official.zh-CN.md) (9)
-- [教程与工作流](tutorials.zh-CN.md) (22)
+- [教程与工作流](tutorials.zh-CN.md) (21)
 - [提示词](prompts.zh-CN.md) (32)
 - [热门案例：动作与大场面](cases-action.zh-CN.md) (45)
 - [热门案例：动漫与动画](cases-animation.zh-CN.md) (129，2 页)

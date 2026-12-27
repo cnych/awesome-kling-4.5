@@ -624,7 +624,7 @@ keshiAIart 用可灵 4.5 Preview 做的猫咪短片，配文「我们爱猫！�
 
 ## 教程与工作流
 
-教程、工作流和上手指南。 这里先列 9 条，共 22 条。
+教程、工作流和上手指南。 这里先列 9 条，共 21 条。
 
 <table>
 <tr>
@@ -718,7 +718,7 @@ ComfyUI 流程：用 MiniMax H3 图像 LoRA 生成首尾帧，GPT-6.3 Astra 写�
 </tr>
 </table>
 
-[全部 22 条](works/tutorials.zh-CN.md)
+[全部 21 条](works/tutorials.zh-CN.md)
 
 <a id="prompts"></a>
 

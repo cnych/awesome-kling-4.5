@@ -624,7 +624,7 @@ Launch post: up to 45 seconds per generation, prompts up to 16,000 tokens, stron
 
 ## Tutorials & Workflows
 
-Tutorials, workflows and how-to guides. Showing 9 of 22.
+Tutorials, workflows and how-to guides. Showing 9 of 21.
 
 <table>
 <tr>
@@ -718,7 +718,7 @@ Ten Kling 4.5 Preview transition and effect cards, from a one-take flythrough an
 </tr>
 </table>
 
-[All 22](works/tutorials.md)
+[All 21](works/tutorials.md)
 
 <a id="prompts"></a>
 

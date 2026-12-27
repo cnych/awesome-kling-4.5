@@ -3,7 +3,7 @@
 [README](../README.md)
 
 - [Official Resources](official.md) (9)
-- [Tutorials & Workflows](tutorials.md) (22)
+- [Tutorials & Workflows](tutorials.md) (21)
 - [Prompts](prompts.md) (32)
 - [Cases: Action & Spectacle](cases-action.md) (45)
 - [Cases: Anime & Animation](cases-animation.md) (129, 2 pages)

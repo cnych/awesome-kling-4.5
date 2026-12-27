@@ -4,7 +4,7 @@
 
 教程、工作流和上手指南。
 
-共 22 条。本页 22 条。
+共 21 条。本页 21 条。
 
 <table>
 <tr>
@@ -205,17 +205,6 @@ Pixel Dojo 讲怎么给 45 秒的可灵 4.5 Preview 片段组织提示词结构�
 <br><a href="https://runware.ai/docs/models/klingai-video-4-5-preview/guides/prompting">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
-<a id="web-how-to-use-kling-4-5-preview-in-keyframes"></a>
-<a href="https://oakgen.ai/blog/kling-4-5-how-to-use"><img src="https://cdn.oakgen.ai/model-pages/kling-4-5-preview/cover-how-to-use.webp" width="240" alt="在关键帧模式里使用可灵 4.5 Preview"></a><br>
-<b><a href="https://oakgen.ai/blog/kling-4-5-how-to-use">在关键帧模式里使用可灵 4.5 Preview</a></b><br>
-第一支视频的上手步骤：在可灵网页端选关键帧模式和 4.5 Preview，先用 480p 试一段 15 秒，再决定哪条出 1080p。<br>
-<sub>First-video walkthrough: pick Keyframes in Kling's web app, select Kling 4.5 Preview, try a 15-second scene in 480p, then decide which take to finish in 1080p.</sub><br>
-<a href="https://oakgen.ai">@Oakgen.ai</a>
-<br><a href="https://oakgen.ai/blog/kling-4-5-how-to-use">原帖</a> · 2026-12-16
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a id="web-kling-4-5-five-step-guide-480p-draft-then-final-dong-ai"></a>
 <p><em>无静帧预览</em></p>
 <b><a href="https://dong.xs91.com/archives/15157.html">可灵 4.5 五步上手：先 480p 试拍再出正片（懂AI）</a></b><br>
@@ -224,7 +213,5 @@ Pixel Dojo 讲怎么给 45 秒的可灵 4.5 Preview 片段组织提示词结构�
 <a href="https://dong.xs91.com">@懂AI (AI执行官)</a>
 <br><a href="https://dong.xs91.com/archives/15157.html">原帖</a> · 2026-12-16
 </td>
-<td width="33%" valign="top"></td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>
