@@ -61,7 +61,7 @@ Kling 4.5 works you can open and watch. Each shelf shows a short list and links 
 
 ### Cases: Action & Spectacle
 
-Fights, chases, monsters and battle-scale action. Showing 9 of 40.
+Fights, chases, monsters and battle-scale action. Showing 9 of 45.
 
 <table>
 <tr>
@@ -124,6 +124,15 @@ The clip goes from a tight close-up into a fast wide tracking shot down the pitc
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-desert-hunter-facing-a-sand-beast-96326261"></a>
+<a href="https://x.com/ojiji2025/status/2136610742296326261"><img src="assets/previews/x-desert-hunter-facing-a-sand-beast-96326261.gif" width="240" alt="Desert hunter facing a sand beast"></a><br>
+<b><a href="https://x.com/ojiji2025/status/2136610742296326261">Desert hunter facing a sand beast</a></b><br>
+A desert fight the author says was made with Kling 4.5 Preview. Frames show a cloaked hunter aiming a rifle at a huge sand-colored beast, the beast charging past, and the hunter k…<br>
+<sub>作者称用 Kling 4.5 Preview 制作的沙漠对决。画面里披风猎人举枪对准巨大的沙色巨兽，巨兽从身边冲过，随后猎人跪地、把武器插入沙中。</sub><br>
+<a href="https://x.com/ojiji2025">@ojiji2025</a>
+<br><a href="https://x.com/ojiji2025/status/2136610742296326261">Post</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
 <a id="x-god-of-war-vs-jormungandr-made-with-kling-4-5-56729456"></a>
 <a href="https://x.com/hajimiFanTing/status/2134299512256729456"><img src="assets/previews/x-god-of-war-vs-jormungandr-made-with-kling-4-5-56729456.gif" width="240" alt="God of War vs Jörmungandr, made with Kling 4.5"></a><br>
 <b><a href="https://x.com/hajimiFanTing/status/2134299512256729456">God of War vs Jörmungandr, made with Kling 4.5</a></b><br>
@@ -142,25 +151,16 @@ A 45-second 9:16 continuous take at real-time speed. The author posts the full p
 <br><a href="https://x.com/seiiiiiiiiiiru/status/2131273255348523365">Post</a> · 2026-12-11
 <br><a href="works/prompts.md#x-vertical-action-cam-one-take-48523365">Full prompt</a>
 </td>
-<td width="33%" valign="top">
-<a id="x-first-person-extreme-mountain-bike-descent-09126125"></a>
-<a href="https://x.com/EianLu/status/2136450244909126125"><img src="assets/previews/x-first-person-extreme-mountain-bike-descent-09126125.gif" width="240" alt="First-person extreme mountain-bike descent"></a><br>
-<b><a href="https://x.com/EianLu/status/2136450244909126125">First-person extreme mountain-bike descent</a></b><br>
-The second Kling riding challenge: a first-person extreme mountain descent. The author used Midjourney for the image, Kling 4.5 for the video, and Suno for the music.<br>
-<sub>可灵骑行挑战的第二条：第一人称极限山地速降。作者用 Midjourney 出图、Kling 4.5 出视频、Suno 配乐。</sub><br>
-<a href="https://x.com/EianLu">@EianLu</a>
-<br><a href="https://x.com/EianLu/status/2136450244909126125">Post</a> · 2026-12-25
-</td>
 </tr>
 </table>
 
-[All 40](works/cases-action.md)
+[All 45](works/cases-action.md)
 
 <a id="cases-animation"></a>
 
 ### Cases: Anime & Animation
 
-Anime, 2D, stop-motion and stylized animation. Showing 9 of 119.
+Anime, 2D, stop-motion and stylized animation. Showing 9 of 129.
 
 <table>
 <tr>
@@ -253,13 +253,13 @@ A roughly three-minute Jujutsu Kaisen animation of Toji Fushiguro against Jogo, 
 </tr>
 </table>
 
-[All 119](works/cases-animation.md)
+[All 129](works/cases-animation.md)
 
 <a id="cases-cinematic"></a>
 
 ### Cases: Cinematic Stories
 
-Short films, dialogue scenes, trailers and one-take storytelling. Showing 9 of 48.
+Short films, dialogue scenes, trailers and one-take storytelling. Showing 9 of 49.
 
 <table>
 <tr>
@@ -353,7 +353,7 @@ A 15-second poetic experiment: cutting a sapling's branch makes its huge shadow 
 </tr>
 </table>
 
-[All 48](works/cases-cinematic.md)
+[All 49](works/cases-cinematic.md)
 
 <a id="cases-music"></a>
 
@@ -457,7 +457,7 @@ Chorus music video for a new song. The Muse video quota had run out, so the auth
 
 ### Cases: Text, Style & Creative
 
-Text rendering, logo animation, style transfer and other creative uses. Showing 9 of 20.
+Text rendering, logo animation, style transfer and other creative uses. Showing 9 of 22.
 
 <table>
 <tr>
@@ -480,6 +480,17 @@ A creative clip titled Magic on Wheels: a girl rides a skateboard down a sunlit 
 <br><a href="https://x.com/keshiAIart/status/2135933607416082452">Post</a> · 2026-12-24
 </td>
 <td width="33%" valign="top">
+<a id="x-folding-the-map-brought-the-castle-closer-90857033"></a>
+<a href="https://x.com/sarischerika/status/2136604219490857033"><img src="assets/previews/x-folding-the-map-brought-the-castle-closer-90857033.gif" width="240" alt="Folding the map brought the distant castle closer"></a><br>
+<b><a href="https://x.com/sarischerika/status/2136604219490857033">Folding the map brought the distant castle closer</a></b><br>
+A fantasy clip whose Japanese caption says folding the map made places closer. The author says it was made with Kling 4.5 Preview on Cuddler. Frames show golden grass folding like…<br>
+<sub>日文配文说把地图折起来之后地方就变近了。作者写明在 Cuddler 上用 Kling 4.5 Preview 制作。画面先是金黄草地像纸一样折起，再是湖对岸的城堡，以及门口回望的银发女孩。</sub><br>
+<a href="https://x.com/sarischerika">@sarischerika</a>
+<br><a href="https://x.com/sarischerika/status/2136604219490857033">Post</a> · 2026-12-25
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-breakfast-by-an-underground-lake-57549858"></a>
 <a href="https://x.com/sarischerika/status/2135879774157549858"><img src="assets/previews/x-breakfast-by-an-underground-lake-57549858.gif" width="240" alt="Breakfast by an underground lake"></a><br>
 <b><a href="https://x.com/sarischerika/status/2135879774157549858">Breakfast by an underground lake</a></b><br>
@@ -488,8 +499,6 @@ A clip titled breakfast by an underground lake, made with Higgsfield using Kling
 <a href="https://x.com/sarischerika">@sarischerika</a>
 <br><a href="https://x.com/sarischerika/status/2135879774157549858">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-two-giant-cats-with-superpowers-64971240"></a>
 <a href="https://x.com/visualsbyAyra/status/2132981841564971240"><img src="assets/previews/x-two-giant-cats-with-superpowers-64971240.gif" width="240" alt="Two giant cats with superpowers"></a><br>
@@ -508,6 +517,8 @@ A clip about falling asleep in a planetarium, made with CapCut using Kling 4.5 P
 <a href="https://x.com/sarischerika">@sarischerika</a>
 <br><a href="https://x.com/sarischerika/status/2136308478360822270">Post</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-live-news-report-takes-a-wild-turn-08839422"></a>
 <a href="https://x.com/AvaSmith771/status/2133228019208839422"><img src="assets/previews/x-live-news-report-takes-a-wild-turn-08839422.gif" width="240" alt="Live news report takes a wild turn"></a><br>
@@ -517,8 +528,6 @@ A routine live news broadcast escalates into an unexpected twist, created with K
 <a href="https://x.com/AvaSmith771">@AvaSmith771</a>
 <br><a href="https://x.com/AvaSmith771/status/2133228019208839422">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-realistic-paws-and-fur-in-motion-93212287"></a>
 <a href="https://x.com/jessicaonweb/status/2132563790793212287"><img src="assets/previews/x-realistic-paws-and-fur-in-motion-93212287.gif" width="240" alt="Realistic paws and fur in motion"></a><br>
@@ -537,19 +546,10 @@ keshiAIart's cat clip made with Kling 4.5 Preview, captioned &quot;We love cats!
 <a href="https://x.com/keshiAIart">@keshiAIart</a>
 <br><a href="https://x.com/keshiAIart/status/2133171658609529057">Post</a> · 2026-12-16
 </td>
-<td width="33%" valign="top">
-<a id="x-comical-kling-4-5-preview-video-timed-to-a-suno-song-with-timestamps-37433518"></a>
-<a href="https://x.com/Nokosu_kansoku/status/2134936942437433518"><img src="assets/previews/x-comical-kling-4-5-preview-video-timed-to-a-suno-song-with-timestamps-37433518.gif" width="240" alt="Comical Kling 4.5 Preview video timed to a Suno song with timestamps"></a><br>
-<b><a href="https://x.com/Nokosu_kansoku/status/2134936942437433518">Comical Kling 4.5 Preview video timed to a Suno song with timestamps</a></b><br>
-The author made a song in Suno, marked timestamps to its rhythm, and generated the picture in Kling 4.5 Preview. They note that even comical motion works. Frames show a helmeted f…<br>
-<sub>作者先用 Suno 做歌，再按节奏标时间戳，用 Kling 4.5 Preview 生成画面，并说这种滑稽动作也能做出来。画面包括黄色背景前的头盔角色、细长剪影，以及角色被拉长躺下。</sub><br>
-<a href="https://x.com/Nokosu_kansoku">@Nokosu_kansoku</a>
-<br><a href="https://x.com/Nokosu_kansoku/status/2134936942437433518">Post</a> · 2026-12-21
-</td>
 </tr>
 </table>
 
-[All 20](works/cases-creative.md)
+[All 22](works/cases-creative.md)
 
 <a id="official"></a>
 
@@ -624,7 +624,7 @@ Launch post: up to 45 seconds per generation, prompts up to 16,000 tokens, stron
 
 ## Tutorials & Workflows
 
-Tutorials, workflows and how-to guides. Showing 9 of 22.
+Tutorials, workflows and how-to guides. Showing 9 of 21.
 
 <table>
 <tr>
@@ -718,13 +718,13 @@ Ten Kling 4.5 Preview transition and effect cards, from a one-take flythrough an
 </tr>
 </table>
 
-[All 22](works/tutorials.md)
+[All 21](works/tutorials.md)
 
 <a id="prompts"></a>
 
 ## Prompts
 
-Works whose authors published the full prompt. Open "Prompt" to read it. Showing 9 of 31.
+Works whose authors published the full prompt. Open "Prompt" to read it. Showing 9 of 32.
 
 <table>
 <tr>
@@ -761,6 +761,16 @@ A 2.5D anime fight packed into 45 seconds. The author shares the full timed prom
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-furnace-golem-versus-porcelain-automaton-92978145"></a>
+<a href="https://x.com/Noor_ul_ain43/status/2136654527092978145"><img src="assets/previews/x-furnace-golem-versus-porcelain-automaton-92978145.gif" width="240" alt="Furnace golem versus porcelain automaton, with the full prompt"></a><br>
+<b><a href="https://x.com/Noor_ul_ain43/status/2136654527092978145">Furnace golem versus porcelain automaton, with the full prompt</a></b><br>
+A desert fight between a furnace golem and a porcelain figure, posted as a Kling 4.5 clip. Frames show the two facing each other in spray, a figure flying above the planet, and a…<br>
+<sub>熔炉魔像与瓷偶在沙漠里对打，帖文标明 Kling 4.5。画面里双方在水雾中对峙，随后有人飞过地球，再出现一张发红光的脸部特写。提示词写在原帖，作者又在自己的回复里补完。</sub><br>
+<a href="https://x.com/Noor_ul_ain43">@Noor_ul_ain43</a>
+<br><a href="https://x.com/Noor_ul_ain43/status/2136654527092978145">Post</a> · 2026-12-26
+<br><a href="works/prompts.md#x-furnace-golem-versus-porcelain-automaton-92978145">Full prompt</a>
+</td>
+<td width="33%" valign="top">
 <a id="x-a-child-pruning-scissors-and-a-giant-shadow-tree-62549182"></a>
 <a href="https://x.com/umesh_ai/status/2131292990962549182"><img src="assets/previews/x-a-child-pruning-scissors-and-a-giant-shadow-tree-62549182.gif" width="240" alt="A child, pruning scissors and a giant shadow tree"></a><br>
 <b><a href="https://x.com/umesh_ai/status/2131292990962549182">A child, pruning scissors and a giant shadow tree</a></b><br>
@@ -780,6 +790,8 @@ A 45-second 9:16 continuous take at real-time speed. The author posts the full p
 <br><a href="https://x.com/seiiiiiiiiiiru/status/2131273255348523365">Post</a> · 2026-12-11
 <br><a href="works/prompts.md#x-vertical-action-cam-one-take-48523365">Full prompt</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-kling-4-5-preview-on-magnific-with-a-full-prompt-58923588"></a>
 <a href="https://x.com/techhalla/status/2132623978258923588"><img src="assets/previews/x-kling-4-5-preview-on-magnific-with-a-full-prompt-58923588.gif" width="240" alt="Kling 4.5 Preview on Magnific, with a full prompt"></a><br>
@@ -790,8 +802,6 @@ techhalla's thread on using the model in Magnific: one prompt, 480p draft then 1
 <br><a href="https://x.com/techhalla/status/2132623978258923588">Post</a> · 2026-12-15
 <br><a href="works/prompts.md#x-kling-4-5-preview-on-magnific-with-a-full-prompt-58923588">Full prompt</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-the-last-summoning-cosmic-horror-ritual-34829537"></a>
 <a href="https://x.com/techhalla/status/2132687098834829537"><img src="assets/previews/x-the-last-summoning-cosmic-horror-ritual-34829537.gif" width="240" alt="The Last Summoning: cosmic-horror ritual"></a><br>
@@ -812,26 +822,16 @@ A necromancer's ritual wakes something far bigger than him. The full prompt is i
 <br><a href="https://x.com/agi_aibusi/status/2131699087586328885">Post</a> · 2026-12-12
 <br><a href="works/prompts.md#x-korean-style-action-film-in-one-text-to-video-pass-86328885">Full prompt</a>
 </td>
-<td width="33%" valign="top">
-<a id="x-flooded-server-cathedral-brick-protocol-with-a-published-prompt-77219878"></a>
-<a href="https://x.com/abulu8/status/2134064397677219878"><img src="assets/previews/x-flooded-server-cathedral-brick-protocol-with-a-published-prompt-77219878.gif" width="240" alt="Flooded Server Cathedral — Brick Protocol, with a published prompt"></a><br>
-<b><a href="https://x.com/abulu8/status/2134064397677219878">Flooded Server Cathedral — Brick Protocol, with a published prompt</a></b><br>
-A brickfilm made with Kling 4.5 Preview in Nadou Pro. The author published the full prompt in the post.<br>
-<sub>作者在 Nadou Pro 用可灵 4.5 预览版制作的积木定格动画，并在帖中公开了完整提示词。</sub><br>
-<a href="https://x.com/abulu8">@abulu8</a>
-<br><a href="https://x.com/abulu8/status/2134064397677219878">Post</a> · 2026-12-18
-<br><a href="works/prompts.md#x-flooded-server-cathedral-brick-protocol-with-a-published-prompt-77219878">Full prompt</a>
-</td>
 </tr>
 </table>
 
-[All 31](works/prompts.md)
+[All 32](works/prompts.md)
 
 <a id="limits"></a>
 
 ## Limits & Observations
 
-Known limits, artifacts and access restrictions. Showing 6 of 6.
+Known limits, artifacts and access restrictions. Showing 7 of 7.
 
 <table>
 <tr>
@@ -883,6 +883,17 @@ h64g_ notes the 480p preview then 1080p flow, and that Omni references weren't a
 <br><a href="https://x.com/h64g_/status/2131305945875759151">Post</a> · 2026-12-11
 </td>
 <td width="33%" valign="top">
+<a id="x-capcut-plugin-could-not-run-kling-4-5-preview-29938183"></a>
+<a href="https://x.com/pan_dot_hironi3/status/2136883510329938183"><img src="assets/previews/x-capcut-plugin-could-not-run-kling-4-5-preview-29938183.gif" width="240" alt="CapCut plugin could not run Kling 4.5 Preview"></a><br>
+<b><a href="https://x.com/pan_dot_hironi3/status/2136883510329938183">CapCut plugin could not run Kling 4.5 Preview</a></b><br>
+While testing the CapCut plugin in ChatGPT, the author could not use Kling 4.5 Preview there and generated in the video studio instead. The post says chat could generate it, while…<br>
+<sub>作者在 ChatGPT 里测试 CapCut 插件时，插件无法使用 Kling 4.5 Preview，只好改到视频工作室生成。帖文说从聊天可以生成，而以前从画布也可以。附带短片是积水的图书馆，垂着绿植，水里有鱼。</sub><br>
+<a href="https://x.com/pan_dot_hironi3">@pan_dot_hironi3</a>
+<br><a href="https://x.com/pan_dot_hironi3/status/2136883510329938183">Post</a> · 2026-12-26
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-first-kling-4-5-one-shot-heavenly-gate-then-floatier-characters-00613781"></a>
 <a href="https://x.com/masterandli/status/2134440177900613781"><img src="assets/previews/x-first-kling-4-5-one-shot-heavenly-gate-then-floatier-characters-00613781.gif" width="240" alt="First Kling 4.5 one-shot: heavenly gate, then floatier characters"></a><br>
 <b><a href="https://x.com/masterandli/status/2134440177900613781">First Kling 4.5 one-shot: heavenly gate, then floatier characters</a></b><br>
@@ -891,16 +902,18 @@ A first one-shot generation with Kling 4.5. The author says the opening heavenly
 <a href="https://x.com/masterandli">@masterandli</a>
 <br><a href="https://x.com/masterandli/status/2134440177900613781">Post</a> · 2026-12-20
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 
-[All 6](works/limits.md)
+[All 7](works/limits.md)
 
 <a id="reviews-comparisons"></a>
 
 ## Reviews, Leaderboards & Comparisons
 
-Reviews, arena leaderboards and comparisons with other video models. Showing 9 of 49.
+Reviews, arena leaderboards and comparisons with other video models. Showing 9 of 51.
 
 <table>
 <tr>
@@ -992,7 +1005,7 @@ The author reports $28.69 on Seedance 2.0 vs $8.27 on Kling 4.5 for the same fig
 </tr>
 </table>
 
-[All 49](works/reviews-comparisons.md)
+[All 51](works/reviews-comparisons.md)
 
 <a id="tools-platforms"></a>
 

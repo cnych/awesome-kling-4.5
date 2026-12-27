@@ -4,7 +4,7 @@
 
 Text rendering, logo animation, style transfer and other creative uses.
 
-20 works. This page shows 20.
+22 works. This page shows 22.
 
 <table>
 <tr>
@@ -27,6 +27,17 @@ A creative clip titled Magic on Wheels: a girl rides a skateboard down a sunlit 
 <br><a href="https://x.com/keshiAIart/status/2135933607416082452">Post</a> · 2026-12-24
 </td>
 <td width="33%" valign="top">
+<a id="x-folding-the-map-brought-the-castle-closer-90857033"></a>
+<a href="https://x.com/sarischerika/status/2136604219490857033"><img src="https://pbs.twimg.com/amplify_video_thumb/2136603959209119744/img/2ph0Te86ZHCPGUkn.jpg" width="240" alt="Folding the map brought the distant castle closer"></a><br>
+<b><a href="https://x.com/sarischerika/status/2136604219490857033">Folding the map brought the distant castle closer</a></b><br>
+A fantasy clip whose Japanese caption says folding the map made places closer. The author says it was made with Kling 4.5 Preview on Cuddler. Frames show golden grass folding like…<br>
+<sub>日文配文说把地图折起来之后地方就变近了。作者写明在 Cuddler 上用 Kling 4.5 Preview 制作。画面先是金黄草地像纸一样折起，再是湖对岸的城堡，以及门口回望的银发女孩。</sub><br>
+<a href="https://x.com/sarischerika">@sarischerika</a>
+<br><a href="https://x.com/sarischerika/status/2136604219490857033">Post</a> · 2026-12-25
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-breakfast-by-an-underground-lake-57549858"></a>
 <a href="https://x.com/sarischerika/status/2135879774157549858"><img src="https://pbs.twimg.com/amplify_video_thumb/2135879518288318464/img/6MPl6kMjuopiGMXf.jpg" width="240" alt="Breakfast by an underground lake"></a><br>
 <b><a href="https://x.com/sarischerika/status/2135879774157549858">Breakfast by an underground lake</a></b><br>
@@ -35,8 +46,6 @@ A clip titled breakfast by an underground lake, made with Higgsfield using Kling
 <a href="https://x.com/sarischerika">@sarischerika</a>
 <br><a href="https://x.com/sarischerika/status/2135879774157549858">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-two-giant-cats-with-superpowers-64971240"></a>
 <a href="https://x.com/visualsbyAyra/status/2132981841564971240"><img src="https://pbs.twimg.com/amplify_video_thumb/2132981185492168704/img/J0-DLmUS1qaYgNeY.jpg" width="240" alt="Two giant cats with superpowers"></a><br>
@@ -55,6 +64,8 @@ A clip about falling asleep in a planetarium, made with CapCut using Kling 4.5 P
 <a href="https://x.com/sarischerika">@sarischerika</a>
 <br><a href="https://x.com/sarischerika/status/2136308478360822270">Post</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-live-news-report-takes-a-wild-turn-08839422"></a>
 <a href="https://x.com/AvaSmith771/status/2133228019208839422"><img src="https://pbs.twimg.com/amplify_video_thumb/2133213909012156417/img/1fLGfH-kA8ofcxp8.jpg" width="240" alt="Live news report takes a wild turn"></a><br>
@@ -64,8 +75,6 @@ A routine live news broadcast escalates into an unexpected twist, created with K
 <a href="https://x.com/AvaSmith771">@AvaSmith771</a>
 <br><a href="https://x.com/AvaSmith771/status/2133228019208839422">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-realistic-paws-and-fur-in-motion-93212287"></a>
 <a href="https://x.com/jessicaonweb/status/2132563790793212287"><img src="https://pbs.twimg.com/amplify_video_thumb/2132563713748086785/img/K3oa-g_hFu2LfDpM.jpg" width="240" alt="Realistic paws and fur in motion"></a><br>
@@ -84,6 +93,8 @@ keshiAIart's cat clip made with Kling 4.5 Preview, captioned &quot;We love cats!
 <a href="https://x.com/keshiAIart">@keshiAIart</a>
 <br><a href="https://x.com/keshiAIart/status/2133171658609529057">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-comical-kling-4-5-preview-video-timed-to-a-suno-song-with-timestamps-37433518"></a>
 <a href="https://x.com/Nokosu_kansoku/status/2134936942437433518"><img src="https://pbs.twimg.com/amplify_video_thumb/2134833871032348672/img/8JP2DkQrxzE4BC4u.jpg" width="240" alt="Comical Kling 4.5 Preview video timed to a Suno song with timestamps"></a><br>
@@ -93,8 +104,6 @@ The author made a song in Suno, marked timestamps to its rhythm, and generated t
 <a href="https://x.com/Nokosu_kansoku">@Nokosu_kansoku</a>
 <br><a href="https://x.com/Nokosu_kansoku/status/2134936942437433518">Post</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-title-logo-animation-05653812"></a>
 <a href="https://x.com/naoyuki_okada/status/2131310933905653812"><img src="https://pbs.twimg.com/amplify_video_thumb/2131310257708433408/img/8RaYK2HPu3zHEOzh.jpg" width="240" alt="Title logo animation"></a><br>
@@ -113,6 +122,8 @@ jerrod_lew feeds graphic images from Magnific One and says the style holds with 
 <a href="https://x.com/jerrod_lew">@jerrod_lew</a>
 <br><a href="https://x.com/jerrod_lew/status/2132205597953233129">Post</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-one-scoop-ice-cream-under-a-falling-meteor-23724706"></a>
 <a href="https://x.com/karyabangjumawa/status/2135881427023724706"><img src="https://pbs.twimg.com/amplify_video_thumb/2135881288158724096/img/8V4yuJ32bldd8xTg.jpg" width="240" alt="One Scoop: ice cream under a falling meteor"></a><br>
@@ -122,8 +133,6 @@ A 45-second take made with Kling 4.5 on AZ8: a meteor is about to end the world,
 <a href="https://x.com/karyabangjumawa">@karyabangjumawa</a>
 <br><a href="https://x.com/karyabangjumawa/status/2135881427023724706">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-japanese-text-rendered-right-on-a-book-cover-14310771"></a>
 <a href="https://x.com/os_shim/status/2131281035514310771"><img src="https://pbs.twimg.com/amplify_video_thumb/2131278381740335105/img/yR5yU0ehp7RfJ4zE.jpg" width="240" alt="Japanese text rendered right on a book cover"></a><br>
@@ -142,6 +151,8 @@ A 1960s Technicolor sitcom-style Christmas commercial made with Kling 4.5 Previe
 <a href="https://x.com/AlexMoonAi">@AlexMoonAi</a>
 <br><a href="https://x.com/AlexMoonAi/status/2134749776180555862">Post</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-drone-inspection-of-millennium-falcon-damage-74785505"></a>
 <a href="https://x.com/rubio_josea/status/2135876916674785505"><img src="https://pbs.twimg.com/amplify_video_thumb/2135876312153620480/img/5PfUoX6orHz1pFNs.jpg" width="240" alt="Drone inspection of Millennium Falcon damage"></a><br>
@@ -151,8 +162,6 @@ A Spanish post combining drone-flying experience with Astra 6.3 and Kling 4.5 to
 <a href="https://x.com/rubio_josea">@rubio_josea</a>
 <br><a href="https://x.com/rubio_josea/status/2135876916674785505">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-short-about-staking-everything-on-a-churu-but-forgetting-the-wallet-ma-37906559"></a>
 <a href="https://x.com/nyangpunch_x/status/2134815981637906559"><img src="https://pbs.twimg.com/amplify_video_thumb/2134815378597724160/img/5NMFidmn3CEfV5rl.jpg" width="240" alt="Short about staking everything on a Churu but forgetting the wallet, made with Kling 4.5 Preview"></a><br>
@@ -171,6 +180,8 @@ The author says the Kling 4.5 result has an old-print feel and looks cute. Frame
 <a href="https://x.com/Tojimarumarun">@Tojimarumarun</a>
 <br><a href="https://x.com/Tojimarumarun/status/2135148322415382709">Post</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-cat-clip-captioned-that-s-my-spot-96060195"></a>
 <a href="https://x.com/if1ndretard/status/2136065679896060195"><img src="https://pbs.twimg.com/amplify_video_thumb/2136062842902310912/img/Gh3lFX5dbf-zOUYJ.jpg" width="240" alt="Cat clip captioned That's MY spot"></a><br>
@@ -180,8 +191,15 @@ A clip captioned That's MY spot and labeled Kling 4.5 Preview. Frames show a gir
 <a href="https://x.com/if1ndretard">@if1ndretard</a>
 <br><a href="https://x.com/if1ndretard/status/2136065679896060195">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="x-three-artists-one-canvas-49724097"></a>
+<a href="https://x.com/if1ndretard/status/2136733754349724097"><img src="https://pbs.twimg.com/amplify_video_thumb/2136727306777550848/img/AVYHv1pI-6qqIroo.jpg" width="240" alt="Three artists, one canvas"></a><br>
+<b><a href="https://x.com/if1ndretard/status/2136733754349724097">Three artists, one canvas</a></b><br>
+A clip titled Three artists, one canvas and labeled Kling 4.5 Preview. Frames show an anime woman swinging a red umbrella on a basketball court, red flowers by a fence, and black…<br>
+<sub>题为 Three artists, one canvas、标注 Kling 4.5 Preview 的短片。画面有篮球场上挥红伞的动漫女性、篱笆边的红花，以及蓝天上的黑红笔触。</sub><br>
+<a href="https://x.com/if1ndretard">@if1ndretard</a>
+<br><a href="https://x.com/if1ndretard/status/2136733754349724097">Post</a> · 2026-12-26
+</td>
 <td width="33%" valign="top">
 <a id="x-hux-human-x-ai-made-with-happywan-and-kling-4-5-04850507"></a>
 <a href="https://x.com/beanstheredone/status/2134422115004850507"><img src="https://pbs.twimg.com/amplify_video_thumb/2134421897114992640/img/XxHf0aBprCoAgVaA.jpg" width="240" alt="HuX: Human X Ai, made with Happywan and Kling 4.5"></a><br>
@@ -191,6 +209,8 @@ The piece “HuX: Human X Ai,” credited to Happywan and Kling 4.5 and made in 
 <a href="https://x.com/beanstheredone">@beanstheredone</a>
 <br><a href="https://x.com/beanstheredone/status/2134422115004850507">Post</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-elemental-clash-image-to-video-test-on-kling-4-5-preview-01931273"></a>
 <a href="https://x.com/DityaZayn/status/2134519876001931273"><img src="https://pbs.twimg.com/amplify_video_thumb/2134519542147936256/img/uc8s58Al1YDzdSNe.jpg" width="240" alt="ELEMENTAL CLASH image-to-video test on Kling 4.5 Preview"></a><br>
@@ -200,6 +220,7 @@ An image-to-video test titled “ELEMENTAL CLASH.” The post says it was made w
 <a href="https://x.com/DityaZayn">@DityaZayn</a>
 <br><a href="https://x.com/DityaZayn/status/2134519876001931273">Post</a> · 2026-12-20
 </td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
