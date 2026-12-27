@@ -4,7 +4,9 @@
 
 动漫、2D、定格和风格化动画。
 
-共 119 条。本页 119 条。
+共 129 条。本页 120 条。
+
+1 / 2 · [下一页](cases-animation-2.zh-CN.md) · [English](cases-animation.md)
 
 <table>
 <tr>
@@ -271,6 +273,15 @@ nbykos 发问「到底哪里像视频生成」，因为动作看起来很像 3D 
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-naruto-when-the-sensei-arrived-on-time-50861418"></a>
+<a href="https://x.com/lagmini/status/2136611428450861418"><img src="https://pbs.twimg.com/amplify_video_thumb/2136611200305602560/img/1flEwWUaSez6ik0l.jpg" width="240" alt="火影同人：老师准时赶到"></a><br>
+<b><a href="https://x.com/lagmini/status/2136611428450861418">火影同人：老师准时赶到</a></b><br>
+一段标注 Kling 4.5 的火影同人动画。抽帧先是带哔哩哔哩水印的灰帘，随后出现路飞，再往后是自来也、鸣人和纲手。作者在自己的回复里贴了哔哩哔哩链接。<br>
+<sub>A Naruto fan animation tagged Kling 4.5. Sampled frames open on grey curtains with a Bilibili watermark, then show Luffy, and later Jiraiya, Naruto and Tsunade. The author linked…</sub><br>
+<a href="https://x.com/lagmini">@lagmini</a>
+<br><a href="https://x.com/lagmini/status/2136611428450861418">原帖</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
 <a id="x-chibi-santa-girls-brought-into-motion-62608341"></a>
 <a href="https://x.com/yumesyokunin/status/2136264113462608341"><img src="https://pbs.twimg.com/amplify_video_thumb/2136264004066762752/img/J7reA_oiAwqjsqa1.jpg" width="240" alt="试着让静帧动起来"></a><br>
 <b><a href="https://x.com/yumesyokunin/status/2136264113462608341">试着让静帧动起来</a></b><br>
@@ -289,6 +300,8 @@ nbykos 发问「到底哪里像视频生成」，因为动作看起来很像 3D 
 <br><a href="https://x.com/towya_aillust/status/2131720079981310390">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>Title: 宵闇の祓い忍 (Twilight Exorcist Kunoichi)<br> <br>45-second high-speed martial arts action sequence, semi-realistic anime (2.5D), 24fps, 16:9. Highly detailed painterly 3D backgrounds, anime-styled characters with fine lines and smooth shading. Muted teal night sky against warm amber city light, strong rim light.<br>Pacing: relentless, fast-cut, 18 cuts, hard cuts and match-on-action, 3-5 strikes per combat cut, no pauses between exchanges, real-time speed with only two very brief speed ramps, smear frames and motion blur, camera shake on every impact. No subtitles, no on-screen text, no blood or gore.<br> <br>Start frame: use &lt;image1&gt; exactly as the opening composition, character design and lighting.<br>Heroine: adult female kunoichi, tied black hair with loose strands, sharp amber eyes, black face mask, black high-neck combat suit with mesh sleeves, utility belt with dark red straps, thigh bands. Identical in every cut.<br>Enemies: six possessed men (M1-M6) in black suits, white shirts, black ties, glowing crimson eyes, black smoke aura, jerky inhuman speed. When defeated, smoke tears out of the body and the man collapses unconscious.<br>Setting: flat high-rise rooftop above a dense Japanese city at night: parapet, bundled cables, water tank, air-conditioning units, pipes, steel antenna tower, glowing billboard.<br> <br>CUT01 [00:00-00:02]<br>Action: She stands as in the start frame. Red eyes ignite around her; she snaps two kunai out from behind her back.<br>Angle: eye-level medium, front<br>Camera: fast push-in to her eyes, then whip pan right<br>VFX: red eye-lights ignite one by one; black smoke creeps along the roof; amber glint runs along the kunai<br> <br>CUT02 [00:02-00:04]<br>Action: M1 lunges. She parries, elbows his ribs, knees his stomach, palm-strikes his chin.<br>Angle: tight side medium<br>Camera: handheld, shaking with each hit<br>VFX: white-amber impact flashes and ring shockwaves on each hit; smoke puffs from his body<br> <br>CUT03 [00:04-00:06]<br>Action: M2 swings a steel pipe twice; she ducks, deflects with sparks, sweeps his legs.<br>Angle: low angle from floor level<br>Camera: quick half-orbit around both<br>VFX: orange spark showers on each deflection; curved speed lines on the pipe; dust swirl on the sweep<br> <br>CUT04 [00:06-00:08]<br>Action: Spinning back kick blasts M1 into an air-conditioning unit, then an axe kick drops M2. Both exorcised.<br>Angle: wide, full body<br>Camera: tracking the kick, impact punch-in<br>VFX: dented metal and debris burst; smoke rips out of both bodies and dissolves<br> <br>CUT05 [00:08-00:11]<br>Action: She sprints along the parapet while M3 and M4 leap after her; she bats away claws left and right mid-run.<br>Angle: side view, city far below<br>Camera: high-speed lateral tracking, foreground cables streaking past<br>VFX: claw trails of black smoke, sparks on parries, streaked city lights<br> <br>CUT06 [00:11-00:13]<br>Action: She runs up the side of the water tank, backflips over M3.<br>Angle: extreme low angle<br>Camera: camera rotates with the flip<br>VFX: water droplets spray from the tank; crescent afterimage of the flip<br> <br>CUT07 [00:13-00:15]<br>Action: Landing behind M3: two punches to the back, spinning elbow, he drops.<br>Angle: over-the-shoulder<br>Camera: drops with her landing, snap zoom on the elbow<br>VFX: layered smear frames on the punches; burst of smoke on the elbow<br> <br>CUT08 [00:15-00:18]<br>Action: M4, M5 and M6 attack at once; she parries, ducks and counters in three directions.<br>Angle: top-down overhead<br>Camera: camera spins fast above her<br>VFX: crossing amber slash arcs against black tendrils; circular dust shockwave<br> <br>CUT09 [00:18-00:20]<br>Action: Extreme exchange with M5: block, block, jab, jab, knee.<br>Angle: close-up on hands, arms and faces<br>Camera: rapid handheld, rack focus between fists and eyes<br>VFX: small sharp sparks, sweat droplets, air ripples on each blow<br> <br>CUT10 [00:20-00:23]<br>Action: She hurls a wired kunai around the antenna tower and swings in a wide arc.<br>Angle: first-person-like view just behind her shoulder<br>Camera: camera flies with her, city spinning behind<br>VFX: glowing wire trail; city lights stretch into circular streaks<br> <br>CUT11 [00:23-00:25]<br>Action: Flying kick takes M4 off his feet; he slides across the roof, exorcised.<br>Angle: low-angle wide<br>Camera: whip pan along the flight, hard shake on impact<br>VFX: large shockwave ring, skid dust and friction sparks, smoke escaping<br> <br>CUT12 [00:25-00:28]<br>Action: M5 and M6 close in from both sides with black tendrils; she weaves between them, cutting the tendrils.<br>Angle: tight close-up<br>Camera: fast 360-degree orbit<br>VFX: black tendrils sliced apart into ash particles; rotating slash light<br> <br>CUT13 [00:28-00:30]<br>Action: She kicks off the parapet into a mid-air split kick, hitting M5 and M6 at the same instant.<br>Angle: low-angle wide, billboard behind<br>Camera: very brief slow motion, then snap back to full speed<br>VFX: twin impact flashes, air distortion, billboard flickers and sparks<br> <br>CUT14 [00:30-00:33]<br>Action: Smoke from all six merges into a huge horned yokai that instantly slams its fist down; she dodges.<br>Angle: extreme low angle looking up at the yokai<br>Camera: rapid crane up, violent shake<br>VFX: smoke vortex, crimson lightning, cracking concrete, flying debris<br> <br>CUT15 [00:33-00:36]<br>Action: She dashes up its arm, slashing through tendrils that burst from it.<br>Angle: side wide, then behind her<br>Camera: aggressive chase cam<br>VFX: black ichor-like smoke sprays from each cut; her glowing footprints streak up the arm<br> <br>CUT16 [00:36-00:39]<br>Action: It swats; she flips off the swipe, throws both kunai into its eyes.<br>Angle: high angle<br>Camera: roll with her flip, snap zoom to the eyes<br>VFX: two amber light trails from the kunai; red bursts from the eyes<br> <br>CUT17 [00:39-00:42]<br>Action: She dives and slams a paper talisman onto its forehead; it cracks with pale light and scatters into ash.<br>Angle: frontal close-up to extreme wide<br>Camera: crash zoom in, then rapid pull-back<br>VFX: talisman script glows gold; white fissures spread; explosion of ash and embers<br> <br>CUT18 [00:42-00:45]<br>Action: She lands, rises at the roof edge in the opening pose, breathing hard, eyes into the lens. The men lie unconscious.<br>Angle: eye-level medium<br>Camera: drops with the landing, then slow settle<br>VFX: drifting embers and fading smoke; city lights return to calm; wind in her hair<br> <br>Audio: wind, rapid footsteps, cloth snaps, metal clashes, dense rapid impacts, inhuman growls, one clear bell-like tone on the talisman, then only wind.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-lamp-keeper-anime-short-with-consistent-characters-32014690"></a>
 <a href="https://x.com/xIrissy/status/2133972998332014690"><img src="https://pbs.twimg.com/media/HZ1koc1WIAEyVQO.jpg" width="240" alt="角色保持一致的守灯人动漫短片"></a><br>
@@ -298,8 +311,6 @@ nbykos 发问「到底哪里像视频生成」，因为动作看起来很像 3D 
 <a href="https://x.com/xIrissy">@xIrissy</a>
 <br><a href="https://x.com/xIrissy/status/2133972998332014690">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-niji-8-frames-brought-to-life-14760045"></a>
 <a href="https://x.com/K293310/status/2132981530414760045"><img src="https://pbs.twimg.com/amplify_video_thumb/2132967556667539456/img/RXxApqaaX80sP5up.jpg" width="240" alt="niji 8 画面动起来"></a><br>
@@ -310,6 +321,17 @@ nbykos 发问「到底哪里像视频生成」，因为动作看起来很像 3D 
 <br><a href="https://x.com/K293310/status/2132981530414760045">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-toad-sage-versus-turtle-hermit-anime-fight-06499705"></a>
+<a href="https://x.com/RagnarLux/status/2136620512306499705"><img src="https://pbs.twimg.com/amplify_video_thumb/2136549560243929088/img/ADB98vwOoPx2Vbxr.jpg" width="240" alt="蛤蟆仙人对战龟仙人的动画打斗"></a><br>
+<b><a href="https://x.com/RagnarLux/status/2136620512306499705">蛤蟆仙人对战龟仙人的动画打斗</a></b><br>
+作者称用 Kling 4.5 Preview 制作的动画打斗。画面里有巨大的红色蛤蟆状斗士、张口咆哮的白色猛兽，以及蹲在蓝色能量球下的人。<br>
+<sub>An anime fight the author says was made with Kling 4.5 Preview. Frames show a large red toad-like fighter, a white beast roaring, and a crouching figure under a blue energy sphere.</sub><br>
+<a href="https://x.com/RagnarLux">@RagnarLux</a>
+<br><a href="https://x.com/RagnarLux/status/2136620512306499705">原帖</a> · 2026-12-26
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-atmospheric-art-from-text-alone-44479285"></a>
 <a href="https://x.com/studio_oneroom/status/2131910919844479285"><img src="https://pbs.twimg.com/amplify_video_thumb/2131910843386437632/img/hCcF9C1IZktE6KSZ.jpg" width="240" alt="只用文字生成的氛围画面"></a><br>
 <b><a href="https://x.com/studio_oneroom/status/2131910919844479285">只用文字生成的氛围画面</a></b><br>
@@ -317,6 +339,15 @@ nbykos 发问「到底哪里像视频生成」，因为动作看起来很像 3D 
 <sub>Text-to-video with no reference image; the author is impressed by how good the picture itself looks.</sub><br>
 <a href="https://x.com/studio_oneroom">@studio_oneroom</a>
 <br><a href="https://x.com/studio_oneroom/status/2131910919844479285">原帖</a> · 2026-12-13
+</td>
+<td width="33%" valign="top">
+<a id="x-shinjuku-showdown-episode-one-fan-animation-33807748"></a>
+<a href="https://x.com/lagmini/status/2136612414833807748"><img src="https://pbs.twimg.com/amplify_video_thumb/2136611506972131328/img/N0U0r0s6t2YzZhmf.jpg" width="240" alt="新宿决战第 1 集同人动画"></a><br>
+<b><a href="https://x.com/lagmini/status/2136612414833807748">新宿决战第 1 集同人动画</a></b><br>
+标注 Kling 4.5 的《新宿决战》第 1 集同人动画。画面有白发斗士、持刃的黑发角色，以及抓着栏杆的刺猬头角色，并带中文字幕。作者在自己的回复里贴了哔哩哔哩链接。<br>
+<sub>Episode 1 of a Shinjuku Showdown fan animation tagged Kling 4.5. Frames show a white-haired fighter, a dark-haired fighter with a blade, and a spiky-haired fighter gripping a rail…</sub><br>
+<a href="https://x.com/lagmini">@lagmini</a>
+<br><a href="https://x.com/lagmini/status/2136612414833807748">原帖</a> · 2026-12-25
 </td>
 <td width="33%" valign="top">
 <a id="x-one-piece-christmas-scene-91427684"></a>
@@ -650,6 +681,15 @@ Sunra 的预告短片：雨中桥上一少一老两位剑客，黑白水墨里�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-cloaked-swordsman-animation-challenge-entry-64198755"></a>
+<a href="https://x.com/NEXUS_TO_NOVA/status/2136844255264198755"><img src="https://pbs.twimg.com/amplify_video_thumb/2136838091864223744/img/5FuxLnmkhbtLmjKV.jpg" width="240" alt="动画挑战赛的披风剑士参赛片"></a><br>
+<b><a href="https://x.com/NEXUS_TO_NOVA/status/2136844255264198755">动画挑战赛的披风剑士参赛片</a></b><br>
+作者参加 Kling 4.5 Preview 动画挑战赛的作品。画面先是室内披风剑士和机械手臂，随后同一人出现在霓虹街上，夜里打斗时爆出橙光和蓝色能量轨迹。<br>
+<sub>The author's entry for the Kling 4.5 Preview animation challenge. Frames show a cloaked swordsman with a mechanical arm indoors, the same figure on a neon street, and a night figh…</sub><br>
+<a href="https://x.com/NEXUS_TO_NOVA">@NEXUS_TO_NOVA</a>
+<br><a href="https://x.com/NEXUS_TO_NOVA/status/2136844255264198755">原帖</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
 <a id="x-the-last-ronin-palace-hall-duel-69856072"></a>
 <a href="https://x.com/Ridwanishaq83/status/2136143278969856072"><img src="https://pbs.twimg.com/amplify_video_thumb/2136143141421903872/img/9OqkOPCkyYB6rhCh.jpg" width="240" alt="《最后的浪人》宫殿大厅对决"></a><br>
 <b><a href="https://x.com/Ridwanishaq83/status/2136143278969856072">《最后的浪人》宫殿大厅对决</a></b><br>
@@ -667,6 +707,8 @@ Sunra 的预告短片：雨中桥上一少一老两位剑客，黑白水墨里�
 <a href="https://x.com/BibonV">@BibonV</a>
 <br><a href="https://x.com/BibonV/status/2134667594992955699">原帖</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-ten-popular-kling-4-5-preview-animation-styles-with-matching-prompts-31565131"></a>
 <a href="https://x.com/zhouluobo/status/2134247273131565131"><img src="https://pbs.twimg.com/media/HZ5d3sDWAAAv990.jpg" width="240" alt="十种可灵 4.5 预览版热门动画风格及对应提示词"></a><br>
@@ -676,8 +718,6 @@ Sunra 的预告短片：雨中桥上一少一老两位剑客，黑白水墨里�
 <a href="https://x.com/zhouluobo">@zhouluobo</a>
 <br><a href="https://x.com/zhouluobo/status/2134247273131565131">原帖</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-chibi-inn-hot-spring-ping-pong-35886108"></a>
 <a href="https://x.com/tsukuyomi2021/status/2133170273335886108"><img src="https://pbs.twimg.com/amplify_video_thumb/2132885658930929664/img/y2Ordcv3JH7Ubsi7.jpg" width="240" alt="Q 版旅馆：温泉乒乓"></a><br>
@@ -696,6 +736,26 @@ Q 版小短片：旅馆小老板正要睡，客人来了。用 GPT-6.3 Astra 和
 <a href="https://x.com/MANISH1027512">@MANISH1027512</a>
 <br><a href="https://x.com/MANISH1027512/status/2132774632201847127">原帖</a> · 2026-12-15
 <details><summary>提示词</summary><p>45秒，9:16竖屏，顶级中国神话动画电影的终极高燃决战段落。请严格按下面时间码直接剪出完整、极速、凌厉的多机位动作戏，第一帧零前戏即刻炸开开打。极高速、凶猛、精准、干净利落，全程高能无拖沓。<br><br>四位角色与神兽身份从头到尾严格固定，绝不互相变形或融合：<br>- 姜子牙（首帧左下白须老仙师）：白发银须、青玉莲冠、象牙白仙鹤纹道袍（胸腰挂八卦太极铜镜、孔雀翎青玉流苏），右手金色打神鞭、左手金色封神榜古卷，施展金色古篆符文与青金神雷。<br>- 玄袍仙尊（首帧右上黑发冷峻仙尊）：黑长发高冠、黑金龙纹玄甲仙袍、飘扬半透明金纱，头顶巨型金色太极星辰八卦大阵、掌托黄金星轨法球，施展旋转太极金轮、星辰雷矛与重力星阵。<br>- 四不相（尾帧下方神兽）：青玉鹿角、金焰狂鬃、青瞳、翠绿龙鳞护胸麒麟神驹，四蹄踏青绿灵火与金雷。<br>- 应龙（尾帧上方巨兽）：双翼遮天、苍青龙鳞、白金长鬃、黄金巨翼闪耀电弧的远古神龙，双爪紧攥狂暴炽金雷球、口吐苍青雷息、龙尾卷起百米苍白罡风龙卷。<br><br>视觉质感与动作风格：完整保留首尾原画极高精度的三维神话电影CG、金属反光、飘动绸缎、厚重雷云与飞瀑悬崖；同时将全部运动规律、镜头语言和打击特效注入顶级剧场版日系动漫 sakuga 核心——《鬼灭之刃》飞碟桌式3D极速穿梭跟拍与铺满全屏的发光元素粒子流、《咒术回战》式瞬间领域展开与高速空间折返、以及中村丰式几何方块碎石崩裂。每次高速冲刺与瞬闪必带短促锐利的手绘涂抹帧（smear frames）与青金/赤金残影拖尾；最重的硬碰硬瞬间才瞬切1至3帧极高反差黑白粗墨线配青翠或炽金色块的二维冲击帧（impact frames），并立刻切回精细三维CG。大量运用动作接动作匹配硬切与延迟物理爆破（人与神兽已极速掠过，身后的云墙、石柱和山脊才迟半拍整片崩裂爆开）。全片只在39.2至40.0秒终极对冲前骤静悬停一次（约0.8秒），其余全程疾速狂飙。严禁慢动作展示、摆拍、长时间蓄力、站桩对波、人物变形融合、无意义乱抖、频繁白屏。右上角尽量留出干净云空，画面无文字、无字幕、无标志。<br><br>00–03s 承接首帧中央雷电交锋点，0.3秒内轰然炸出刺目金光气浪。低机位超广角，姜子牙眼神骤厉，右手打神鞭猛然一抽拉出锐利涂抹残影，左手封神榜轰然抖开，数百道耀眼金色古篆符文如追踪光刃破云直刺苍穹。镜头如穿云箭般紧贴金色符文洪流超高速仰角穿梭飙升。<br>03–07s 金色古篆光轨匹配硬切至玄袍仙尊冷峻双眸极近特写，他单掌骤然捏爆黄金星轨法球。头顶巨型太极星辰八卦大阵0.5秒内极速旋转扩爆、遮天蔽日笼罩整片天穹，数十道高速旋转的太极金轮与星辰雷矛暴雨般俯冲压下，与冲天古篆洪流半空惨烈硬撞，瞬切2帧高反差黑白粗墨线配青金色块二维冲击帧，立刻切回精细三维，头顶整层雷云轰然炸出百米深邃圆洞。<br>07–11s 35mm贴身平行高速跟拍，零站桩空战。姜子牙化作青白流光在暴雨般的星辰光矛间连续折线瞬闪，白袍孔雀翎拉出残影，打神鞭极速连劈斩断三根星矛，顺势甩出铺满竖屏的金色八卦雷网。玄袍仙尊瞬间闪现绕至侧上方，金纱掠满镜头遮幅硬切肩后反打，双指一划召唤数面高速旋转太极金盾硬生生顶爆雷网，电弧与火星填满画面。<br>11–15s 超低机位贴着浮空断裂的通天黑石柱极速横掠。两道黑金与青白身影在石柱群间擦身闪现交锋三次，人已瞬移至数里之外，身后三座百米通天黑石柱才迟半拍齐根错开、轰然崩碎成漫天中村丰式几何方块碎石冲天飞散。<br>15–19s 玄袍仙尊催动太极阵重力轰然下压，姜子牙凌空急刹、双指并剑猛拍金色封神榜，脚下云海轰然撕裂出璀璨翠金古篆传送巨阵。耀眼青绿雷光炸开，青玉鹿角、金焰狂鬃、翠绿龙鳞胸甲的四不相麒麟伴随雷鸣破界腾跃而出，四蹄踏火拉出翡翠青金闪电残影，凌空折线极速突刺，一蹄踩爆迎面劈下的巨型星辰雷矛。<br>19–23s 16mm超广角紧贴四不相鹿角后方高速俯冲推进。四不相如青金闪电般在密集落下的星轨光柱间高频S形折返瞬移，每踏虚空一步便炸开一圈青绿金焰音爆环，崩飞碎石与火浪从镜头两侧疯狂擦过，直扑高空玄袍仙尊面门。<br>23–27s 四不相一双发光青瞳极近特写，匹配硬切至玄袍仙尊冷酷结印。头顶巨型太极星阵中心骤然塌缩成漆黑雷暴漩涡，一双遮天蔽日的苍青黄金巨翼猛然撕破黑云张开，远古应龙仰天震怒龙吟，白金长鬃狂舞、双爪紧攥两团狂暴炽金雷球悍然俯冲而下。龙尾顺势一扫卷起百米苍白罡风龙卷，将下方飞瀑峭壁整片绞碎崩塌、水汽电离炸裂。<br>27–31s 高速长焦跟拍双神兽首次硬撼。应龙携雷暴飓风俯冲扑杀，四不相踏浮空方块碎石连续两次瞬闪擦过龙翼高速跃起，燃着翡翠金雷的铁蹄迎面狠蹬应龙紧攥雷球的巨爪。爪蹄硬撼瞬间爆出3帧高反差黑白手绘粗墨线配青金冲击帧，立刻切回三维大广角，恐怖气浪将四周云墙与瀑布水幕瞬间掀飞倒卷。<br>31–35s 四方高速立体混战穿插飙速。姜子牙甩出打神鞭携金色古篆锁链掠过应龙巨翼贴身突袭，玄袍仙尊踏旋转太极金轮瞬移拦截，双掌推爆星辰雷浪硬撼打神鞭。同屏背景中四不相与应龙在破碎雷云与峭壁间高速翻滚撕咬对拼，金雷、青焰、龙鳞与漫天火星粒子塞满9:16竖屏，极速切掠龙鳞火花特写与高速环绕全景。<br>35–39s 一片飞溅的青金龙鳞遮幅硬切正面极速后撤大广角。姜子牙瞬身稳跃骑上四不相之背，白须白袍狂舞，四不相仰天踏火冲刺，打神鞭与封神榜融汇万丈金色古篆神雷。上方苍穹，玄袍仙尊瞬移凌立于应龙之首正上方，背后巨型太极星辰八卦大阵彻底倾覆暴涨，应龙双翼遮天、双爪金雷炽烈膨胀、龙口汇聚毁天灭地的苍青雷息。<br>39–40.5s 全片唯一一次极短骤停休止。39.2至40.0秒声音瞬间抽空归于绝对静默，高空漫天碎石、火星、青金电弧与瀑布飞沫全部凝固一瞬。极速双切极近特写：姜子牙怒目挥鞭前指、玄袍仙尊冷眸下压太极，随即一声清脆锐利的雷火引爆脆响撕碎静默。<br>40.5–45s 画面与声浪同步轰然引爆。下方姜子牙御四不相踏火逆冲苍穹、打神鞭轰出刻满金色古篆的通天金色雷柱；上方玄袍仙尊御应龙倾覆太极星阵、应龙张口喷吐毁灭苍青雷息与双爪金雷悍然砸下。两道绝杀洪流在画面正中央轰然死磕对撞，连续闪切3帧高频黑白粗墨线与青金炽焰手绘冲击帧，极速拉回精准对齐尾帧的9:16史诗大广角：青翠与炽金巨型环形冲击波撕裂天地云海、漫天几何碎石向四周激射，在最强爆发巅峰凌厉收束。<br><br>声音只保留极具爆发力和空间感的现场非音乐音效：鞭梢破音障锐响、古篆法阵高频电鸣、太极星阵低频重压轰鸣、高速瞬移切风、通天石柱与瀑布山脊延迟崩裂、麒麟清越长啸、远古应龙震天咆哮、39.2至40.0秒绝对真空静默与一声脆响、终极雷火对撞惊天爆响。全程零背景音乐、无人声对白。Diegetic sound effects only. No background music, no soundtrack, no dialogue.</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-puppy-waking-someone-who-wants-five-more-minutes-31567517"></a>
+<a href="https://x.com/thomaslee1117/status/2136612950731567517"><img src="https://pbs.twimg.com/amplify_video_thumb/2136612754811416576/img/KokqjWewcIiU3ZAG.jpg" width="240" alt="小狗叫醒还想再睡一会儿的人"></a><br>
+<b><a href="https://x.com/thomaslee1117/status/2136612950731567517">小狗叫醒还想再睡一会儿的人</a></b><br>
+一条用日文和英文发布的清晨动画，标注 Higgsfield 与 Kling 4.5 Preview。画面有床上的爪子、被子里刚醒的黑发女孩，以及垫子上的绳结玩具。<br>
+<sub>A morning animation posted in Japanese and English, credited to Higgsfield and Kling 4.5 Preview. Frames show paws on a bed, a dark-haired girl waking under a blanket, and a rope…</sub><br>
+<a href="https://x.com/thomaslee1117">@thomaslee1117</a>
+<br><a href="https://x.com/thomaslee1117/status/2136612950731567517">原帖</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
+<a id="x-silent-night-fight-while-a-child-sleeps-98480009"></a>
+<a href="https://x.com/Danzeronero/status/2136611457798480009"><img src="https://pbs.twimg.com/amplify_video_thumb/2136611219792658432/img/6Cjl-bk9ydrzsxuM.jpg" width="240" alt="孩子睡着时夜里的无声打斗"></a><br>
+<b><a href="https://x.com/Danzeronero/status/2136611457798480009">孩子睡着时夜里的无声打斗</a></b><br>
+作者称在 AZ8 上用 Kling 4.5 渲染的 2.5D 动画。画面里孩子旁边有一只正在哈气的橘白猫，随后孩子在昏暗卧室里睡着，打开的书中升起墨色怪物。<br>
+<sub>A 2.5D anime-style scene the author says was rendered with Kling 4.5 on AZ8. Frames show a child beside a hissing orange-and-white cat, the child asleep in a dark bedroom, and an…</sub><br>
+<a href="https://x.com/Danzeronero">@Danzeronero</a>
+<br><a href="https://x.com/Danzeronero/status/2136611457798480009">原帖</a> · 2026-12-25
 </td>
 <td width="33%" valign="top">
 <a id="x-2d-swordswoman-animation-on-a-bamboo-bridge-made-with-kling-4-5-previe-80027153"></a>
@@ -728,6 +788,17 @@ Q 版小短片：旅馆小老板正要睡，客人来了。用 GPT-6.3 Astra 和
 <br><a href="https://x.com/aiehon_aya/status/2135933417581592634">原帖</a> · 2026-12-24
 </td>
 <td width="33%" valign="top">
+<a id="x-christmas-elf-vtuber-origin-story-animation-70279840"></a>
+<a href="https://x.com/Nymphimaniac/status/2136613427070279840"><img src="https://pbs.twimg.com/card_img/2136613429888860160/SNjKqC3O?format=jpg&amp;name=800x419" width="240" alt="圣诞精灵 VTuber 起源故事动画"></a><br>
+<b><a href="https://x.com/Nymphimaniac/status/2136613427070279840">圣诞精灵 VTuber 起源故事动画</a></b><br>
+作者把用 Kling 4.5 做的精灵 VTuber 起源故事粗剪动画当作圣诞问候发出。X 帖没有原生视频。链出的 YouTube 片在同一作者频道，标题写明 Kling 4.5 Preview。预览图用的是原帖上的 YouTube 卡片静帧。<br>
+<sub>The author shared a rough animation of their elf VTuber origin story, put together with Kling 4.5, as a Christmas greeting. The X post has no native video. The linked YouTube uplo…</sub><br>
+<a href="https://x.com/Nymphimaniac">@Nymphimaniac</a>
+<br><a href="https://x.com/Nymphimaniac/status/2136613427070279840">原帖</a> · 2026-12-26
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-initial-d-style-mountain-drift-from-one-prompt-62798271"></a>
 <a href="https://x.com/xueyu1125/status/2133094786462798271"><img src="https://pbs.twimg.com/amplify_video_thumb/2133082408954347520/img/7lwtl-XNAIvNJbZA.jpg" width="240" alt="一条提示词生成《头文字D》式山道漂移"></a><br>
 <b><a href="https://x.com/xueyu1125/status/2133094786462798271">一条提示词生成《头文字D》式山道漂移</a></b><br>
@@ -736,8 +807,6 @@ Q 版小短片：旅馆小老板正要睡，客人来了。用 GPT-6.3 Astra 和
 <a href="https://x.com/xueyu1125">@xueyu1125</a>
 <br><a href="https://x.com/xueyu1125/status/2133094786462798271">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-pickleball-showdown-animation-made-with-kling-4-5-73790977"></a>
 <a href="https://x.com/yutinghsueh/status/2135732882773790977"><img src="https://pbs.twimg.com/amplify_video_thumb/2135732749378158592/img/7xzz1G6ZdoaJLL1z.jpg" width="240" alt="用可灵 4.5 制作的匹克球对决动画"></a><br>
@@ -756,6 +825,8 @@ Q 版小短片：旅馆小老板正要睡，客人来了。用 GPT-6.3 Astra 和
 <a href="https://x.com/callmeBeckley">@callmeBeckley</a>
 <br><a href="https://x.com/callmeBeckley/status/2135892862017425687">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-sentai-giant-robot-fireworks-45s-59091531"></a>
 <a href="https://x.com/pochire_ai5/status/2133244325459091531"><img src="https://pbs.twimg.com/amplify_video_thumb/2133244262867419136/img/kWWVXR60gdCJTdgs.jpg" width="240" alt="45 秒塞满战队合体、巨型机器人与烟花大会"></a><br>
@@ -765,8 +836,6 @@ Q 版小短片：旅馆小老板正要睡，客人来了。用 GPT-6.3 Astra 和
 <a href="https://x.com/pochire_ai5">@pochire_ai5</a>
 <br><a href="https://x.com/pochire_ai5/status/2133244325459091531">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-original-anime-action-to-stop-a-runaway-light-04241268"></a>
 <a href="https://x.com/zasuko_michiksa/status/2133698770504241268"><img src="https://pbs.twimg.com/amplify_video_thumb/2133596311681449985/img/W7od4qYdyM4jdYwM.jpg" width="240" alt="阻止失控灯光的原创动画动作场面"></a><br>
@@ -785,6 +854,8 @@ Q 版小短片：旅馆小老板正要睡，客人来了。用 GPT-6.3 Astra 和
 <a href="https://x.com/VoxcatAI">@VoxcatAI</a>
 <br><a href="https://x.com/VoxcatAI/status/2134637323707117618">原帖</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-beginner-first-try-kling-4-5-gpt-6-3-astra-27331935"></a>
 <a href="https://x.com/Rainandust/status/2133344421127331935"><img src="https://pbs.twimg.com/amplify_video_thumb/2133260681806073856/img/wuTz2pJtYxOWE3Uy.jpg" width="240" alt="中文创作者小白初试：可灵 4.5 × GPT-6.3 Astra 动画片段"></a><br>
@@ -794,8 +865,6 @@ Q 版小短片：旅馆小老板正要睡，客人来了。用 GPT-6.3 Astra 和
 <a href="https://x.com/Rainandust">@Rainandust</a>
 <br><a href="https://x.com/Rainandust/status/2133344421127331935">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-retro-pixel-art-fighting-game-animation-18743383"></a>
 <a href="https://x.com/oden_ai_ai/status/2133186632018743383"><img src="https://pbs.twimg.com/amplify_video_thumb/2133164331001090048/img/_7hdL7I119Tu26S2.jpg" width="240" alt="复古像素风街机格斗游戏动画"></a><br>
@@ -814,6 +883,8 @@ Q 版小短片：旅馆小老板正要睡，客人来了。用 GPT-6.3 Astra 和
 <a href="https://x.com/ronbox17">@ronbox17</a>
 <br><a href="https://x.com/ronbox17/status/2134826096415977820">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-kling-4-5-used-to-preview-game-skill-effects-and-color-mood-05288055"></a>
 <a href="https://x.com/caravfxaigc/status/2135631657705288055"><img src="https://pbs.twimg.com/amplify_video_thumb/2135630781699739650/img/Y0nZj0PsCuFZyNC-.jpg" width="240" alt="用可灵 4.5 在游戏前期验证技能特效与色调氛围"></a><br>
@@ -823,8 +894,6 @@ Q 版小短片：旅馆小老板正要睡，客人来了。用 GPT-6.3 Astra 和
 <a href="https://x.com/caravfxaigc">@caravfxaigc</a>
 <br><a href="https://x.com/caravfxaigc/status/2135631657705288055">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-anime-sword-fighter-with-lively-movement-37519487"></a>
 <a href="https://x.com/RocketPencil_0/status/2136274528137519487"><img src="https://pbs.twimg.com/amplify_video_thumb/2136274458260520960/img/yj2UWKXt52RR7YQA.jpg" width="240" alt="角色动作很多的一段"></a><br>
@@ -843,6 +912,8 @@ Q 版小短片：旅馆小老板正要睡，客人来了。用 GPT-6.3 Astra 和
 <a href="https://x.com/cgnot996">@cgnot996</a>
 <br><a href="https://x.com/cgnot996/status/2135149817399505223">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-shirtless-santa-vs-the-grinch-in-a-dragon-ball-style-ice-lake-fight-ma-38759808"></a>
 <a href="https://x.com/YouArtStudio/status/2135090019538759808"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135089984587632640/pu/img/IB0Nwt2gJ3ASlT6K.jpg" width="240" alt="赤膊圣诞老人对战格林奇：龙珠风格的冰湖对决，用可灵 4.5 Preview 制作"></a><br>
@@ -852,8 +923,6 @@ Q 版小短片：旅馆小老板正要睡，客人来了。用 GPT-6.3 Astra 和
 <a href="https://x.com/YouArtStudio">@YouArtStudio</a>
 <br><a href="https://x.com/YouArtStudio/status/2135090019538759808">原帖</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-anime-fight-the-author-says-switches-from-sakuga-to-chibi-comedy-made-63791969"></a>
 <a href="https://x.com/Danene6075/status/2135516201463791969"><img src="https://pbs.twimg.com/amplify_video_thumb/2135516046857523200/img/_PkULt66rczEQgIR.jpg" width="240" alt="作者称从严肃作画切到 Q 版喜剧的动画打斗，用 Kling 4.5 制作"></a><br>
@@ -872,6 +941,8 @@ Q 版小短片：旅馆小老板正要睡，客人来了。用 GPT-6.3 Astra 和
 <a href="https://x.com/disneyhexed">@disneyhexed</a>
 <br><a href="https://x.com/disneyhexed/status/2133494008449994971">原帖</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-frieren-versus-sung-jinwoo-61993975"></a>
 <a href="https://x.com/IqrasaifiAI/status/2136042974261993975"><img src="https://pbs.twimg.com/amplify_video_thumb/2136042743130640386/img/SX0hPP9zMwZ5PmHm.jpg" width="240" alt="芙莉莲对战程肖宇"></a><br>
@@ -882,8 +953,15 @@ Q 版小短片：旅馆小老板正要睡，客人来了。用 GPT-6.3 Astra 和
 <br><a href="https://x.com/IqrasaifiAI/status/2136042974261993975">原帖</a> · 2026-12-24
 <details><summary>提示词</summary><p>High-budget 2D anime action, cel shading with bold ink outlines, painterly<br>backgrounds, strong glow and bloom, speed lines, impact frames. 16:9, 1080p,<br>30 fps, about 29 seconds. Fast cuts, short holds on dramatic poses.<br>Setting: huge traditional Japanese wooden hall, dark pillars, diagonal beams,<br>upper balconies, plank floor, dim neutral light so the two energy colours read<br>clearly. From 0:07, a soft grey smoky border frames the image.<br><br>COLOUR RULE (every shot)<br>A's magic, lighting on her and her explosions: teal-white core, pale cyan<br>edges, gold sparks, red glow only from the staff orb.<br>B's power, lighting on him and his explosions: black core, deep purple flame,<br>electric blue edges.<br>Each character casts their own colour onto nearby floor, pillars and faces.<br>No orange fire and no yellow lightning.<br><br>CHARACTERS<br>Use the attached character sheets for A (Frieren) and B (Sung Jinwoo). Keep<br>faces, costumes and weapons identical in every shot.<br><br>SHOT LIST<br>0:00-0:01  A, low angle, lowers her staff forward; teal magic circles form.<br>0:01-0:01.5  The staff orb flares red, then a teal-white burst.<br>0:01.5-0:02.4  A teal-white beam races down the hall toward B, small and still.<br>0:02.4-0:02.7  Push in on B, calm, teal light growing on his face.<br>0:02.75    Extreme close-up of his eyes, glowing blue-violet.<br>0:02.9-0:03  He raises his huge blade into the beam.<br>0:03.1-0:03.3  Impact frames: white X on black, then a pale cyan flash.<br>0:03.4-0:04.8  B holds the clash, teal streaks splitting on the blade, purple<br>           flame curling around him.<br>0:04.8-0:05.2  Giant purple and blue slashes sweep across the frame.<br>0:05.2-0:06.6  Held tableau: B in a storm of purple blade shards.<br>0:06.7     B's blue-edged swing drives A back as her teal barrier cracks.<br>0:06.9-0:07.4  Wide shot: B finishes the swing, a wave of dust crosses the floor.<br>0:07.5-0:09  A skids across the planks, crouched, staff dragging.<br>0:09-0:10  Close-up, A with eyes closed, dust drifting, light nearly gone.<br>0:10-0:12.8  She opens her eyes, calm and serious; teal light returns and lifts<br>           her twin tails.<br>0:12.9-0:16.5  Full body: she plants her feet and aims the staff, capelet and<br>           dress billowing, layered magic circles building.<br>0:16.5-0:18  Push in to her focused face, red orb blazing beside it.<br>0:18-0:18.3  Blurred sweep of the staff, teal and white smear.<br>0:18.4-0:19  Magic circles spread over the floor, then a teal-white flash.<br>0:19-0:21.9  An enormous teal-white beam with gold sparks surges right to left,<br>           A visible behind its source.<br>0:22-0:22.8  Pan to B standing alone across the hall; he raises his weapon.<br>0:22.9-0:24.5  He swings; a huge purple crescent ring with blue edges forms.<br>0:24.5-0:26  Camera closes in as he levels the blade, coat whipping.<br>0:26.1     White flash.<br>0:26.2-0:26.4  Side wide shot: purple crescent from the left, teal beam from the<br>           right.<br>0:26.5-0:27.5  Central collision: shockwave dome split half teal, half purple,<br>           forked teal and violet arcs, dust, broken floorboards.<br>0:27.6-0:28  Alternating black and white impact frames, floor splitting.<br>0:28-0:29  Screen fills with a swirling explosion, teal-white on the right and<br>           purple-blue on the left, white where they meet, black debris.<br><br>AUDIO<br>Dramatic score, magic charging hum, blade impacts, a rising beam roar and a<br>final booming explosion.<br><br>AVOID<br>Changing faces or costumes, extra limbs or weapons, mixed-up energy colours,<br>photorealism, text, subtitles, watermarks.</p></details>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="x-five-minutes-before-leaving-from-a-prompt-49777048"></a>
+<a href="https://x.com/zhiyou_ai/status/2136726452049777048"><img src="https://pbs.twimg.com/amplify_video_thumb/2136726334860877824/img/oAGW0IGuToWhGoP4.jpg" width="240" alt="只用提示词生成的出门前五分钟"></a><br>
+<b><a href="https://x.com/zhiyou_ai/status/2136726452049777048">只用提示词生成的出门前五分钟</a></b><br>
+作者称用可灵 4.5 直接靠提示词生成，没有先准备首尾帧。画面有打开的衣柜、两个女孩对着镜子拍照，以及其中一个躺在床上。作者提醒留意换鞋和拍照时的表情。<br>
+<sub>An animation the author says was generated with Kling 4.5 from a prompt, without preparing start and end frames. Frames show an open wardrobe, two girls taking a mirror photo, and…</sub><br>
+<a href="https://x.com/zhiyou_ai">@zhiyou_ai</a>
+<br><a href="https://x.com/zhiyou_ai/status/2136726452049777048">原帖</a> · 2026-12-26
+</td>
 <td width="33%" valign="top">
 <a id="x-animation-practice-with-kling-4-5-on-sjinn-07387206"></a>
 <a href="https://x.com/oktadl/status/2133802000907387206"><img src="https://pbs.twimg.com/amplify_video_thumb/2133801773433532416/img/D9FOPdRH-lGaLD12.jpg" width="240" alt="在 SJinn 上用 Kling 4.5 练习动画"></a><br>
@@ -893,6 +971,8 @@ Q 版小短片：旅馆小老板正要睡，客人来了。用 GPT-6.3 Astra 和
 <a href="https://x.com/oktadl">@oktadl</a>
 <br><a href="https://x.com/oktadl/status/2133802000907387206">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-animation-made-with-kling-4-5-preview-on-pollo-ai-71485447"></a>
 <a href="https://x.com/Waywardinkco/status/2134377388171485447"><img src="https://pbs.twimg.com/media/HZ7Un_GWAAIcw_r.jpg" width="240" alt="在 Pollo AI 上用可灵 4.5 预览版制作的动画"></a><br>
@@ -911,8 +991,6 @@ Q 版小短片：旅馆小老板正要睡，客人来了。用 GPT-6.3 Astra 和
 <a href="https://x.com/nyangpunch_x">@nyangpunch_x</a>
 <br><a href="https://x.com/nyangpunch_x/status/2135148952865694105">原帖</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-giant-versus-gundam-from-one-prompt-99180356"></a>
 <a href="https://x.com/niwowish/status/2136325697799180356"><img src="https://pbs.twimg.com/amplify_video_thumb/2136325141378539520/img/oqYRasqfKLiYJ2Mj.jpg" width="240" alt="一句提示词生成的巨人对高达"></a><br>
@@ -922,6 +1000,8 @@ Q 版小短片：旅馆小老板正要睡，客人来了。用 GPT-6.3 Astra 和
 <a href="https://x.com/niwowish">@niwowish</a>
 <br><a href="https://x.com/niwowish/status/2136325697799180356">原帖</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-packed-scene-test-of-kling-4-5-preview-with-a-fallout-4-mod-outfit-79943462"></a>
 <a href="https://x.com/akazomesirou/status/2134489951479943462"><img src="https://pbs.twimg.com/amplify_video_thumb/2134489344467755008/img/nwCITGRGZL8cFB1k.jpg" width="240" alt="用《辐射 4》MOD 服装测试 Kling 4.5 Preview 能塞进多少内容"></a><br>
@@ -940,8 +1020,6 @@ Q 版小短片：旅馆小老板正要睡，客人来了。用 GPT-6.3 Astra 和
 <a href="https://x.com/aziz4ai">@aziz4ai</a>
 <br><a href="https://x.com/aziz4ai/status/2135228005987373349">原帖</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-one-by-one-a-mad-of-nonexistent-anime-scenes-88216076"></a>
 <a href="https://x.com/tumayouzi2776/status/2133962607988216076"><img src="https://pbs.twimg.com/media/HZ1brKraQAAUsol.jpg" width="240" alt="由不存在的动画名场面组成的复合 MAD《One by One》"></a><br>
@@ -951,6 +1029,8 @@ Q 版小短片：旅馆小老板正要睡，客人来了。用 GPT-6.3 Astra 和
 <a href="https://x.com/tumayouzi2776">@tumayouzi2776</a>
 <br><a href="https://x.com/tumayouzi2776/status/2133962607988216076">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-white-snake-vs-fahai-made-with-kling-4-5-23883207"></a>
 <a href="https://x.com/Mengkebao11/status/2134324854723883207"><img src="https://pbs.twimg.com/amplify_video_thumb/2134324734582288384/img/isTlMQPPwxfMzPQ7.jpg" width="240" alt="白素贞对战法海，由可灵 4.5 制作"></a><br>
@@ -969,8 +1049,6 @@ Q 版小短片：旅馆小老板正要睡，客人来了。用 GPT-6.3 Astra 和
 <a href="https://x.com/mankiiz">@mankiiz</a>
 <br><a href="https://x.com/mankiiz/status/2134423420842672607">原帖</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-blue-archive-train-battle-with-hoshino-and-hina-made-with-kling-4-5-an-73809669"></a>
 <a href="https://x.com/jjx1091392/status/2135033201873809669"><img src="https://pbs.twimg.com/amplify_video_thumb/2135033121057964033/img/A2al2QANDIYMcUX7.jpg" width="240" alt="星野与日奈的列车战：《蔚蓝档案》同人，用可灵 4.5 与 Gemini Neon 制作"></a><br>
@@ -980,6 +1058,8 @@ Q 版小短片：旅馆小老板正要睡，客人来了。用 GPT-6.3 Astra 和
 <a href="https://x.com/jjx1091392">@jjx1091392</a>
 <br><a href="https://x.com/jjx1091392/status/2135033201873809669">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-kling-4-5-clip-whose-author-says-dratini-needs-fixing-68852921"></a>
 <a href="https://x.com/NickyScanz/status/2134810027768852921"><img src="https://pbs.twimg.com/amplify_video_thumb/2134809997519319040/img/w3EuJIe9oTrc1fIb.jpg" width="240" alt="作者说迷你龙还得再修的可灵 4.5 片段"></a><br>
@@ -998,8 +1078,6 @@ Q 版小短片：旅馆小老板正要睡，客人来了。用 GPT-6.3 Astra 和
 <a href="https://x.com/Fun63880905">@Fun63880905</a>
 <br><a href="https://x.com/Fun63880905/status/2135711576435175699">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-doraemon-versus-luffy-96027437"></a>
 <a href="https://x.com/jozumt3/status/2136334254196027437"><img src="https://pbs.twimg.com/amplify_video_thumb/2136334222717775872/img/hISgqBoKMgFkeDS2.jpg" width="240" alt="哆啦A梦对战路飞"></a><br>
@@ -1009,6 +1087,8 @@ Q 版小短片：旅馆小老板正要睡，客人来了。用 GPT-6.3 Astra 和
 <a href="https://x.com/jozumt3">@jozumt3</a>
 <br><a href="https://x.com/jozumt3/status/2136334254196027437">原帖</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-when-titans-clash-the-skyline-duel-a-mecha-clip-with-kling-4-5-preview-55899064"></a>
 <a href="https://x.com/DzikriDH/status/2134064537355899064"><img src="https://pbs.twimg.com/amplify_video_thumb/2134064455621464064/img/r1ALHVUCT2pGBUFr.jpg" width="240" alt="《巨人对决：天际之战》：用可灵 4.5 预览版制作的机甲对决"></a><br>
@@ -1027,8 +1107,6 @@ Q 版小短片：旅馆小老板正要睡，客人来了。用 GPT-6.3 Astra 和
 <a href="https://x.com/Cityframes_co">@Cityframes_co</a>
 <br><a href="https://x.com/Cityframes_co/status/2134422613594145172">原帖</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-kling-4-5-test-of-different-animation-styles-40940697"></a>
 <a href="https://x.com/sparkxiaoniao/status/2134233870140940697"><img src="https://pbs.twimg.com/media/HZ5SKPIaUAAypk6.jpg" width="240" alt="可灵 4.5 不同动画风格测试"></a><br>
@@ -1038,6 +1116,8 @@ Q 版小短片：旅馆小老板正要睡，客人来了。用 GPT-6.3 Astra 和
 <a href="https://x.com/sparkxiaoniao">@sparkxiaoniao</a>
 <br><a href="https://x.com/sparkxiaoniao/status/2134233870140940697">原帖</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-qarwash-luraznukuna-yellow-peaches-an-andes-parody-by-studio-prosa-35680519"></a>
 <a href="https://x.com/StudioProsa/status/2134357852835680519"><img src="https://pbs.twimg.com/amplify_video_thumb/2134352275292176384/img/4IF-5WXtqpi30_76.jpg" width="240" alt="《QARWASH LURAZNUKUNA》（Yellow Peaches）：Studio Prosa 的安第斯戏仿短片"></a><br>
@@ -1056,8 +1136,6 @@ Q 版小短片：旅馆小老板正要睡，客人来了。用 GPT-6.3 Astra 和
 <a href="https://x.com/Vransdani1">@Vransdani1</a>
 <br><a href="https://x.com/Vransdani1/status/2134644941326303536">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-newbie-prompt-only-kling-4-5-animation-five-minutes-before-heading-out-92918830"></a>
 <a href="https://x.com/PowerTokensAI/status/2134939970892918830"><img src="https://pbs.twimg.com/amplify_video_thumb/2134939610073710592/img/cQZK4lvbNfZbTLfa.jpg" width="240" alt="新手只靠提示词做的可灵 4.5 动画《出门前五分钟》"></a><br>
@@ -1067,6 +1145,8 @@ Q 版小短片：旅馆小老板正要睡，客人来了。用 GPT-6.3 Astra 和
 <a href="https://x.com/PowerTokensAI">@PowerTokensAI</a>
 <br><a href="https://x.com/PowerTokensAI/status/2134939970892918830">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-jazz-dead-a-45-second-noir-short-animated-with-kling-4-5-72456659"></a>
 <a href="https://x.com/budovisuals/status/2135219146472456659"><img src="https://pbs.twimg.com/amplify_video_thumb/2135219036627652608/img/rAJS5dH1Ez1bZQL0.jpg" width="240" alt="《Jazz Dead》：用 Kling 4.5 做动画的 45 秒黑色短片"></a><br>
@@ -1085,84 +1165,16 @@ Q 版小短片：旅馆小老板正要睡，客人来了。用 GPT-6.3 Astra 和
 <a href="https://x.com/Hayabusa536">@Hayabusa536</a>
 <br><a href="https://x.com/Hayabusa536/status/2136075447297319143">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a id="x-peace-in-play-hackathon-entry-83373926"></a>
-<a href="https://x.com/Ads499887717710/status/2133702465883373926"><img src="https://pbs.twimg.com/amplify_video_thumb/2133701487347785728/img/Acrsqq337249bh4d.jpg" width="240" alt="黑客松作品《Peace in Play》"></a><br>
-<b><a href="https://x.com/Ads499887717710/status/2133702465883373926">黑客松作品《Peace in Play》</a></b><br>
-在 Higgsfield 使用 Kling 4.5 Preview 与 Happy Wan 制作的《Peace in Play》，为 RUNTIME Sakuga Hackathon 参赛作品。<br>
-<sub>“Peace in Play,” a RUNTIME Sakuga Hackathon entry made in Higgsfield with Kling 4.5 Preview and Happy Wan.</sub><br>
-<a href="https://x.com/Ads499887717710">@Ads499887717710</a>
-<br><a href="https://x.com/Ads499887717710/status/2133702465883373926">原帖</a> · 2026-12-17
+<a id="x-jeju-haenyeo-last-dive-animation-51378081"></a>
+<a href="https://x.com/NewPaguinfo/status/2136728842551378081"><img src="https://pbs.twimg.com/amplify_video_thumb/2136728776163872768/img/WVRzXuw6jUGW3yCi.jpg" width="240" alt="济州海女最后一次潜水的动画"></a><br>
+<b><a href="https://x.com/NewPaguinfo/status/2136728842551378081">济州海女最后一次潜水的动画</a></b><br>
+作者投给 Kling 4.5 动画公募和其他两个影展的 AI 动画。帖文写八十岁济州海女在最后一次潜水时遇见 1963 年失去的姐姐，视频用 Kling 4.5 Preview。画面有海里的两位潜水者、贝壳特写，以及戴面镜的年长海女。<br>
+<sub>An AI animation the author submitted to the Kling 4.5 animation contest and two other festivals. The post says an eighty-year-old Jeju haenyeo meets the sister she lost in 1963, w…</sub><br>
+<a href="https://x.com/NewPaguinfo">@NewPaguinfo</a>
+<br><a href="https://x.com/NewPaguinfo/status/2136728842551378081">原帖</a> · 2026-12-26
 </td>
-<td width="33%" valign="top">
-<a id="x-energetic-girl-dancing-generated-directly-with-kling-4-5-preview-76212225"></a>
-<a href="https://x.com/oh_Roach/status/2133993988076212225"><img src="https://pbs.twimg.com/amplify_video_thumb/2133993829384818688/img/4-2xojd-LyiWlOy_.jpg" width="240" alt="可灵 4.5 Preview 直出的元气少女跳舞"></a><br>
-<b><a href="https://x.com/oh_Roach/status/2133993988076212225">可灵 4.5 Preview 直出的元气少女跳舞</a></b><br>
-用可灵 4.5 Preview 直接生成的元气少女跳舞片段。<br>
-<sub>A dance clip of an energetic girl generated directly with Kling 4.5 Preview.</sub><br>
-<a href="https://x.com/oh_Roach">@oh_Roach</a>
-<br><a href="https://x.com/oh_Roach/status/2133993988076212225">原帖</a> · 2026-12-18
-</td>
-<td width="33%" valign="top">
-<a id="x-the-last-hero-of-humanity-61440532"></a>
-<a href="https://x.com/AAAAAAAJtoy/status/2134006303861440532"><img src="https://pbs.twimg.com/amplify_video_thumb/2134006170285404160/img/eXOcQfTo5t5P6Mgp.jpg" width="240" alt="《人类最后的英雄》"></a><br>
-<b><a href="https://x.com/AAAAAAAJtoy/status/2134006303861440532">《人类最后的英雄》</a></b><br>
-用 Renoise 与可灵 4.5 制作的 AI 动画《人类最后的英雄》：拯救地球只用了 12 秒，之后英雄陷入为难。<br>
-<sub>An AI animation “The Last Hero of Humanity,” made with Renoise and Kling 4.5, in which saving Earth takes 12 seconds and the hero is then left in a dilemma.</sub><br>
-<a href="https://x.com/AAAAAAAJtoy">@AAAAAAAJtoy</a>
-<br><a href="https://x.com/AAAAAAAJtoy/status/2134006303861440532">原帖</a> · 2026-12-18
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="x-naruto-and-one-piece-deuteragonists-clash-made-with-kling-4-5-86341534"></a>
-<a href="https://x.com/11yuemu111/status/2135572380286341534"><img src="https://pbs.twimg.com/amplify_video_thumb/2135572245187825664/img/6STt6gnaZWX7viL6.jpg" width="240" alt="用可灵 4.5 制作的火影与海贼男二对决"></a><br>
-<b><a href="https://x.com/11yuemu111/status/2135572380286341534">用可灵 4.5 制作的火影与海贼男二对决</a></b><br>
-设想火影忍者与海贼王男二交锋的跨作品片段，帖中点名佐助和索隆，并标注用可灵 4.5 制作。开场是索隆咬住刀柄的特写。<br>
-<sub>A crossover imagining a clash between the second male leads of Naruto and One Piece, with Sasuke and Zoro named in the post and labeled as made with Kling 4.5. The opening frame i…</sub><br>
-<a href="https://x.com/11yuemu111">@11yuemu111</a>
-<br><a href="https://x.com/11yuemu111/status/2135572380286341534">原帖</a> · 2026-12-23
-</td>
-<td width="33%" valign="top">
-<a id="x-mew-versus-alakazam-made-with-kling-4-5-preview-53248487"></a>
-<a href="https://x.com/deuceala/status/2135898588853248487"><img src="https://pbs.twimg.com/media/HaQ8cchaQAACsif.jpg" width="240" alt="用可灵 4.5 Preview 制作的梦幻对决胡地"></a><br>
-<b><a href="https://x.com/deuceala/status/2135898588853248487">用可灵 4.5 Preview 制作的梦幻对决胡地</a></b><br>
-梦幻对决胡地的宝可梦战斗片段，标注为可灵 4.5 Preview 制作。开场是岩石缝隙中梦幻的脸部特写，并带有 KlingAI 4.5 Preview 标记。<br>
-<sub>A Pokémon battle clip of Mew versus Alakazam, labeled as made with Kling 4.5 Preview. The opening frame is a close-up of Mew's face between rocks, with a KlingAI 4.5 Preview mark.</sub><br>
-<a href="https://x.com/deuceala">@deuceala</a>
-<br><a href="https://x.com/deuceala/status/2135898588853248487">原帖</a> · 2026-12-24
-</td>
-<td width="33%" valign="top">
-<a id="x-guilty-crown-ending-reimagined-with-kling-4-5-84576776"></a>
-<a href="https://x.com/wzd75898/status/2136301338384576776"><img src="https://pbs.twimg.com/amplify_video_thumb/2136301252254552064/img/741h8HOayvxUo5ez.jpg" width="240" alt="用可灵 4.5 直出并补完《罪恶王冠》结局"></a><br>
-<b><a href="https://x.com/wzd75898/status/2136301338384576776">用可灵 4.5 直出并补完《罪恶王冠》结局</a></b><br>
-作者用可灵 4.5 模型直接生成这段，称画风很好看，并认为补完了《罪恶王冠》的结局。<br>
-<sub>The author generated the clip directly with the Kling 4.5 model, praises the art style, and says it completes the ending of Guilty Crown.</sub><br>
-<a href="https://x.com/wzd75898">@wzd75898</a>
-<br><a href="https://x.com/wzd75898/status/2136301338384576776">原帖</a> · 2026-12-25
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="x-six-minute-ai-anime-short-made-with-higgsfield-and-kling-4-5-50546557"></a>
-<a href="https://x.com/dvnnyblvnco/status/2135514117750546557"><img src="https://pbs.twimg.com/amplify_video_thumb/2135513928893628416/img/6FrQFUynUJEcIoqV.jpg" width="240" alt="用 Higgsfield 与可灵 4.5 制作的六分钟 AI 动画短片"></a><br>
-<b><a href="https://x.com/dvnnyblvnco/status/2135514117750546557">用 Higgsfield 与可灵 4.5 制作的六分钟 AI 动画短片</a></b><br>
-一段六分钟的 AI 动画，提出 AI 生成的动画能否让人落泪，用 Higgsfield AI 与可灵 4.5 制作。开场是雪地上一张含泪的脸部特写，下方是缠柄的刀。<br>
-<sub>A six-minute AI-generated anime piece asking whether such animation can make viewers cry, made with Higgsfield AI and Kling 4.5. The opening frame shows a close-up of a tearful fa…</sub><br>
-<a href="https://x.com/dvnnyblvnco">@dvnnyblvnco</a>
-<br><a href="https://x.com/dvnnyblvnco/status/2135514117750546557">原帖</a> · 2026-12-22
-</td>
-<td width="33%" valign="top">
-<a id="x-45-seconds-of-anime-in-one-kling-4-5-generation-on-higgsfield-66385915"></a>
-<a href="https://x.com/babyshark0101/status/2135548981866385915"><img src="https://pbs.twimg.com/amplify_video_thumb/2135548712206176256/img/vZ1t2qHtN1WXJEju.jpg" width="240" alt="在 Higgsfield 上用可灵 4.5 一次生成 45 秒动画"></a><br>
-<b><a href="https://x.com/babyshark0101/status/2135548981866385915">在 Higgsfield 上用可灵 4.5 一次生成 45 秒动画</a></b><br>
-在 Higgsfield 上用可灵 4.5 一次生成 45 秒动画。作者使用 10 张参考图，并按时间拆分提示词来指导招式和镜头变化，再从 480p 用 Anime4K 升到 4K。开场画面是一名男子双手分别托着蓝色能量球和火焰漩涡。<br>
-<sub>A 45-second anime clip generated in one pass with Kling 4.5 on Higgsfield. The author used 10 reference images and split the prompt by time to direct blows and camera changes, the…</sub><br>
-<a href="https://x.com/babyshark0101">@babyshark0101</a>
-<br><a href="https://x.com/babyshark0101/status/2135548981866385915">原帖</a> · 2026-12-23
-</td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>
+
+1 / 2 · [下一页](cases-animation-2.zh-CN.md) · [English](cases-animation.md)

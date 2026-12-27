@@ -56,6 +56,16 @@ def title_for(entry: dict, lang: str) -> str:
 COLUMNS = 3
 FEATURED_CARDS = 9
 PAGE_SIZE = 120
+# New IP / fan works stay on category pages. Existing homepage IP is unchanged.
+HOMEPAGE_HOLD_IDS = {
+    "x-live-action-afro-samurai-one-take-scene-91800143",
+    "x-naruto-when-the-sensei-arrived-on-time-50861418",
+    "x-toad-sage-versus-turtle-hermit-anime-fight-06499705",
+    "x-shinjuku-showdown-episode-one-fan-animation-33807748",
+    "x-red-and-silver-hero-over-a-storm-city-09145856",
+    "x-sub-zero-facing-zombies-on-a-rainy-bridge-80500045",
+    "x-zatch-bell-clear-note-against-brago-92660981",
+}
 IMAGE_SUFFIXES = (".jpg", ".jpeg", ".png", ".gif", ".webp")
 MAX_DESC = 180
 
@@ -114,6 +124,7 @@ def chunks(items: list[dict], size: int) -> list[list[dict]]:
 
 
 def featured_cards(chosen: list[dict]) -> list[dict]:
+    chosen = [entry for entry in chosen if entry.get("id") not in HOMEPAGE_HOLD_IDS]
     with_image = [entry for entry in chosen if is_image_preview(entry.get("preview") or "")]
     if len(with_image) >= 6:
         return with_image[:FEATURED_CARDS]

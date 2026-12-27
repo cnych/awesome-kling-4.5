@@ -4,7 +4,7 @@
 
 Known limits, artifacts and access restrictions.
 
-6 works. This page shows 6.
+7 works. This page shows 7.
 
 <table>
 <tr>
@@ -56,6 +56,17 @@ h64g_ notes the 480p preview then 1080p flow, and that Omni references weren't a
 <br><a href="https://x.com/h64g_/status/2131305945875759151">Post</a> · 2026-12-11
 </td>
 <td width="33%" valign="top">
+<a id="x-capcut-plugin-could-not-run-kling-4-5-preview-29938183"></a>
+<a href="https://x.com/pan_dot_hironi3/status/2136883510329938183"><img src="https://pbs.twimg.com/amplify_video_thumb/2136883477832499200/img/ahTA9izaiIbb_b3u.jpg" width="240" alt="CapCut plugin could not run Kling 4.5 Preview"></a><br>
+<b><a href="https://x.com/pan_dot_hironi3/status/2136883510329938183">CapCut plugin could not run Kling 4.5 Preview</a></b><br>
+While testing the CapCut plugin in ChatGPT, the author could not use Kling 4.5 Preview there and generated in the video studio instead. The post says chat could generate it, while…<br>
+<sub>作者在 ChatGPT 里测试 CapCut 插件时，插件无法使用 Kling 4.5 Preview，只好改到视频工作室生成。帖文说从聊天可以生成，而以前从画布也可以。附带短片是积水的图书馆，垂着绿植，水里有鱼。</sub><br>
+<a href="https://x.com/pan_dot_hironi3">@pan_dot_hironi3</a>
+<br><a href="https://x.com/pan_dot_hironi3/status/2136883510329938183">Post</a> · 2026-12-26
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-first-kling-4-5-one-shot-heavenly-gate-then-floatier-characters-00613781"></a>
 <a href="https://x.com/masterandli/status/2134440177900613781"><img src="https://pbs.twimg.com/amplify_video_thumb/2134440025307705344/img/88YUqasSwWp5ldCd.jpg" width="240" alt="First Kling 4.5 one-shot: heavenly gate, then floatier characters"></a><br>
 <b><a href="https://x.com/masterandli/status/2134440177900613781">First Kling 4.5 one-shot: heavenly gate, then floatier characters</a></b><br>
@@ -64,5 +75,7 @@ A first one-shot generation with Kling 4.5. The author says the opening heavenly
 <a href="https://x.com/masterandli">@masterandli</a>
 <br><a href="https://x.com/masterandli/status/2134440177900613781">Post</a> · 2026-12-20
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

@@ -61,7 +61,7 @@ Kling 4.5 Preview 是可灵 AI 下一代视频模型（即将推出的 Kling 4.5
 
 ### 热门案例：动作与大场面
 
-打斗、追逐、怪兽和战争等大动作场面。 这里先列 9 条，共 40 条。
+打斗、追逐、怪兽和战争等大动作场面。 这里先列 9 条，共 45 条。
 
 <table>
 <tr>
@@ -124,6 +124,15 @@ Kling 4.5 Preview 是可灵 AI 下一代视频模型（即将推出的 Kling 4.5
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-desert-hunter-facing-a-sand-beast-96326261"></a>
+<a href="https://x.com/ojiji2025/status/2136610742296326261"><img src="assets/previews/x-desert-hunter-facing-a-sand-beast-96326261.gif" width="240" alt="沙漠猎人对上沙尘巨兽"></a><br>
+<b><a href="https://x.com/ojiji2025/status/2136610742296326261">沙漠猎人对上沙尘巨兽</a></b><br>
+作者称用 Kling 4.5 Preview 制作的沙漠对决。画面里披风猎人举枪对准巨大的沙色巨兽，巨兽从身边冲过，随后猎人跪地、把武器插入沙中。<br>
+<sub>A desert fight the author says was made with Kling 4.5 Preview. Frames show a cloaked hunter aiming a rifle at a huge sand-colored beast, the beast charging past, and the hunter k…</sub><br>
+<a href="https://x.com/ojiji2025">@ojiji2025</a>
+<br><a href="https://x.com/ojiji2025/status/2136610742296326261">原帖</a> · 2026-12-25
+</td>
+<td width="33%" valign="top">
 <a id="x-god-of-war-vs-jormungandr-made-with-kling-4-5-56729456"></a>
 <a href="https://x.com/hajimiFanTing/status/2134299512256729456"><img src="assets/previews/x-god-of-war-vs-jormungandr-made-with-kling-4-5-56729456.gif" width="240" alt="战神对战耶梦加得，由可灵 4.5 制作"></a><br>
 <b><a href="https://x.com/hajimiFanTing/status/2134299512256729456">战神对战耶梦加得，由可灵 4.5 制作</a></b><br>
@@ -142,25 +151,16 @@ Kling 4.5 Preview 是可灵 AI 下一代视频模型（即将推出的 Kling 4.5
 <br><a href="https://x.com/seiiiiiiiiiiru/status/2131273255348523365">原帖</a> · 2026-12-11
 <br><a href="works/prompts.zh-CN.md#x-vertical-action-cam-one-take-48523365">提示词全文</a>
 </td>
-<td width="33%" valign="top">
-<a id="x-first-person-extreme-mountain-bike-descent-09126125"></a>
-<a href="https://x.com/EianLu/status/2136450244909126125"><img src="assets/previews/x-first-person-extreme-mountain-bike-descent-09126125.gif" width="240" alt="第一人称极限山地速降"></a><br>
-<b><a href="https://x.com/EianLu/status/2136450244909126125">第一人称极限山地速降</a></b><br>
-可灵骑行挑战的第二条：第一人称极限山地速降。作者用 Midjourney 出图、Kling 4.5 出视频、Suno 配乐。<br>
-<sub>The second Kling riding challenge: a first-person extreme mountain descent. The author used Midjourney for the image, Kling 4.5 for the video, and Suno for the music.</sub><br>
-<a href="https://x.com/EianLu">@EianLu</a>
-<br><a href="https://x.com/EianLu/status/2136450244909126125">原帖</a> · 2026-12-25
-</td>
 </tr>
 </table>
 
-[全部 40 条](works/cases-action.zh-CN.md)
+[全部 45 条](works/cases-action.zh-CN.md)
 
 <a id="cases-animation"></a>
 
 ### 热门案例：动漫与动画
 
-动漫、2D、定格和风格化动画。 这里先列 9 条，共 119 条。
+动漫、2D、定格和风格化动画。 这里先列 9 条，共 129 条。
 
 <table>
 <tr>
@@ -253,13 +253,13 @@ nbykos 的片段里，简洁线稿风格始终没走样，角色表情一点点�
 </tr>
 </table>
 
-[全部 119 条](works/cases-animation.zh-CN.md)
+[全部 129 条](works/cases-animation.zh-CN.md)
 
 <a id="cases-cinematic"></a>
 
 ### 热门案例：电影感叙事
 
-短片、对白戏、预告片和一镜到底的叙事。 这里先列 9 条，共 48 条。
+短片、对白戏、预告片和一镜到底的叙事。 这里先列 9 条，共 49 条。
 
 <table>
 <tr>
@@ -353,7 +353,7 @@ MayorKingAI 的第一支 4.5 Preview 作品，他看重画质、对提示词的�
 </tr>
 </table>
 
-[全部 48 条](works/cases-cinematic.zh-CN.md)
+[全部 49 条](works/cases-cinematic.zh-CN.md)
 
 <a id="cases-music"></a>
 
@@ -457,7 +457,7 @@ Krea 上线可灵 4.5 Preview 后，作者对旧 MV 做了重制。音乐来自 
 
 ### 热门案例：文字、风格与创意
 
-文字渲染、Logo 动画、画风保持等创意用法。 这里先列 9 条，共 20 条。
+文字渲染、Logo 动画、画风保持等创意用法。 这里先列 9 条，共 22 条。
 
 <table>
 <tr>
@@ -480,6 +480,17 @@ Krea 上线可灵 4.5 Preview 后，作者对旧 MV 做了重制。音乐来自 
 <br><a href="https://x.com/keshiAIart/status/2135933607416082452">原帖</a> · 2026-12-24
 </td>
 <td width="33%" valign="top">
+<a id="x-folding-the-map-brought-the-castle-closer-90857033"></a>
+<a href="https://x.com/sarischerika/status/2136604219490857033"><img src="assets/previews/x-folding-the-map-brought-the-castle-closer-90857033.gif" width="240" alt="把地图折起来，远处的城堡就近了"></a><br>
+<b><a href="https://x.com/sarischerika/status/2136604219490857033">把地图折起来，远处的城堡就近了</a></b><br>
+日文配文说把地图折起来之后地方就变近了。作者写明在 Cuddler 上用 Kling 4.5 Preview 制作。画面先是金黄草地像纸一样折起，再是湖对岸的城堡，以及门口回望的银发女孩。<br>
+<sub>A fantasy clip whose Japanese caption says folding the map made places closer. The author says it was made with Kling 4.5 Preview on Cuddler. Frames show golden grass folding like…</sub><br>
+<a href="https://x.com/sarischerika">@sarischerika</a>
+<br><a href="https://x.com/sarischerika/status/2136604219490857033">原帖</a> · 2026-12-25
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-breakfast-by-an-underground-lake-57549858"></a>
 <a href="https://x.com/sarischerika/status/2135879774157549858"><img src="assets/previews/x-breakfast-by-an-underground-lake-57549858.gif" width="240" alt="地底湖边的早餐"></a><br>
 <b><a href="https://x.com/sarischerika/status/2135879774157549858">地底湖边的早餐</a></b><br>
@@ -488,8 +499,6 @@ Krea 上线可灵 4.5 Preview 后，作者对旧 MV 做了重制。音乐来自 
 <a href="https://x.com/sarischerika">@sarischerika</a>
 <br><a href="https://x.com/sarischerika/status/2135879774157549858">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-two-giant-cats-with-superpowers-64971240"></a>
 <a href="https://x.com/visualsbyAyra/status/2132981841564971240"><img src="assets/previews/x-two-giant-cats-with-superpowers-64971240.gif" width="240" alt="两只巨型猫的超能力对决"></a><br>
@@ -508,6 +517,8 @@ Krea 上线可灵 4.5 Preview 后，作者对旧 MV 做了重制。音乐来自 
 <a href="https://x.com/sarischerika">@sarischerika</a>
 <br><a href="https://x.com/sarischerika/status/2136308478360822270">原帖</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-live-news-report-takes-a-wild-turn-08839422"></a>
 <a href="https://x.com/AvaSmith771/status/2133228019208839422"><img src="assets/previews/x-live-news-report-takes-a-wild-turn-08839422.gif" width="240" alt="常规新闻直播突发离奇反转"></a><br>
@@ -517,8 +528,6 @@ Krea 上线可灵 4.5 Preview 后，作者对旧 MV 做了重制。音乐来自 
 <a href="https://x.com/AvaSmith771">@AvaSmith771</a>
 <br><a href="https://x.com/AvaSmith771/status/2133228019208839422">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-realistic-paws-and-fur-in-motion-93212287"></a>
 <a href="https://x.com/jessicaonweb/status/2132563790793212287"><img src="assets/previews/x-realistic-paws-and-fur-in-motion-93212287.gif" width="240" alt="爪子落地和毛发运动很真实"></a><br>
@@ -537,19 +546,10 @@ keshiAIart 用可灵 4.5 Preview 做的猫咪短片，配文「我们爱猫！�
 <a href="https://x.com/keshiAIart">@keshiAIart</a>
 <br><a href="https://x.com/keshiAIart/status/2133171658609529057">原帖</a> · 2026-12-16
 </td>
-<td width="33%" valign="top">
-<a id="x-comical-kling-4-5-preview-video-timed-to-a-suno-song-with-timestamps-37433518"></a>
-<a href="https://x.com/Nokosu_kansoku/status/2134936942437433518"><img src="assets/previews/x-comical-kling-4-5-preview-video-timed-to-a-suno-song-with-timestamps-37433518.gif" width="240" alt="按 Suno 歌曲时间戳生成的可灵 4.5 Preview 滑稽动作短片"></a><br>
-<b><a href="https://x.com/Nokosu_kansoku/status/2134936942437433518">按 Suno 歌曲时间戳生成的可灵 4.5 Preview 滑稽动作短片</a></b><br>
-作者先用 Suno 做歌，再按节奏标时间戳，用 Kling 4.5 Preview 生成画面，并说这种滑稽动作也能做出来。画面包括黄色背景前的头盔角色、细长剪影，以及角色被拉长躺下。<br>
-<sub>The author made a song in Suno, marked timestamps to its rhythm, and generated the picture in Kling 4.5 Preview. They note that even comical motion works. Frames show a helmeted f…</sub><br>
-<a href="https://x.com/Nokosu_kansoku">@Nokosu_kansoku</a>
-<br><a href="https://x.com/Nokosu_kansoku/status/2134936942437433518">原帖</a> · 2026-12-21
-</td>
 </tr>
 </table>
 
-[全部 20 条](works/cases-creative.zh-CN.md)
+[全部 22 条](works/cases-creative.zh-CN.md)
 
 <a id="official"></a>
 
@@ -724,7 +724,7 @@ ComfyUI 流程：用 MiniMax H3 图像 LoRA 生成首尾帧，GPT-6.3 Astra 写�
 
 ## 提示词
 
-作者公开了提示词原文的作品。点开「提示词」可看全文。 这里先列 9 条，共 31 条。
+作者公开了提示词原文的作品。点开「提示词」可看全文。 这里先列 9 条，共 32 条。
 
 <table>
 <tr>
@@ -761,6 +761,16 @@ ComfyUI 流程：用 MiniMax H3 图像 LoRA 生成首尾帧，GPT-6.3 Astra 写�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-furnace-golem-versus-porcelain-automaton-92978145"></a>
+<a href="https://x.com/Noor_ul_ain43/status/2136654527092978145"><img src="assets/previews/x-furnace-golem-versus-porcelain-automaton-92978145.gif" width="240" alt="熔炉魔像对瓷偶，附完整提示词"></a><br>
+<b><a href="https://x.com/Noor_ul_ain43/status/2136654527092978145">熔炉魔像对瓷偶，附完整提示词</a></b><br>
+熔炉魔像与瓷偶在沙漠里对打，帖文标明 Kling 4.5。画面里双方在水雾中对峙，随后有人飞过地球，再出现一张发红光的脸部特写。提示词写在原帖，作者又在自己的回复里补完。<br>
+<sub>A desert fight between a furnace golem and a porcelain figure, posted as a Kling 4.5 clip. Frames show the two facing each other in spray, a figure flying above the planet, and a…</sub><br>
+<a href="https://x.com/Noor_ul_ain43">@Noor_ul_ain43</a>
+<br><a href="https://x.com/Noor_ul_ain43/status/2136654527092978145">原帖</a> · 2026-12-26
+<br><a href="works/prompts.zh-CN.md#x-furnace-golem-versus-porcelain-automaton-92978145">提示词全文</a>
+</td>
+<td width="33%" valign="top">
 <a id="x-a-child-pruning-scissors-and-a-giant-shadow-tree-62549182"></a>
 <a href="https://x.com/umesh_ai/status/2131292990962549182"><img src="assets/previews/x-a-child-pruning-scissors-and-a-giant-shadow-tree-62549182.gif" width="240" alt="孩子、修枝剪和巨大的树影"></a><br>
 <b><a href="https://x.com/umesh_ai/status/2131292990962549182">孩子、修枝剪和巨大的树影</a></b><br>
@@ -780,6 +790,8 @@ ComfyUI 流程：用 MiniMax H3 图像 LoRA 生成首尾帧，GPT-6.3 Astra 写�
 <br><a href="https://x.com/seiiiiiiiiiiru/status/2131273255348523365">原帖</a> · 2026-12-11
 <br><a href="works/prompts.zh-CN.md#x-vertical-action-cam-one-take-48523365">提示词全文</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-kling-4-5-preview-on-magnific-with-a-full-prompt-58923588"></a>
 <a href="https://x.com/techhalla/status/2132623978258923588"><img src="assets/previews/x-kling-4-5-preview-on-magnific-with-a-full-prompt-58923588.gif" width="240" alt="在 Magnific 用可灵 4.5 Preview，附完整提示词"></a><br>
@@ -790,8 +802,6 @@ techhalla 的串：在 Magnific 里使用，一条提示词，先 480p 草稿再
 <br><a href="https://x.com/techhalla/status/2132623978258923588">原帖</a> · 2026-12-15
 <br><a href="works/prompts.zh-CN.md#x-kling-4-5-preview-on-magnific-with-a-full-prompt-58923588">提示词全文</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-the-last-summoning-cosmic-horror-ritual-34829537"></a>
 <a href="https://x.com/techhalla/status/2132687098834829537"><img src="assets/previews/x-the-last-summoning-cosmic-horror-ritual-34829537.gif" width="240" alt="最后的召唤：宇宙恐怖仪式"></a><br>
@@ -812,26 +822,16 @@ techhalla 的串：在 Magnific 里使用，一条提示词，先 480p 草稿再
 <br><a href="https://x.com/agi_aibusi/status/2131699087586328885">原帖</a> · 2026-12-12
 <br><a href="works/prompts.zh-CN.md#x-korean-style-action-film-in-one-text-to-video-pass-86328885">提示词全文</a>
 </td>
-<td width="33%" valign="top">
-<a id="x-flooded-server-cathedral-brick-protocol-with-a-published-prompt-77219878"></a>
-<a href="https://x.com/abulu8/status/2134064397677219878"><img src="assets/previews/x-flooded-server-cathedral-brick-protocol-with-a-published-prompt-77219878.gif" width="240" alt="《积木协议：淹没的服务器教堂》，作者公开了完整提示词"></a><br>
-<b><a href="https://x.com/abulu8/status/2134064397677219878">《积木协议：淹没的服务器教堂》，作者公开了完整提示词</a></b><br>
-作者在 Nadou Pro 用可灵 4.5 预览版制作的积木定格动画，并在帖中公开了完整提示词。<br>
-<sub>A brickfilm made with Kling 4.5 Preview in Nadou Pro. The author published the full prompt in the post.</sub><br>
-<a href="https://x.com/abulu8">@abulu8</a>
-<br><a href="https://x.com/abulu8/status/2134064397677219878">原帖</a> · 2026-12-18
-<br><a href="works/prompts.zh-CN.md#x-flooded-server-cathedral-brick-protocol-with-a-published-prompt-77219878">提示词全文</a>
-</td>
 </tr>
 </table>
 
-[全部 31 条](works/prompts.zh-CN.md)
+[全部 32 条](works/prompts.zh-CN.md)
 
 <a id="limits"></a>
 
 ## 局限与观察
 
-目前能看到的局限、瑕疵和使用限制。 这里先列 6 条，共 6 条。
+目前能看到的局限、瑕疵和使用限制。 这里先列 7 条，共 7 条。
 
 <table>
 <tr>
@@ -883,6 +883,17 @@ h64g_ 记录了先 480p 预览再出 1080p 的流程，同时指出暂时用不�
 <br><a href="https://x.com/h64g_/status/2131305945875759151">原帖</a> · 2026-12-11
 </td>
 <td width="33%" valign="top">
+<a id="x-capcut-plugin-could-not-run-kling-4-5-preview-29938183"></a>
+<a href="https://x.com/pan_dot_hironi3/status/2136883510329938183"><img src="assets/previews/x-capcut-plugin-could-not-run-kling-4-5-preview-29938183.gif" width="240" alt="CapCut 插件跑不了 Kling 4.5 Preview"></a><br>
+<b><a href="https://x.com/pan_dot_hironi3/status/2136883510329938183">CapCut 插件跑不了 Kling 4.5 Preview</a></b><br>
+作者在 ChatGPT 里测试 CapCut 插件时，插件无法使用 Kling 4.5 Preview，只好改到视频工作室生成。帖文说从聊天可以生成，而以前从画布也可以。附带短片是积水的图书馆，垂着绿植，水里有鱼。<br>
+<sub>While testing the CapCut plugin in ChatGPT, the author could not use Kling 4.5 Preview there and generated in the video studio instead. The post says chat could generate it, while…</sub><br>
+<a href="https://x.com/pan_dot_hironi3">@pan_dot_hironi3</a>
+<br><a href="https://x.com/pan_dot_hironi3/status/2136883510329938183">原帖</a> · 2026-12-26
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-first-kling-4-5-one-shot-heavenly-gate-then-floatier-characters-00613781"></a>
 <a href="https://x.com/masterandli/status/2134440177900613781"><img src="assets/previews/x-first-kling-4-5-one-shot-heavenly-gate-then-floatier-characters-00613781.gif" width="240" alt="第一次用可灵 4.5：天门段落之后人物有点飘"></a><br>
 <b><a href="https://x.com/masterandli/status/2134440177900613781">第一次用可灵 4.5：天门段落之后人物有点飘</a></b><br>
@@ -891,16 +902,18 @@ h64g_ 记录了先 480p 预览再出 1080p 的流程，同时指出暂时用不�
 <a href="https://x.com/masterandli">@masterandli</a>
 <br><a href="https://x.com/masterandli/status/2134440177900613781">原帖</a> · 2026-12-20
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 
-[全部 6 条](works/limits.zh-CN.md)
+[全部 7 条](works/limits.zh-CN.md)
 
 <a id="reviews-comparisons"></a>
 
 ## 评测、榜单与对比
 
-评测、竞技场榜单，以及和其他视频模型的对比。 这里先列 9 条，共 49 条。
+评测、竞技场榜单，以及和其他视频模型的对比。 这里先列 9 条，共 51 条。
 
 <table>
 <tr>
@@ -992,7 +1005,7 @@ Intelligence_ai 的文生视频竞技场里，4.5 Preview 排第五，比 4.0 �
 </tr>
 </table>
 
-[全部 49 条](works/reviews-comparisons.zh-CN.md)
+[全部 51 条](works/reviews-comparisons.zh-CN.md)
 
 <a id="tools-platforms"></a>
 

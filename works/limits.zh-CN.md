@@ -4,7 +4,7 @@
 
 目前能看到的局限、瑕疵和使用限制。
 
-共 6 条。本页 6 条。
+共 7 条。本页 7 条。
 
 <table>
 <tr>
@@ -56,6 +56,17 @@ h64g_ 记录了先 480p 预览再出 1080p 的流程，同时指出暂时用不�
 <br><a href="https://x.com/h64g_/status/2131305945875759151">原帖</a> · 2026-12-11
 </td>
 <td width="33%" valign="top">
+<a id="x-capcut-plugin-could-not-run-kling-4-5-preview-29938183"></a>
+<a href="https://x.com/pan_dot_hironi3/status/2136883510329938183"><img src="https://pbs.twimg.com/amplify_video_thumb/2136883477832499200/img/ahTA9izaiIbb_b3u.jpg" width="240" alt="CapCut 插件跑不了 Kling 4.5 Preview"></a><br>
+<b><a href="https://x.com/pan_dot_hironi3/status/2136883510329938183">CapCut 插件跑不了 Kling 4.5 Preview</a></b><br>
+作者在 ChatGPT 里测试 CapCut 插件时，插件无法使用 Kling 4.5 Preview，只好改到视频工作室生成。帖文说从聊天可以生成，而以前从画布也可以。附带短片是积水的图书馆，垂着绿植，水里有鱼。<br>
+<sub>While testing the CapCut plugin in ChatGPT, the author could not use Kling 4.5 Preview there and generated in the video studio instead. The post says chat could generate it, while…</sub><br>
+<a href="https://x.com/pan_dot_hironi3">@pan_dot_hironi3</a>
+<br><a href="https://x.com/pan_dot_hironi3/status/2136883510329938183">原帖</a> · 2026-12-26
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-first-kling-4-5-one-shot-heavenly-gate-then-floatier-characters-00613781"></a>
 <a href="https://x.com/masterandli/status/2134440177900613781"><img src="https://pbs.twimg.com/amplify_video_thumb/2134440025307705344/img/88YUqasSwWp5ldCd.jpg" width="240" alt="第一次用可灵 4.5：天门段落之后人物有点飘"></a><br>
 <b><a href="https://x.com/masterandli/status/2134440177900613781">第一次用可灵 4.5：天门段落之后人物有点飘</a></b><br>
@@ -64,5 +75,7 @@ h64g_ 记录了先 480p 预览再出 1080p 的流程，同时指出暂时用不�
 <a href="https://x.com/masterandli">@masterandli</a>
 <br><a href="https://x.com/masterandli/status/2134440177900613781">原帖</a> · 2026-12-20
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
