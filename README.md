@@ -8,6 +8,8 @@ A curated bilingual list of Kling 4.5 (Kling 4.5 Preview) works, prompts, tutori
 
 **English** · [简体中文](README.zh-CN.md)
 
+> 🎬 **Interactive Gallery & Kling 4.5 API/MCP**: Explore visual prompt cards on [**APIPod Kling 4.5 Gallery**](https://www.apipod.ai/prompts/kling-4-5?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling45), test [**Kling 4.5 Preview API**](https://www.apipod.ai/models/kling-4.5?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling45) pay-as-you-go, or generate directly from Claude Code & Cursor via [**APIPod Remote MCP**](https://www.apipod.ai/agent?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling45) (**$0.20 free starter credit**).
+
 <a id="contents"></a>
 
 ## Contents
