@@ -417,7 +417,7 @@ Kling 2.6 和 Kling 4.5 Preview 拿到几乎相同的提示词：圣诞老人驾
 <tr>
 <td width="33%" valign="top">
 <a id="web-kling-4-5-preview-a-45-second-test-with-sound-flixly"></a>
-<a href="https://www.flixly.ai/blog/kling-4-5-45-second-ai-video"><img src="https://quaint-okapi-881.convex.cloud/api/storage/64ff4969-217c-4379-ad61-4ccd850b71fc" width="240" alt="可灵 4.5 Preview：45 秒带声音实测（Flixly）"></a><br>
+<a href="https://www.flixly.ai/blog/kling-4-5-45-second-ai-video"><img src="https://convex.flixly.ai/api/storage/64ff4969-217c-4379-ad61-4ccd850b71fc" width="240" alt="可灵 4.5 Preview：45 秒带声音实测（Flixly）"></a><br>
 <b><a href="https://www.flixly.ai/blog/kling-4-5-45-second-ai-video">可灵 4.5 Preview：45 秒带声音实测（Flixly）</a></b><br>
 用 7 个镜头的 45 秒故事做测试，对比 480p 草稿和 1080p 成片，附完整提示词和成败分析。<br>
 <sub>A seven-shot, 45-second story test comparing a 480p draft with its 1080p render, with the full prompt and what worked and what didn't.</sub><br>

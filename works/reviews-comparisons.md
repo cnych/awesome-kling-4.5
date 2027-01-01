@@ -417,7 +417,7 @@ Same image, same prompt, 1080p, no retries. Both models hit the shot breakdown; 
 <tr>
 <td width="33%" valign="top">
 <a id="web-kling-4-5-preview-a-45-second-test-with-sound-flixly"></a>
-<a href="https://www.flixly.ai/blog/kling-4-5-45-second-ai-video"><img src="https://quaint-okapi-881.convex.cloud/api/storage/64ff4969-217c-4379-ad61-4ccd850b71fc" width="240" alt="Kling 4.5 Preview: a 45-second test with sound (Flixly)"></a><br>
+<a href="https://www.flixly.ai/blog/kling-4-5-45-second-ai-video"><img src="https://convex.flixly.ai/api/storage/64ff4969-217c-4379-ad61-4ccd850b71fc" width="240" alt="Kling 4.5 Preview: a 45-second test with sound (Flixly)"></a><br>
 <b><a href="https://www.flixly.ai/blog/kling-4-5-45-second-ai-video">Kling 4.5 Preview: a 45-second test with sound (Flixly)</a></b><br>
 A seven-shot, 45-second story test comparing a 480p draft with its 1080p render, with the full prompt and what worked and what didn't.<br>
 <sub>用 7 个镜头的 45 秒故事做测试，对比 480p 草稿和 1080p 成片，附完整提示词和成败分析。</sub><br>
