@@ -63,7 +63,7 @@ Kling 4.5 works you can open and watch. Each shelf shows a short list and links 
 
 ### Cases: Action & Spectacle
 
-Fights, chases, monsters and battle-scale action. Showing 9 of 45.
+Fights, chases, monsters and battle-scale action. Showing 9 of 48.
 
 <table>
 <tr>
@@ -156,13 +156,13 @@ A 45-second 9:16 continuous take at real-time speed. The author posts the full p
 </tr>
 </table>
 
-[All 45](works/cases-action.md)
+[All 48](works/cases-action.md)
 
 <a id="cases-animation"></a>
 
 ### Cases: Anime & Animation
 
-Anime, 2D, stop-motion and stylized animation. Showing 9 of 129.
+Anime, 2D, stop-motion and stylized animation. Showing 9 of 137.
 
 <table>
 <tr>
@@ -255,13 +255,13 @@ A roughly three-minute Jujutsu Kaisen animation of Toji Fushiguro against Jogo, 
 </tr>
 </table>
 
-[All 129](works/cases-animation.md)
+[All 137](works/cases-animation.md)
 
 <a id="cases-cinematic"></a>
 
 ### Cases: Cinematic Stories
 
-Short films, dialogue scenes, trailers and one-take storytelling. Showing 9 of 49.
+Short films, dialogue scenes, trailers and one-take storytelling. Showing 9 of 51.
 
 <table>
 <tr>
@@ -355,7 +355,7 @@ A 15-second poetic experiment: cutting a sapling's branch makes its huge shadow 
 </tr>
 </table>
 
-[All 49](works/cases-cinematic.md)
+[All 51](works/cases-cinematic.md)
 
 <a id="cases-music"></a>
 
@@ -459,7 +459,7 @@ Chorus music video for a new song. The Muse video quota had run out, so the auth
 
 ### Cases: Text, Style & Creative
 
-Text rendering, logo animation, style transfer and other creative uses. Showing 9 of 22.
+Text rendering, logo animation, style transfer and other creative uses. Showing 9 of 23.
 
 <table>
 <tr>
@@ -551,7 +551,7 @@ keshiAIart's cat clip made with Kling 4.5 Preview, captioned &quot;We love cats!
 </tr>
 </table>
 
-[All 22](works/cases-creative.md)
+[All 23](works/cases-creative.md)
 
 <a id="official"></a>
 
@@ -915,7 +915,7 @@ A first one-shot generation with Kling 4.5. The author says the opening heavenly
 
 ## Reviews, Leaderboards & Comparisons
 
-Reviews, arena leaderboards and comparisons with other video models. Showing 9 of 51.
+Reviews, arena leaderboards and comparisons with other video models. Showing 9 of 52.
 
 <table>
 <tr>
@@ -1007,7 +1007,7 @@ The author reports $28.69 on Seedance 2.0 vs $8.27 on Kling 4.5 for the same fig
 </tr>
 </table>
 
-[All 51](works/reviews-comparisons.md)
+[All 52](works/reviews-comparisons.md)
 
 <a id="tools-platforms"></a>
 
@@ -1082,7 +1082,7 @@ Kling's skills repo for coding agents, covering image, video and audio generatio
 
 ## News & Community
 
-News coverage and community discussion. Showing 2 of 2.
+News coverage and community discussion. Showing 2 of 3.
 
 <table>
 <tr>
@@ -1108,7 +1108,7 @@ News report on the launch: text-to-video and image-to-video up to 45 seconds, an
 </tr>
 </table>
 
-[All 2](works/community.md)
+[All 3](works/community.md)
 
 <a id="how-to-call"></a>
 

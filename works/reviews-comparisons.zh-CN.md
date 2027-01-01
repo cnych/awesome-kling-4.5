@@ -4,7 +4,7 @@
 
 评测、竞技场榜单，以及和其他视频模型的对比。
 
-共 51 条。本页 51 条。
+共 52 条。本页 52 条。
 
 <table>
 <tr>
@@ -367,6 +367,15 @@ Kling 2.6 和 Kling 4.5 Preview 拿到几乎相同的提示词：圣诞老人驾
 <details><summary>提示词</summary><p>One continuous 12-second shot, 16:9, photorealistic, no cuts. A small fictional night market stall selling handmade glass ornaments, lit by warm string lights, light rain falling. A fictional elderly craftsman with a grey beard, round wire glasses and a dark green knitted cardigan stands behind the stall. He picks up a clear glass snow globe from the wooden counter with his right hand, shakes it twice, and holds it up at eye level. Glitter swirls inside the globe and slowly settles. The camera starts on a medium shot and slowly pushes in to a close-up of the globe in his hand. Shallow depth of field, soft reflections on the wet counter, background lanterns gently out of focus. Ambient rain and distant market chatter only, no dialogue, no music. No text, no logos, no watermarks.</p></details>
 </td>
 <td width="33%" valign="top">
+<a id="x-rocket-test-flow-vs-kling45-96980350"></a>
+<a href="https://x.com/iwalkedonmars/status/2138594248496980350"><img src="https://pbs.twimg.com/amplify_video_thumb/2138591396558696448/img/7WcZ3hoSeZR_c_ku.jpg" width="240" alt="火箭发射对照：Google Flow Omni Flash 1.2 与 Kling 4.5 Preview"></a><br>
+<b><a href="https://x.com/iwalkedonmars/status/2138594248496980350">火箭发射对照：Google Flow Omni Flash 1.2 与 Kling 4.5 Preview</a></b><br>
+作者为火星科幻预告做的火箭发射对照，两边用同一提示词和同一首帧。作者认为 Kling 4.5 Preview 比 Google Flow Omni Flash 1.2 更写实。画面在 TITAN-S1 发射台上分别标出两种引擎。<br>
+<sub>A rocket-launch comparison for the author's Mars sci-fi trailer, using the same prompt and start image. The author says Kling 4.5 Preview looks more realistic than Google Flow Omn…</sub><br>
+<a href="https://x.com/iwalkedonmars">@iwalkedonmars</a>
+<br><a href="https://x.com/iwalkedonmars/status/2138594248496980350">原帖</a> · 2026-12-31
+</td>
+<td width="33%" valign="top">
 <a id="x-animation-test-kling-4-5-preview-vs-happywan-vs-magi-2-14325361"></a>
 <a href="https://x.com/hungryturbo/status/2132862951514325361"><img src="https://pbs.twimg.com/amplify_video_thumb/2132852987362238465/img/0rEdfBIbkPhe4O61.jpg" width="240" alt="动画横测：可灵 4.5 Preview、HappyWan、MAGI-2"></a><br>
 <b><a href="https://x.com/hungryturbo/status/2132862951514325361">动画横测：可灵 4.5 Preview、HappyWan、MAGI-2</a></b><br>
@@ -375,6 +384,8 @@ Kling 2.6 和 Kling 4.5 Preview 拿到几乎相同的提示词：圣诞老人驾
 <a href="https://x.com/hungryturbo">@hungryturbo</a>
 <br><a href="https://x.com/hungryturbo/status/2132862951514325361">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-multi-grid-workaround-comparing-kling-4-5-preview-and-muse-on-one-time-13897216"></a>
 <a href="https://x.com/micahailens/status/2135376166613897216"><img src="https://pbs.twimg.com/amplify_video_thumb/2135373742788497408/img/l2NFldYG6KEM7ELh.jpg" width="240" alt="用多宫格参考，对比 Kling 4.5 Preview 与 Muse 对同一条时间轴提示词的执行"></a><br>
@@ -384,8 +395,6 @@ Kling 2.6 和 Kling 4.5 Preview 拿到几乎相同的提示词：圣诞老人驾
 <a href="https://x.com/micahailens">@micahailens</a>
 <br><a href="https://x.com/micahailens/status/2135376166613897216">原帖</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-same-prompt-comparison-of-happywan-and-kling-4-5-preview-part-2-of-3-43225763"></a>
 <a href="https://x.com/OvchiSM/status/2135391451043225763"><img src="https://pbs.twimg.com/amplify_video_thumb/2135390558591881217/img/egnG4yWWYcp7xSg4.jpg" width="240" alt="同一提示词下 HappyWan 与 Kling 4.5 Preview 的对比，第 2/3 部分"></a><br>
@@ -404,17 +413,17 @@ Kling 2.6 和 Kling 4.5 Preview 拿到几乎相同的提示词：圣诞老人驾
 <a href="https://note.com/akiyoshisanbass">@秋吉雅史</a>
 <br><a href="https://note.com/akiyoshisanbass/n/nc1e3b8ca2f47">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="web-kling-4-5-preview-a-45-second-test-with-sound-flixly"></a>
-<a href="https://www.flixly.ai/blog/kling-4-5-45-second-ai-video"><img src="https://quaint-okapi-881.convex.cloud/api/storage/64ff4969-217c-4379-ad61-4ccd850b71fc" width="240" alt="可灵 4.5 Preview：45 秒带声音实测（Flixly）"></a><br>
+<a href="https://www.flixly.ai/blog/kling-4-5-45-second-ai-video"><img src="https://convex.flixly.ai/api/storage/64ff4969-217c-4379-ad61-4ccd850b71fc" width="240" alt="可灵 4.5 Preview：45 秒带声音实测（Flixly）"></a><br>
 <b><a href="https://www.flixly.ai/blog/kling-4-5-45-second-ai-video">可灵 4.5 Preview：45 秒带声音实测（Flixly）</a></b><br>
 用 7 个镜头的 45 秒故事做测试，对比 480p 草稿和 1080p 成片，附完整提示词和成败分析。<br>
 <sub>A seven-shot, 45-second story test comparing a 480p draft with its 1080p render, with the full prompt and what worked and what didn't.</sub><br>
 <a href="https://www.flixly.ai">@Flixly</a>
 <br><a href="https://www.flixly.ai/blog/kling-4-5-45-second-ai-video">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="web-kling-4-5-preview-vs-veo-3-1-45-seconds-vs-six-clips"></a>
 <a href="https://www.orcarouter.ai/blog/kling-4-5-preview-vs-google-veo-3-1"><img src="https://cms.orcarouter.ai/api/media/file/kling-4-5-preview-vs-google-veo-3-1-1.png" width="240" alt="可灵 4.5 Preview 对比 Veo 3.1：一条 45 秒 vs 六段拼接（OrcaRouter）"></a><br>
@@ -433,6 +442,8 @@ Kling 2.6 和 Kling 4.5 Preview 拿到几乎相同的提示词：圣诞老人驾
 <a href="https://genativity.com">@Genativity</a>
 <br><a href="https://genativity.com/studies/kling-4-5-preview-first-30-clips">原帖</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="web-kling-4-5-preview-review-45-second-video-3-24-final-draft-catch"></a>
 <p><em>无静帧预览</em></p>
@@ -442,8 +453,6 @@ Kling 2.6 和 Kling 4.5 Preview 拿到几乎相同的提示词：圣诞老人驾
 <a href="https://aicoreupdates.com">@AI Core Updates (Ratul Ahamed)</a>
 <br><a href="https://aicoreupdates.com/article/kling-4-5-preview-review-45-second-video-3-24-final-draft-catch">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="web-we-tested-kling-4-5-preview-a-20-second-chase-film"></a>
 <a href="https://www.clicky.co.uk/blog/kling-4-5-test-ai-chase-film"><img src="https://www.clicky.co.uk/assets/blog/runner/hero-v1.webp" width="240" alt="实测可灵 4.5 Preview：20 秒追逐短片"></a><br>
@@ -462,6 +471,8 @@ Clicky 在发布第二天早上做了一支 4 个镜头、20 秒的追逐短片�
 <a href="https://x.com/atlas_cloud_ai">@atlas_cloud_ai</a>
 <br><a href="https://x.com/atlas_cloud_ai/status/2132843895499501660">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-same-prompt-one-take-test-vs-seedance-2-5-pro-and-happywan-84707755"></a>
 <a href="https://x.com/sands321_/status/2133093133684707755"><img src="https://pbs.twimg.com/amplify_video_thumb/2133092909264293888/img/rgiQ07Xwvdcyxg2x.jpg" width="240" alt="同提示词一镜到底：对比 Seedance 2.5 Pro 和 HappyWan"></a><br>
@@ -471,8 +482,6 @@ Clicky 在发布第二天早上做了一支 4 个镜头、20 秒的追逐短片�
 <a href="https://x.com/sands321_">@sands321_</a>
 <br><a href="https://x.com/sands321_/status/2133093133684707755">原帖</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-flying-pelican-comparison-seedance-2-6-vs-kling-4-5-40662315"></a>
 <a href="https://x.com/vastxie/status/2134066177240662315"><img src="https://pbs.twimg.com/amplify_video_thumb/2133971094365425664/img/MSXz4itp1jZX5NrI.jpg" width="240" alt="飞行鹈鹕对比：Seedance 2.6 与 Kling 4.5"></a><br>
@@ -491,6 +500,8 @@ Clicky 在发布第二天早上做了一支 4 个镜头、20 秒的追逐短片�
 <a href="https://x.com/naumowf">@naumowf</a>
 <br><a href="https://x.com/naumowf/status/2135868851313102963">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-text-to-video-seedance-2-6-versus-kling-4-5-tie-16277849"></a>
 <a href="https://x.com/pixelstormmedia/status/2136530945616277849"><img src="https://pbs.twimg.com/amplify_video_thumb/2136530822668664832/img/EcxwKe2KxHn0A-mx.jpg" width="240" alt="纯文生视频平局：Seedance 2.6 对 Kling 4.5"></a><br>
@@ -500,5 +511,7 @@ Clicky 在发布第二天早上做了一支 4 个镜头、20 秒的追逐短片�
 <a href="https://x.com/pixelstormmedia">@pixelstormmedia</a>
 <br><a href="https://x.com/pixelstormmedia/status/2136530945616277849">原帖</a> · 2026-12-25
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

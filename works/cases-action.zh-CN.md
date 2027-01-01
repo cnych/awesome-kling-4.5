@@ -4,7 +4,7 @@
 
 打斗、追逐、怪兽和战争等大动作场面。
 
-共 45 条。本页 45 条。
+共 48 条。本页 48 条。
 
 <table>
 <tr>
@@ -47,6 +47,15 @@
 <br><a href="https://x.com/YapayZekaSerisi/status/2132858958704779446">原帖</a> · 2026-12-15
 </td>
 <td width="33%" valign="top">
+<a id="x-bishop-xmen-one-take-action-51384423"></a>
+<a href="https://x.com/IssaCheckmate/status/2137789852951384423"><img src="https://pbs.twimg.com/amplify_video_thumb/2137789537753468928/img/_TTKQPC1D_SUYjCF.jpg" width="240" alt="《X 战警》Bishop 一镜到底动作戏"></a><br>
+<b><a href="https://x.com/IssaCheckmate/status/2137789852951384423">《X 战警》Bishop 一镜到底动作戏</a></b><br>
+作者用 Kling 4.5 Preview 做的一镜到底动作戏，主角是《X 战警》里的 Bishop。帖文写对方开火会让他变强。画面有燃烧的高架桥、防暴装备的警察，以及正在挨打的 Bishop。<br>
+<sub>A one-take action scene the author made with Kling 4.5 Preview, built around X-Men's Bishop. The post says every shot fired at him makes him stronger. Frames show a burning overpa…</sub><br>
+<a href="https://x.com/IssaCheckmate">@IssaCheckmate</a>
+<br><a href="https://x.com/IssaCheckmate/status/2137789852951384423">原帖</a> · 2026-12-29
+</td>
+<td width="33%" valign="top">
 <a id="x-live-action-afro-samurai-one-take-scene-91800143"></a>
 <a href="https://x.com/IssaCheckmate/status/2136936964691800143"><img src="https://pbs.twimg.com/amplify_video_thumb/2136936905971306496/img/Rhfr367vufX059vp.jpg" width="240" alt="雪林里的真人版 Afro Samurai 一镜到底"></a><br>
 <b><a href="https://x.com/IssaCheckmate/status/2136936964691800143">雪林里的真人版 Afro Samurai 一镜到底</a></b><br>
@@ -55,6 +64,8 @@
 <a href="https://x.com/IssaCheckmate">@IssaCheckmate</a>
 <br><a href="https://x.com/IssaCheckmate/status/2136936964691800143">原帖</a> · 2026-12-26
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-rogue-versus-blackheart-fight-71278569"></a>
 <a href="https://x.com/Juanpixel71988/status/2135881861071278569"><img src="https://pbs.twimg.com/amplify_video_thumb/2135881695127580672/img/beywgkGOficYL5SJ.jpg" width="240" alt="罗刹女对战黑心魔"></a><br>
@@ -64,8 +75,6 @@
 <a href="https://x.com/Juanpixel71988">@Juanpixel71988</a>
 <br><a href="https://x.com/Juanpixel71988/status/2135881861071278569">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-football-close-up-into-a-wide-tracking-shot-41259105"></a>
 <a href="https://x.com/Professor_134/status/2131652339241259105"><img src="https://pbs.twimg.com/amplify_video_thumb/2131652261302714368/img/beDU1ZxRI9--M9KQ.jpg" width="240" alt="足球：从特写切到大范围跟拍"></a><br>
@@ -84,6 +93,8 @@
 <a href="https://x.com/ojiji2025">@ojiji2025</a>
 <br><a href="https://x.com/ojiji2025/status/2136610742296326261">原帖</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-god-of-war-vs-jormungandr-made-with-kling-4-5-56729456"></a>
 <a href="https://x.com/hajimiFanTing/status/2134299512256729456"><img src="https://pbs.twimg.com/amplify_video_thumb/2134298505896509441/img/CGpWzN7WzwW4103X.jpg" width="240" alt="战神对战耶梦加得，由可灵 4.5 制作"></a><br>
@@ -93,8 +104,6 @@
 <a href="https://x.com/hajimiFanTing">@hajimiFanTing</a>
 <br><a href="https://x.com/hajimiFanTing/status/2134299512256729456">原帖</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-vertical-action-cam-one-take-48523365"></a>
 <a href="https://x.com/seiiiiiiiiiiru/status/2131273255348523365"><img src="https://pbs.twimg.com/amplify_video_thumb/2131270604729044992/img/e4VjJZmuh_Fu89oK.jpg" width="240" alt="竖屏运动相机视角一镜到底"></a><br>
@@ -114,6 +123,8 @@
 <a href="https://x.com/EianLu">@EianLu</a>
 <br><a href="https://x.com/EianLu/status/2136450244909126125">原帖</a> · 2026-12-25
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-tifa-vs-chun-li-multi-location-fight-72384267"></a>
 <a href="https://x.com/dreamfightai/status/2133717345772384267"><img src="https://pbs.twimg.com/media/HZx8nXeXkAA0VFI.jpg" width="240" alt="蒂法对决春丽：多场景连续打斗"></a><br>
@@ -123,8 +134,6 @@
 <a href="https://x.com/dreamfightai">@dreamfightai</a>
 <br><a href="https://x.com/dreamfightai/status/2133717345772384267">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-cyberpunk-test-at-45-seconds-1080p-60191238"></a>
 <a href="https://x.com/OrctonAI/status/2131813447860191238"><img src="https://pbs.twimg.com/amplify_video_thumb/2131812650052943872/img/anMyPqsfvulPmzbd.jpg" width="240" alt="赛博朋克测试：45 秒 1080p"></a><br>
@@ -143,6 +152,8 @@ OrctonAI 的赛博朋克测试，1080p 共 45 秒，作者认为动作、一致�
 <a href="https://x.com/FellMentKE">@FellMentKE</a>
 <br><a href="https://x.com/FellMentKE/status/2133612022642381016">原帖</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-boxing-ring-fight-scene-40727722"></a>
 <a href="https://x.com/ojiji2025/status/2131707378940727722"><img src="https://pbs.twimg.com/amplify_video_thumb/2131707279070339072/img/cxUTbe-7c0eCQ2Ro.jpg" width="240" alt="拳台对打场景"></a><br>
@@ -152,8 +163,6 @@ OrctonAI 的赛博朋克测试，1080p 共 45 秒，作者认为动作、一致�
 <a href="https://x.com/ojiji2025">@ojiji2025</a>
 <br><a href="https://x.com/ojiji2025/status/2131707378940727722">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-two-dragons-battle-in-light-and-darkness-49063837"></a>
 <a href="https://x.com/renataro9/status/2131296117749063837"><img src="https://pbs.twimg.com/amplify_video_thumb/2131294804344717312/img/GOtKegdW_rXrWpRc.jpg" width="240" alt="光与暗的双龙大战"></a><br>
@@ -173,6 +182,8 @@ OrctonAI 的赛博朋克测试，1080p 共 45 秒，作者认为动作、一致�
 <br><a href="https://x.com/agi_aibusi/status/2131699087586328885">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>Create a 45-second cinematic action video in 1920×1080 in the style of a modern Korean action film: a slow, tense build-up followed by a sudden explosion of fast, readable action, with strong contrast between slow motion and real speed. Soft overcast daylight, muted cool color grade, fine film grain. Realistic sound, no music.<br>The small story:<br> is sitting alone at an outdoor café terrace. A rude man sits down next to her uninvited and keeps harassing her step by step: he talks at her, snatches her phone, laughs at her, pours her iced coffee over her, and finally swings his hand to slap her face. Through all of this she does nothing: she does not touch him, does not move her hands toward him, and only looks at him coldly. Only when his slap comes does she defend herself. His two friends then rush her, and she takes down all three.<br>The woman:<br>, a Japanese woman in her mid-20s. Keep her face exactly as defined by the reference subject: straight shoulder-length black hair with see-through bangs, dark brown eyes, soft pink lips. Outfit: a tight white cropped T-shirt that shows her midriff, black high-waisted slim straight-leg trousers, and white low-top sneakers. Keep her face, hair, outfit and proportions identical in every shot. She is a trained fighter: calm, precise, never screaming.<br>The men:<br>The leader: tall, early 30s, styled short brown hair, loud floral open-collar shirt, gold chain, sunglasses on his head.<br>Friend A: stocky, black hoodie and black cap.<br>Friend B: lean, white T-shirt and light blue denim jacket.<br>Each man keeps his own clothes in every shot.<br>The place:<br>An outdoor café terrace on a paved plaza in a modern Japanese city: small round white metal tables, white folding chairs, large cream parasols, terracotta pots with olive trees, and the café's tall glass storefront behind. A few other customers at distant tables. Soft overcast afternoon light.<br>Rules (very important):<br>- Until 0:10 she never touches the man and never reaches toward him. Her hands stay on her phone or resting in her lap. Only the man acts.<br>- In every fight shot, the attacker and  are both fully visible in the same frame at the moment of contact, filmed from the side.<br>- Every flying body is preceded on screen by the strike that causes it and flies in the direction of the force.<br>- Only simple, clear moves: wrist catch, palm strike, front kick, roundhouse kick. No throws, no grappling, no weapons.<br>- No shot of her turning around or looking back over her shoulder. No shots of her walking.<br>- Camera at chest height or above; her head is always in frame.<br>- Objects are solid and break only once.<br>Pacing:<br>0:00–0:10 is slow and tense (long takes, slow push-ins, quiet). 0:10–0:20 is fast and explosive (short shots, real speed), with slow motion ONLY at the exact moments of impact, then a hard snap back to real speed as bodies fly. 0:20–0:25 is completely still.<br>Shot list (follow the timing closely):<br>0:00–0:03 — Wide, static, eye level.<br>She sits alone at a table on the right, looking at her phone, an iced coffee in front of her. At a table on the left, three men laugh and point at her. The leader drags a chair over and sits down right next to her, uninvited, putting his arm on the back of her chair.<br>0:03–0:06 — Medium two-shot from the front, both faces visible.<br>He leans in close and talks into her ear with a sleazy grin. She keeps looking at her phone and shifts slightly away from him. He snatches the phone out of her hands and holds it up high, laughing. She does not reach for it; she just turns her head and looks at him with a calm, cold face, her hands resting in her lap.<br>0:06–0:08 — Medium two-shot, same angle.<br>Still laughing, he picks up her iced coffee and slowly pours it over her shoulder and T-shirt. Coffee runs down her white T-shirt and drips onto the table. His friends howl with laughter in the background. She stays perfectly still.<br>0:08–0:10 — Close-up of her face, very slow push-in, total silence except a drip of coffee.<br>Her eyes slowly lift to him, cold and steady. Off-screen he shouts and we see his open hand swinging toward her face from the edge of the frame.<br>0:10–0:12 — SLOW MOTION (about 20% speed), medium two-shot in strict side profile, both fully visible.<br>His slap is a few centimeters from her face when her hand snaps up and catches his wrist. Without letting go, she stands and drives her other palm flat into the center of his chest. Hold on the moment of contact: his shirt ripples outward, his hair blows back, his eyes go wide.<br>0:12–0:13 — Real speed, wider side angle.<br>Snap to full speed: the leader is launched backward through the air, over a table, and crashes into a large parasol, which collapses on top of him.<br>0:13–0:15 — Real speed, medium-wide handheld from the side, both fully visible.<br>Friend A in the black hoodie charges from the left with a punch. She slips it and drives a straight front kick into his stomach; her foot clearly touches his hoodie. He is blasted backward through a white table, which collapses flat.<br>0:15–0:17 — Medium-wide from the side, both fully visible.<br>Friend B in the denim jacket runs at her from the right. She spins into a high roundhouse kick. SLOW MOTION at the instant her shin meets his shoulder, then snap to real speed: he flies sideways into a row of terracotta pots, which shatter in a burst of soil and dust.<br>0:17–0:20 — Wide two-shot in strict side profile, eye level; she is on the left facing right, the café glass storefront on the far right; both fully visible.<br>The leader bursts out from under the parasol and charges at her with a shout. She plants her feet and lifts a powerful front kick; her sole lands on his chest. SLOW MOTION at the contact as he lifts off the ground, then snap to real speed: he slams into the glass storefront, which cracks into one large spiderweb and stays in its frame, and he slides down to the ground.<br>0:20–0:23 — Wide, static, eye level. Stillness.<br>Dust drifts in the air. The three men lie groaning among broken tables, the fallen parasol and shattered pots. She stands in the center, coffee stain still on her T-shirt, and calmly picks her phone up from the ground. Distant customers stare, frozen.<br>0:23–0:25 — Close-up of her face, slow push-in.<br>Loose strands of hair across her eyes, a trace of coffee on her cheek. She looks straight into the camera with a cold, calm stare. Hold until the end.<br>Sound:<br>Café ambience, the men's mocking laughter, the leader's sleazy muttering, coffee splashing and dripping. Near silence during the close-up. His shout and the whoosh of the slap. In slow motion, a deep muffled rumble; at each snap to real speed, a sharp, heavy impact: chairs and tables crashing, the parasol collapsing, pots shattering, glass cracking, the men groaning. Then a quiet breeze and her calm breathing. No music, no voiceover. She may say quietly in Japanese, &quot;返して。&quot;, when he takes her phone.<br>Continuity:<br>Table layout, parasols, storefront, customers and light direction stay consistent. Fallen objects stay where they fell. The coffee stain stays on her T-shirt after it is poured. No blood and no visible injuries; the violence is stylized and clean.<br>Emotional direction:<br>The viewer must feel growing anger at the man's harassment and admiration for her restraint, so that her response feels completely justified. Then a sudden, deeply satisfying, easy-to-follow takedown, and finally quiet stillness. She is calm, untouchable and in command.</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-single-45-second-concrete-high-rise-fight-with-eight-ronin-made-with-24068851"></a>
 <a href="https://x.com/yourPlugAI/status/2135664980624068851"><img src="https://pbs.twimg.com/amplify_video_thumb/2135664054706278400/img/gU3muz4eg8Lwl9Io.jpg" width="240" alt="用 Midjourney V8.2 与可灵 4.5 Preview 一次生成的 45 秒混凝土高楼打斗"></a><br>
@@ -182,8 +193,6 @@ OrctonAI 的赛博朋克测试，1080p 共 45 秒，作者认为动作、一致�
 <a href="https://x.com/yourPlugAI">@yourPlugAI</a>
 <br><a href="https://x.com/yourPlugAI/status/2135664980624068851">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-22-second-one-take-action-clip-from-one-image-96120836"></a>
 <a href="https://x.com/VibeEverything/status/2136003088096120836"><img src="https://pbs.twimg.com/amplify_video_thumb/2136002851268972544/img/vUcMcOGEs0TJ4SmM.jpg" width="240" alt="用一张图做的 22 秒一镜到底动作片"></a><br>
@@ -202,6 +211,8 @@ WuxiaRocks 在抢先体验期再做了一段武侠打斗，作者说模型对打
 <a href="https://x.com/WuxiaRocks">@WuxiaRocks</a>
 <br><a href="https://x.com/WuxiaRocks/status/2131636748774166987">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-two-level-market-chase-compared-with-kling-4-and-seedance-73935706"></a>
 <a href="https://x.com/shikoba_86/status/2131401051873935706"><img src="https://pbs.twimg.com/amplify_video_thumb/2131400881190866945/img/Ry1xyW-iFMNykVv-.jpg" width="240" alt="双层市场追逐戏，对比可灵 4 和 Seedance"></a><br>
@@ -211,8 +222,6 @@ WuxiaRocks 在抢先体验期再做了一段武侠打斗，作者说模型对打
 <a href="https://x.com/shikoba_86">@shikoba_86</a>
 <br><a href="https://x.com/shikoba_86/status/2131401051873935706">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-short-titled-professional-demolition-crew-made-with-kling-4-5-36127397"></a>
 <a href="https://x.com/niulaibaola/status/2134859001536127397"><img src="https://pbs.twimg.com/amplify_video_thumb/2134843637943115776/img/CfSZ8yZ8oSvIrXVt.jpg" width="240" alt="《专业拆迁队》：用可灵 4.5 制作的短片"></a><br>
@@ -231,6 +240,8 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <a href="https://x.com/mxvdxn">@mxvdxn</a>
 <br><a href="https://x.com/mxvdxn/status/2131320303821140261">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-red-and-silver-hero-over-a-storm-city-09145856"></a>
 <a href="https://x.com/blackfalconsw/status/2136602709109145856"><img src="https://pbs.twimg.com/media/Haa9HxfWIAAZXuc.jpg" width="240" alt="风暴城市上空的红银英雄"></a><br>
@@ -240,8 +251,6 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <a href="https://x.com/blackfalconsw">@blackfalconsw</a>
 <br><a href="https://x.com/blackfalconsw/status/2136602709109145856">原帖</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-two-vs-one-45s-rooftop-to-moving-train-14775639"></a>
 <a href="https://x.com/Kuriyama890/status/2133221652414775639"><img src="https://pbs.twimg.com/amplify_video_thumb/2133220322522652672/img/9ET7DGNlpBiDPXyZ.jpg" width="240" alt="二打一 45 秒单镜：从黄昏天台战至疾驰列车"></a><br>
@@ -260,6 +269,8 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <a href="https://x.com/JulienAIArt">@JulienAIArt</a>
 <br><a href="https://x.com/JulienAIArt/status/2133585122775666701">原帖</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-stickman-fight-made-with-kling-4-5-preview-84345023"></a>
 <a href="https://x.com/sly_d_s3c0nd/status/2135856755284345023"><img src="https://pbs.twimg.com/amplify_video_thumb/2135856573456994304/img/-EBFttw4BxpGAMAk.jpg" width="240" alt="用可灵 4.5 Preview 制作的火柴人打斗"></a><br>
@@ -269,8 +280,6 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <a href="https://x.com/sly_d_s3c0nd">@sly_d_s3c0nd</a>
 <br><a href="https://x.com/sly_d_s3c0nd/status/2135856755284345023">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-shatter-the-fate-feathers-vs-fire-kinovi-45289873"></a>
 <a href="https://x.com/bozzxyz/status/2133502443145289873"><img src="https://pbs.twimg.com/amplify_video_thumb/2133502142023671809/img/DXGRn5TAoLvU66kh.jpg" width="240" alt="《Shatter the Fate》：冰原羽焰对决与音乐踩点"></a><br>
@@ -289,6 +298,8 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <a href="https://x.com/lepusnette">@lepusnette</a>
 <br><a href="https://x.com/lepusnette/status/2135928032431104160">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-ribbon-drill-live-action-mixed-with-hand-drawn-2d-60678356"></a>
 <a href="https://x.com/aiehon_aya/status/2134045995260678356"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2134045925643567104/pu/img/zzPUgDO_eNXHEq69.jpg" width="240" alt="《Ribbon Drill》：实拍与手绘 2D 混合动作片"></a><br>
@@ -298,8 +309,6 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <a href="https://x.com/aiehon_aya">@aiehon_aya</a>
 <br><a href="https://x.com/aiehon_aya/status/2134045995260678356">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-night-highway-speed-clip-68394302"></a>
 <a href="https://x.com/aziz4ai/status/2136096042068394302"><img src="https://pbs.twimg.com/amplify_video_thumb/2136095966008659969/img/FuA38FRBng_Z3DFP.jpg" width="240" alt="夜间公路速度片段"></a><br>
@@ -318,6 +327,8 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <a href="https://x.com/Deevid_AI">@Deevid_AI</a>
 <br><a href="https://x.com/Deevid_AI/status/2133947897599434920">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-rooftop-kung-fu-battle-under-a-full-moon-83909656"></a>
 <a href="https://x.com/Ayu_AI_0912/status/2134548504483909656"><img src="https://pbs.twimg.com/amplify_video_thumb/2134547346902138880/img/IzL-BrdX3bsqC5w2.jpg" width="240" alt="满月下的天台功夫对战"></a><br>
@@ -327,8 +338,6 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <a href="https://x.com/Ayu_AI_0912">@Ayu_AI_0912</a>
 <br><a href="https://x.com/Ayu_AI_0912/status/2134548504483909656">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-lee-sin-vs-hercules-made-with-kling-4-5-and-astra-6-3-84791463"></a>
 <a href="https://x.com/StargreyIA/status/2134063929684791463"><img src="https://pbs.twimg.com/amplify_video_thumb/2134063875288961024/img/KIOIF7uVpKtsJrb8.jpg" width="240" alt="李青对战赫拉克勒斯，由可灵 4.5 与 Astra 6.3 制作"></a><br>
@@ -347,6 +356,8 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <a href="https://x.com/JuanCarlos69388">@JuanCarlos69388</a>
 <br><a href="https://x.com/JuanCarlos69388/status/2136895388380500045">原帖</a> · 2026-12-26
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-water-dragon-vs-purple-lightning-duel-599841083"></a>
 <a href="https://x.com/Rokuhiro01/status/2133466100599841083"><img src="https://pbs.twimg.com/amplify_video_thumb/2133466074754805761/img/9ZCNXpxZHFVPWN4Z.jpg" width="240" alt="水龙对决紫电：三秒定生死特效动作片"></a><br>
@@ -356,8 +367,6 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <a href="https://x.com/Rokuhiro01">@Rokuhiro01</a>
 <br><a href="https://x.com/Rokuhiro01/status/2133466100599841083">原帖</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-racing-battle-made-with-kling-4-5-preview-08621714"></a>
 <a href="https://x.com/ZEN1TH_Hwang/status/2133702659408621714"><img src="https://pbs.twimg.com/amplify_video_thumb/2133702533906653184/img/k2Ko2An7BgGCbvfO.jpg" width="240" alt="用 Kling 4.5 Preview 制作的赛车对战"></a><br>
@@ -376,6 +385,8 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <a href="https://x.com/28inkya">@28inkya</a>
 <br><a href="https://x.com/28inkya/status/2134115130820702473">原帖</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-yellow-signal-rainy-dawn-chase-through-seoul-10082933"></a>
 <a href="https://x.com/ShinHyundong/status/2134145727010082933"><img src="https://pbs.twimg.com/amplify_video_thumb/2134145651860725760/img/ZOA4MHF6sFikT0qR.jpg" width="240" alt="《黄色信号》：雨中黎明穿越首尔追逐黄色纸飞机"></a><br>
@@ -385,8 +396,6 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <a href="https://x.com/ShinHyundong">@ShinHyundong</a>
 <br><a href="https://x.com/ShinHyundong/status/2134145727010082933">原帖</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-scripture-accurate-david-vs-goliath-made-with-kling-4-5-83107103"></a>
 <a href="https://x.com/sebasagh_/status/2134791597183107103"><img src="https://pbs.twimg.com/amplify_video_thumb/2134790397687664641/img/dgZ7kVzDVKPegem3.jpg" width="240" alt="按圣经描写制作的大卫对战歌利亚，用可灵 4.5 完成"></a><br>
@@ -405,6 +414,8 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <a href="https://x.com/tsmotion7">@tsmotion7</a>
 <br><a href="https://x.com/tsmotion7/status/2134966736269021673">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-80-second-one-take-school-fight-homage-made-directly-with-kling-4-5-41669613"></a>
 <a href="https://x.com/Ethanviann/status/2135608844541669613"><img src="https://pbs.twimg.com/amplify_video_thumb/2135585826092584960/img/AoyGkJV3M5YiKDdI.jpg" width="240" alt="用可灵 4.5 直出的 80 秒一镜到底校园打斗致敬短片"></a><br>
@@ -414,8 +425,6 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <a href="https://x.com/Ethanviann">@Ethanviann</a>
 <br><a href="https://x.com/Ethanviann/status/2135608844541669613">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-crimson-phoenix-mecha-versus-a-black-demon-on-a-burning-bridge-testin-50154267"></a>
 <a href="https://x.com/koodpll/status/2135678957450154267"><img src="https://pbs.twimg.com/amplify_video_thumb/2135678784603090944/img/B5xSf2t7KC0Ixbi8.jpg" width="240" alt="测试可灵 4.5：燃烧桥梁上的赤红凤凰机甲对决黑鬼"></a><br>
@@ -425,6 +434,17 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <a href="https://x.com/koodpll">@koodpll</a>
 <br><a href="https://x.com/koodpll/status/2135678957450154267">原帖</a> · 2026-12-23
 </td>
+<td width="33%" valign="top">
+<a id="x-hulk-vs-omniman-kling45-15201854"></a>
+<a href="https://x.com/JuanCarlos69388/status/2138795532315201854"><img src="https://pbs.twimg.com/amplify_video_thumb/2138791994843443200/img/u7AQMXDAhwZZKZP0.jpg" width="240" alt="标注 Kling 4.5 preview 的绿巨人对全能侠短片"></a><br>
+<b><a href="https://x.com/JuanCarlos69388/status/2138795532315201854">标注 Kling 4.5 preview 的绿巨人对全能侠短片</a></b><br>
+标注 Kling 4.5 preview 的绿巨人对全能侠短片。画面先是穿红衣毛领、留小胡子的角色，随后他在水边面对高大的绿色角色。视频上有 Higgsfield 水印。<br>
+<sub>A Hulk versus Omni-Man clip labeled Kling 4.5 preview. Frames show a mustached man in a red fur-collared suit, then the same figure facing a large green character by the water. Th…</sub><br>
+<a href="https://x.com/JuanCarlos69388">@JuanCarlos69388</a>
+<br><a href="https://x.com/JuanCarlos69388/status/2138795532315201854">原帖</a> · 2027-01-01
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-crows-zero-style-corridor-fight-from-one-kling-4-5-preview-generation-38817924"></a>
 <a href="https://x.com/Alex_allinai/status/2135296033638817924"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135295978848579584/pu/img/ZMwAhk-Vjq2UZgee.jpg" width="240" alt="一次 Kling 4.5 Preview 生成的《乌鸦》风格走廊打斗"></a><br>
@@ -443,6 +463,15 @@ mxvdxn 在抢先体验期用一条提示词生成了最长 45 秒的滑板场景
 <sub>The author's entry for the Kling 4.5 Preview Action Film Challenge, posted as created with Kling 4.5 Preview. Frames show an older man grimacing, a hole in a rock face, and a dirt…</sub><br>
 <a href="https://x.com/the_wan_utama">@the_wan_utama</a>
 <br><a href="https://x.com/the_wan_utama/status/2136836298791096575">原帖</a> · 2026-12-26
+</td>
+<td width="33%" valign="top">
+<a id="x-aaa-boss-fight-45s-cinematic-82471834"></a>
+<a href="https://x.com/zazustudios/status/2138575895082471834"><img src="https://pbs.twimg.com/amplify_video_thumb/2138124107212267520/img/-SdKSTtN6tvZeO7G.jpg" width="240" alt="在 OpenArt 上用 Kling 4.5 做的 Boss 战过场"></a><br>
+<b><a href="https://x.com/zazustudios/status/2138575895082471834">在 OpenArt 上用 Kling 4.5 做的 Boss 战过场</a></b><br>
+作者在 OpenArt 上用 Kling 4.5 做的打斗过场，帖文写成 Boss 战前的超自然战斗。画面有白发蒙面斗士对上火焰对手，随后是火焰与蓝能量对撞。帖内视频就是这场打斗，媒体编号比发帖早一天。<br>
+<sub>A fight cinematic the author made with Kling 4.5 on OpenArt, described as supernatural combat before a boss fight. Frames show a white-haired masked fighter facing a flaming oppon…</sub><br>
+<a href="https://x.com/zazustudios">@zazustudios</a>
+<br><a href="https://x.com/zazustudios/status/2138575895082471834">原帖</a> · 2026-12-31
 </td>
 </tr>
 </table>

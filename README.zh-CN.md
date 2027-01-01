@@ -61,7 +61,7 @@ Kling 4.5 Preview 是可灵 AI 下一代视频模型（即将推出的 Kling 4.5
 
 ### 热门案例：动作与大场面
 
-打斗、追逐、怪兽和战争等大动作场面。 这里先列 9 条，共 45 条。
+打斗、追逐、怪兽和战争等大动作场面。 这里先列 9 条，共 48 条。
 
 <table>
 <tr>
@@ -154,13 +154,13 @@ Kling 4.5 Preview 是可灵 AI 下一代视频模型（即将推出的 Kling 4.5
 </tr>
 </table>
 
-[全部 45 条](works/cases-action.zh-CN.md)
+[全部 48 条](works/cases-action.zh-CN.md)
 
 <a id="cases-animation"></a>
 
 ### 热门案例：动漫与动画
 
-动漫、2D、定格和风格化动画。 这里先列 9 条，共 129 条。
+动漫、2D、定格和风格化动画。 这里先列 9 条，共 137 条。
 
 <table>
 <tr>
@@ -253,13 +253,13 @@ nbykos 的片段里，简洁线稿风格始终没走样，角色表情一点点�
 </tr>
 </table>
 
-[全部 129 条](works/cases-animation.zh-CN.md)
+[全部 137 条](works/cases-animation.zh-CN.md)
 
 <a id="cases-cinematic"></a>
 
 ### 热门案例：电影感叙事
 
-短片、对白戏、预告片和一镜到底的叙事。 这里先列 9 条，共 49 条。
+短片、对白戏、预告片和一镜到底的叙事。 这里先列 9 条，共 51 条。
 
 <table>
 <tr>
@@ -353,7 +353,7 @@ MayorKingAI 的第一支 4.5 Preview 作品，他看重画质、对提示词的�
 </tr>
 </table>
 
-[全部 49 条](works/cases-cinematic.zh-CN.md)
+[全部 51 条](works/cases-cinematic.zh-CN.md)
 
 <a id="cases-music"></a>
 
@@ -457,7 +457,7 @@ Krea 上线可灵 4.5 Preview 后，作者对旧 MV 做了重制。音乐来自 
 
 ### 热门案例：文字、风格与创意
 
-文字渲染、Logo 动画、画风保持等创意用法。 这里先列 9 条，共 22 条。
+文字渲染、Logo 动画、画风保持等创意用法。 这里先列 9 条，共 23 条。
 
 <table>
 <tr>
@@ -549,7 +549,7 @@ keshiAIart 用可灵 4.5 Preview 做的猫咪短片，配文「我们爱猫！�
 </tr>
 </table>
 
-[全部 22 条](works/cases-creative.zh-CN.md)
+[全部 23 条](works/cases-creative.zh-CN.md)
 
 <a id="official"></a>
 
@@ -913,7 +913,7 @@ h64g_ 记录了先 480p 预览再出 1080p 的流程，同时指出暂时用不�
 
 ## 评测、榜单与对比
 
-评测、竞技场榜单，以及和其他视频模型的对比。 这里先列 9 条，共 51 条。
+评测、竞技场榜单，以及和其他视频模型的对比。 这里先列 9 条，共 52 条。
 
 <table>
 <tr>
@@ -1005,7 +1005,7 @@ Intelligence_ai 的文生视频竞技场里，4.5 Preview 排第五，比 4.0 �
 </tr>
 </table>
 
-[全部 51 条](works/reviews-comparisons.zh-CN.md)
+[全部 52 条](works/reviews-comparisons.zh-CN.md)
 
 <a id="tools-platforms"></a>
 
@@ -1080,7 +1080,7 @@ ComfyUI 的可灵 4.5 Preview 合作节点说明：用文字或首尾帧生成 3
 
 ## 新闻与社区
 
-新闻报道和社区讨论。 这里先列 2 条，共 2 条。
+新闻报道和社区讨论。 这里先列 2 条，共 3 条。
 
 <table>
 <tr>
@@ -1106,7 +1106,7 @@ CineD 的发布报道：45 秒带声音、更便宜的 480p 草稿、16000 token
 </tr>
 </table>
 
-[全部 2 条](works/community.zh-CN.md)
+[全部 3 条](works/community.zh-CN.md)
 
 <a id="how-to-call"></a>
 
