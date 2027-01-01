@@ -4,10 +4,19 @@
 
 新闻报道和社区讨论。
 
-共 2 条。本页 2 条。
+共 3 条。本页 3 条。
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="x-demon-slayer-103min-fan-film-breakdown-33266450"></a>
+<a href="https://x.com/mjarbo/status/2137718207033266450"><img src="https://pbs.twimg.com/media/HaqzXqUbkAAGXMY.jpg" width="240" alt="评论 Ezjie 的《鬼灭之刃》同人长片"></a><br>
+<b><a href="https://x.com/mjarbo/status/2137718207033266450">评论 Ezjie 的《鬼灭之刃》同人长片</a></b><br>
+这是对 Ezjie《鬼灭之刃》同人长片的评论，作品本身不是 mjarbo 做的。帖文称该片已被 Sony Music Entertainment Japan 下架，并写 Ezjie 用五天、1,519 段 Kling 4.5 镜头，配合 Antigravity、Claude 和 Suno 完成，成本约 2,000 美元。配图带有 @Ezjie 水印。<br>
+<sub>Commentary on Ezjie's Demon Slayer fan film, not a work by mjarbo. The post says Sony Music Entertainment Japan took the film down, and that Ezjie made it in five days from 1,519…</sub><br>
+<a href="https://x.com/mjarbo">@mjarbo</a>
+<br><a href="https://x.com/mjarbo/status/2137718207033266450">原帖</a> · 2026-12-29
+</td>
 <td width="33%" valign="top">
 <a id="web-kling-4-5-preview-released-45-seconds-480p-draft-18-new-dial"></a>
 <a href="https://www.cined.com/kling-4-5-preview-released-45-second-generations-480p-draft-mode-18-new-dialogue-languages"><img src="https://www.cined.com/content/uploads/2026/12/kling-4-5-preview-featured-dominoes-kling.jpg" width="240" alt="可灵 4.5 Preview 发布：45 秒、480p 草稿、新增 18 种对白语言（CineD）"></a><br>
@@ -26,6 +35,5 @@ CineD 的发布报道：45 秒带声音、更便宜的 480p 草稿、16000 token
 <a href="https://technode.com">@TechNode</a>
 <br><a href="https://technode.com/2026/12/15/kling-launches-4-5-preview-with-45-second-videos-and-lower-cost-draft-mode">原帖</a> · 2026-12-15
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

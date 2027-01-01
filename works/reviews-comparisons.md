@@ -4,7 +4,7 @@
 
 Reviews, arena leaderboards and comparisons with other video models.
 
-51 works. This page shows 51.
+52 works. This page shows 52.
 
 <table>
 <tr>
@@ -367,6 +367,15 @@ The same 12-second snow-globe prompt was run word for word in Kling 4.5 Preview 
 <details><summary>Prompt</summary><p>One continuous 12-second shot, 16:9, photorealistic, no cuts. A small fictional night market stall selling handmade glass ornaments, lit by warm string lights, light rain falling. A fictional elderly craftsman with a grey beard, round wire glasses and a dark green knitted cardigan stands behind the stall. He picks up a clear glass snow globe from the wooden counter with his right hand, shakes it twice, and holds it up at eye level. Glitter swirls inside the globe and slowly settles. The camera starts on a medium shot and slowly pushes in to a close-up of the globe in his hand. Shallow depth of field, soft reflections on the wet counter, background lanterns gently out of focus. Ambient rain and distant market chatter only, no dialogue, no music. No text, no logos, no watermarks.</p></details>
 </td>
 <td width="33%" valign="top">
+<a id="x-rocket-test-flow-vs-kling45-96980350"></a>
+<a href="https://x.com/iwalkedonmars/status/2138594248496980350"><img src="https://pbs.twimg.com/amplify_video_thumb/2138591396558696448/img/7WcZ3hoSeZR_c_ku.jpg" width="240" alt="Rocket launch test: Google Flow Omni Flash 1.2 vs Kling 4.5 Preview"></a><br>
+<b><a href="https://x.com/iwalkedonmars/status/2138594248496980350">Rocket launch test: Google Flow Omni Flash 1.2 vs Kling 4.5 Preview</a></b><br>
+A rocket-launch comparison for the author's Mars sci-fi trailer, using the same prompt and start image. The author says Kling 4.5 Preview looks more realistic than Google Flow Omn…<br>
+<sub>作者为火星科幻预告做的火箭发射对照，两边用同一提示词和同一首帧。作者认为 Kling 4.5 Preview 比 Google Flow Omni Flash 1.2 更写实。画面在 TITAN-S1 发射台上分别标出两种引擎。</sub><br>
+<a href="https://x.com/iwalkedonmars">@iwalkedonmars</a>
+<br><a href="https://x.com/iwalkedonmars/status/2138594248496980350">Post</a> · 2026-12-31
+</td>
+<td width="33%" valign="top">
 <a id="x-animation-test-kling-4-5-preview-vs-happywan-vs-magi-2-14325361"></a>
 <a href="https://x.com/hungryturbo/status/2132862951514325361"><img src="https://pbs.twimg.com/amplify_video_thumb/2132852987362238465/img/0rEdfBIbkPhe4O61.jpg" width="240" alt="Animation test: Kling 4.5 Preview vs HappyWan vs MAGI-2"></a><br>
 <b><a href="https://x.com/hungryturbo/status/2132862951514325361">Animation test: Kling 4.5 Preview vs HappyWan vs MAGI-2</a></b><br>
@@ -375,6 +384,8 @@ Three-model animation comparison; the author points to Kling's output from the 3
 <a href="https://x.com/hungryturbo">@hungryturbo</a>
 <br><a href="https://x.com/hungryturbo/status/2132862951514325361">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-multi-grid-workaround-comparing-kling-4-5-preview-and-muse-on-one-time-13897216"></a>
 <a href="https://x.com/micahailens/status/2135376166613897216"><img src="https://pbs.twimg.com/amplify_video_thumb/2135373742788497408/img/l2NFldYG6KEM7ELh.jpg" width="240" alt="Multi-grid workaround comparing Kling 4.5 Preview and Muse on one timestamped prompt"></a><br>
@@ -384,8 +395,6 @@ Because Kling 4.5 Preview currently offers start and end frames and no Omni-refe
 <a href="https://x.com/micahailens">@micahailens</a>
 <br><a href="https://x.com/micahailens/status/2135376166613897216">Post</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-same-prompt-comparison-of-happywan-and-kling-4-5-preview-part-2-of-3-43225763"></a>
 <a href="https://x.com/OvchiSM/status/2135391451043225763"><img src="https://pbs.twimg.com/amplify_video_thumb/2135390558591881217/img/egnG4yWWYcp7xSg4.jpg" width="240" alt="Same-prompt comparison of HappyWan and Kling 4.5 Preview, part 2 of 3"></a><br>
@@ -404,6 +413,8 @@ Same image, same prompt, 1080p, no retries. Both models hit the shot breakdown; 
 <a href="https://note.com/akiyoshisanbass">@秋吉雅史</a>
 <br><a href="https://note.com/akiyoshisanbass/n/nc1e3b8ca2f47">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="web-kling-4-5-preview-a-45-second-test-with-sound-flixly"></a>
 <a href="https://www.flixly.ai/blog/kling-4-5-45-second-ai-video"><img src="https://quaint-okapi-881.convex.cloud/api/storage/64ff4969-217c-4379-ad61-4ccd850b71fc" width="240" alt="Kling 4.5 Preview: a 45-second test with sound (Flixly)"></a><br>
@@ -413,8 +424,6 @@ A seven-shot, 45-second story test comparing a 480p draft with its 1080p render,
 <a href="https://www.flixly.ai">@Flixly</a>
 <br><a href="https://www.flixly.ai/blog/kling-4-5-45-second-ai-video">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="web-kling-4-5-preview-vs-veo-3-1-45-seconds-vs-six-clips"></a>
 <a href="https://www.orcarouter.ai/blog/kling-4-5-preview-vs-google-veo-3-1"><img src="https://cms.orcarouter.ai/api/media/file/kling-4-5-preview-vs-google-veo-3-1-1.png" width="240" alt="Kling 4.5 Preview vs Veo 3.1: 45 seconds vs six clips (OrcaRouter)"></a><br>
@@ -433,6 +442,8 @@ A study of 30 clips posted on X from 11 to 13 December: faces and places hold fo
 <a href="https://genativity.com">@Genativity</a>
 <br><a href="https://genativity.com/studies/kling-4-5-preview-first-30-clips">Post</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="web-kling-4-5-preview-review-45-second-video-3-24-final-draft-catch"></a>
 <p><em>No still preview</em></p>
@@ -442,8 +453,6 @@ Review covering the $3.24 cost of a 45-second 1080p video with sound, Draft Mode
 <a href="https://aicoreupdates.com">@AI Core Updates (Ratul Ahamed)</a>
 <br><a href="https://aicoreupdates.com/article/kling-4-5-preview-review-45-second-video-3-24-final-draft-catch">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="web-we-tested-kling-4-5-preview-a-20-second-chase-film"></a>
 <a href="https://www.clicky.co.uk/blog/kling-4-5-test-ai-chase-film"><img src="https://www.clicky.co.uk/assets/blog/runner/hero-v1.webp" width="240" alt="We tested Kling 4.5 Preview: a 20-second chase film"></a><br>
@@ -462,6 +471,8 @@ Same opening frame and prompt, 45 seconds, one run each, blind-judged by GPT-6.3
 <a href="https://x.com/atlas_cloud_ai">@atlas_cloud_ai</a>
 <br><a href="https://x.com/atlas_cloud_ai/status/2132843895499501660">Post</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-same-prompt-one-take-test-vs-seedance-2-5-pro-and-happywan-84707755"></a>
 <a href="https://x.com/sands321_/status/2133093133684707755"><img src="https://pbs.twimg.com/amplify_video_thumb/2133092909264293888/img/rgiQ07Xwvdcyxg2x.jpg" width="240" alt="Same-prompt one-take test vs Seedance 2.5 Pro and HappyWan"></a><br>
@@ -471,8 +482,6 @@ A 16-second courtyard-to-café one-take with Mandarin ordering, run on Kling 4.5
 <a href="https://x.com/sands321_">@sands321_</a>
 <br><a href="https://x.com/sands321_/status/2133093133684707755">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-flying-pelican-comparison-seedance-2-6-vs-kling-4-5-40662315"></a>
 <a href="https://x.com/vastxie/status/2134066177240662315"><img src="https://pbs.twimg.com/amplify_video_thumb/2133971094365425664/img/MSXz4itp1jZX5NrI.jpg" width="240" alt="Flying pelican comparison: Seedance 2.6 vs Kling 4.5"></a><br>
@@ -491,6 +500,8 @@ A leaderboard note dated 23 December 2026: Kling 4.5 Preview leads Artificial An
 <a href="https://x.com/naumowf">@naumowf</a>
 <br><a href="https://x.com/naumowf/status/2135868851313102963">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-text-to-video-seedance-2-6-versus-kling-4-5-tie-16277849"></a>
 <a href="https://x.com/pixelstormmedia/status/2136530945616277849"><img src="https://pbs.twimg.com/amplify_video_thumb/2136530822668664832/img/EcxwKe2KxHn0A-mx.jpg" width="240" alt="Text-to-video tie: Seedance 2.6 versus Kling 4.5"></a><br>
@@ -500,5 +511,7 @@ Same prompt, text-to-video only. The author calls Seedance 2.6 versus Kling 4.5 
 <a href="https://x.com/pixelstormmedia">@pixelstormmedia</a>
 <br><a href="https://x.com/pixelstormmedia/status/2136530945616277849">Post</a> · 2026-12-25
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

@@ -4,7 +4,7 @@
 
 文字渲染、Logo 动画、画风保持等创意用法。
 
-共 22 条。本页 22 条。
+共 23 条。本页 23 条。
 
 <table>
 <tr>
@@ -172,6 +172,17 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 <br><a href="https://x.com/nyangpunch_x/status/2134815981637906559">原帖</a> · 2026-12-21
 </td>
 <td width="33%" valign="top">
+<a id="x-caishen-dumplings-new-year-clip-77955535"></a>
+<a href="https://x.com/ShiMengKitchen/status/2138794836777955535"><img src="https://pbs.twimg.com/amplify_video_thumb/2138674264756858881/img/iBPNHSE5uHOIEYoy.jpg" width="240" alt="财神包白菜饺子的新年短片"></a><br>
+<b><a href="https://x.com/ShiMengKitchen/status/2138794836777955535">财神包白菜饺子的新年短片</a></b><br>
+作者称用可灵 4.5 生成的新年短片，内容是包白菜饺子。画面有捏饺子、摆好的饺子，以及夜城上空龙纹碗里的巨型饺子。<br>
+<sub>A New Year clip the author says was generated with Kling 4.5, showing cabbage dumplings being made. Frames show dough being sealed, finished dumplings, and a giant dumpling in a d…</sub><br>
+<a href="https://x.com/ShiMengKitchen">@ShiMengKitchen</a>
+<br><a href="https://x.com/ShiMengKitchen/status/2138794836777955535">原帖</a> · 2027-01-01
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-old-print-style-clip-made-with-kling-4-5-15382709"></a>
 <a href="https://x.com/Tojimarumarun/status/2135148322415382709"><img src="https://pbs.twimg.com/amplify_video_thumb/2135027843017138176/img/bD2ZQbdL3Xpe2HeM.jpg" width="240" alt="用 Kling 4.5 做的旧印刷质感短片"></a><br>
 <b><a href="https://x.com/Tojimarumarun/status/2135148322415382709">用 Kling 4.5 做的旧印刷质感短片</a></b><br>
@@ -180,8 +191,6 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 <a href="https://x.com/Tojimarumarun">@Tojimarumarun</a>
 <br><a href="https://x.com/Tojimarumarun/status/2135148322415382709">原帖</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-cat-clip-captioned-that-s-my-spot-96060195"></a>
 <a href="https://x.com/if1ndretard/status/2136065679896060195"><img src="https://pbs.twimg.com/amplify_video_thumb/2136062842902310912/img/Gh3lFX5dbf-zOUYJ.jpg" width="240" alt="配文为“这是我的位置”的猫咪短片"></a><br>
@@ -200,6 +209,8 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 <a href="https://x.com/if1ndretard">@if1ndretard</a>
 <br><a href="https://x.com/if1ndretard/status/2136733754349724097">原帖</a> · 2026-12-26
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-hux-human-x-ai-made-with-happywan-and-kling-4-5-04850507"></a>
 <a href="https://x.com/beanstheredone/status/2134422115004850507"><img src="https://pbs.twimg.com/amplify_video_thumb/2134421897114992640/img/XxHf0aBprCoAgVaA.jpg" width="240" alt="用 Happywan 与 Kling 4.5 制作的《HuX: Human X Ai》"></a><br>
@@ -209,8 +220,6 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 <a href="https://x.com/beanstheredone">@beanstheredone</a>
 <br><a href="https://x.com/beanstheredone/status/2134422115004850507">原帖</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-elemental-clash-image-to-video-test-on-kling-4-5-preview-01931273"></a>
 <a href="https://x.com/DityaZayn/status/2134519876001931273"><img src="https://pbs.twimg.com/amplify_video_thumb/2134519542147936256/img/uc8s58Al1YDzdSNe.jpg" width="240" alt="《ELEMENTAL CLASH》：可灵 4.5 Preview 图生视频测试"></a><br>
@@ -220,7 +229,6 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 <a href="https://x.com/DityaZayn">@DityaZayn</a>
 <br><a href="https://x.com/DityaZayn/status/2134519876001931273">原帖</a> · 2026-12-20
 </td>
-<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

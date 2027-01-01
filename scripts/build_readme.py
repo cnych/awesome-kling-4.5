@@ -65,7 +65,23 @@ HOMEPAGE_HOLD_IDS = {
     "x-red-and-silver-hero-over-a-storm-city-09145856",
     "x-sub-zero-facing-zombies-on-a-rainy-bridge-80500045",
     "x-zatch-bell-clear-note-against-brago-92660981",
+    "x-bishop-xmen-one-take-action-51384423",
+    "x-hulk-vs-omniman-kling45-15201854",
+    "x-jojos-baitzarre-adventure-claude-83873036",
+    "x-chun-li-edition-chic-higgsfield-77315270",
+    "x-demon-slayer-103min-fan-film-breakdown-33266450",
+    "x-shinkai-style-aesthetic-test-86226909",
+    "x-aaa-boss-fight-45s-cinematic-82471834",
 }
+# Kept verbatim from the English README edit in 3f42e81. English homepage only.
+APIPOD_BANNER_EN = (
+    "> 🎬 **Interactive Gallery & Kling 4.5 API/MCP**: Explore visual prompt cards on "
+    "[**APIPod Kling 4.5 Gallery**](https://www.apipod.ai/prompts/kling-4-5?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling45), "
+    "test [**Kling 4.5 Preview API**](https://www.apipod.ai/models/kling-4.5?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling45) "
+    "pay-as-you-go, or generate directly from Claude Code & Cursor via "
+    "[**APIPod Remote MCP**](https://www.apipod.ai/agent?utm_source=github&utm_medium=readme&utm_campaign=awesome-kling45) "
+    "(**$0.20 free starter credit**)."
+)
 IMAGE_SUFFIXES = (".jpg", ".jpeg", ".png", ".gif", ".webp")
 MAX_DESC = 180
 
@@ -370,6 +386,7 @@ def render_readme(entries: list[dict], lang: str) -> str:
     parts = [
         header(lang),
         "",
+        *([APIPOD_BANNER_EN, ""] if lang == "en" else []),
         render_toc(lang, entries),
         "",
         body,
