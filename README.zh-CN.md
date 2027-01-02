@@ -61,7 +61,7 @@ Kling 4.5 Preview 是可灵 AI 下一代视频模型（即将推出的 Kling 4.5
 
 ### 热门案例：动作与大场面
 
-打斗、追逐、怪兽和战争等大动作场面。 这里先列 9 条，共 48 条。
+打斗、追逐、怪兽和战争等大动作场面。 这里先列 9 条，共 51 条。
 
 <table>
 <tr>
@@ -154,13 +154,13 @@ Kling 4.5 Preview 是可灵 AI 下一代视频模型（即将推出的 Kling 4.5
 </tr>
 </table>
 
-[全部 48 条](works/cases-action.zh-CN.md)
+[全部 51 条](works/cases-action.zh-CN.md)
 
 <a id="cases-animation"></a>
 
 ### 热门案例：动漫与动画
 
-动漫、2D、定格和风格化动画。 这里先列 9 条，共 137 条。
+动漫、2D、定格和风格化动画。 这里先列 9 条，共 144 条。
 
 <table>
 <tr>
@@ -253,13 +253,13 @@ nbykos 的片段里，简洁线稿风格始终没走样，角色表情一点点�
 </tr>
 </table>
 
-[全部 137 条](works/cases-animation.zh-CN.md)
+[全部 144 条](works/cases-animation.zh-CN.md)
 
 <a id="cases-cinematic"></a>
 
 ### 热门案例：电影感叙事
 
-短片、对白戏、预告片和一镜到底的叙事。 这里先列 9 条，共 51 条。
+短片、对白戏、预告片和一镜到底的叙事。 这里先列 9 条，共 53 条。
 
 <table>
 <tr>
@@ -353,7 +353,7 @@ MayorKingAI 的第一支 4.5 Preview 作品，他看重画质、对提示词的�
 </tr>
 </table>
 
-[全部 51 条](works/cases-cinematic.zh-CN.md)
+[全部 53 条](works/cases-cinematic.zh-CN.md)
 
 <a id="cases-music"></a>
 
@@ -457,7 +457,7 @@ Krea 上线可灵 4.5 Preview 后，作者对旧 MV 做了重制。音乐来自 
 
 ### 热门案例：文字、风格与创意
 
-文字渲染、Logo 动画、画风保持等创意用法。 这里先列 9 条，共 23 条。
+文字渲染、Logo 动画、画风保持等创意用法。 这里先列 9 条，共 24 条。
 
 <table>
 <tr>
@@ -549,7 +549,7 @@ keshiAIart 用可灵 4.5 Preview 做的猫咪短片，配文「我们爱猫！�
 </tr>
 </table>
 
-[全部 23 条](works/cases-creative.zh-CN.md)
+[全部 24 条](works/cases-creative.zh-CN.md)
 
 <a id="official"></a>
 
@@ -624,7 +624,7 @@ keshiAIart 用可灵 4.5 Preview 做的猫咪短片，配文「我们爱猫！�
 
 ## 教程与工作流
 
-教程、工作流和上手指南。 这里先列 9 条，共 21 条。
+教程、工作流和上手指南。 这里先列 9 条，共 22 条。
 
 <table>
 <tr>
@@ -706,25 +706,24 @@ ComfyUI 流程：用 MiniMax H3 图像 LoRA 生成首尾帧，GPT-6.3 Astra 写�
 <br><a href="https://x.com/PJaccetturo/status/2133359786666377623">原帖</a> · 2026-12-17
 </td>
 <td width="33%" valign="top">
-<a id="x-ten-transition-and-effect-ideas-for-kling-4-5-preview-51604025"></a>
-<a href="https://x.com/zhouluobo/status/2134979696651604025"><img src="https://pbs.twimg.com/media/HaDN4yHXMAAJRxe.jpg" width="240" alt="可灵 4.5 Preview 的十种转场和特效做法"></a><br>
-<b><a href="https://x.com/zhouluobo/status/2134979696651604025">可灵 4.5 Preview 的十种转场和特效做法</a></b><br>
-十张可灵 4.5 Preview 转场和特效卡片，从一镜到底穿梭、微距穿越，到水面倒影翻转。每张卡片都写了步骤、导演参数和英文提示词公式。<br>
-<sub>Ten Kling 4.5 Preview transition and effect cards, from a one-take flythrough and a macro pass-through to a water-reflection flip. Each card prints a workflow, directing notes, an…</sub><br>
-<a href="https://x.com/zhouluobo">@zhouluobo</a>
-<br><a href="https://x.com/zhouluobo/status/2134979696651604025">原帖</a> · 2026-12-21
-<br><a href="works/prompts.zh-CN.md#x-ten-transition-and-effect-ideas-for-kling-4-5-preview-51604025">提示词全文</a>
+<a id="x-midjourney-to-kling45-video-workflow-29158018"></a>
+<a href="https://x.com/pratishhhhh/status/2138840211929158018"><img src="assets/previews/x-midjourney-to-kling45-video-workflow-29158018.gif" width="240" alt="从 Midjourney 到可灵 4.5 的视频制作流程"></a><br>
+<b><a href="https://x.com/pratishhhhh/status/2138840211929158018">从 Midjourney 到可灵 4.5 的视频制作流程</a></b><br>
+作者先选择 Midjourney 画风，再用 Claude 编写可灵 4.5 提示词，最后用可灵 4.5 将画面转成视频。<br>
+<sub>The author picks Midjourney styles, uses Claude to write Kling 4.5 prompts, then turns the frames into video with Kling 4.5.</sub><br>
+<a href="https://x.com/pratishhhhh">@pratishhhhh</a>
+<br><a href="https://x.com/pratishhhhh/status/2138840211929158018">原帖</a> · 2027-01-01
 </td>
 </tr>
 </table>
 
-[全部 21 条](works/tutorials.zh-CN.md)
+[全部 22 条](works/tutorials.zh-CN.md)
 
 <a id="prompts"></a>
 
 ## 提示词
 
-作者公开了提示词原文的作品。点开「提示词」可看全文。 这里先列 9 条，共 32 条。
+作者公开了提示词原文的作品。点开「提示词」可看全文。 这里先列 9 条，共 33 条。
 
 <table>
 <tr>
@@ -825,7 +824,7 @@ techhalla 的串：在 Magnific 里使用，一条提示词，先 480p 草稿再
 </tr>
 </table>
 
-[全部 32 条](works/prompts.zh-CN.md)
+[全部 33 条](works/prompts.zh-CN.md)
 
 <a id="limits"></a>
 
@@ -913,7 +912,7 @@ h64g_ 记录了先 480p 预览再出 1080p 的流程，同时指出暂时用不�
 
 ## 评测、榜单与对比
 
-评测、竞技场榜单，以及和其他视频模型的对比。 这里先列 9 条，共 52 条。
+评测、竞技场榜单，以及和其他视频模型的对比。 这里先列 9 条，共 54 条。
 
 <table>
 <tr>
@@ -985,6 +984,15 @@ JSFILMZ0412 在 Higgsfield 上对比两者：2.5D 动漫打斗、纯文生视频
 <br><a href="https://x.com/ClubAiworld/status/2133201464738599006">原帖</a> · 2026-12-16
 </td>
 <td width="33%" valign="top">
+<a id="x-seedance-25-versus-kling45-jungle-scene-68072426"></a>
+<a href="https://x.com/0xtytn/status/2138933490968072426"><img src="assets/previews/x-seedance-25-versus-kling45-jungle-scene-68072426.gif" width="240" alt="Seedance 2.5 与可灵 4.5 Preview 丛林场景对比"></a><br>
+<b><a href="https://x.com/0xtytn/status/2138933490968072426">Seedance 2.5 与可灵 4.5 Preview 丛林场景对比</a></b><br>
+在 Beancat 上制作的两段丛林遭遇场景视频，第一段是 Seedance 2.5，第二段是可灵 4.5 Preview，作者请观众评判哪段更好。<br>
+<sub>Two videos of the same jungle encounter, made on Beancat: Seedance 2.5 first and Kling 4.5 Preview second. The author asks viewers which is better.</sub><br>
+<a href="https://x.com/0xtytn">@0xtytn</a>
+<br><a href="https://x.com/0xtytn/status/2138933490968072426">原帖</a> · 2027-01-01
+</td>
+<td width="33%" valign="top">
 <a id="x-5-in-a-text-to-video-arena-78866253"></a>
 <a href="https://x.com/Intelligence_ai/status/2132936231478866253"><img src="https://pbs.twimg.com/media/HZj7c-dWQAAhbbX.jpg" width="240" alt="文生视频竞技场第五"></a><br>
 <b><a href="https://x.com/Intelligence_ai/status/2132936231478866253">文生视频竞技场第五</a></b><br>
@@ -993,19 +1001,10 @@ Intelligence_ai 的文生视频竞技场里，4.5 Preview 排第五，比 4.0 �
 <a href="https://x.com/Intelligence_ai">@Intelligence_ai</a>
 <br><a href="https://x.com/Intelligence_ai/status/2132936231478866253">原帖</a> · 2026-12-16
 </td>
-<td width="33%" valign="top">
-<a id="x-anime-fight-cost-seedance-2-0-vs-kling-4-5-67217845"></a>
-<a href="https://x.com/GTOmindset/status/2132743272867217845"><img src="assets/previews/x-anime-fight-cost-seedance-2-0-vs-kling-4-5-67217845.gif" width="240" alt="动漫打斗成本：Seedance 2.0 对比可灵 4.5"></a><br>
-<b><a href="https://x.com/GTOmindset/status/2132743272867217845">动漫打斗成本：Seedance 2.0 对比可灵 4.5</a></b><br>
-作者称同一段打斗戏 Seedance 2.0 花了 28.69 美元，可灵 4.5 花了 8.27 美元，并认为可灵效果更好。<br>
-<sub>The author reports $28.69 on Seedance 2.0 vs $8.27 on Kling 4.5 for the same fight scene, and prefers Kling's result.</sub><br>
-<a href="https://x.com/GTOmindset">@GTOmindset</a>
-<br><a href="https://x.com/GTOmindset/status/2132743272867217845">原帖</a> · 2026-12-15
-</td>
 </tr>
 </table>
 
-[全部 52 条](works/reviews-comparisons.zh-CN.md)
+[全部 54 条](works/reviews-comparisons.zh-CN.md)
 
 <a id="tools-platforms"></a>
 

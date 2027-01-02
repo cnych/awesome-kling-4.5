@@ -63,7 +63,7 @@ Kling 4.5 works you can open and watch. Each shelf shows a short list and links 
 
 ### Cases: Action & Spectacle
 
-Fights, chases, monsters and battle-scale action. Showing 9 of 48.
+Fights, chases, monsters and battle-scale action. Showing 9 of 51.
 
 <table>
 <tr>
@@ -156,13 +156,13 @@ A 45-second 9:16 continuous take at real-time speed. The author posts the full p
 </tr>
 </table>
 
-[All 48](works/cases-action.md)
+[All 51](works/cases-action.md)
 
 <a id="cases-animation"></a>
 
 ### Cases: Anime & Animation
 
-Anime, 2D, stop-motion and stylized animation. Showing 9 of 137.
+Anime, 2D, stop-motion and stylized animation. Showing 9 of 144.
 
 <table>
 <tr>
@@ -255,13 +255,13 @@ A roughly three-minute Jujutsu Kaisen animation of Toji Fushiguro against Jogo, 
 </tr>
 </table>
 
-[All 137](works/cases-animation.md)
+[All 144](works/cases-animation.md)
 
 <a id="cases-cinematic"></a>
 
 ### Cases: Cinematic Stories
 
-Short films, dialogue scenes, trailers and one-take storytelling. Showing 9 of 51.
+Short films, dialogue scenes, trailers and one-take storytelling. Showing 9 of 53.
 
 <table>
 <tr>
@@ -355,7 +355,7 @@ A 15-second poetic experiment: cutting a sapling's branch makes its huge shadow 
 </tr>
 </table>
 
-[All 51](works/cases-cinematic.md)
+[All 53](works/cases-cinematic.md)
 
 <a id="cases-music"></a>
 
@@ -459,7 +459,7 @@ Chorus music video for a new song. The Muse video quota had run out, so the auth
 
 ### Cases: Text, Style & Creative
 
-Text rendering, logo animation, style transfer and other creative uses. Showing 9 of 23.
+Text rendering, logo animation, style transfer and other creative uses. Showing 9 of 24.
 
 <table>
 <tr>
@@ -551,7 +551,7 @@ keshiAIart's cat clip made with Kling 4.5 Preview, captioned &quot;We love cats!
 </tr>
 </table>
 
-[All 23](works/cases-creative.md)
+[All 24](works/cases-creative.md)
 
 <a id="official"></a>
 
@@ -626,7 +626,7 @@ Launch post: up to 45 seconds per generation, prompts up to 16,000 tokens, stron
 
 ## Tutorials & Workflows
 
-Tutorials, workflows and how-to guides. Showing 9 of 21.
+Tutorials, workflows and how-to guides. Showing 9 of 22.
 
 <table>
 <tr>
@@ -708,25 +708,24 @@ Thread breaking down an anime short by director Shakhnazar Borboev: Claude drove
 <br><a href="https://x.com/PJaccetturo/status/2133359786666377623">Post</a> · 2026-12-17
 </td>
 <td width="33%" valign="top">
-<a id="x-ten-transition-and-effect-ideas-for-kling-4-5-preview-51604025"></a>
-<a href="https://x.com/zhouluobo/status/2134979696651604025"><img src="https://pbs.twimg.com/media/HaDN4yHXMAAJRxe.jpg" width="240" alt="Ten transition and effect ideas for Kling 4.5 Preview"></a><br>
-<b><a href="https://x.com/zhouluobo/status/2134979696651604025">Ten transition and effect ideas for Kling 4.5 Preview</a></b><br>
-Ten Kling 4.5 Preview transition and effect cards, from a one-take flythrough and a macro pass-through to a water-reflection flip. Each card prints a workflow, directing notes, an…<br>
-<sub>十张可灵 4.5 Preview 转场和特效卡片，从一镜到底穿梭、微距穿越，到水面倒影翻转。每张卡片都写了步骤、导演参数和英文提示词公式。</sub><br>
-<a href="https://x.com/zhouluobo">@zhouluobo</a>
-<br><a href="https://x.com/zhouluobo/status/2134979696651604025">Post</a> · 2026-12-21
-<br><a href="works/prompts.md#x-ten-transition-and-effect-ideas-for-kling-4-5-preview-51604025">Full prompt</a>
+<a id="x-midjourney-to-kling45-video-workflow-29158018"></a>
+<a href="https://x.com/pratishhhhh/status/2138840211929158018"><img src="assets/previews/x-midjourney-to-kling45-video-workflow-29158018.gif" width="240" alt="Midjourney-to-Kling 4.5 video workflow"></a><br>
+<b><a href="https://x.com/pratishhhhh/status/2138840211929158018">Midjourney-to-Kling 4.5 video workflow</a></b><br>
+The author picks Midjourney styles, uses Claude to write Kling 4.5 prompts, then turns the frames into video with Kling 4.5.<br>
+<sub>作者先选择 Midjourney 画风，再用 Claude 编写可灵 4.5 提示词，最后用可灵 4.5 将画面转成视频。</sub><br>
+<a href="https://x.com/pratishhhhh">@pratishhhhh</a>
+<br><a href="https://x.com/pratishhhhh/status/2138840211929158018">Post</a> · 2027-01-01
 </td>
 </tr>
 </table>
 
-[All 21](works/tutorials.md)
+[All 22](works/tutorials.md)
 
 <a id="prompts"></a>
 
 ## Prompts
 
-Works whose authors published the full prompt. Open "Prompt" to read it. Showing 9 of 32.
+Works whose authors published the full prompt. Open "Prompt" to read it. Showing 9 of 33.
 
 <table>
 <tr>
@@ -827,7 +826,7 @@ A necromancer's ritual wakes something far bigger than him. The full prompt is i
 </tr>
 </table>
 
-[All 32](works/prompts.md)
+[All 33](works/prompts.md)
 
 <a id="limits"></a>
 
@@ -915,7 +914,7 @@ A first one-shot generation with Kling 4.5. The author says the opening heavenly
 
 ## Reviews, Leaderboards & Comparisons
 
-Reviews, arena leaderboards and comparisons with other video models. Showing 9 of 52.
+Reviews, arena leaderboards and comparisons with other video models. Showing 9 of 54.
 
 <table>
 <tr>
@@ -987,6 +986,15 @@ Price comparison for action scenes: at promotional 1080p starting rates, $3 gets
 <br><a href="https://x.com/ClubAiworld/status/2133201464738599006">Post</a> · 2026-12-16
 </td>
 <td width="33%" valign="top">
+<a id="x-seedance-25-versus-kling45-jungle-scene-68072426"></a>
+<a href="https://x.com/0xtytn/status/2138933490968072426"><img src="assets/previews/x-seedance-25-versus-kling45-jungle-scene-68072426.gif" width="240" alt="Seedance 2.5 versus Kling 4.5 Preview jungle scene"></a><br>
+<b><a href="https://x.com/0xtytn/status/2138933490968072426">Seedance 2.5 versus Kling 4.5 Preview jungle scene</a></b><br>
+Two videos of the same jungle encounter, made on Beancat: Seedance 2.5 first and Kling 4.5 Preview second. The author asks viewers which is better.<br>
+<sub>在 Beancat 上制作的两段丛林遭遇场景视频，第一段是 Seedance 2.5，第二段是可灵 4.5 Preview，作者请观众评判哪段更好。</sub><br>
+<a href="https://x.com/0xtytn">@0xtytn</a>
+<br><a href="https://x.com/0xtytn/status/2138933490968072426">Post</a> · 2027-01-01
+</td>
+<td width="33%" valign="top">
 <a id="x-5-in-a-text-to-video-arena-78866253"></a>
 <a href="https://x.com/Intelligence_ai/status/2132936231478866253"><img src="https://pbs.twimg.com/media/HZj7c-dWQAAhbbX.jpg" width="240" alt="#5 in a text-to-video arena"></a><br>
 <b><a href="https://x.com/Intelligence_ai/status/2132936231478866253">#5 in a text-to-video arena</a></b><br>
@@ -995,19 +1003,10 @@ Intelligence_ai places Kling 4.5 Preview at #5 in its text-to-video arena, 10 pl
 <a href="https://x.com/Intelligence_ai">@Intelligence_ai</a>
 <br><a href="https://x.com/Intelligence_ai/status/2132936231478866253">Post</a> · 2026-12-16
 </td>
-<td width="33%" valign="top">
-<a id="x-anime-fight-cost-seedance-2-0-vs-kling-4-5-67217845"></a>
-<a href="https://x.com/GTOmindset/status/2132743272867217845"><img src="assets/previews/x-anime-fight-cost-seedance-2-0-vs-kling-4-5-67217845.gif" width="240" alt="Anime fight cost: Seedance 2.0 vs Kling 4.5"></a><br>
-<b><a href="https://x.com/GTOmindset/status/2132743272867217845">Anime fight cost: Seedance 2.0 vs Kling 4.5</a></b><br>
-The author reports $28.69 on Seedance 2.0 vs $8.27 on Kling 4.5 for the same fight scene, and prefers Kling's result.<br>
-<sub>作者称同一段打斗戏 Seedance 2.0 花了 28.69 美元，可灵 4.5 花了 8.27 美元，并认为可灵效果更好。</sub><br>
-<a href="https://x.com/GTOmindset">@GTOmindset</a>
-<br><a href="https://x.com/GTOmindset/status/2132743272867217845">Post</a> · 2026-12-15
-</td>
 </tr>
 </table>
 
-[All 52](works/reviews-comparisons.md)
+[All 54](works/reviews-comparisons.md)
 
 <a id="tools-platforms"></a>
 
