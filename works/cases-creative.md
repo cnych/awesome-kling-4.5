@@ -4,7 +4,7 @@
 
 Text rendering, logo animation, style transfer and other creative uses.
 
-23 works. This page shows 23.
+24 works. This page shows 24.
 
 <table>
 <tr>
@@ -229,6 +229,14 @@ An image-to-video test titled “ELEMENTAL CLASH.” The post says it was made w
 <a href="https://x.com/DityaZayn">@DityaZayn</a>
 <br><a href="https://x.com/DityaZayn/status/2134519876001931273">Post</a> · 2026-12-20
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="x-winter-scene-old-man-and-crab-98337573"></a>
+<a href="https://x.com/Immayyurr/status/2138911428698337573"><img src="https://pbs.twimg.com/amplify_video_thumb/2138911381084839936/img/ddpIofAVaZOXoLcw.jpg" width="240" alt="An old man and a crab in a snowy winter scene"></a><br>
+<b><a href="https://x.com/Immayyurr/status/2138911428698337573">An old man and a crab in a snowy winter scene</a></b><br>
+A surreal Kling 4.5 Preview winter scene featuring an old man holding a yellow knitted cloth, with a giant crab on a snowy field.<br>
+<sub>使用可灵 4.5 Preview 制作的超现实冬日场景：积雪的旷野上，一位老人拿着黄色针织物，旁边有一只巨大的螃蟹。</sub><br>
+<a href="https://x.com/Immayyurr">@Immayyurr</a>
+<br><a href="https://x.com/Immayyurr/status/2138911428698337573">Post</a> · 2027-01-01
+</td>
 </tr>
 </table>

@@ -4,11 +4,40 @@
 
 动漫、2D、定格和风格化动画。
 
-共 137 条。本页 17 条。
+共 144 条。本页 24 条。
 
 [上一页](cases-animation.zh-CN.md) · 2 / 2 · [English](cases-animation-2.md)
 
 <table>
+<tr>
+<td width="33%" valign="top">
+<a id="x-newbie-prompt-only-kling-4-5-animation-five-minutes-before-heading-out-92918830"></a>
+<a href="https://x.com/PowerTokensAI/status/2134939970892918830"><img src="https://pbs.twimg.com/amplify_video_thumb/2134939610073710592/img/cQZK4lvbNfZbTLfa.jpg" width="240" alt="新手只靠提示词做的可灵 4.5 动画《出门前五分钟》"></a><br>
+<b><a href="https://x.com/PowerTokensAI/status/2134939970892918830">新手只靠提示词做的可灵 4.5 动画《出门前五分钟》</a></b><br>
+作者的第一条动画，题为「Five Minutes Before Heading Out」。作者称不用首尾帧、只靠提示词、480p，经由 GPT 6.3 Astra 与 Kling 4.5 Preview 完成。画面包括两个女孩看化妆包、一只红鞋，以及其中一个女孩看手机。帖文也引导读者去看 Powertokens。<br>
+<sub>The author’s first animation, titled “Five Minutes Before Heading Out,” made prompt-only at 480p with no first or last frame, using GPT 6.3 Astra and Kling 4.5 Preview. Frames sho…</sub><br>
+<a href="https://x.com/PowerTokensAI">@PowerTokensAI</a>
+<br><a href="https://x.com/PowerTokensAI/status/2134939970892918830">原帖</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
+<a id="x-jazz-dead-a-45-second-noir-short-animated-with-kling-4-5-72456659"></a>
+<a href="https://x.com/budovisuals/status/2135219146472456659"><img src="https://pbs.twimg.com/amplify_video_thumb/2135219036627652608/img/rAJS5dH1Ez1bZQL0.jpg" width="240" alt="《Jazz Dead》：用 Kling 4.5 做动画的 45 秒黑色短片"></a><br>
+<b><a href="https://x.com/budovisuals/status/2135219146472456659">《Jazz Dead》：用 Kling 4.5 做动画的 45 秒黑色短片</a></b><br>
+一部 45 秒黑色短片。作者称由 Claude 通过 MCP 连接 Morphix，并用 Kling 4.5 生成动画。画面是爵士俱乐部里穿绿裙的歌者和乐队，随后是红光下的脸部特写，字幕写着 “MADE BY KLING 4.5”。<br>
+<sub>A 45-second noir short the author says was made with Claude, which connected to Morphix via MCP and generated the animation with Kling 4.5. Frames show a jazz club with a singer i…</sub><br>
+<a href="https://x.com/budovisuals">@budovisuals</a>
+<br><a href="https://x.com/budovisuals/status/2135219146472456659">原帖</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
+<a id="x-hisoka-versus-saitama-97319143"></a>
+<a href="https://x.com/Hayabusa536/status/2136075447297319143"><img src="https://pbs.twimg.com/amplify_video_thumb/2136075230799953921/img/4OEbN-A4easphKmj.jpg" width="240" alt="西索对战埼玉"></a><br>
+<b><a href="https://x.com/Hayabusa536/status/2136075447297319143">西索对战埼玉</a></b><br>
+西索对埼玉的打斗片段，标注 Kling 4.5 Preview。开场是一张阴影中的脸部特写，双眼发光，并带有葡萄牙文字幕。<br>
+<sub>A Hisoka versus Saitama fight labeled Kling 4.5 Preview. The opening frame is a close-up of a shadowed face with glowing eyes and a Portuguese subtitle.</sub><br>
+<a href="https://x.com/Hayabusa536">@Hayabusa536</a>
+<br><a href="https://x.com/Hayabusa536/status/2136075447297319143">原帖</a> · 2026-12-24
+</td>
+</tr>
 <tr>
 <td width="33%" valign="top">
 <a id="x-jeju-haenyeo-last-dive-animation-51378081"></a>
@@ -98,6 +127,15 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="x-death-on-hold-lifetime-to-save-mother-68014975"></a>
+<a href="https://x.com/mosopnyq6/status/2138778790168014975"><img src="https://pbs.twimg.com/amplify_video_thumb/2138778718692839424/img/ywmdpvDQFAvxYmCg.jpg" width="240" alt="《DEATH ON HOLD》：为救母亲冻结时间"></a><br>
+<b><a href="https://x.com/mosopnyq6/status/2138778790168014975">《DEATH ON HOLD》：为救母亲冻结时间</a></b><br>
+KUROVA STUDIO 用可灵 4.5 制作的动漫短片，讲述男子为救母亲停止时间。作者称灵感来自《你的名字》和《电锯人》。<br>
+<sub>A KUROVA STUDIO anime short made with Kling 4.5 about a man who stops time to save his mother. The author cites Your Name and Chainsaw Man as inspirations.</sub><br>
+<a href="https://x.com/mosopnyq6">@mosopnyq6</a>
+<br><a href="https://x.com/mosopnyq6/status/2138778790168014975">原帖</a> · 2026-12-31
+</td>
+<td width="33%" valign="top">
 <a id="x-manga-illustration-consistency-test-23016139"></a>
 <a href="https://x.com/summercard00/status/2138623254223016139"><img src="https://pbs.twimg.com/amplify_video_thumb/2138622930015973378/img/oBlsWB4h8JQdANHi.jpg" width="240" alt="作者用可灵 4.5 把自己的漫画插图做成动画"></a><br>
 <b><a href="https://x.com/summercard00/status/2138623254223016139">作者用可灵 4.5 把自己的漫画插图做成动画</a></b><br>
@@ -115,6 +153,8 @@
 <a href="https://x.com/dvnnyblvnco">@dvnnyblvnco</a>
 <br><a href="https://x.com/dvnnyblvnco/status/2135514117750546557">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-45-seconds-of-anime-in-one-kling-4-5-generation-on-higgsfield-66385915"></a>
 <a href="https://x.com/babyshark0101/status/2135548981866385915"><img src="https://pbs.twimg.com/amplify_video_thumb/2135548712206176256/img/vZ1t2qHtN1WXJEju.jpg" width="240" alt="在 Higgsfield 上用可灵 4.5 一次生成 45 秒动画"></a><br>
@@ -124,8 +164,6 @@
 <a href="https://x.com/babyshark0101">@babyshark0101</a>
 <br><a href="https://x.com/babyshark0101/status/2135548981866385915">原帖</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-action-animation-challenge-entry-43154398"></a>
 <a href="https://x.com/AI_rlyBird/status/2137874595743154398"><img src="https://pbs.twimg.com/amplify_video_thumb/2137874555062669312/img/gtl3Y-Av0VnFBPqG.jpg" width="240" alt="Kling 4.5 动作片与动画挑战赛参赛作品"></a><br>
@@ -144,6 +182,8 @@
 <a href="https://x.com/FanDeGunpla">@FanDeGunpla</a>
 <br><a href="https://x.com/FanDeGunpla/status/2137723640477315270">原帖</a> · 2026-12-29
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-jojos-baitzarre-adventure-claude-83873036"></a>
 <a href="https://x.com/Adyjay/status/2137726822783873036"><img src="https://pbs.twimg.com/amplify_video_thumb/2137726671893549056/img/SUlXZ_bfppoG3zcL.jpg" width="240" alt="用 Kling 4.5 和 Claude 做的《JoJo's Bait-zarre Adventure》"></a><br>
@@ -153,8 +193,6 @@
 <a href="https://x.com/Adyjay">@Adyjay</a>
 <br><a href="https://x.com/Adyjay/status/2137726822783873036">原帖</a> · 2026-12-29
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-shinkai-style-aesthetic-test-86226909"></a>
 <a href="https://x.com/XiheXiheje2/status/2138615423386226909"><img src="https://pbs.twimg.com/amplify_video_thumb/2138615232453087232/img/SqJgbhy23dImFSkB.jpg" width="240" alt="可灵 4.5 模仿新海诚画风的测试"></a><br>
@@ -173,7 +211,35 @@
 <a href="https://x.com/microdurian">@microdurian</a>
 <br><a href="https://x.com/microdurian/status/2138484931890389342">原帖</a> · 2026-12-31
 </td>
-<td width="33%" valign="top"></td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-chikai-no-yaiba-episode7-last-gate-37406008"></a>
+<a href="https://x.com/vproject26/status/2138787881137406008"><img src="https://pbs.twimg.com/media/Ha6APVHacAAQhhT.jpg" width="240" alt="《誓いの刃》第七集：空之将军降临"></a><br>
+<b><a href="https://x.com/vproject26/status/2138787881137406008">《誓いの刃》第七集：空之将军降临</a></b><br>
+使用 PixVerse 和可灵 4.5 Preview 制作的《誓いの刃》第七集：最后一道门被封印后，空之将军从天而降。<br>
+<sub>Episode 7 of Chikai no Yaiba, made with PixVerse and Kling 4.5 Preview. The Hollow Shogun falls from the sky after the last gate is sealed.</sub><br>
+<a href="https://x.com/vproject26">@vproject26</a>
+<br><a href="https://x.com/vproject26/status/2138787881137406008">原帖</a> · 2027-01-01
+</td>
+<td width="33%" valign="top">
+<a id="x-lightning-knight-final-battle-black-dragon-56774270"></a>
+<a href="https://x.com/IGUtaro23/status/2138914224256774270"><img src="https://pbs.twimg.com/amplify_video_thumb/2138913991128981504/img/bcUHxvoBbG0dpD3f.jpg" width="240" alt="雷枪女骑士与黑龙的最终决战"></a><br>
+<b><a href="https://x.com/IGUtaro23/status/2138914224256774270">雷枪女骑士与黑龙的最终决战</a></b><br>
+动漫最终决战：挥舞雷枪的女骑士对抗巨大黑龙。GPT Astra 负责剧本和角色设计，可灵 4.5 生成视频。<br>
+<sub>A female knight with a lightning spear fights a giant black dragon. GPT Astra wrote the script and designed characters; Kling 4.5 generated the video.</sub><br>
+<a href="https://x.com/IGUtaro23">@IGUtaro23</a>
+<br><a href="https://x.com/IGUtaro23/status/2138914224256774270">原帖</a> · 2027-01-01
+</td>
+<td width="33%" valign="top">
+<a id="x-zodiac-girls-welcome-new-year-39997725"></a>
+<a href="https://x.com/yumesyokunin/status/2138794724739997725"><img src="https://pbs.twimg.com/amplify_video_thumb/2138794578862039040/img/t4IHeOZZYt3ld5r_.jpg" width="240" alt="生肖少女与绵羊迎接新年"></a><br>
+<b><a href="https://x.com/yumesyokunin/status/2138794724739997725">生肖少女与绵羊迎接新年</a></b><br>
+使用 CapCut AI 和可灵 4.5 Preview 制作的迎春动画，白发少女与一群绵羊出现在白雪覆盖的城堡小镇。<br>
+<sub>A New Year animation made with CapCut AI and Kling 4.5 Preview, showing a white-haired girl and a flock of sheep in a snowy castle town.</sub><br>
+<a href="https://x.com/yumesyokunin">@yumesyokunin</a>
+<br><a href="https://x.com/yumesyokunin/status/2138794724739997725">原帖</a> · 2027-01-01
+</td>
 </tr>
 </table>
 

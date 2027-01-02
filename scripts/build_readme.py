@@ -72,6 +72,13 @@ HOMEPAGE_HOLD_IDS = {
     "x-demon-slayer-103min-fan-film-breakdown-33266450",
     "x-shinkai-style-aesthetic-test-86226909",
     "x-aaa-boss-fight-45s-cinematic-82471834",
+    "x-gakumas-remedial-group-relay-dance-92020959",
+    "x-leon-resident-evil4-versus-metal-gear3-21425479",
+    "x-hulk-confronts-galactus-99004220",
+    "x-death-on-hold-lifetime-to-save-mother-68014975",
+    "x-zodiac-girls-welcome-new-year-39997725",
+    "x-kling45-warrior-and-fiery-vortex-higgsfield-74560366",
+    "x-chikai-no-yaiba-episode7-last-gate-37406008",
 }
 # Kept verbatim from the English README edit in 3f42e81. English homepage only.
 APIPOD_BANNER_EN = (

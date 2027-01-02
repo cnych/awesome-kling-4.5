@@ -4,7 +4,7 @@
 
 文字渲染、Logo 动画、画风保持等创意用法。
 
-共 23 条。本页 23 条。
+共 24 条。本页 24 条。
 
 <table>
 <tr>
@@ -229,6 +229,14 @@ jerrod_lew 用 Magnific One 做的平面风格图当输入，只给很少的文�
 <a href="https://x.com/DityaZayn">@DityaZayn</a>
 <br><a href="https://x.com/DityaZayn/status/2134519876001931273">原帖</a> · 2026-12-20
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="x-winter-scene-old-man-and-crab-98337573"></a>
+<a href="https://x.com/Immayyurr/status/2138911428698337573"><img src="https://pbs.twimg.com/amplify_video_thumb/2138911381084839936/img/ddpIofAVaZOXoLcw.jpg" width="240" alt="雪地里的老人与螃蟹"></a><br>
+<b><a href="https://x.com/Immayyurr/status/2138911428698337573">雪地里的老人与螃蟹</a></b><br>
+使用可灵 4.5 Preview 制作的超现实冬日场景：积雪的旷野上，一位老人拿着黄色针织物，旁边有一只巨大的螃蟹。<br>
+<sub>A surreal Kling 4.5 Preview winter scene featuring an old man holding a yellow knitted cloth, with a giant crab on a snowy field.</sub><br>
+<a href="https://x.com/Immayyurr">@Immayyurr</a>
+<br><a href="https://x.com/Immayyurr/status/2138911428698337573">原帖</a> · 2027-01-01
+</td>
 </tr>
 </table>

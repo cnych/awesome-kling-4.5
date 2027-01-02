@@ -4,7 +4,7 @@
 
 短片、对白戏、预告片和一镜到底的叙事。
 
-共 51 条。本页 51 条。
+共 53 条。本页 53 条。
 
 <table>
 <tr>
@@ -265,6 +265,17 @@ azed_ai 的短片，配文是「奶奶什么都会！」。<br>
 <details><summary>提示词</summary><p>[Global Setting] 45-second dramatic dialogue scene, 16:9, 4K, photoreal, cinematic family drama. A warm, cozy family dining room on a rainy evening: a long wooden table, a white tablecloth, a roast chicken, vegetables and a bottle of red wine, two lit candles, a low warm pendant lamp above the table, rain streaming down a dark window in the background, family photos on the wall. Warm amber light on the faces, deep soft shadows. Multiple shots with hard cuts. Clear lip sync. No music, no text on screen, no subtitles.<br><br>[Characters]<br>MARTIN, THE FATHER: a man around sixty, short grey hair, a neat grey beard, reading glasses on a cord around his neck, wearing a dark green knitted sweater over a collared shirt. Quiet, restrained, hiding his pain. He sits at the LEFT end of the table.<br>RUTH, THE MOTHER: a woman in her late fifties, shoulder-length silver-blonde hair, small pearl earrings, wearing a soft burgundy cardigan. Calm, determined, sad but sure. She sits at the RIGHT end of the table, facing Martin.<br>LEO, THE SON: a man around thirty, short brown hair, light stubble, wearing a light blue shirt with rolled-up sleeves. Warm, relaxed at first, then lost. He sits in the middle of the long side of the table, facing the camera, between his parents.<br><br>[Spatial layout, fixed] The table is long and horizontal in the frame. Martin at the left end, looking frame right. Ruth at the right end, looking frame left. Leo in the middle, behind the table, facing the camera, turning his head left to his father and right to his mother. The window with the rain is behind Leo. The camera always stays on the front side of the table. Nobody changes seats. Exactly three people in the room.<br><br>[0–5s] Wide shot, slightly high: the three of them at dinner, warm candlelight, rain on the window. Martin and Leo eat; cutlery clinks softly. Ruth has not touched her plate; she turns her wine glass slowly.<br><br>[5–9s] Medium close-up of Leo, 85mm. He notices his mother's plate and says lightly, with a small smile, in English: &quot;Mom, you've barely touched your food.&quot;<br><br>[9–14s] Medium close-up of Ruth, 85mm. She puts down her glass, takes a breath, looks at Leo, then at Martin, and says, in English: &quot;Leo… your father and I have something to tell you.&quot;<br><br>[14–18s] Medium close-up of Martin, 85mm. He slowly puts down his fork, without looking up, and says quietly, in English: &quot;Ruth. Not tonight.&quot;<br><br>[18–24s] Close-up of Ruth. She looks straight at Martin and says calmly, in English: &quot;If not tonight, then never.&quot; A long beat. She turns to her son: &quot;I'm leaving.&quot;<br><br>[24–28s] Close-up of Leo. His smile fades. He looks from one parent to the other, confused, and says, in English: &quot;Leaving… what? Leaving where?&quot;<br><br>[28–33s] Close-up of Ruth. Her eyes fill with tears, but her voice stays soft, in English: &quot;Leaving him, sweetheart.&quot;<br><br>[33–37s] Close-up of Leo. He slowly turns his head toward his father and says, almost pleading, in English: &quot;Dad? Say something.&quot;<br><br>[37–43s] Close-up of Martin. He finally looks up, his eyes wet behind a tired smile, and says very quietly, in English: &quot;I've known for a year. I just hoped she'd change her mind.&quot;<br><br>[43–45s] Wide shot, same as the opening but from a slightly lower angle: the three of them sit in total silence, Leo between his parents, frozen. A candle flame trembles. Rain on the window. Hold.<br><br>[Camera] Intimate, restrained family drama coverage: a wide establishing shot, then medium close-ups and close-ups with an 85mm lens, each character always filmed from the front side of the table, slight slow push-ins on the emotional lines, shallow depth of field with soft candle bokeh. A new angle for each shot. Eyelines always consistent: Martin looks right, Ruth looks left, Leo turns between them.<br><br>[Audio] Soft rain against the window, the gentle clink of cutlery and plates, a wine glass turning on the tablecloth, a fork placed down on a plate, a chair creaking, quiet breathing, a clock ticking in the silence. Natural, close, intimate voices: Martin low and tired, Ruth soft and steady, Leo warm, then shaken. No music.<br><br>[Consistency] Same three characters, same clothes, same seats in every shot. Only the speaking character moves their lips; the others stay silent. These are the only lines of dialogue, exactly as written. Clean anatomy, five fingers on each hand. No other people.</p></details>
 </td>
 <td width="33%" valign="top">
+<a id="x-kling45-warrior-and-fiery-vortex-higgsfield-74560366"></a>
+<a href="https://x.com/AIwithSynthia/status/2139028455874560366"><img src="https://pbs.twimg.com/amplify_video_thumb/2139028314677473280/img/dR5VZqaKqoZlNt-h.jpg" width="240" alt="战士伸手触向火焰漩涡"></a><br>
+<b><a href="https://x.com/AIwithSynthia/status/2139028455874560366">战士伸手触向火焰漩涡</a></b><br>
+作者在 Higgsfield 上用可灵 4.5 制作的视频，画面中有一名战士和火焰漩涡。视频带有 Higgsfield 创作合作伙伴水印。<br>
+<sub>A video made with Kling 4.5 on Higgsfield, showing a warrior and a fiery vortex. It carries a Higgsfield Creative Partner watermark.</sub><br>
+<a href="https://x.com/AIwithSynthia">@AIwithSynthia</a>
+<br><a href="https://x.com/AIwithSynthia/status/2139028455874560366">原帖</a> · 2027-01-01
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="x-a-crocodile-gentleman-and-a-cup-of-tea-00920036"></a>
 <a href="https://x.com/kraqvoid/status/2131290559100920036"><img src="https://pbs.twimg.com/media/HZPnDKGaQAA0082.jpg" width="240" alt="鳄鱼绅士和一杯茶"></a><br>
 <b><a href="https://x.com/kraqvoid/status/2131290559100920036">鳄鱼绅士和一杯茶</a></b><br>
@@ -273,8 +284,6 @@ azed_ai 的短片，配文是「奶奶什么都会！」。<br>
 <a href="https://x.com/kraqvoid">@kraqvoid</a>
 <br><a href="https://x.com/kraqvoid/status/2131290559100920036">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-first-look-cinematic-texture-and-camera-motion-21995440"></a>
 <a href="https://x.com/davincisdigital/status/2131379976221995440"><img src="https://pbs.twimg.com/amplify_video_thumb/2131379568116174848/img/3DSuDQh0ezb3PsZF.jpg" width="240" alt="初体验：电影质感和运镜"></a><br>
@@ -293,6 +302,8 @@ davincisdigital 的抢先体验，重点看画面质感和运镜。<br>
 <a href="https://x.com/mad_mask">@mad_mask</a>
 <br><a href="https://x.com/mad_mask/status/2131275781242225044">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-an-older-prompt-now-with-45-seconds-to-breathe-46818825"></a>
 <a href="https://x.com/katamaris4ever/status/2131454735546818825"><img src="https://pbs.twimg.com/amplify_video_thumb/2131453565000388608/img/G4KIKnE51pNnF4kC.jpg" width="240" alt="老提示词在 45 秒里有了更多空间"></a><br>
@@ -302,8 +313,6 @@ davincisdigital 的抢先体验，重点看画面质感和运镜。<br>
 <a href="https://x.com/katamaris4ever">@katamaris4ever</a>
 <br><a href="https://x.com/katamaris4ever/status/2131454735546818825">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-the-shot-another-tool-couldn-t-get-51404052"></a>
 <a href="https://x.com/FlyoverBase/status/2131532760351404052"><img src="https://pbs.twimg.com/amplify_video_thumb/2131531736479670272/img/2jWzo16gHrMBxQC2.jpg" width="240" alt="在别的工具上做不出来的镜头"></a><br>
@@ -322,6 +331,8 @@ davincisdigital 的抢先体验，重点看画面质感和运镜。<br>
 <a href="https://x.com/Dheepanratnam">@Dheepanratnam</a>
 <br><a href="https://x.com/Dheepanratnam/status/2131477066520359100">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-three-bible-story-videos-made-with-kling-4-5-preview-47842798"></a>
 <a href="https://x.com/TheGospelStory1/status/2135029809247842798"><img src="https://pbs.twimg.com/amplify_video_thumb/2135029776540680192/img/i5-jAU3G3G4-VC4T.jpg" width="240" alt="用可灵 4.5 Preview 做的三段圣经故事视频"></a><br>
@@ -331,8 +342,6 @@ davincisdigital 的抢先体验，重点看画面质感和运镜。<br>
 <a href="https://x.com/TheGospelStory1">@TheGospelStory1</a>
 <br><a href="https://x.com/TheGospelStory1/status/2135029809247842798">原帖</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-infinite-improbability-drive-test-with-a-seedance-comparison-01355572"></a>
 <a href="https://x.com/plasm0/status/2131894892901355572"><img src="https://pbs.twimg.com/amplify_video_thumb/2131894608053362688/img/pZvK-oi5hkmVAybJ.jpg" width="240" alt="「无限非概率驱动」测试，附 Seedance 对比"></a><br>
@@ -352,6 +361,8 @@ davincisdigital 的抢先体验，重点看画面质感和运镜。<br>
 <a href="https://x.com/SniperAryanX">@SniperAryanX</a>
 <br><a href="https://x.com/SniperAryanX/status/2135653982446268788">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-two-cars-drifting-at-night-in-one-45-second-generation-57970351"></a>
 <a href="https://x.com/janmexico/status/2133729041957970351"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2133728987385876480/pu/img/D0HQYdQBlQksA6Il.jpg" width="240" alt="两辆车夜间漂移的 45 秒单次生成"></a><br>
@@ -361,8 +372,6 @@ davincisdigital 的抢先体验，重点看画面质感和运镜。<br>
 <a href="https://x.com/janmexico">@janmexico</a>
 <br><a href="https://x.com/janmexico/status/2133729041957970351">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-a-kling-4-5-preview-test-about-a-world-still-at-war-06917551"></a>
 <a href="https://x.com/DavidFBarruz/status/2133886782806917551"><img src="https://pbs.twimg.com/amplify_video_thumb/2133886697427361792/img/OLoQu9dRFUx5MgvW.jpg" width="240" alt="关于世界仍在战争中的 Kling 4.5 Preview 测试"></a><br>
@@ -381,6 +390,8 @@ davincisdigital 的抢先体验，重点看画面质感和运镜。<br>
 <a href="https://x.com/akazomesirou">@akazomesirou</a>
 <br><a href="https://x.com/akazomesirou/status/2134529690702692667">原帖</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-bad-granny-made-with-kling-4-5-preview-and-seedream-93180316"></a>
 <a href="https://x.com/iamBounce/status/2134422606493180316"><img src="https://pbs.twimg.com/amplify_video_thumb/2134422314586411009/img/lIcLpLdZ0WDyeecL.jpg" width="240" alt="用 Kling 4.5 Preview 与 Seedream 制作的《BAD GRANNY》"></a><br>
@@ -390,8 +401,6 @@ davincisdigital 的抢先体验，重点看画面质感和运镜。<br>
 <a href="https://x.com/iamBounce">@iamBounce</a>
 <br><a href="https://x.com/iamBounce/status/2134422606493180316">原帖</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-stray-pixel-made-with-kling-4-5-preview-and-seedream-5-5-23427483"></a>
 <a href="https://x.com/NOMVDIC99/status/2134087463123427483"><img src="https://pbs.twimg.com/amplify_video_thumb/2134086036284149760/img/al0rEXXSgK7N4FFw.jpg" width="240" alt="《流浪像素》，用可灵 4.5 预览版与 Seedream 5.5 制作"></a><br>
@@ -410,6 +419,8 @@ davincisdigital 的抢先体验，重点看画面质感和运镜。<br>
 <a href="https://x.com/lingqing_m38299">@lingqing_m38299</a>
 <br><a href="https://x.com/lingqing_m38299/status/2134152074434838868">原帖</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-45-seconds-of-kling-4-5-from-a-single-prompt-no-sheet-or-start-frame-04491831"></a>
 <a href="https://x.com/fatitihlara/status/2134645703104491831"><img src="https://pbs.twimg.com/amplify_video_thumb/2134645549962043392/img/riWkQgVhwD2NMcw8.jpg" width="240" alt="不用设定图和起始帧、仅用一条提示词生成的 45 秒可灵 4.5 视频"></a><br>
@@ -419,8 +430,15 @@ davincisdigital 的抢先体验，重点看画面质感和运镜。<br>
 <a href="https://x.com/fatitihlara">@fatitihlara</a>
 <br><a href="https://x.com/fatitihlara/status/2134645703104491831">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="x-apostle-john-vision-on-patmos-56508160"></a>
+<a href="https://x.com/TheGospelStory1/status/2138779449856508160"><img src="https://pbs.twimg.com/amplify_video_thumb/2138779419787304960/img/4AFFjbiKWpAKNWsS.jpg" width="240" alt="使徒约翰在拔摩岛上的异象"></a><br>
+<b><a href="https://x.com/TheGospelStory1/status/2138779449856508160">使徒约翰在拔摩岛上的异象</a></b><br>
+根据《启示录》第一章制作的场景：使徒约翰在拔摩岛看见耶稣。帖文注明该片由 studioverse.io 使用可灵 4.5 Preview 制作。<br>
+<sub>A scene from Revelation 1 in which the Apostle John sees Jesus on Patmos. The post credits studioverse.io and says it was made with Kling 4.5 Preview.</sub><br>
+<a href="https://x.com/TheGospelStory1">@TheGospelStory1</a>
+<br><a href="https://x.com/TheGospelStory1/status/2138779449856508160">原帖</a> · 2026-12-31
+</td>
 <td width="33%" valign="top">
 <a id="x-everyday-human-drama-kling-vs-happy-wan-pixverse-33239256"></a>
 <a href="https://x.com/old_pgmrs_will/status/2134305944033239256"><img src="https://pbs.twimg.com/amplify_video_thumb/2134305102710403072/img/LhZnPPOARYumnFPy.jpg" width="240" alt="用可灵 4.5 预览版表现日常人情剧，并与 Happy Wan、PixVerse V7 比较"></a><br>
@@ -430,6 +448,8 @@ davincisdigital 的抢先体验，重点看画面质感和运镜。<br>
 <a href="https://x.com/old_pgmrs_will">@old_pgmrs_will</a>
 <br><a href="https://x.com/old_pgmrs_will/status/2134305944033239256">原帖</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-catch-it-made-with-kling-4-5-preview-77821169"></a>
 <a href="https://x.com/echonovastudio/status/2134422146977821169"><img src="https://pbs.twimg.com/amplify_video_thumb/2134421636249997312/img/nDsEVf7sS-b05lum.jpg" width="240" alt="用 Kling 4.5 Preview 制作的《Catch It》"></a><br>
@@ -448,8 +468,6 @@ davincisdigital 的抢先体验，重点看画面质感和运镜。<br>
 <a href="https://x.com/MartinV95225385">@MartinV95225385</a>
 <br><a href="https://x.com/MartinV95225385/status/2134422353044201963">原帖</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-last-light-made-with-kling-4-5-44801267"></a>
 <a href="https://x.com/LaDontePrince/status/2134422174844801267"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2134422092263174144/pu/img/03hs7zCDWGKRS_dL.jpg" width="240" alt="用 Kling 4.5 制作的《LAST LIGHT》"></a><br>
@@ -459,6 +477,8 @@ davincisdigital 的抢先体验，重点看画面质感和运镜。<br>
 <a href="https://x.com/LaDontePrince">@LaDontePrince</a>
 <br><a href="https://x.com/LaDontePrince/status/2134422174844801267">原帖</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-run-time-made-with-kling-4-5-40030002"></a>
 <a href="https://x.com/Corail_Creation/status/2134422105840030002"><img src="https://pbs.twimg.com/amplify_video_thumb/2134422005994672128/img/L1anG9HILTLysZYE.jpg" width="240" alt="用 Kling 4.5 制作的《RUN:TIME》"></a><br>
@@ -477,8 +497,6 @@ davincisdigital 的抢先体验，重点看画面质感和运镜。<br>
 <a href="https://x.com/4vtb93">@4vtb93</a>
 <br><a href="https://x.com/4vtb93/status/2136302540858003833">原帖</a> · 2026-12-25
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="x-zhuhai-new-year-2027-short-30697391"></a>
 <a href="https://x.com/yizhidong2021/status/2138687122630697391"><img src="https://pbs.twimg.com/amplify_video_thumb/2138687035942838272/img/Lz8fZuKcJBwEB63H.jpg" width="240" alt="珠海跨年城市短片"></a><br>
@@ -488,6 +506,8 @@ davincisdigital 的抢先体验，重点看画面质感和运镜。<br>
 <a href="https://x.com/yizhidong2021">@yizhidong2021</a>
 <br><a href="https://x.com/yizhidong2021/status/2138687122630697391">原帖</a> · 2026-12-31
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-one-man-14-emotions-14-places-in-one-take-36383917"></a>
 <a href="https://x.com/janmexico/status/2133366746136383917"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2133366705040613376/pu/img/Brz-3nH-A4dilZZb.jpg" width="240" alt="一个人、14 种情绪、14 个地点，一条直出"></a><br>
@@ -507,5 +527,6 @@ davincisdigital 的抢先体验，重点看画面质感和运镜。<br>
 <a href="https://x.com/DaggupatiC">@DaggupatiC</a>
 <br><a href="https://x.com/DaggupatiC/status/2133978363715096959">原帖</a> · 2026-12-18
 </td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
